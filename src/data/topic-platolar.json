@@ -1,0 +1,1241 @@
+{
+  "slug": "platolar",
+  "title": "Platolar",
+  "subtitle": "Tabaka Düzlüğü, Karstik, Aşınım & Volkanik Platolar",
+  "badge": "PLATOLAR",
+  "accent": "#eab308",
+  "items": [
+    {
+      "id": "obruk",
+      "name": "Obruk Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu + Karstik Obruklu)",
+      "region": "İç Anadolu",
+      "locationText": "Konya - Aksaray",
+      "lat": 38.2,
+      "lon": 33.25,
+      "elev": 1100,
+      "physColor": "#f59e0b",
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EN BÜYÜK TUZAĞI: Tuz Gölü ile Konya Ovası arasında yer alır. İçinde Kızören ve Timraş gibi karstik çöküntü obrukları bulunmasına rağmen MEB ve ÖSYM sınıflandırmasında ana oluşum kökeni bakımından TABAKA DÜZLÜĞÜ (YATAY DURUŞLU) platolar grubunda yer alır! Bilinçsiz yeraltı suyu kullanımı nedeniyle obruk oluşumu hızla artmaktadır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.050 - 1.150 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Konya & Tuz Gölü Kapalı Havzası"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Step Toprağı • Bozkır"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tahıl (Buğday/Arpa) & Küçükbaş (Koyun)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Obruk Platosu",
+          "url": "https://tr.wikipedia.org/wiki/Obruk_Platosu"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "cihanbeyli",
+      "name": "Cihanbeyli Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "İç Anadolu",
+      "locationText": "Konya (Cihanbeyli - Kulu)",
+      "lat": 38.68,
+      "lon": 32.85,
+      "elev": 1050,
+      "physColor": "#f59e0b",
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Tuz Gölü'nün hemen batısında uzanan yatay duruşlu (tabaka düzlüğü) platodur. Türkiye'de buğday ve arpa üretiminin en yoğun yapıldığı tahıl ambarlarından biridir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.000 - 1.150 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "İnsuyu & Tuz Gölü Batı Kolları"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Buğday Ambarı & Küçükbaş (Koyun) Yetiştiriciliği"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Yatay Duruşlu Plato",
+          "url": "https://tr.wikipedia.org/wiki/Yatay_Duru%C5%9Flu_Plato"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "haymana",
+      "name": "Haymana Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "İç Anadolu (Yukarı Sakarya)",
+      "locationText": "Ankara (Haymana - Polatlı - Gölbaşı)",
+      "lat": 39.42,
+      "lon": 32.45,
+      "elev": 1150,
+      "physColor": "#f59e0b",
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ankara'nın güneyinde, Tuz Gölü'nün kuzeybatısında Sakarya ve Kızılırmak kolları tarafından yarılmış yatay duruşlu platodur. Ankara (Tiftik) keçisi yetiştiriciliği ve tahıl tarımıyla bilinir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.100 - 1.250 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Sakarya Nehri ve Kızılırmak Kolları"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kestane ve Kahverengi Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tiftik (Ankara) Keçisi, Koyun, Buğday & Jeotermal"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Yatay Duruşlu Plato",
+          "url": "https://tr.wikipedia.org/wiki/Yatay_Duru%C5%9Flu_Plato"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bozok",
+      "name": "Bozok Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "İç Anadolu (Orta Kızılırmak)",
+      "locationText": "Yozgat - Kırşehir - Kayseri",
+      "lat": 39.68,
+      "lon": 35.15,
+      "elev": 1250,
+      "physColor": "#f59e0b",
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kızılırmak yayının tam ortasında (Yozgat çevresi) Delice Irmağı ve kolları tarafından derince yarılmış tabaka düzlüğü platosudur. Yeşil mercimek üretiminde Türkiye 1.'sidir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.200 - 1.400 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Kızılırmak (Delice Irmağı) & Yeşilırmak (Çekerek)"
+        },
+        {
+          "label": "Toprak",
+          "value": "Step Toprağı • Bozkır"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tahıl (Buğday), Baklagil (Yeşil Mercimek - Yozgat 1.!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Yatay Duruşlu Plato",
+          "url": "https://tr.wikipedia.org/wiki/Yatay_Duru%C5%9Flu_Plato"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "uzunyayla",
+      "name": "Uzunyayla Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "İç Anadolu / Doğu Anadolu Sınırı",
+      "locationText": "Sivas (Gürün/Kangal) - Kayseri (Pınarbaşı)",
+      "lat": 38.85,
+      "lon": 36.65,
+      "elev": 1600,
+      "physColor": "#9a3412",
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kayseri ile Sivas arasında yer alan Uzunyayla, İÇ ANADOLU BÖLGESİ'NİN EN YÜKSEK PLATOSUDUR (1.500 m üstü olduğu için fiziki haritada kahverengi tonlarla gösterilir!). Seyhan Nehri'nin en büyük kolu olan Zamantı Irmağı bu platodan doğar.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.500 - 1.800 m (🟫 Kahverengi — İç Anadolu'nun En Yükseği!)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Seyhan Nehri'nin Kolu Zamantı Irmağı & Tohma Çayı"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kestane Renkli Step & Çayır Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Küçükbaş (Kangal), At Yetiştiriciliği, Çavdar & Arpa"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Uzunyayla",
+          "url": "https://tr.wikipedia.org/wiki/Uzunyayla"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yazilikaya",
+      "name": "Yazılıkaya (Bayat) Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu & Tüflü) Plato",
+      "region": "Ege (İç Batı Anadolu) / İç Anadolu Sınırı",
+      "locationText": "Eskişehir - Afyonkarahisar - Kütahya",
+      "lat": 39.2,
+      "lon": 30.65,
+      "elev": 980,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EGE DETAYI: Ege Bölgesi'nde kırıklı (horst-graben) yapı nedeniyle plato oluşumu çok azdır; Ege ile İç Anadolu sınırındaki YAZILIKAYA (BAYAT) PLATOSU bölgenin en önemli tabaka düzlüğü platosudur. Üzerinde tarihi Frig Vadisi (Midas Anıtı) yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "850 - 1.100 m (🟨 Sarı / 🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Sakarya ve Porsuk Çayı Kolları"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Orman & Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tahıl, Haşhaş, Küçükbaş & Tarih Turizmi (Frig Vadisi)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "gaziantep",
+      "name": "Gaziantep Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu / Kalkerli) Plato",
+      "region": "Güneydoğu Anadolu (Orta Fırat)",
+      "locationText": "Gaziantep - Kilis",
+      "lat": 37.08,
+      "lon": 37.38,
+      "elev": 750,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Küçükbaş",
+        "Sanayi"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Fırat Nehri'nin batısında kalkerli yatay tortul tabakaların yarılmasıyla oluşmuş TABAKA DÜZLÜĞÜ platosudur. Akdeniz iklimi etkisine açık olduğu için zeytin, üzüm ve Antep fıstığı tarımı ile Gaziantep sanayisi çok gelişmiştir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "650 - 850 m (🟨 Sarı Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Fırat Nehri ve Nizip / Afrin Çayları"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kırmızı Kahverengi Akdeniz/Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Antep Fıstığı, Zeytin, Üzüm, Kırmızı Mercimek & Sanayi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sanliurfa",
+      "name": "Şanlıurfa Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "Güneydoğu Anadolu (Orta Fırat)",
+      "locationText": "Şanlıurfa",
+      "lat": 37.32,
+      "lon": 38.82,
+      "elev": 680,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Fırat Nehri'nin doğusunda Gaziantep Platosu'nun devamı niteliğindeki yatay duruşlu (tabaka düzlüğü) platodur. GAP sulama projeleriyle tarımsal verimi çok artmıştır; tarihin sıfır noktası GÖBEKLİTEPE bu plato kuşağındadır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "600 - 800 m (🟨 Sarı Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Fırat Nehri (Atatürk Barajı) & Belih Çayı"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kırmızı Kahverengi Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Buğday, Kırmızı Mercimek, Pamuk (GAP), Antep Fıstığı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mardin_esigi",
+      "name": "Mardin - Midyat Kalker Platosu (Mardin Eşiği)",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Kalkerli & Masif Çekirdekli) Plato",
+      "region": "Güneydoğu Anadolu (Dicle Bölümü)",
+      "locationText": "Mardin - Batman (Hasankeyf) - Siirt",
+      "lat": 37.38,
+      "lon": 40.95,
+      "elev": 1050,
+      "physColor": "#f59e0b",
+      "color": "#f59e0b",
+      "tags": [
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Dicle Nehri'nin güneyinde Diyarbakır Havzası ile Suriye düzlüklerini ayıran yüksek kalker/tabaka düzlüğü platosudur. Kolay işlenebilen sarı kalker taşları Mardin'in ünlü taş mimarisini oluşturmuştur.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "950 - 1.150 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Dicle Nehri ve Botan Çayı"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kırmızı Kahverengi Toprak & Kalker"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Kültür Turizmi (Mardin Taş Evleri), Bağcılık, Badem, Tahıl"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kars_sarikamis",
+      "name": "Kars - Sarıkamış Volkanik Lav Platosu",
+      "icon": null,
+      "category": "Volkanik Lav",
+      "badge": "Volkanik (Bazalt / Obsidyen Lav) Platosu",
+      "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
+      "locationText": "Kars",
+      "lat": 40.55,
+      "lon": 43.12,
+      "elev": 2050,
+      "physColor": "#9a3412",
+      "color": "#f43f5e",
+      "tags": [
+        "Büyükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Aladağ ve Allahuekber volkanik kütlelerinden çıkan bazalt ve obsidyen lavlarının Arpaçay ve Kars Çayı ile yarılması sonucu oluşmuş yüksek VOLKANİK LAV platosudur. Yaz yağışlarıyla yeşeren Alpin çayırlar altında Çernozyom toprağı ve mandıracılık (Kars kaşarı/gravyeri) çok gelişmiştir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.950 - 2.150 m (🟫 Kahverengi Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Arpaçay ve Kars Çayı (Aras Kolu)"
+        },
+        {
+          "label": "Toprak",
+          "value": "Çernozyom (Kara Toprak) • Alpin Çayırlar"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐄 Büyükbaş Mera Hayvancılığı (Kars Kaşarı/Gravyeri) & Arıcılık"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Erzurum-Kars Platosu",
+          "url": "https://tr.wikipedia.org/wiki/Erzurum-Kars_Platosu"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "biga_gelibolu",
+      "name": "Biga - Çanakkale & Gelibolu Aşınım Düzlükleri",
+      "icon": null,
+      "category": "Aşınım",
+      "badge": "Aşınım & Tabaka Düzlüğü Platosu",
+      "region": "Marmara (Güney Marmara / Çanakkale)",
+      "locationText": "Çanakkale - Balıkesir",
+      "lat": 40.15,
+      "lon": 26.85,
+      "elev": 320,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Çanakkale Boğazı'nın her iki yakasında (Gelibolu ve Biga yarımadaları) eski aşınım yüzeylerinin hafif yükselmesiyle oluşmuş alçak platolardır (Çanakkale Boğazı da İstanbul Boğazı gibi IV. Zaman'da deniz altında kalan eski bir akarsu vadisidir!).",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "200 - 450 m (🟩 Yeşil Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Biga (Kocabaş) Çayı & Karamenderes"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Orman & Rendzina Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tarım, Hayvancılık, Rüzgar Enerjisi & Çanakkale Boğazı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Coğrafya Hocası: Türkiye'nin Platoları",
+          "url": "https://cografyahocasi.com/10-sinif/olusumlarina-gore-turkiyenin-platolari.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "adiyaman_mardin",
+      "name": "Adıyaman Platosu",
+      "icon": null,
+      "category": "Tabaka Düzlüğü",
+      "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
+      "region": "Güneydoğu Anadolu (Dicle & Orta Fırat)",
+      "locationText": "Adıyaman - Diyarbakır - Mardin",
+      "lat": 37.75,
+      "lon": 38.28,
+      "elev": 780,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Küçükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Güneydoğu Torosların güney eteklerinden Suriye düzlüklerine doğru alçalan, Fırat (Atatürk Barajı) ve Dicle kolları tarafından yarılmış tabaka düzlüğü platolarıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "650 - 950 m (🟨 Sarı Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Fırat (Kâhta/Göksu) & Dicle Kolları"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi/Kırmızı Step Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Tütün, Pamuk, Mercimek, Badem, Buğday & Petrol Havzası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "teke",
+      "name": "Teke Platosu (Teke Yarımadası)",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik Plato (Kalker Erimesi & Akarsu Yarması)",
+      "region": "Akdeniz (Antalya Bölümü)",
+      "locationText": "Antalya - Muğla (Fethiye - Kaş - Elmalı)",
+      "lat": 36.55,
+      "lon": 29.75,
+      "elev": 1200,
+      "physColor": "#f59e0b",
+      "color": "#10b981",
+      "tags": [
+        "Kıl Keçisi"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Antalya Körfezi ile Fethiye Körfezi arasında yer alan KARSTİK PLATODUR. Kıyı iklimi elverişli olmasına rağmen plato yüzeyi çok engebeli ve kalkerli (su geçirgen) olduğu için yüzey suyu azdır, tarım gelişmemiştir ve TÜRKİYE'NİN EN TENHA (SEYREK NÜFUSLU) yerlerinden biridir! En önemli hayvancılık faaliyeti KIL KEÇİSİ yetiştiriciliğidir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.000 - 1.500 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Eşen Çayı, Akçay ve Karstik Düdenler"
+        },
+        {
+          "label": "Toprak",
+          "value": "Terra-Rossa (Kırmızı Akdeniz Toprağı) • Maki"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐐 Kıl Keçisi Yetiştiriciliği, Yaylacılık & Turizm (Tenha Nüfus!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Teke Yarımadası",
+          "url": "https://tr.wikipedia.org/wiki/Teke_Yar%C4%B1madas%C4%B1"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "taseli",
+      "name": "Taşeli Platosu",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik Plato (Göksu Kanyonlarıyla Yarılmış)",
+      "region": "Akdeniz (Adana - Antalya Sınırı)",
+      "locationText": "Mersin (Anamur-Silifke-Mut) - Antalya (Gazipaşa) - Karaman",
+      "lat": 36.48,
+      "lon": 33.15,
+      "elev": 1350,
+      "physColor": "#f59e0b",
+      "color": "#10b981",
+      "tags": [
+        "Kıl Keçisi"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Teke Platosu ile birlikte Türkiye'nin iki ana KARSTİK PLATOSUNDAN biridir. Göksu Nehri ve kolları tarafından derin kanyonlarla parçalanmıştır. Kalkerli ve sarp arazi yapısı nedeniyle tarım ve ulaşım çok zordur; bu yüzden Türkiye'nin EN SEYREK NÜFUSLU alanlarındandır ve KIL KEÇİSİ yetiştiriciliği yaygındır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.200 - 1.600 m (🟧 Turuncu / 🟫 Kahve Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Göksu Nehri ve Ermenek Çayı"
+        },
+        {
+          "label": "Toprak",
+          "value": "Terra-Rossa • Maki ve Kızılçam"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐐 Kıl Keçisi Yetiştiriciliği (Türkiye 1.!), Ormancılık (Tenha Nüfus!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Coğrafya Hocası: Türkiye'nin Platoları",
+          "url": "https://cografyahocasi.com/10-sinif/olusumlarina-gore-turkiyenin-platolari.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "erzurum_kars",
+      "name": "Erzurum - Kars Platosu",
+      "icon": null,
+      "category": "Volkanik Lav",
+      "badge": "Volkanik (Lav Örtüsü) Platosu",
+      "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
+      "locationText": "Erzurum - Kars",
+      "lat": 40.42,
+      "lon": 42.65,
+      "elev": 1950,
+      "physColor": "#9a3412",
+      "color": "#f43f5e",
+      "tags": [
+        "Büyükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EN ÇOK SORULAN PLATO: Kırık hatlarından çıkan akıcı volkanik lavların eski çukurları doldurması ve Aras Nehri tarafından yarılmasıyla oluşmuş VOLKANİK (LAV ÖRTÜSÜ) PLATOSUDUR! Türkiye'nin EN YÜKSEK platosudur (fiziki haritada Koyu Kahverengi). Yaz yağışları aldığı için gür DAĞ ÇAYIRLARI ve altında humusça çok zengin ÇERNOZYOM (Kara Toprak) oluşmuştur. Ancak yaz süresi kısa ve sıcaklık düşük olduğu için tarım yerine BÜYÜKBAŞ MERA HAYVANCILIĞI yapılır!",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.800 - 2.100 m (🟫 Kahverengi — En Yüksek Plato!)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Aras Nehri ve Kars Çayı"
+        },
+        {
+          "label": "Toprak",
+          "value": "Çernozyom (Kara Toprak — En Verimli Zonal Toprak!)"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐄 Büyükbaş Mera Hayvancılığı & Arıcılık"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Erzurum-Kars Platosu",
+          "url": "https://tr.wikipedia.org/wiki/Erzurum-Kars_Platosu"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ardahan",
+      "name": "Ardahan Platosu",
+      "icon": null,
+      "category": "Volkanik Lav",
+      "badge": "Volkanik (Lav Örtüsü) Platosu",
+      "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
+      "locationText": "Ardahan",
+      "lat": 41.12,
+      "lon": 42.75,
+      "elev": 1900,
+      "physColor": "#9a3412",
+      "color": "#f43f5e",
+      "tags": [
+        "Büyükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Erzurum-Kars Platosu'nun kuzey devamıdır ve Kura Nehri tarafından yarılmış bir VOLKANİK (LAV) PLATOSUDUR. Çernozyom toprakları, yaz yağışlarıyla yeşeren çayırları ve büyükbaş hayvancılığıyla ünlüdür.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.800 - 2.000 m (🟫 Kahverengi Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Kura Nehri"
+        },
+        {
+          "label": "Toprak",
+          "value": "Çernozyom (Kara Toprak) • Alpin Çayırlar"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐄 Büyükbaş Mera Hayvancılığı, Kaz Yetiştiriciliği & Kafkas Arısı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Erzurum-Kars Platosu",
+          "url": "https://tr.wikipedia.org/wiki/Erzurum-Kars_Platosu"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kapadokya_nevsehir",
+      "name": "Nevşehir - Ürgüp (Kapadokya) Tüf Platosu",
+      "icon": null,
+      "category": "Volkanik Lav",
+      "badge": "Volkanik Tüf / Ignimbirit Platosu",
+      "region": "İç Anadolu (Orta Kızılırmak)",
+      "locationText": "Nevşehir - Aksaray - Kayseri",
+      "lat": 38.62,
+      "lon": 34.72,
+      "elev": 1200,
+      "physColor": "#f59e0b",
+      "color": "#f43f5e",
+      "tags": [
+        "İç Anadolu"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Erciyes, Hasan ve Melendiz dağlarından püsküren kalın tüf ve lav tabakalarının Kızılırmak ve sel sularıyla yarılması sonucu oluşan volkanik tüf platosudur. Üzerinde Peribacaları ve Ihlara Vadisi yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.150 - 1.300 m (🟧 Turuncu Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Kızılırmak ve Melendiz Çayı (Ihlara Vadisi)"
+        },
+        {
+          "label": "Toprak",
+          "value": "Volkanik Kumlu Regosol Toprak"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Turizm (Peribacaları), Patates, Bağcılık (Üzüm), Kabak Çekirdeği"
+        }
+      ],
+      "links": [
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "catalca_kocaeli",
+      "name": "Çatalca - Kocaeli Platosu",
+      "icon": null,
+      "category": "Aşınım",
+      "badge": "Aşınım Düzlüğü (Peneplen) Platosu",
+      "region": "Marmara (Çatalca-Kocaeli Bölümü)",
+      "locationText": "İstanbul - Kocaeli (İzmit)",
+      "lat": 41.05,
+      "lon": 29.25,
+      "elev": 180,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [
+        "Sanayi"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Aşınarak deniz seviyesine yaklaşmış eski bir peneplen (yontukdüz) alanının epirojenezle hafif yükselip akarsularla yarılması sonucu oluşmuş AŞINIM PLATOSUDUR! Türkiye'nin EN ALÇAK platosudur (Fiziki haritada YEŞİL renkle gösterilir!). Tarım ve hayvancılıktan ziyade SANAYİ, TİCARET ve KENTLEŞME merkezi olup Türkiye'nin nüfus yoğunluğu en fazla olan platosudur.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "100 - 250 m (🟩 Yeşil — Türkiye'nin En Alçak Platosu!)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "İstanbul Boğazı (Eski Akarsu Vadisi!), Riva & Kağıthane Dereleri"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Orman & Rendzina Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🏭 Sanayi, Ticaret, Hizmet, Ulaşım (En Yoğun Nüfuslu Plato!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Coğrafya Hocası: Türkiye'nin Platoları",
+          "url": "https://cografyahocasi.com/10-sinif/olusumlarina-gore-turkiyenin-platolari.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "persembe",
+      "name": "Perşembe (Aybastı) Platosu",
+      "icon": null,
+      "category": "Aşınım",
+      "badge": "Aşınım Düzlüğü Platosu (Menderesli Yayla)",
+      "region": "Karadeniz (Orta Karadeniz)",
+      "locationText": "Ordu (Aybastı)",
+      "lat": 40.63,
+      "lon": 37.38,
+      "elev": 1500,
+      "physColor": "#f59e0b",
+      "color": "#38bdf8",
+      "tags": [
+        "Büyükbaş"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Çatalca-Kocaeli Platosu ile birlikte Türkiye'deki en önemli AŞINIM PLATOLARINDAN biridir! Ordu Aybastı'da Canik Dağları üzerinde yer alır; düzleşmiş plato yüzeyinde akarsuyun çizdiği muazzam büklümler (Perşembe Yaylası Menderesleri) ile ünlüdür.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.450 - 1.550 m (🟧 Turuncu / 🟫 Kahve Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Turnasuyu / Melet Irmağı Kolları (Menderesler)"
+        },
+        {
+          "label": "Toprak",
+          "value": "Yayla Çayır Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "🐄 Yaylacılık, Hayvancılık & Ekoturizm (Yağlı Güreş Festivali)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Coğrafya Hocası: Türkiye'nin Platoları",
+          "url": "https://cografyahocasi.com/10-sinif/olusumlarina-gore-turkiyenin-platolari.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "safranbolu",
+      "name": "Safranbolu Platosu",
+      "icon": null,
+      "category": "Aşınım",
+      "badge": "Aşınım & Kalker Kanyon Platosu",
+      "region": "Karadeniz (Batı Karadeniz)",
+      "locationText": "Karabük (Safranbolu)",
+      "lat": 41.25,
+      "lon": 32.68,
+      "elev": 550,
+      "physColor": "#eab308",
+      "color": "#38bdf8",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz'de akarsular tarafından derin kanyon vadilerle (Tokatlı ve İncekaya kanyonları) yarılmış bir aşınım/tabaka platosudur.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "450 - 700 m (🟨 Sarı Basamak)"
+        },
+        {
+          "label": "Akarsu",
+          "value": "Araç Çayı (Filyos Kolu) — Tokatlı Kanyonu"
+        },
+        {
+          "label": "Toprak",
+          "value": "Kahverengi Orman Toprağı"
+        },
+        {
+          "label": "Ekonomik Faaliyet",
+          "value": "Kültür Turizmi (UNESCO), Safran Bitkisi, Ormancılık"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Platoları",
+          "url": "https://www.suleymansen.com/?pnum=366&pt=T%C3%BCrkiye%27nin+Platolar%C4%B1"
+        },
+        {
+          "title": "Ders Coğrafya: Türkiye'nin Platoları",
+          "url": "https://www.derscografya.com/turkiyenin-platolari/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "platolar-q-1",
+      "question": "1. Türkiye'de yüksekte yer alan geniş düzlüklerin (platoların) çok geniş yer kaplaması aşağıdakilerden hangisinin en somut kanıtıdır?",
+      "options": [
+        "A) Buzul aşındırmasının tüm ülkede etkili olduğunun",
+        "B) III. Zaman sonunda aşınarak düzleşen (peneplenleşen) Anadolu'nun IV. Zaman (Kuaterner) başında epirojenezle TOPTAN YÜKSELDİĞİNİN",
+        "C) Rüzgar biriktirmesinin fazla olduğunun",
+        "D) Gelgit genliğinin yüksek olduğunun",
+        "E) Akarsuların tamamının denge profiline ulaştığının"
+      ],
+      "answer": 1,
+      "itemId": "haymana",
+      "explanation": "Anadolu'da yüksek düzlüklerin (platoların) geniş yer kaplaması, Senozoyik sonunda peneplen haline gelen arazinin Kuaterner başında EPİROJENEZLE TOPTAN YÜKSELDİĞİNİN en önemli kanıtıdır."
+    },
+    {
+      "id": "platolar-q-2",
+      "question": "2. Aşağıdaki platolardan hangisi oluşum kökeni bakımından 'Volkanik (Lav Örtüsü) Platosu' grubunda yer alır ve üzerinde yaz yağışlarıyla gelişen Çernozyom (Kara toprak) ile büyükbaş mera hayvancılığı yaygındır?",
+      "options": [
+        "A) Çatalca - Kocaeli Platosu",
+        "B) Teke ve Taşeli Platoları",
+        "C) Erzurum - Kars ve Ardahan Platoları",
+        "D) Cihanbeyli ve Haymana Platoları",
+        "E) Gaziantep ve Şanlıurfa Platoları"
+      ],
+      "answer": 2,
+      "itemId": "erzurum_kars",
+      "explanation": "Erzurum-Kars ve Ardahan platoları lav örtüsü (volkanik) platolarıdır; Türkiye'nin en yüksek platoları olup yaz yağışları, uzun boylu çayırlar, çernozyom toprak ve büyükbaş hayvancılıkla öne çıkar."
+    },
+    {
+      "id": "platolar-q-3",
+      "question": "3. Akdeniz Bölgesi'nde yer alan 'Teke ve Taşeli' platolarında iklim koşulları elverişli olmasına rağmen nüfusun çok seyrek (tenha) olmasının temel nedeni nedir?",
+      "options": [
+        "A) Volkanik patlama riskinin devam etmesi",
+        "B) Kış sıcaklıklarının sıfırın altına düşmesi",
+        "C) Kalkerli (karstik) ve çok engebeli arazi yapısı nedeniyle yüzey sularının ve tarım alanlarının yetersiz olması",
+        "D) Sanayi tesislerinin tüm alanı kaplaması",
+        "E) Toprakların aşırı tuzlu olması"
+      ],
+      "answer": 2,
+      "itemId": "taseli",
+      "explanation": "Teke ve Taşeli platoları KARSTİK platolardır; kalkerli kayaçlar suyu yeraltına sızdırdığı ve arazi çok sarp/engebeli olduğu için tarım ve ulaşım gelişmemiştir, nüfus çok seyrektir ve kıl keçisi yetiştirilir."
+    },
+    {
+      "id": "platolar-q-4",
+      "question": "4. Türkiye'nin yükseltisi EN AZ olan (fiziki haritada YEŞİL renkle gösterilen), nüfus ve sanayi yoğunluğu en fazla olan 'Aşınım (Peneplen) Platosu' aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Yazılıkaya Platosu",
+        "B) Çatalca - Kocaeli Platosu",
+        "C) Obruk Platosu",
+        "D) Bozok Platosu",
+        "E) Gaziantep Platosu"
+      ],
+      "answer": 1,
+      "itemId": "catalca_kocaeli",
+      "explanation": "İstanbul ve İzmit'i kapsayan Çatalca-Kocaeli Platosu (100-250 m), Türkiye'nin en alçak platosudur, aşınım (peneplen) kökenlidir ve sanayi/nüfus yoğunluğu en yüksek platodur."
+    },
+    {
+      "id": "platolar-q-5",
+      "question": "5. Tuz Gölü ile Konya Ovası arasında yer alan 'Obruk Platosu' hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "options": [
+        "A) Volkanik lav örtüsü platosudur.",
+        "B) İçinde Kızören ve Timraş gibi karstik çöküntü obrukları bulunmakla birlikte, ana oluşumu bakımından İç Anadolu'daki 'Tabaka Düzlüğü (Yatay Duruşlu)' platolar grubunda yer alır.",
+        "C) Türkiye'nin en yüksek platosudur.",
+        "D) Üzerinde çay ve fındık tarımı yapılır.",
+        "E) Marmara Bölgesi'nde yer alır."
+      ],
+      "answer": 1,
+      "itemId": "obruk",
+      "explanation": "ÖSYM Tuzağı! Obruk Platosu üzerinde karstik obruklar bulunsa da ana sınıflandırmada İç Anadolu'daki yatay duruşlu (tabaka düzlüğü) platolar içinde değerlendirilir."
+    },
+    {
+      "id": "platolar-q-6",
+      "question": "6. Aşağıdaki platolardan hangisi İç Anadolu Bölgesi'nde yer ALMAZ?",
+      "options": [
+        "A) Haymana Platosu",
+        "B) Cihanbeyli Platosu",
+        "C) Bozok Platosu",
+        "D) Uzunyayla Platosu",
+        "E) Perşembe (Aybastı) Platosu"
+      ],
+      "answer": 4,
+      "itemId": "persembe",
+      "explanation": "Haymana, Cihanbeyli, Obruk, Bozok ve Uzunyayla İç Anadolu'dadır; Perşembe (Aybastı) Platosu ise Ordu ilinde (Orta Karadeniz) Canik Dağları üzerinde yer alan bir aşınım platosudur."
+    },
+    {
+      "id": "platolar-q-7",
+      "question": "7. Ege Bölgesi ile İç Anadolu Bölgesi arasında (Eskişehir - Afyonkarahisar - Kütahya üçgeninde) uzanan ve üzerinde tarihi Frig Vadisi'nin yer aldığı tabaka düzlüğü platosu hangisidir?",
+      "options": [
+        "A) Teke Platosu",
+        "B) Yazılıkaya (Bayat) Platosu",
+        "C) Taşeli Platosu",
+        "D) Ardahan Platosu",
+        "E) Çatalca Platosu"
+      ],
+      "answer": 1,
+      "itemId": "yazilikaya",
+      "explanation": "Ege Bölgesi'nin İç Batı Anadolu bölümünde yer alan Yazılıkaya (Bayat) Platosu, bölgenin en önemli tabaka düzlüğü platosudur."
+    },
+    {
+      "id": "platolar-q-8",
+      "question": "8. Güneydoğu Anadolu Bölgesi'nde Fırat Nehri ve kolları tarafından derin vadilerle yarılmış olan 'Gaziantep ve Şanlıurfa' platolarının oluşum kökeni nedir?",
+      "options": [
+        "A) Volkanik Lav Platosu",
+        "B) Buzul Aşınım Platosu",
+        "C) Tabaka Düzlüğü (Yatay Duruşlu / Kalkerli) Plato",
+        "D) Kıyı Delta Platosu",
+        "E) Horst Blok Platosu"
+      ],
+      "answer": 2,
+      "itemId": "gaziantep",
+      "explanation": "Gaziantep ve Şanlıurfa platoları, yatay duruşlu tortul/kalkerli tabakaların Fırat Nehri ve kolları tarafından yarılmasıyla oluşmuş TABAKA DÜZLÜĞÜ platolarıdır."
+    },
+    {
+      "id": "platolar-q-9",
+      "question": "9. İç Anadolu Bölgesi'nde Sivas ile Kayseri arasında yer alan, yükseltisi 1.500 metreyi geçtiği için bölgenin EN YÜKSEK platosu olan ve Seyhan Nehri'nin kolu Zamantı Irmağı'nın doğduğu plato hangisidir?",
+      "options": [
+        "A) Cihanbeyli Platosu",
+        "B) Obruk Platosu",
+        "C) Haymana Platosu",
+        "D) Uzunyayla Platosu",
+        "E) Yazılıkaya Platosu"
+      ],
+      "answer": 3,
+      "itemId": "uzunyayla",
+      "explanation": "Sivas-Kayseri arasındaki Uzunyayla Platosu (1.500-1.800 m), İç Anadolu Bölgesi'nin en yüksek platosudur."
+    },
+    {
+      "id": "platolar-q-10",
+      "question": "10. Aşağıdaki 'Plato — Baskın Ekonomik Faaliyet' eşleştirmelerinden hangisi YANLIŞTIR?",
+      "options": [
+        "A) Çatalca - Kocaeli Platosu — Sanayi, ticaret ve ulaşım",
+        "B) Erzurum - Kars Platosu — Büyükbaş mera hayvancılığı",
+        "C) Cihanbeyli ve Haymana Platoları — Tahıl (buğday) tarımı ve küçükbaş (koyun/tiftik) hayvancılık",
+        "D) Teke ve Taşeli Platoları — Kıl keçisi yetiştiriciliği",
+        "E) Bozok Platosu — Muz ve turunçgil plantasyonları"
+      ],
+      "answer": 4,
+      "itemId": "bozok",
+      "explanation": "Yozgat'taki Bozok Platosu karasal iklime sahiptir; muz ve turunçgil değil, buğday, arpa, yeşil mercimek ve küçükbaş hayvancılık yapılır."
+    },
+    {
+      "id": "platolar-q-11",
+      "question": "11. Fiziki Türkiye haritasında 'Çatalca-Kocaeli Platosu, Haymana Platosu ve Erzurum-Kars Platosu'nun gösterildiği yükselti basamağı renkleri sırasıyla hangisidir?",
+      "options": [
+        "A) Yeşil — Turuncu — Kahverengi",
+        "B) Kahverengi — Turuncu — Yeşil",
+        "C) Sarı — Yeşil — Kahverengi",
+        "D) Yeşil — Yeşil — Turuncu",
+        "E) Turuncu — Sarı — Yeşil"
+      ],
+      "answer": 0,
+      "itemId": "catalca_kocaeli",
+      "explanation": "Çatalca-Kocaeli (150-250 m) YEŞİL, Haymana (1.100-1.250 m) TURUNCU, Erzurum-Kars (1.800-2.100 m) ise KAHVERENGİ renkle gösterilir."
+    },
+    {
+      "id": "platolar-q-12",
+      "question": "12. Mersin (Silifke-Mut-Anamur) ile Karaman arasında yükselen 'Taşeli Platosu'nu derin kanyon vadilerle yararak Akdeniz'e dökülen akarsu hangisidir?",
+      "options": [
+        "A) Kızılırmak",
+        "B) Göksu Nehri",
+        "C) Bakırçay",
+        "D) Kura Nehri",
+        "E) Susurluk Çayı"
+      ],
+      "answer": 1,
+      "itemId": "taseli",
+      "explanation": "Taşeli Platosu, Göksu Nehri ve kolları (Ermenek Çayı) tarafından derin kanyon vadilerle yarılmış karstik bir platodur."
+    }
+  ]
+}

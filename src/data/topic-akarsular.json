@@ -1,0 +1,2652 @@
+{
+  "slug": "akarsular",
+  "title": "Akarsular & Barajlar",
+  "subtitle": "Açık/Kapalı Havzalar, Rejimler, HES & Deltalar",
+  "badge": "AKARSULAR",
+  "accent": "#38bdf8",
+  "items": [
+    {
+      "id": "kizilirmak",
+      "name": "Kızılırmak Nehri",
+      "icon": null,
+      "category": "Sivas (Kızıldağ - İmranlı)",
+      "badge": "Karadeniz Açık Havzası",
+      "region": "",
+      "locationText": "Sivas (Kızıldağ - İmranlı)",
+      "lat": 39.3,
+      "lon": 33.5,
+      "elev": 850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Tamamı Türkiye sınırları içinde doğup yine Türkiye sınırları içinde denize dökülen EN UZUN akarsuyumuzdur (1.355 km). Sivas Kızıldağ'dan doğar, İç Anadolu'da geniş bir yay çizer, Küre/Canik dağlarını Boğaz Vadi ile yarıp Samsun'da BAFRA DELTASI'nı oluşturarak Karadeniz'e dökülür.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Sivas (Kızıldağ - İmranlı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Samsun (Bafra Burnu - Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "1.355 km (Sınırlarımız İçinde En Uzun)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karma (Kar + Yağmur) / Düzensiz"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Hirfanlı, Kesikköprü, Kapulukaya, Altınkaya, Derbent"
+        },
+        {
+          "label": "Delta",
+          "value": "Bafra Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kızılırmak",
+          "url": "https://tr.wikipedia.org/wiki/K%C4%B1z%C4%B1l%C4%B1rmak"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          38.1,
+          39.9,
+          1950
+        ],
+        [
+          36.9,
+          39.7,
+          1300
+        ],
+        [
+          35,
+          38.8,
+          1050
+        ],
+        [
+          33.5,
+          39.3,
+          850
+        ],
+        [
+          33.6,
+          40.2,
+          680
+        ],
+        [
+          34.8,
+          41.1,
+          400
+        ],
+        [
+          35.95,
+          41.68,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        35.95,
+        41.68
+      ],
+      "damCoords": [
+        [
+          33.52,
+          39.27,
+          "Hirfanlı"
+        ],
+        [
+          35.72,
+          41.36,
+          "Altınkaya"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "firat",
+      "name": "Fırat Nehri (Karasu + Murat)",
+      "icon": null,
+      "category": "Erzurum (Karasu) & Ağrı Aladağ (Murat)",
+      "badge": "Basra Körfezi Açık Havzası",
+      "region": "",
+      "locationText": "Erzurum (Karasu) & Ağrı Aladağ (Murat)",
+      "lat": 38.22,
+      "lon": 38.9,
+      "elev": 690,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Dışarı Çıkan"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Türkiye'den doğan en uzun (toplam 2.800 km), su toplama havzası en geniş, DEBİSİ (AKIMI) ve HİDROELEKTRİK POTANSİYELİ EN YÜKSEK akarsuyumuzdur! Karasu ve Murat kollarının Elazığ Keban'da birleşmesiyle oluşur. Suriye ve Irak'ı geçip Dicle ile birleşerek (Şattülarap) Basra Körfezi'ne dökülür (Sınır aşan su). Türkiye'nin en büyük barajı ATATÜRK BARAJI Fırat üzerindedir.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Erzurum (Karasu) & Ağrı Aladağ (Murat)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Irak Şattülarap ➔ Basra Körfezi (Hint Oky.)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "2.800 km (TR içi: 1.263 km - En Uzun Kaynak)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karma Rejim (İlkbahar Kar Erimesi Piki)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Keban, Karakaya, Atatürk, Birecik, Karkamış"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Yurt Dışında Basra'ya Dökülür)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Dicle-Fırat Havzası",
+          "url": "https://tr.wikipedia.org/wiki/Dicle-F%C4%B1rat_havzas%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          41.2,
+          40,
+          2200
+        ],
+        [
+          39.5,
+          39.6,
+          1450
+        ],
+        [
+          38.75,
+          38.8,
+          850
+        ],
+        [
+          38.9,
+          38.22,
+          690
+        ],
+        [
+          38.32,
+          37.48,
+          540
+        ],
+        [
+          38,
+          36.8,
+          380
+        ],
+        [
+          38.2,
+          35.8,
+          250
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          38.75,
+          38.8,
+          "Keban"
+        ],
+        [
+          38.9,
+          38.22,
+          "Karakaya"
+        ],
+        [
+          38.32,
+          37.48,
+          "Atatürk"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "dicle",
+      "name": "Dicle Nehri",
+      "icon": null,
+      "category": "Elazığ (Sivrice / Hazarbaba - Maden Dağları)",
+      "badge": "Basra Körfezi Açık Havzası",
+      "region": "",
+      "locationText": "Elazığ (Sivrice / Hazarbaba - Maden Dağları)",
+      "lat": 37.53,
+      "lon": 41.85,
+      "elev": 450,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Dışarı Çıkan",
+        "Sınır Çizen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Elazığ Sivrice yakınlarından doğar; Diyarbakır, Batman (Hasankeyf) ve Cizre'den geçerek Irak'a çıkar. Suriye ile Türkiye arasında kısa bir bölümde doğal sınır çizer; kolu olan Hezil (Habur) Çayı ise Irak sınırımızı çizer. Üzerindeki Ilısu (Prof. Dr. Veysel Eroğlu) Barajı GAP'ın Dicle ayağındaki en büyük barajdır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Elazığ (Sivrice / Hazarbaba - Maden Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Irak Şattülarap ➔ Basra Körfezi"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "1.900 km (TR içi: 523 km)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karma Rejim (Kar + Yağmur)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Kralkızı, Dicle, Devegeçidi, Batman, Ilısu (Veysel Eroğlu)"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Yurt Dışına Çıkar)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Dicle",
+          "url": "https://tr.wikipedia.org/wiki/Dicle"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          39.4,
+          38.4,
+          1350
+        ],
+        [
+          40.2,
+          37.9,
+          680
+        ],
+        [
+          41.1,
+          37.7,
+          550
+        ],
+        [
+          41.85,
+          37.53,
+          450
+        ],
+        [
+          42.3,
+          37.1,
+          360
+        ],
+        [
+          42.8,
+          36.5,
+          280
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          40.15,
+          38.32,
+          "Kralkızı"
+        ],
+        [
+          41.85,
+          37.53,
+          "Ilısu (V.Eroğlu)"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yesilirmak",
+      "name": "Yeşilırmak (Kelkit & Çekerek Kolları)",
+      "icon": null,
+      "category": "Sivas (Köse Dağı)",
+      "badge": "Karadeniz Açık Havzası",
+      "region": "",
+      "locationText": "Sivas (Köse Dağı)",
+      "lat": 40.6,
+      "lon": 35.8,
+      "elev": 450,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Sivas Köse Dağı'ndan doğar; en önemli kolu Kuzey Anadolu Fay Hattı (KAF) oluğunu takip eden KELKİT ÇAYI'dır (ve Çekerek Çayı). Canik Dağları'nı yarıp Samsun'da Türkiye'nin en büyük 2. Karadeniz deltası olan ÇARŞAMBA DELTASI'nı oluşturur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Sivas (Köse Dağı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Samsun (Çarşamba Deltası - Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "519 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Düzensiz / Karma Rejim"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Almus, Kılıçkaya, Hasan Uğurlu, Suat Uğurlu"
+        },
+        {
+          "label": "Delta",
+          "value": "Çarşamba Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Yeşilırmak",
+          "url": "https://tr.wikipedia.org/wiki/Ye%C5%9Fil%C4%B1rmak"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          37.8,
+          40.1,
+          1700
+        ],
+        [
+          36.6,
+          40.3,
+          750
+        ],
+        [
+          35.8,
+          40.6,
+          450
+        ],
+        [
+          36.5,
+          40.9,
+          250
+        ],
+        [
+          36.68,
+          41.32,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        36.68,
+        41.32
+      ],
+      "damCoords": [
+        [
+          36.9,
+          40.4,
+          "Almus"
+        ],
+        [
+          36.65,
+          41.05,
+          "Hasan Uğurlu"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sakarya",
+      "name": "Sakarya Nehri (Porsuk & Ankara Çayı)",
+      "icon": null,
+      "category": "Afyonkarahisar / Eskişehir (Çifteler - Sakaryabaşı)",
+      "badge": "Karadeniz Açık Havzası",
+      "region": "",
+      "locationText": "Afyonkarahisar / Eskişehir (Çifteler - Sakaryabaşı)",
+      "lat": 40.2,
+      "lon": 30.2,
+      "elev": 220,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Kızılırmak ve Fırat'tan sonra Türkiye'nin 3. en uzun akarsuyudur (824 km). Dört coğrafi bölgeden (Ege, İç Anadolu, Karadeniz, Marmara) su toplar! En önemli kolları Porsuk Çayı ve Ankara Çayı'dır. Karadeniz'e döküldüğü Karasu ağzında güçlü kıyı akıntıları nedeniyle büyük bir delta oluşturamamıştır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Afyonkarahisar / Eskişehir (Çifteler - Sakaryabaşı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Sakarya (Karasu - Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "824 km (Türkiye'nin 3. En Uzun Nehri)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karma Rejim"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Sarıyar (Hasan Polatkan), Gökçekaya, Yenice"
+        },
+        {
+          "label": "Delta",
+          "value": "Karasu (Küçük Kıyı Ovası - Dalga Aşındırması)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Sakarya Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Sakarya_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          31.1,
+          39.3,
+          950
+        ],
+        [
+          31.9,
+          39.7,
+          780
+        ],
+        [
+          31.4,
+          40,
+          520
+        ],
+        [
+          30.2,
+          40.2,
+          220
+        ],
+        [
+          30.4,
+          40.7,
+          60
+        ],
+        [
+          30.65,
+          41.12,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        30.65,
+        41.12
+      ],
+      "damCoords": [
+        [
+          31.42,
+          40.04,
+          "Sarıyar"
+        ],
+        [
+          30.95,
+          40.03,
+          "Gökçekaya"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "coruh",
+      "name": "Çoruh Nehri",
+      "icon": null,
+      "category": "Erzurum (Mescit Dağları)",
+      "badge": "Karadeniz Açık Havzası (Yurt Dışı Ağız)",
+      "region": "",
+      "locationText": "Erzurum (Mescit Dağları)",
+      "lat": 40.82,
+      "lon": 41.55,
+      "elev": 700,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Dışarı Çıkan"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KPSS REKORLARI: Türkiye'nin en hızlı akan, yatak eğimi en fazla olan ve derin Çentik (V) vadilerden geçen akarsuyudur. Türkiye'den doğup Gürcistan'ın Batum kentinden Karadeniz'e dökülür (Yurt dışına çıkan akarsu). Üzerindeki YUSUFELİ (275 m) ve DERİNER (249 m) barajları Türkiye'nin gövde yüksekliği en yüksek kemer barajlarıdır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Erzurum (Mescit Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Gürcistan (Batum - Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "431 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar + Yağmur (İlkbahar-Yaz Başı Pik)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Yusufeli (275 m - En Yüksek), Deriner, Borçka, Muratlı"
+        },
+        {
+          "label": "Delta",
+          "value": "Batum Deltası (Gürcistan Sınırları İçinde!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Çoruh",
+          "url": "https://tr.wikipedia.org/wiki/%C3%87oruh"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          40.6,
+          40.2,
+          2400
+        ],
+        [
+          40.3,
+          40.3,
+          1650
+        ],
+        [
+          41.55,
+          40.82,
+          700
+        ],
+        [
+          41.87,
+          41.18,
+          350
+        ],
+        [
+          41.6,
+          41.6,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          41.55,
+          40.82,
+          "Yusufeli"
+        ],
+        [
+          41.87,
+          41.18,
+          "Deriner"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "filyos",
+      "name": "Filyos (Yenice) Çayı",
+      "icon": null,
+      "category": "Bolu (Köroğlu) & Ilgaz Dağları (Araç + Soğanlı)",
+      "badge": "Karadeniz Açık Havzası",
+      "region": "",
+      "locationText": "Bolu (Köroğlu) & Ilgaz Dağları (Araç + Soğanlı)",
+      "lat": 41.2,
+      "lon": 32.6,
+      "elev": 420,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz bölümünün en önemli akarsularındandır; Bolu ve Karabük üzerinden akarak Küre/Batı Karadeniz dağlarını Boğaz Vadi ile yarıp Zonguldak Filyos beldesinden Karadeniz'e dökülür. Ağzında Türkiye'nin dev Filyos Limanı ve Karadeniz doğal gaz işleme tesisi yer alır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Bolu (Köroğlu) & Ilgaz Dağları (Araç + Soğanlı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Zonguldak Çaycuma (Hisarönü - Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "228 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karadeniz Yağmur + İlkbahar Kar Erimesi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Kızılcapınar Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Filyos Kıyı Ovası (Filyos Limanı & Endüstri Bölgesi)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          32.4,
+          40.7,
+          1200
+        ],
+        [
+          32.6,
+          41.2,
+          420
+        ],
+        [
+          32.03,
+          41.57,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "dalaman",
+      "name": "Dalaman Çayı & Eşen Çayı",
+      "icon": null,
+      "category": "Batı Toroslar (Rahat & Boncuk Dağları)",
+      "badge": "Akdeniz Açık Havzası",
+      "region": "",
+      "locationText": "Batı Toroslar (Rahat & Boncuk Dağları)",
+      "lat": 37,
+      "lon": 29,
+      "elev": 550,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Delta",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Teke Yöresi ve Muğla çevresinde derin vadilerden geçerek Akdeniz'e dökülür; rafting turizmi açısından Türkiye'nin en önemli akarsularındandır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Batı Toroslar (Rahat & Boncuk Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Muğla Ortaca / Dalaman & Fethiye (Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "229 km (Dalaman)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur + Karstik Kaynak"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Akköprü Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Dalaman & Eşen (Kınık) Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          29.5,
+          37.3,
+          1450
+        ],
+        [
+          29,
+          37,
+          550
+        ],
+        [
+          28.78,
+          36.7,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        28.78,
+        36.7
+      ],
+      "damCoords": [
+        [
+          28.92,
+          36.9,
+          "Akköprü"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aksu_koprucay",
+      "name": "Aksu Çayı & Köprüçay",
+      "icon": null,
+      "category": "Isparta Dedegöl Dağları & Eğirdir-Kovada Gideğeni",
+      "badge": "Akdeniz Açık Havzası (Karstik)",
+      "region": "",
+      "locationText": "Isparta Dedegöl Dağları & Eğirdir-Kovada Gideğeni",
+      "lat": 37.25,
+      "lon": 30.82,
+      "elev": 300,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Aksu Çayı, Eğirdir ve Kovada göllerinin fazla sularını (gideğenini) Akdeniz'e ulaştırır ve üzerinde Karacaören barajları yer alır. Köprüçay ise ünlü Köprülü Kanyon Milli Parkı'ndan geçer ve rafting merkezi olarak bilinir.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Isparta Dedegöl Dağları & Eğirdir-Kovada Gideğeni"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Antalya Serik / Lara (Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "145 km (Aksu) / 178 km (Köprüçay)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karstik Kaynak Beslemeli (Düzenli)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Karacaören I ve II Barajları (Aksu)"
+        },
+        {
+          "label": "Delta",
+          "value": "Antalya Kıyı Ovası (Falez ve Traverten nedeniyle Delta Yok!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          30.87,
+          37.65,
+          910
+        ],
+        [
+          30.82,
+          37.25,
+          300
+        ],
+        [
+          30.85,
+          36.85,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          30.82,
+          37.38,
+          "Karacaören"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "akarcay",
+      "name": "Akarçay (Afyon Kapalı Havzası)",
+      "icon": null,
+      "category": "Afyonkarahisar (Ahır Dağları)",
+      "badge": "Akarçay (Eber - Akşehir) KAPALI Havzası",
+      "region": "",
+      "locationText": "Afyonkarahisar (Ahır Dağları)",
+      "lat": 38.7,
+      "lon": 30.8,
+      "elev": 1010,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Afyonkarahisar Ovası'nın sularını toplayarak Eber ve Akşehir tektonik göllerine dökülür; sularını açık denizlere ulaştıramadığı için Türkiye'nin önemli İÇ KAPALI HAVZALARINDAN birini oluşturur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Afyonkarahisar (Ahır Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Eber ve Akşehir Gölleri (Kapalı Havza)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "100 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "İç Anadolu Düzensiz Rejim"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Selevir, Çay Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Göl Kapalı Havzası)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          30.4,
+          38.8,
+          1150
+        ],
+        [
+          30.8,
+          38.7,
+          1010
+        ],
+        [
+          31.18,
+          38.62,
+          965
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bartin",
+      "name": "Bartın Çayı",
+      "icon": null,
+      "category": "Ilgaz / Küre Dağları",
+      "badge": "Karadeniz Açık Havzası",
+      "region": "",
+      "locationText": "Ilgaz / Küre Dağları",
+      "lat": 41.5,
+      "lon": 32.3,
+      "elev": 120,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO İSTİSNA: Türkiye akarsuları genel olarak denge profiline ulaşmadığı için ulaşıma (taşımacılığa) elverişli değildir; TEK İSTİSNA ağız kısmındaki 15 km'lik bölümde denge profiline yaklaştığı için üzerinde küçük teknelerle ulaşım/taşımacılık yapılabilen BARTIN ÇAYI'dır!",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Ilgaz / Küre Dağları"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Bartın & Zonguldak (Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "107 km (Bartın) / 228 km (Filyos)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karadeniz Yağmur Rejimi (Düzenli)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Kirazlıköprü Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Batı Karadeniz Falezli Kıyı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Bartın Çayı",
+          "url": "https://tr.wikipedia.org/wiki/Bart%C4%B1n_%C3%87ay%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          32.6,
+          41.2,
+          950
+        ],
+        [
+          32.3,
+          41.5,
+          120
+        ],
+        [
+          32.22,
+          41.68,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aras",
+      "name": "Aras Nehri (& Arpaçay)",
+      "icon": null,
+      "category": "Erzurum (Bingöl Dağları)",
+      "badge": "Hazar Denizi KAPALI Havzası",
+      "region": "",
+      "locationText": "Erzurum (Bingöl Dağları)",
+      "lat": 40.1,
+      "lon": 43.6,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Dışarı Çıkan",
+        "Sınır Çizen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KPSS ÇOK ÖNEMLİ TUZAK: Aras ve Kura nehirleri Türkiye'den doğup yurt dışına çıkar; ancak döküldükleri Hazar Denizi aslında bir GÖL olduğu için Aras ve Kura KAPALI HAVZA akarsularıdır! Ayrıca Aras Nehri (ve kolu Arpaçay); Türkiye'nin Ermenistan, Azerbaycan (Nahçıvan) ve İran ile doğal sınırını çizer.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Erzurum (Bingöl Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Kura ile birleşip Hazar Denizi (Azerbaycan)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "1.072 km (TR içi: 548 km)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar Erimesi Rejimi (İlkbahar-Yaz Başı)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Karakurt, Arpaçay Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Hazar Gölü'ne Dökülür)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Aras",
+          "url": "https://tr.wikipedia.org/wiki/Aras"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          41.3,
+          39.4,
+          2300
+        ],
+        [
+          42.2,
+          40,
+          1600
+        ],
+        [
+          43.6,
+          40.1,
+          1050
+        ],
+        [
+          44.8,
+          39.7,
+          800
+        ],
+        [
+          46,
+          39.5,
+          400
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          43.65,
+          40.55,
+          "Arpaçay"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kura",
+      "name": "Kura Nehri",
+      "icon": null,
+      "category": "Ardahan (Göle / Allahuekber Dağları)",
+      "badge": "Hazar Denizi KAPALI Havzası",
+      "region": "",
+      "locationText": "Ardahan (Göle / Allahuekber Dağları)",
+      "lat": 41.4,
+      "lon": 43.3,
+      "elev": 1300,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Dışarı Çıkan"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ardahan'dan doğar, Gürcistan (Tiflis) ve Azerbaycan'ı geçerek Aras Nehri ile birleşip Hazar Denizi'ne (Gölü'ne) dökülür. Sınır aşan bir akarsu olmasına rağmen okyanus/açık denize ulaşamadığı için KAPALI HAVZA özelliğindedir.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Ardahan (Göle / Allahuekber Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Gürcistan ➔ Azerbaycan ➔ Hazar Denizi"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "1.515 km (TR içi: 189 km)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar Erimesi Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Kayabeyi (Köroğlu) Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Kapalı Havza)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kura Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Kura_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          42.6,
+          40.8,
+          2100
+        ],
+        [
+          42.8,
+          41.1,
+          1800
+        ],
+        [
+          43.3,
+          41.4,
+          1300
+        ],
+        [
+          44.5,
+          41.6,
+          700
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "seyhan",
+      "name": "Seyhan Nehri (Zamantı + Göksu)",
+      "icon": null,
+      "category": "Kayseri (Uzunyayla / Tahtalı Dağları)",
+      "badge": "Akdeniz Açık Havzası",
+      "region": "",
+      "locationText": "Kayseri (Uzunyayla / Tahtalı Dağları)",
+      "lat": 37.2,
+      "lon": 35.3,
+      "elev": 180,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kayseri'den gelen Zamantı ve Göksu kollarının birleşmesiyle oluşur. Ceyhan Nehri ile birlikte Akdeniz'e döküldüğü yerde Türkiye'nin EN BÜYÜK DELTA OVASI olan ÇUKUROVA DELTASI'nı oluşturur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Kayseri (Uzunyayla / Tahtalı Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Adana - Mersin (Çukurova Deltası - Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "560 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur + Toros Kar Erimesi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Seyhan, Çatalan, Yedigöze"
+        },
+        {
+          "label": "Delta",
+          "value": "Çukurova Deltası (Türkiye'nin En Büyük Deltası!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Seyhan Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Seyhan_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          36.3,
+          38.7,
+          1550
+        ],
+        [
+          35.6,
+          38,
+          950
+        ],
+        [
+          35.3,
+          37.2,
+          180
+        ],
+        [
+          34.92,
+          36.72,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        34.92,
+        36.72
+      ],
+      "damCoords": [
+        [
+          35.32,
+          37.05,
+          "Seyhan"
+        ],
+        [
+          35.28,
+          37.22,
+          "Çatalan"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ceyhan",
+      "name": "Ceyhan Nehri",
+      "icon": null,
+      "category": "Kahramanmaraş (Elbistan Pınarbaşı)",
+      "badge": "Akdeniz Açık Havzası",
+      "region": "",
+      "locationText": "Kahramanmaraş (Elbistan Pınarbaşı)",
+      "lat": 37.2,
+      "lon": 36.2,
+      "elev": 180,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Elbistan'dan doğar, Kahramanmaraş ve Osmaniye üzerinden geçerek Seyhan Nehri ile birlikte ÇUKUROVA DELTASI'nı oluşturur. Üzerinde Menzelet, Sır, Berke ve Aslantaş barajları bulunur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Kahramanmaraş (Elbistan Pınarbaşı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Adana Yumurtalık (Çukurova Deltası - Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "509 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur + Kar Erimesi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Menzelet, Sır, Berke, Aslantaş"
+        },
+        {
+          "label": "Delta",
+          "value": "Çukurova Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Ceyhan Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Ceyhan_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          37.2,
+          38.2,
+          1200
+        ],
+        [
+          36.8,
+          37.6,
+          650
+        ],
+        [
+          36.2,
+          37.2,
+          180
+        ],
+        [
+          35.62,
+          36.6,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        35.62,
+        36.6
+      ],
+      "damCoords": [
+        [
+          36.85,
+          37.68,
+          "Menzelet"
+        ],
+        [
+          36.22,
+          37.27,
+          "Aslantaş"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "asi",
+      "name": "Asi (Orontes) Nehri",
+      "icon": null,
+      "category": "Lübnan (Bekaa Vadisi) ➔ Suriye",
+      "badge": "Akdeniz Açık Havzası (Dışarıdan Gelen)",
+      "region": "",
+      "locationText": "Lübnan (Bekaa Vadisi) ➔ Suriye",
+      "lat": 36.2,
+      "lon": 36.16,
+      "elev": 80,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Dışarıdan Gelen",
+        "Sınır Çizen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Meriç ile birlikte YURT DIŞINDAN DOĞUP TÜRKİYE'DEN DENİZE DÖKÜLEN iki büyük akarsuyumuzdan biridir! Lübnan'dan doğar, Suriye'yi geçer, Türkiye-Suriye sınırının bir kısmını çizer, Amik Ovası ve Antakya'dan geçip Samandağ'dan Akdeniz'e dökülür (Güneyde doğup kuzeye doğru aktığı için 'Ters Akan Nehir / Asi' denir).",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Lübnan (Bekaa Vadisi) ➔ Suriye"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Hatay (Samandağ - Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "556 km (TR içi: 98 km)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur Rejimi (Kışın Yükselir)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Reyhanlı / Dostluk Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Samandağ Kıyı Ovası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Asi Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Asi_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          36.6,
+          35.4,
+          450
+        ],
+        [
+          36.35,
+          36.1,
+          150
+        ],
+        [
+          36.16,
+          36.2,
+          80
+        ],
+        [
+          35.96,
+          36.05,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        35.96,
+        36.05
+      ],
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "goksu",
+      "name": "Göksu Nehri",
+      "icon": null,
+      "category": "Konya - Antalya (Geyik Dağları / Taşeli Platosu)",
+      "badge": "Akdeniz Açık Havzası",
+      "region": "",
+      "locationText": "Konya - Antalya (Geyik Dağları / Taşeli Platosu)",
+      "lat": 36.5,
+      "lon": 33.5,
+      "elev": 280,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Delta",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Taşeli Platosu'nu derin KANYON VADİLERLE yarar ve Mersin'de SİLİFKE DELTASI'nı oluşturarak Akdeniz'e dökülür. Üzerindeki Bağbaşı Barajı ve MAVİ TÜNEL projesi ile Göksu'nun suları kapalı havza olan KONYA OVASI'na (KOP) aktarılmaktadır!",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Konya - Antalya (Geyik Dağları / Taşeli Platosu)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Mersin (Silifke Deltası - Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "260 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karstik + Akdeniz Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Ermenek, Bağbaşı (Mavi Tünel!), Gezende"
+        },
+        {
+          "label": "Delta",
+          "value": "Silifke Deltası (Ramsar Alanı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Göksu",
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6ksu"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          32.3,
+          37,
+          1400
+        ],
+        [
+          32.9,
+          36.6,
+          750
+        ],
+        [
+          33.5,
+          36.5,
+          280
+        ],
+        [
+          33.98,
+          36.28,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        33.98,
+        36.28
+      ],
+      "damCoords": [
+        [
+          32.88,
+          36.58,
+          "Ermenek"
+        ],
+        [
+          32.5,
+          37.05,
+          "Bağbaşı (Mavi Tünel)"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "manavgat",
+      "name": "Manavgat, Köprüçay, Aksu & Dalaman Çayları",
+      "icon": null,
+      "category": "Batı Toroslar (Geyik & Dedegöl Dağları - Dumanlı Kaynakları)",
+      "badge": "Akdeniz Açık Havzası (Karstik Beslemeli)",
+      "region": "",
+      "locationText": "Batı Toroslar (Geyik & Dedegöl Dağları - Dumanlı Kaynakları)",
+      "lat": 36.9,
+      "lon": 31.52,
+      "elev": 220,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM FAVORİSİ: Akdeniz ikliminde yazlar kurak geçmesine rağmen Manavgat, Köprüçay, Aksu ve Eşen çaylarının yazın kurumamasının ve rejimlerinin DÜZENLİ olmasının sebebi, Batı Toroslar'daki güçlü KARSTİK (VOKLÜZ) YERALTI KAYNAKLARIYLA beslenmeleridir! Ayrıca Antalya kıyılarında litolojik yapı (kalker erimesi) ve falezler nedeniyle delta oluşamaz.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Batı Toroslar (Geyik & Dedegöl Dağları - Dumanlı Kaynakları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Antalya & Muğla (Akdeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "93 km (Manavgat) / 200 km (Dalaman)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karstik Kaynak Beslemeli (Çok Düzenli Debi!)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Oymapınar, Manavgat, Karacaören (Aksu), Akköprü (Dalaman)"
+        },
+        {
+          "label": "Delta",
+          "value": "Antalya Falezli Kıyıda Delta Yok (Kıyı Ovası)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Manavgat Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Manavgat_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          31.6,
+          37.3,
+          1250
+        ],
+        [
+          31.52,
+          36.9,
+          220
+        ],
+        [
+          31.49,
+          36.73,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          31.52,
+          36.9,
+          "Oymapınar"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "buyuk_menderes",
+      "name": "Büyük Menderes Nehri",
+      "icon": null,
+      "category": "Afyonkarahisar (Dinar - Suçıkan)",
+      "badge": "Ege Denizi Açık Havzası",
+      "region": "",
+      "locationText": "Afyonkarahisar (Dinar - Suçıkan)",
+      "lat": 37.8,
+      "lon": 28.2,
+      "elev": 110,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ege Bölgesi'nin en uzun akarsuyudur. Graben ovası içinde yatak eğimi çok azaldığı için aşırı büklümler çizerek akar ve dünyadaki tüm büklümlü akarsulara 'MENDERES' adını vermiştir! Taşıdığı alüvyonlarla Latmos Körfezi'ni kapatıp Bafa Gölü'nü ve Milet antik kentini denizden uzaklaştırarak BALAT DELTASI'nı oluşturmuştur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Afyonkarahisar (Dinar - Suçıkan)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Aydın Söke / Didim (Balat Deltası - Ege Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "584 km (Ege'nin En Uzun Akarsuyu)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur Rejimi (Kışın Yükselir, Yazın Düşer)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Adıgüzel, Kemer, Çine (Adnan Menderes)"
+        },
+        {
+          "label": "Delta",
+          "value": "Balat Deltası (ve Bafa Gölü Alüvyal Seti)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Büyük Menderes",
+          "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Menderes"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          30.1,
+          38.1,
+          900
+        ],
+        [
+          29.1,
+          37.9,
+          350
+        ],
+        [
+          28.2,
+          37.8,
+          110
+        ],
+        [
+          27.2,
+          37.52,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        27.2,
+        37.52
+      ],
+      "damCoords": [
+        [
+          29.2,
+          38.15,
+          "Adıgüzel"
+        ],
+        [
+          28.53,
+          37.57,
+          "Kemer"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kucuk_menderes",
+      "name": "Küçük Menderes Nehri",
+      "icon": null,
+      "category": "İzmir Ödemiş (Bozdağlar)",
+      "badge": "Ege Denizi Açık Havzası",
+      "region": "",
+      "locationText": "İzmir Ödemiş (Bozdağlar)",
+      "lat": 38.1,
+      "lon": 27.7,
+      "elev": 150,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Bozdağlar ile Aydın Dağları arasındaki Küçük Menderes Graben Ovası'nda menderesler çizerek akar. Taşıdığı alüvyonlarla SELÇUK DELTASI'nı oluşturmuş ve ünlü antik liman kenti EFES'in denizle bağlantısını keserek içeride kalmasına neden olmuştur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "İzmir Ödemiş (Bozdağlar)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "İzmir Selçuk (Selçuk / Efes Deltası - Ege Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "175 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur Rejimi (Düzensiz)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Beydağ Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Selçuk (Efes) Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Küçük Menderes",
+          "url": "https://tr.wikipedia.org/wiki/K%C3%BC%C3%A7%C3%BCk_Menderes"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          28.2,
+          38.2,
+          650
+        ],
+        [
+          27.7,
+          38.1,
+          150
+        ],
+        [
+          27.26,
+          37.95,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        27.26,
+        37.95
+      ],
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "gediz",
+      "name": "Gediz Nehri",
+      "icon": null,
+      "category": "Kütahya (Murat Dağı)",
+      "badge": "Ege Denizi Açık Havzası",
+      "region": "",
+      "locationText": "Kütahya (Murat Dağı)",
+      "lat": 38.6,
+      "lon": 27.4,
+      "elev": 80,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kütahya Murat Dağı'ndan doğar, Manisa (Salihli-Akhisar) graben ovasından geçip İzmir Körfezi kuzeyinde MENEMEN DELTASI'nı (İzmir Kuş Cenneti - Ramsar alanı) oluşturur. Geçmişte İzmir Körfezi'ni doldurup limanı tehdit ettiği için 1886'da yatağı insan eliyle kuzeye (Foça yönüne) değiştirilmiştir!",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Kütahya (Murat Dağı)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "İzmir Foça-Menemen (Menemen Deltası - Ege Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "401 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Demirköprü Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Menemen (Gediz) Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Gediz Nehri",
+          "url": "https://tr.wikipedia.org/wiki/Gediz_Nehri"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          29.6,
+          38.9,
+          1100
+        ],
+        [
+          28.4,
+          38.6,
+          320
+        ],
+        [
+          27.4,
+          38.6,
+          80
+        ],
+        [
+          26.85,
+          38.58,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        26.85,
+        38.58
+      ],
+      "damCoords": [
+        [
+          28.35,
+          38.68,
+          "Demirköprü"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bakircay",
+      "name": "Bakırçay Nehri",
+      "icon": null,
+      "category": "Balıkesir - Manisa (Ömerdağ / Yunt Dağları)",
+      "badge": "Ege Denizi Açık Havzası",
+      "region": "",
+      "locationText": "Balıkesir - Manisa (Ömerdağ / Yunt Dağları)",
+      "lat": 39.1,
+      "lon": 27.3,
+      "elev": 140,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kuzeyden güneye Ege akarsuları sıralamasında (Bakırçay - Gediz - Küçük Menderes - Büyük Menderes) en kuzeyde yer alan graben akarsuyudur. Çandarlı Körfezi'nde DİKİLİ DELTASI'nı oluşturur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Balıkesir - Manisa (Ömerdağ / Yunt Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "İzmir Çandarlı Körfezi (Dikili Deltası - Ege Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "129 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Akdeniz Yağmur Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Sevişler, Yortanlı Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Dikili (Çandarlı) Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Bakırçay",
+          "url": "https://tr.wikipedia.org/wiki/Bak%C4%B1r%C3%A7ay"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          27.9,
+          39.2,
+          600
+        ],
+        [
+          27.3,
+          39.1,
+          140
+        ],
+        [
+          26.88,
+          38.96,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        26.88,
+        38.96
+      ],
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "meric",
+      "name": "Meriç Nehri (& Ergene Kolu)",
+      "icon": null,
+      "category": "Bulgaristan (Rila Dağları)",
+      "badge": "Ege Denizi Açık Havzası (Dışarıdan Gelen & Sınır)",
+      "region": "",
+      "locationText": "Bulgaristan (Rila Dağları)",
+      "lat": 41,
+      "lon": 26.3,
+      "elev": 25,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Dışarıdan Gelen",
+        "Sınır Çizen",
+        "Delta"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Bulgaristan'dan doğup Türkiye'ye giren, Türkiye-Yunanistan kara sınırımızın tamamını çizen ve Edirne Enez'den Ege Denizi'ne dökülen sınır aşan akarsudur! Trakya'daki en büyük kolu sanayi kirliliğiyle gündeme gelen ERGENE NEHRİ'dir. Yatak sığlığı ve Bulgaristan'daki baraj kapaklarının açılması nedeniyle taşkın (sel) riski en yüksek akarsularımızdandır; pirinç (çeltik) tarımı yaygındır.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Bulgaristan (Rila Dağları)"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Edirne Enez (Saros / Ege Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "480 km (TR içi: 211 km)"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar + Yağmur (İlkbahar Taşkın Riski Çok Yüksek!)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Bulgaristan Barajları / Çakmak Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Meriç Deltası (Enez)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Meriç",
+          "url": "https://tr.wikipedia.org/wiki/Meri%C3%A7"
+        },
+        {
+          "title": "Vikipedi: Ergene",
+          "url": "https://tr.wikipedia.org/wiki/Ergene"
+        }
+      ],
+      "path": [
+        [
+          26.5,
+          41.7,
+          120
+        ],
+        [
+          26.6,
+          41.3,
+          60
+        ],
+        [
+          26.3,
+          41,
+          25
+        ],
+        [
+          26.08,
+          40.73,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        26.08,
+        40.73
+      ],
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "susurluk",
+      "name": "Susurluk (Simav) Çayı, Gönen & Biga Çayları",
+      "icon": null,
+      "category": "Kütahya (Simav Dağı) & Kazdağları",
+      "badge": "Marmara Denizi Açık Havzası",
+      "region": "",
+      "locationText": "Kütahya (Simav Dağı) & Kazdağları",
+      "lat": 39.8,
+      "lon": 28.2,
+      "elev": 180,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Güney Marmara'nın en büyük akarsu sistemidir. Nilüfer Çayı, Mustafakemalpaşa Çayı ve Kocaçay kollarını (hem Manyas hem Uluabat göllerinin gideğenlerini!) alarak Karacabey Boğazı'ndan Marmara Denizi'ne dökülür.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Kütahya (Simav Dağı) & Kazdağları"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Bursa Karacabey Boğazı (Marmara Denizi)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "321 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Marmara Yağmur Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Çaygören, İkizcetepeler, Manyas"
+        },
+        {
+          "label": "Delta",
+          "value": "Kocasu Küçük Deltası"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Simav Çayı Havzası",
+          "url": "https://tr.wikipedia.org/wiki/Simav_%C3%87ay%C4%B1_Havzas%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          29,
+          39.2,
+          850
+        ],
+        [
+          28.2,
+          39.8,
+          180
+        ],
+        [
+          28.45,
+          40.39,
+          0
+        ]
+      ],
+      "deltaCoord": [
+        28.45,
+        40.39
+      ],
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mutludere",
+      "name": "Mutludere (Rezve Deresi)",
+      "icon": null,
+      "category": "Yıldız (Istranca) Dağları",
+      "badge": "Karadeniz Açık Havzası (Bulgaristan Sınırı)",
+      "region": "",
+      "locationText": "Yıldız (Istranca) Dağları",
+      "lat": 41.98,
+      "lon": 28.02,
+      "elev": 0,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Sınır Çizen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Yıldız (Istranca) Dağları'ndan doğup Karadeniz'e dökülürken TÜRKİYE - BULGARİSTAN devlet sınırını çizen akarsuyumuzdur!",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Yıldız (Istranca) Dağları"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Kırklareli İğneada Kuzeyi (Karadeniz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "112 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Karadeniz Yağmur Rejimi"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Yok"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Longoz Kıyısı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          27.3,
+          42,
+          450
+        ],
+        [
+          28.02,
+          41.98,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "zap",
+      "name": "Zap Suyu & Hezil (Habur) Çayı",
+      "icon": null,
+      "category": "Hakkari (Cilo / İkiyaka Dağları) & Şırnak",
+      "badge": "Basra Körfezi Açık Havzası",
+      "region": "",
+      "locationText": "Hakkari (Cilo / İkiyaka Dağları) & Şırnak",
+      "lat": 37.5,
+      "lon": 43.7,
+      "elev": 1300,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Dışarı Çıkan",
+        "Sınır Çizen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Hakkari'den doğan Zap Suyu derin çentik vadilerden akarak Irak'a geçer ve Dicle'ye katılır (Sınır aşan su). Şırnak Uludere'deki Hezil (Habur) Çayı ise Türkiye - Irak sınırını çizer.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Hakkari (Cilo / İkiyaka Dağları) & Şırnak"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Irak'ta Dicle Nehri ➔ Basra Körfezi"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "426 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar ve Buzul Erimesi (Çok Hızlı Akış)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Çukurca / Dilimli Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          44.2,
+          37.9,
+          2400
+        ],
+        [
+          43.7,
+          37.5,
+          1300
+        ],
+        [
+          43.5,
+          37.1,
+          700
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "carsamba_akarcay",
+      "name": "Çarşamba Suyu & Akarçay (İç Kapalı Havzalar)",
+      "icon": null,
+      "category": "Beyşehir Gölü & Sultan Dağları",
+      "badge": "Konya & Akarçay KAPALI Havzaları",
+      "region": "",
+      "locationText": "Beyşehir Gölü & Sultan Dağları",
+      "lat": 37.3,
+      "lon": 32.1,
+      "elev": 1080,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "İç Anadolu'nun etrafı Kuzey Anadolu ve Toros dağlarıyla çevrili olduğu için Çarşamba Suyu (Konya Kapalı Havzası), Akarçay (Afyon Eber-Akşehir Kapalı Havzası) ve Melendiz Çayı (Tuz Gölü Kapalı Havzası) sularını denize ulaştıramaz ve İÇ KAPALI HAVZA oluşturur.",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Beyşehir Gölü & Sultan Dağları"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Konya Ovası / Eber & Akşehir Gölleri (Denize Ulaşamaz)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "105 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Mevsimlik / Düzensiz (Yazın Kuruma Eğilimi)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Apa Barajı (Çarşamba Suyu)"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (İç Kapalı Havza)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          31.6,
+          37.7,
+          1120
+        ],
+        [
+          32.1,
+          37.3,
+          1080
+        ],
+        [
+          32.8,
+          37.6,
+          1010
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [
+        [
+          32.55,
+          37.36,
+          "Apa"
+        ]
+      ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bendimahi",
+      "name": "Bendimahi, Zilan & Hoşap Çayları",
+      "icon": null,
+      "category": "Tendürek, Aladağ ve Başkale Dağları",
+      "badge": "Van Gölü KAPALI Havzası",
+      "region": "",
+      "locationText": "Tendürek, Aladağ ve Başkale Dağları",
+      "lat": 38.9,
+      "lon": 43.6,
+      "elev": 1650,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Van Gölü Kapalı Havzası'na dökülen başlıca akarsulardır (Bendimahi/Muradiye Şelalesi, Zilan, Karasu, Hoşap/Güzelsu, Engil). İlkbaharda su sıcaklığı ve seviyesi yükseldiğinde Van Gölü'ndeki endemik İNCİ KEFALİ bu akarsuların akıntısına ters yüzerek tatlı suya yumurta bırakmak için göç eder!",
+      "details": [
+        {
+          "label": "Kaynak",
+          "value": "Tendürek, Aladağ ve Başkale Dağları"
+        },
+        {
+          "label": "Döküldüğü Yer",
+          "value": "Van Gölü (Kapalı Havza)"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "85 - 100 km"
+        },
+        {
+          "label": "Rejim",
+          "value": "Kar Erimesi Rejimi (İlkbahar-Yaz Başı)"
+        },
+        {
+          "label": "Barajlar (HES)",
+          "value": "Koçköprü, Morgedik, Zernek Barajı"
+        },
+        {
+          "label": "Delta",
+          "value": "Yok (Van Gölü'ne Dökülür)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Akarsular",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_akarsular_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Akarsular",
+          "url": "https://kpsscografya.com.tr/konu/akarsular/"
+        }
+      ],
+      "path": [
+        [
+          43.9,
+          39.2,
+          2300
+        ],
+        [
+          43.6,
+          38.9,
+          1650
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "akarsular-q-1",
+      "question": "1. Türkiye'deki akarsuların genel özellikleriyle ilgili aşağıdaki ifadelerden hangisi YANLIŞTIR?",
+      "options": [
+        "A) Yatak eğimleri ve hidroelektrik enerji potansiyelleri yüksektir.",
+        "B) Büyük çoğunluğu denge profiline ulaşmış olup ulaşıma elverişlidir.",
+        "C) Rejimleri genel olarak düzensizdir.",
+        "D) Boyları genel olarak kısadır.",
+        "E) Derine aşındırma güçleri fazladır."
+      ],
+      "answer": 1,
+      "itemId": "bartin",
+      "explanation": "Türkiye III. Zaman sonu ve IV. Zaman başında toptan yükseldiği (epirojenez) için akarsularımız denge profiline ULAŞMAMIŞTIR ve Bartın Çayı'nın ağız kısmı hariç ulaşıma elverişli değildir."
+    },
+    {
+      "id": "akarsular-q-2",
+      "question": "2. Başka ülkelerin topraklarından doğup Türkiye sınırları içerisinden geçerek denize dökülen iki akarsuyumuz aşağıdakilerden hangisinde birlikte verilmiştir?",
+      "options": [
+        "A) Fırat - Dicle",
+        "B) Aras - Kura",
+        "C) Asi - Meriç",
+        "D) Çoruh - Arpaçay",
+        "E) Kızılırmak - Sakarya"
+      ],
+      "answer": 2,
+      "itemId": "asi",
+      "explanation": "ASİ (Lübnan/Suriye'den gelip Hatay'dan Akdeniz'e dökülür) ve MERİÇ (Bulgaristan'dan gelip Edirne Enez'den Ege'ye dökülür) dışarıdan doğup ülkemizden denize dökülen akarsulardır."
+    },
+    {
+      "id": "akarsular-q-3",
+      "question": "3. Türkiye'den doğup yurt dışına çıkan aşağıdaki akarsulardan hangisi, döküldüğü yer itibarıyla 'Kapalı Havza' özelliği gösterir?",
+      "options": [
+        "A) Fırat Nehri",
+        "B) Dicle Nehri",
+        "C) Çoruh Nehri",
+        "D) Aras ve Kura Nehirleri",
+        "E) Zap Suyu"
+      ],
+      "answer": 3,
+      "itemId": "aras",
+      "explanation": "Fırat, Dicle ve Zap Basra Körfezi'ne (Hint Okyanusu), Çoruh ise Karadeniz'e dökülür (Açık havza). Ancak Aras ve Kura nehirleri dünyanın en büyük gölü olan Hazar Denizi'ne döküldüğü için KAPALI HAVZA sayılır!"
+    },
+    {
+      "id": "akarsular-q-4",
+      "question": "4. Ege Bölgesi'nde graben ovaları içinde menderesler çizerek akan akarsuların KUZEYDEN GÜNEYE doğru sıralanışı aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Gediz - Bakırçay - Büyük Menderes - Küçük Menderes",
+        "B) Bakırçay - Gediz - Küçük Menderes - Büyük Menderes",
+        "C) Büyük Menderes - Küçük Menderes - Gediz - Bakırçay",
+        "D) Bakırçay - Küçük Menderes - Gediz - Büyük Menderes",
+        "E) Susurluk - Gediz - Bakırçay - Büyük Menderes"
+      ],
+      "answer": 1,
+      "itemId": "buyuk_menderes",
+      "explanation": "Kuzeyden güneye Ege akarsuları: Bakırçay (Dikili) - Gediz (Menemen) - Küçük Menderes (Selçuk) - Büyük Menderes (Balat)."
+    },
+    {
+      "id": "akarsular-q-5",
+      "question": "5. Sadece Türkiye sınırları içinde doğup yine Türkiye sınırları içinde denize dökülen EN UZUN akarsuyumuz ve oluşturduğu delta ovası hangisidir?",
+      "options": [
+        "A) Fırat Nehri - Çukurova Deltası",
+        "B) Yeşilırmak - Çarşamba Deltası",
+        "C) Kızılırmak - Bafra Deltası",
+        "D) Sakarya Nehri - Karasu Deltası",
+        "E) Seyhan Nehri - Silifke Deltası"
+      ],
+      "answer": 2,
+      "itemId": "kizilirmak",
+      "explanation": "Kızılırmak (1.355 km), sınırlarımız içindeki en uzun akarsuyumuzdur ve Samsun'da Bafra Deltası'nı oluşturarak Karadeniz'e dökülür."
+    },
+    {
+      "id": "akarsular-q-6",
+      "question": "6. Akdeniz iklim bölgesinde yaz kuraklığı belirgin olmasına rağmen Manavgat, Köprüçay ve Aksu çaylarının yaz aylarında da bol su taşımasının (rejimlerinin düzenli olmasının) temel nedeni nedir?",
+      "options": [
+        "A) Yaz yağışlarının fazla olması",
+        "B) Güçlü karstik (voklüz) yeraltı kaynaklarıyla beslenmeleri",
+        "C) Yatak eğimlerinin az olması",
+        "D) Boylarının çok uzun olması",
+        "E) Delta ovası oluşturmaları"
+      ],
+      "answer": 1,
+      "itemId": "manavgat",
+      "explanation": "Batı Toroslar'daki Manavgat, Köprüçay ve Aksu çayları güçlü karstik yeraltı sularıyla (Dumanlı kaynakları vb.) beslendiği için yaz kuraklığından az etkilenir ve rejimleri düzenlidir."
+    },
+    {
+      "id": "akarsular-q-7",
+      "question": "7. Aşağıdaki 'Akarsu — Üzerindeki Baraj' eşleştirmelerinden hangisi YANLIŞTIR?",
+      "options": [
+        "A) Fırat Nehri — Atatürk ve Keban Barajları",
+        "B) Çoruh Nehri — Yusufeli ve Deriner Barajları",
+        "C) Dicle Nehri — Ilısu (Veysel Eroğlu) ve Kralkızı Barajları",
+        "D) Yeşilırmak — Hirfanlı ve Kapulukaya Barajları",
+        "E) Sakarya Nehri — Sarıyar ve Gökçekaya Barajları"
+      ],
+      "answer": 3,
+      "itemId": "yesilirmak",
+      "explanation": "Hirfanlı, Kesikköprü, Kapulukaya, Altınkaya ve Derbent barajları KIZILIRMAK üzerindedir! Yeşilırmak üzerinde ise Almus, Kılıçkaya, Hasan Uğurlu ve Suat Uğurlu barajları yer alır."
+    },
+    {
+      "id": "akarsular-q-8",
+      "question": "8. Türkiye'de ağız kısmındaki 15 km'lik bölümde denge profiline yaklaştığı için küçük teknelerle su yolu ulaşımı (taşımacılık) yapılabilen tek akarsuyumuz hangisidir?",
+      "options": [
+        "A) Çoruh Nehri",
+        "B) Bartın Çayı",
+        "C) Zap Suyu",
+        "D) Göksu Nehri",
+        "E) Susurluk Çayı"
+      ],
+      "answer": 1,
+      "itemId": "bartin",
+      "explanation": "Bartın Çayı, Türkiye'de üzerinde taşımacılık/ulaşım yapılabilen tek akarsuyumuzdur."
+    },
+    {
+      "id": "akarsular-q-9",
+      "question": "9. Menderesler (büklümler) çizerek akan bir akarsu için aşağıdakilerden hangisi SÖYLENEMEZ?",
+      "options": [
+        "A) Yatak eğimi azalmıştır.",
+        "B) Akış hızı ve aşındırma gücü azalmıştır.",
+        "C) Derine aşındırma yerine yana aşındırma hâkimdir.",
+        "D) Akarsuyun gerçek uzunluğu (boyu) uzamıştır.",
+        "E) Hidroelektrik enerji potansiyeli maksimum düzeye çıkmıştır."
+      ],
+      "answer": 4,
+      "itemId": "buyuk_menderes",
+      "explanation": "Menderes çizen bir akarsuda yatak eğimi ve akış hızı çok azaldığı için hidroelektrik enerji potansiyeli DÜŞÜKTÜR!"
+    },
+    {
+      "id": "akarsular-q-10",
+      "question": "10. 'Mavi Tünel' projesiyle suları Bağbaşı Barajı'ndan alınarak kapalı havza olan Konya Ovası'nın sulanmasına aktarılan ve Mersin'de Silifke Deltası'nı oluşturan akarsu hangisidir?",
+      "options": [
+        "A) Manavgat Nehri",
+        "B) Göksu Nehri",
+        "C) Seyhan Nehri",
+        "D) Ceyhan Nehri",
+        "E) Dalaman Çayı"
+      ],
+      "answer": 1,
+      "itemId": "goksu",
+      "explanation": "Konya Ovası Projesi (KOP) kapsamında Göksu Nehri'nin suları Bağbaşı Barajı ve Mavi Tünel aracılığıyla Konya Ovası'na aktarılmaktadır."
+    },
+    {
+      "id": "akarsular-q-11",
+      "question": "11. Nevşehir (Ürgüp - Göreme) çevresindeki Peribacalarının oluşumunda doğrudan etkili olan dış kuvvet aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Rüzgarlar",
+        "B) Buzullar",
+        "C) Akarsular ve sel suları",
+        "D) Karstik erime",
+        "E) Dalga ve akıntılar"
+      ],
+      "answer": 2,
+      "itemId": "carsamba_akarcay",
+      "explanation": "KPSS Tuzağı! Peribacalarının oluşumunda volkanik arazi (tüf ve bazalt) iç kuvvet malzemesini oluşturur; aşındırmayı DOĞRUDAN yapan dış kuvvet AKARSU VE SEL SULARIDIR (Rüzgar dolaylı etkiye sahiptir)."
+    },
+    {
+      "id": "akarsular-q-12",
+      "question": "12. Akarsu vadi yamaçlarında görülen basamaklı 'Seki (Taraça)' şekillerinin oluşmasında aşağıdaki olaylardan hangisi doğrudan etkili olmuştur?",
+      "options": [
+        "A) Rüzgar erozyonu",
+        "B) Gelgit genliğinin artması",
+        "C) Epirojenezle (toptan yükselme) akarsuyun yatağını yeniden derine kazması",
+        "D) Karstik mağara tavanlarının çökmesi",
+        "E) Volkanik lavların vadiyi kapatması"
+      ],
+      "answer": 2,
+      "itemId": "yesilirmak",
+      "explanation": "Seki (taraça), epirojenezle yükselen arazide akarsuyun eski alüvyal vadi tabanını yeniden derine aşındırmasıyla oluşan, hem aşınım hem birikim karakterli basamaklardır."
+    }
+  ]
+}

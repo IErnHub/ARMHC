@@ -1,0 +1,39 @@
+import type { GeoTopicData, GeoTopicSlug, GeoTopicSummary, TurkeyGeoData } from "./types";
+import turkeyGeoJson from "@/data/turkey-geo.json";
+import topicsIndexJson from "@/data/topics-index.json";
+import ekonomiJson from "@/data/topic-ekonomi.json";
+import daglarJson from "@/data/topic-daglar.json";
+import akarsularJson from "@/data/topic-akarsular.json";
+import gollerJson from "@/data/topic-goller.json";
+import ovalarJson from "@/data/topic-ovalar.json";
+import platolarJson from "@/data/topic-platolar.json";
+import madenlerJson from "@/data/topic-madenler.json";
+import enerjikaynJson from "@/data/topic-enerjikayn.json";
+import ormanJson from "@/data/topic-orman.json";
+
+const TOPICS_MAP: Record<GeoTopicSlug, GeoTopicData> = {
+  ekonomi: ekonomiJson as GeoTopicData,
+  daglar: daglarJson as GeoTopicData,
+  akarsular: akarsularJson as GeoTopicData,
+  goller: gollerJson as GeoTopicData,
+  ovalar: ovalarJson as GeoTopicData,
+  platolar: platolarJson as GeoTopicData,
+  madenler: madenlerJson as GeoTopicData,
+  enerjikayn: enerjikaynJson as GeoTopicData,
+  orman: ormanJson as GeoTopicData,
+};
+
+export const TURKEY_GEO = turkeyGeoJson as unknown as TurkeyGeoData;
+export const TOPICS_INDEX = topicsIndexJson as GeoTopicSummary[];
+
+export function isValidTopicSlug(slug: string): slug is GeoTopicSlug {
+  return slug in TOPICS_MAP;
+}
+
+export function getTopicData(slug: GeoTopicSlug): GeoTopicData {
+  return TOPICS_MAP[slug];
+}
+
+export function getAllTopicsData(): GeoTopicData[] {
+  return TOPICS_INDEX.map((t) => TOPICS_MAP[t.slug]);
+}

@@ -1,0 +1,1714 @@
+{
+  "slug": "enerjikayn",
+  "title": "Enerji Kaynakları",
+  "subtitle": "Fosil, Yenilenebilir Santraller & Boru Hatları",
+  "badge": "ENERJİ",
+  "accent": "#f97316",
+  "items": [
+    {
+      "id": "dgaz_hamitabat",
+      "name": "Hamitabat Doğal Gaz Havzası & Santrali (Kırklareli)",
+      "icon": null,
+      "category": "Doğal Gaz",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Kırklareli (Lüleburgaz - Hamitabat) & Tekirdağ (Hayrabolu)",
+      "lat": 41.45,
+      "lon": 27.32,
+      "elev": 220,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Doğal gazla çalışan 3 dev santralimiz O-H-A (Ovaakça-Bursa, Hamitabat-Kırklareli, Ambarlı-İstanbul) şifresiyle kodlanır. Bunlar içinde HAMMADDEYE (yerli doğal gaz yatağına) yakın kurulmuş olan TEK santral Kırklareli Lüleburgaz'daki HAMİTABAT santralidir!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Hamitabat Doğal Gaz Çevrim Santrali (Hammadde Yakını!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • Yerli Doğal Gaz"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "O-H-A Şifresi (Hamitabat) • Hammaddeye Yakın Tek Büyük DG Santrali!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Doğal Gaz",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        },
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Hamitabat Doğal Gaz Çevrim Santrali (Hammadde Yakını!)",
+        "lat": 41.45,
+        "lon": 27.32
+      }
+    },
+    {
+      "id": "dgaz_ovaakca",
+      "name": "Ovaakça Doğal Gaz Çevrim Santrali (Bursa)",
+      "icon": null,
+      "category": "Doğal Gaz",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Bursa (Ovaakça)",
+      "lat": 40.27,
+      "lon": 29.08,
+      "elev": 180,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Bursa Ovaakça Doğal Gaz Çevrim Santrali'nin kuruluşunda hammadde yakınlığı DEĞİL, Marmara Bölgesi'ndeki yoğun sanayi ve nüfusun elektrik ihtiyacı (pazar/tüketim yakınlığı) ile boru hattı ulaşımı etkili olmuştur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Bursa Ovaakça Doğal Gaz Santrali (İthal Boru Hattı Gazı)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "İthal Doğal Gaz (Boru Hattı) • Pazar/Tüketim Yakınlığı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "O-H-A Şifresi (Ovaakça - Bursa)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Doğal Gaz",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Bursa Ovaakça Doğal Gaz Santrali (İthal Boru Hattı Gazı)",
+        "lat": 41.25,
+        "lon": 28.05
+      }
+    },
+    {
+      "id": "dgaz_ambarli",
+      "name": "Ambarlı Doğal Gaz Çevrim Santrali (İstanbul)",
+      "icon": null,
+      "category": "Doğal Gaz",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "İstanbul (Avcılar - Ambarlı)",
+      "lat": 40.97,
+      "lon": 28.69,
+      "elev": 50,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İstanbul Ambarlı (ve Adapazarı/İzmir/Balıkesir/Bandırma) doğal gaz santralleri, hammadde çıkarım yeri olmamasına rağmen tüketim merkezlerine yakınlık ve boru hatlarının geçiş güzergahında yer almaları nedeniyle kurulmuştur. Doğal gaz santralleri kömürlü santrallere göre havayı EN AZ kirleten fosil yakıt santralleridir!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "İstanbul Ambarlı Doğal Gaz Santrali (Tüketim Merkezi!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "İthal Doğal Gaz • Pazar/Tüketim Yakınlığı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "O-H-A Şifresi (Ambarlı - İstanbul)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Doğal Gaz",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İstanbul Ambarlı Doğal Gaz Santrali (Tüketim Merkezi!)",
+        "lat": 41.45,
+        "lon": 28.1
+      }
+    },
+    {
+      "id": "dgaz_sakarya_filos",
+      "name": "Sakarya Gaz Sahası & Filyos Doğal Gaz İşleme Tesisi (Zonguldak #1!)",
+      "icon": null,
+      "category": "Doğal Gaz",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Zonguldak (Çaycuma - Filyos / Karadeniz Açıkları)",
+      "lat": 41.58,
+      "lon": 32.04,
+      "elev": 40,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "GÜNCEL ÖSYM FAVORİSİ: Türkiye'nin Karadeniz açıklarında (Sakarya Gaz Sahası - Tuna-1 kuyusu) keşfettiği en büyük yerli doğal gaz rezervi, deniz tabanı boru hattıyla ZONGULDAK ÇAYCUMA'daki FİLYOS Doğal Gaz İşleme Tesisi'ne çıkarılarak ulusal şebekeye bağlanmıştır!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Filyos Kara İşleme Tesisi (Karadeniz Yerli Gazı #1!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Karadeniz Derin Deniz Sondajı • Türkiye'nin En Büyük Keşfi!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Güncel KPSS Banko: Karadeniz Sakarya Gaz Sahası ➔ Zonguldak Filyos!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Doğal Gaz",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Filyos Kara İşleme Tesisi (Karadeniz Yerli Gazı #1!)",
+        "lat": 42.35,
+        "lon": 31.8
+      }
+    },
+    {
+      "id": "dgaz_camurlu",
+      "name": "Çamurlu Doğal Gaz Sahası (Mardin)",
+      "icon": null,
+      "category": "Doğal Gaz",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Mardin (Çamurlu - Nusaybin) & Düzce (Akçakoca)",
+      "lat": 37.12,
+      "lon": 41.25,
+      "elev": 620,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Trakya (Hamitabat, Hayrabolu) ve Batı Karadeniz (Filyos, Akçakoca) dışında Güneydoğu Anadolu'da doğal gaz çıkarılan en önemli saha MARDİN (ÇAMURLU)'dur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Güneydoğu Yerel Sanayi & Boru Hattı Şebekesi"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • Yerli Doğal Gaz Sahası"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Güneydoğu'daki Başlıca Doğal Gaz Sahası: Mardin (Çamurlu)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Güneydoğu Yerel Sanayi & Boru Hattı Şebekesi",
+        "lat": 37.12,
+        "lon": 41.25
+      }
+    },
+    {
+      "id": "taskomuru_catalagzi",
+      "name": "Zonguldak-Bartın Taşkömürü Havzası & Çatalağzı Santrali",
+      "icon": null,
+      "category": "Taşkömürü & Asfaltit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Zonguldak (Kozlu - Karadon - Üzülmez - Ereğli) & Bartın (Amasra)",
+      "lat": 41.48,
+      "lon": 31.88,
+      "elev": 350,
+      "physColor": null,
+      "color": "#94a3b8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Taşkömürü I. Jeolojik Zaman'da (Paleozoik) oluşmuştur ve Türkiye'de YALNIZCA Batı Karadeniz'de (Zonguldak - Bartın Amasra) çıkarılır! İki temel kullanım alanı vardır: 1) Karabük (KARDEMİR) ve Ereğli (ERDEMİR) demir-çelik fabrikalarında yüksek fırın yakıtı (kok kömürü), 2) Zonguldak ÇATALAĞZI (ve ZETES/Eren) Termik Santrali'nde elektrik üretimi!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Çatalağzı (ZETES) Termik Santrali & Karabük/Ereğli Demir-Çelik"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "I. Jeolojik Zaman (Paleozoik) • Yüksek Kalorili Koklaşabilir Kömür"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Yerli Taşkömürü = Zonguldak • Santral = ÇATALAĞZI (ve Eren)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        },
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Çatalağzı (ZETES) Termik Santrali & Karabük/Ereğli Demir-Çelik",
+        "lat": 41.2,
+        "lon": 32.62
+      }
+    },
+    {
+      "id": "taskomuru_sugozu_ithal",
+      "name": "Sugözü (Adana), Aliağa (İzmir) & Biga (Çanakkale) İthal Taşkömürü Santralleri",
+      "icon": null,
+      "category": "Taşkömürü & Asfaltit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Adana (Yumurtalık - Sugözü), İzmir (Aliağa), Çanakkale (Biga)",
+      "lat": 36.82,
+      "lon": 35.88,
+      "elev": 40,
+      "physColor": null,
+      "color": "#94a3b8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM ÇELDİRİCİSİ: Adana Yumurtalık (Sugözü/İsken), İzmir (Aliağa) ve Çanakkale (Biga/İçdaş) termik santralleri TAŞKÖMÜRÜ ile çalışır; ancak buralarda taşkömürü çıkarılmaz! Deniz yoluyla yurt dışından getirilen İTHAL TAŞKÖMÜRÜ ile çalıştıkları için liman kıyısına kurulmuşlardır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "İskenderun/Yumurtalık Limanı İthal Kömür Girişi"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "İthal Taşkömürü • Deniz/Liman Ulaşımı Kriteri!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "İthal Taşkömürü Santralleri = Deniz Kıyısında (Liman Avantajı)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İskenderun/Yumurtalık Limanı İthal Kömür Girişi",
+        "lat": 36.58,
+        "lon": 36.15
+      }
+    },
+    {
+      "id": "asfaltit_silopi",
+      "name": "Şırnak (Silopi) Asfaltit Havzası & Termik Santrali (%100 Şırnak!)",
+      "icon": null,
+      "category": "Taşkömürü & Asfaltit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Şırnak (Silopi - Uludere)",
+      "lat": 37.25,
+      "lon": 42.47,
+      "elev": 680,
+      "physColor": null,
+      "color": "#94a3b8",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM TEKİL EŞLEŞTİRME: Sıvı petrolün yer kabuğu çatlaklarında katılaşmasıyla oluşan ASFALTİT (katı petrol kökenli yakıt), Türkiye'de YALNIZCA ŞIRNAK (Silopi) çevresinde çıkarılır ve Silopi Termik Santrali'nde yakılarak elektrik üretilir!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Şırnak Silopi Asfaltit Termik Santrali (Tek Örnek!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Petrol Kökenli Katı Yakıt • Kalorisi Linyitten Yüksek!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Asfaltit = %100 Şırnak (Silopi Termik Santrali)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Şırnak Silopi Asfaltit Termik Santrali (Tek Örnek!)",
+        "lat": 37.25,
+        "lon": 42.47
+      }
+    },
+    {
+      "id": "linyit_afsin_elbistan",
+      "name": "Afşin - Elbistan Linyit Havzası & Termik Santrali (Maraş — Rezerv #1!)",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Kahramanmaraş (Afşin - Elbistan)",
+      "lat": 38.25,
+      "lon": 37.02,
+      "elev": 1150,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO BİLGİ: Türkiye III. Jeolojik Zaman'da (Tersiyer) oluşmuş genç bir ülke olduğu için LİNYİT yatakları tüm bölgelerimize yayılmıştır. Türkiye linyit rezervinin EN BÜYÜK olduğu yer (~%45 pay ile) Doğu Anadolu'daki KAHRAMANMARAŞ (AFŞİN - ELBİSTAN) havzasıdır! Tüm linyit santrallerimiz hammaddeye yakın kurulmuştur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Afşin-Elbistan A ve B Termik Santrali (Hammadde Yakını!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Jeolojik Zaman (Tersiyer) • Türkiye Rezerv 1.'si (%45)!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Linyit Rezervi ve Kurulu Gücü #1: Afşin - Elbistan (Kahramanmaraş)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        },
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Afşin-Elbistan A ve B Termik Santrali (Hammadde Yakını!)",
+        "lat": 38.25,
+        "lon": 37.02
+      }
+    },
+    {
+      "id": "linyit_soma",
+      "name": "Soma Linyit Havzası & Termik Santrali (Manisa — Ege Üretim #1!)",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Manisa (Soma)",
+      "lat": 39.18,
+      "lon": 27.6,
+      "elev": 320,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Rezervde Doğu Anadolu (Afşin-Elbistan) 1. iken, yüksek kaliteli linyit ÇIKARIMINDA (üretiminde) EGE BÖLGESİ (Manisa Soma, Kütahya, Muğla) 1. sıradadır!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Soma Termik Santrali (Manisa)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • Yüksek Kalorili Ege Linyiti"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Çıkarım ve Kalori Bakımından #1 Bölge: Ege (Manisa Soma)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Soma Termik Santrali (Manisa)",
+        "lat": 39.18,
+        "lon": 27.6
+      }
+    },
+    {
+      "id": "linyit_mugla_yatagan",
+      "name": "Yatağan, Yeniköy & Kemerköy (Gökova) Linyit Santralleri (Muğla)",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Muğla (Yatağan - Milas Yeniköy - Gökova Kemerköy)",
+      "lat": 37.34,
+      "lon": 28.14,
+      "elev": 380,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Muğla'daki Yatağan, Yeniköy ve Kemerköy (Gökova) termik santralleri linyitle çalışır ve turizm/orman alanlarına yakınlığı nedeniyle çevre-hava kirliliği sorularında sıkça sorulur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Yatağan, Yeniköy ve Kemerköy Termik Santralleri"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • Hammadde Yakını"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Muğla'daki 3 Ünlü Linyit Santrali: Yatağan • Yeniköy • Kemerköy!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Yatağan, Yeniköy ve Kemerköy Termik Santralleri",
+        "lat": 37.34,
+        "lon": 28.14
+      }
+    },
+    {
+      "id": "linyit_kutahya_tuncbilek",
+      "name": "Tunçbilek & Seyitömer Linyit Havzası ve Santralleri (Kütahya)",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Kütahya (Tavşanlı Tunçbilek - Seyitömer - Değirmisaz)",
+      "lat": 39.62,
+      "lon": 29.48,
+      "elev": 920,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kütahya sınırlarındaki Tavşanlı (Tunçbilek), Seyitömer ve Değirmisaz Türkiye'nin en köklü linyit çıkarım ve termik santral sahalarındandır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Tunçbilek & Seyitömer Termik Santralleri (Kütahya)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • İç Batı Anadolu Linyiti"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Kütahya Linyit İkilisi: Tunçbilek & Seyitömer!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Tunçbilek & Seyitömer Termik Santralleri (Kütahya)",
+        "lat": 39.62,
+        "lon": 29.48
+      }
+    },
+    {
+      "id": "linyit_cayirhan_orhaneli_can",
+      "name": "Çayırhan (Ankara), Orhaneli (Bursa) & Çan (Çanakkale) Linyit Santralleri",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Ankara (Nallıhan-Çayırhan), Bursa (Orhaneli), Çanakkale (Çan)",
+      "lat": 40.1,
+      "lon": 31.68,
+      "elev": 680,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ankara Nallıhan'daki Çayırhan, Bursa'daki Orhaneli ve Çanakkale'deki Çan termik santralleri bulundukları havzadaki linyit yataklarıyla çalışır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Çayırhan, Orhaneli ve Çan Termik Santralleri"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer) • İç Anadolu & Güney Marmara Linyiti"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Ankara = Çayırhan • Bursa = Orhaneli • Çanakkale = Çan!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Çayırhan, Orhaneli ve Çan Termik Santralleri",
+        "lat": 40.1,
+        "lon": 31.68
+      }
+    },
+    {
+      "id": "linyit_kangal_askale",
+      "name": "Kangal (Sivas) & Aşkale (Erzurum) Linyit Havzası",
+      "icon": null,
+      "category": "Linyit",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Sivas (Kangal), Erzurum (Aşkale), Amasya (Çeltek)",
+      "lat": 39.24,
+      "lon": 37.38,
+      "elev": 1450,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu-İç Anadolu geçişinde Sivas Kangal Termik Santrali ve Erzurum Aşkale önemli linyit üretim sahalarıdır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Sivas Kangal Linyit Termik Santrali"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman (Tersiyer)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Sivas = Kangal Termik Santrali!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Sivas Kangal Linyit Termik Santrali",
+        "lat": 39.24,
+        "lon": 37.38
+      }
+    },
+    {
+      "id": "petrol_batman_raman",
+      "name": "Batman (Raman - Garzan) & Şırnak (Gabar Dağı) Petrol Sahası + Batman Rafinerisi",
+      "icon": null,
+      "category": "Petrol & Rafineri",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "1. Batman (Raman, Garzan), 2. Şırnak (Gabar Dağı), 3. Adıyaman, 4. Diyarbakır, 5. Siirt",
+      "lat": 37.88,
+      "lon": 41.13,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de yerli petrol üretiminin %100'e yakını GÜNEYDOĞU ANADOLU'dan (Batman Raman-Garzan, Adıyaman, Diyarbakır ve son yılların en büyük keşfi olan ŞIRNAK GABAR DAĞI Şehit Esma Çevik / Aybüke Yalçın sahalarından) sağlanır. Türkiye'deki 5 petrol rafinerisi içinde HAMMADDEYE YAKIN kurulan TEK rafineri BATMAN RAFİNERİSİDİR!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Batman Petrol Rafinerisi (Hammaddeye Yakın TEK Rafineri!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "III. Zaman • Yerli Petrolün %100'ü Güneydoğu Anadolu'dan!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "İlk Petrol = Raman Dağı • Yeni Rekor = Gabar Dağı • Hammadde Rafinerisi = Batman!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        },
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Batman Petrol Rafinerisi (Hammaddeye Yakın TEK Rafineri!)",
+        "lat": 37.88,
+        "lon": 41.13
+      }
+    },
+    {
+      "id": "petrol_kirikkale_orta_anadolu",
+      "name": "Kırıkkale (Orta Anadolu) Petrol Rafinerisi",
+      "icon": null,
+      "category": "Petrol & Rafineri",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "Kırıkkale",
+      "lat": 39.84,
+      "lon": 33.51,
+      "elev": 740,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİK SORUSU: Kırıkkale'de ne petrol çıkarılır ne de deniz kıyısı vardır! Kırıkkale (Orta Anadolu) Rafinerisi güvenlik/stratejik konum ve İç Anadolu pazarına dağıtım amacıyla kurulmuş olup ham petrolü ADANA CEYHAN (Yumurtalık) limanından boru hattıyla alır!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Adana Ceyhan Limanı'ndan Boru Hattıyla Beslenir!"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Kuruluş Kriteri: Güvenlik / Stratejik Konum & İç Pazar Dağıtımı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Deniz Kıyısında Olmayan & Boru Hattıyla Beslenen Rafineri = Kırıkkale!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Adana Ceyhan Limanı'ndan Boru Hattıyla Beslenir!",
+        "lat": 36.88,
+        "lon": 35.92
+      }
+    },
+    {
+      "id": "petrol_izmir_aliaga_star",
+      "name": "İzmir Aliağa (TÜPRAŞ & STAR) Petrol Rafinerileri",
+      "icon": null,
+      "category": "Petrol & Rafineri",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "İzmir (Aliağa)",
+      "lat": 38.8,
+      "lon": 26.97,
+      "elev": 25,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İzmir Aliağa'da hem TÜPRAŞ İzmir Rafinerisi hem de Türkiye'nin en yeni rafinerisi olan SOCAR STAR Rafinerisi yer alır. Ham petrolü deniz yoluyla (tankerlerle) alır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "İzmir Aliağa TÜPRAŞ & SOCAR STAR Rafinerisi (Liman!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Kuruluş Kriteri: Deniz Ulaşımı (Liman) & Pazar Yakınlığı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "2 Büyük Rafinerinin Bulunduğu Merkez: İzmir Aliağa (TÜPRAŞ + STAR)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İzmir Aliağa TÜPRAŞ & SOCAR STAR Rafinerisi (Liman!)",
+        "lat": 38.8,
+        "lon": 26.97
+      }
+    },
+    {
+      "id": "petrol_izmit_mersin",
+      "name": "İzmit (İPRAŞ - Kocaeli) & Mersin (ATAŞ) Petrol Tesisleri",
+      "icon": null,
+      "category": "Petrol & Rafineri",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "Kocaeli (İzmit - Körfez) & Mersin",
+      "lat": 40.76,
+      "lon": 29.78,
+      "elev": 30,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kocaeli İzmit'teki İPRAŞ (TÜPRAŞ) rafinerisi Türkiye'nin işleme kapasitesi en yüksek rafinerisidir. Mersin'deki ATAŞ ise 2004'ten itibaren rafineri üretiminden ziyade büyük ölçekli akaryakıt depolama ve dolum terminali olarak hizmet vermektedir.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "İzmit İPRAŞ (Türkiye'nin En Büyük Kapasiteli Rafinerisi!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Kuruluş Kriteri: Liman / Ulaşım ve En Büyük Tüketim Pazarı (Marmara)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "İzmit = İPRAŞ (#1 Kapasite) • Mersin = ATAŞ (Depolama/Terminal)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İzmit İPRAŞ (Türkiye'nin En Büyük Kapasiteli Rafinerisi!)",
+        "lat": 40.76,
+        "lon": 29.78
+      }
+    },
+    {
+      "id": "boru_tanap_bte",
+      "name": "TANAP (Trans Anadolu) & BTE Doğal Gaz Boru Hattı (Azerbaycan ➔ Avrupa)",
+      "icon": null,
+      "category": "Boru Hatları",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "Ardahan (Posof/Türkgözü) ➔ Kars ➔ Erzurum ➔ Eskişehir ➔ Edirne (İpsala)",
+      "lat": 39.77,
+      "lon": 30.52,
+      "elev": 790,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Azerbaycan'ın Hazar Denizi'ndeki Şahdeniz sahasından çıkan doğal gazı Gürcistan üzerinden Türkiye'ye (Ardahan Posof'tan girip Eskişehir ve Edirne İpsala üzerinden Yunanistan/Avrupa'ya) taşıyan dev boru hattı TANAP'tır (Trans Anadolu Doğal Gaz Boru Hattı)!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Çıkış: Azerbaycan (Şahdeniz) ➔ Varış: Edirne İpsala (Avrupa/TAP)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Güney Gaz Koridoru'nun En Uzun Parçası (TANAP)!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Azerbaycan Doğal Gazını Taşıyanlar: TANAP ve BTE (Bakü-Tiflis-Erzurum)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Boru Hatları",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Çıkış: Azerbaycan (Şahdeniz) ➔ Varış: Edirne İpsala (Avrupa/TAP)",
+        "lat": 40.92,
+        "lon": 26.38
+      }
+    },
+    {
+      "id": "boru_btc_kerkuk",
+      "name": "BTC (Bakü-Tiflis-Ceyhan) & Kerkük-Yumurtalık Petrol Boru Hatları",
+      "icon": null,
+      "category": "Boru Hatları",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "Ardahan/Erzurum & Irak (Kerkük) ➔ Adana (Ceyhan / Yumurtalık Terminali)",
+      "lat": 36.88,
+      "lon": 35.92,
+      "elev": 30,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Adana Ceyhan (Yumurtalık) Limanı, hem Azerbaycan (Hazar) petrolünü taşıyan BTC (Bakü-Tiflis-Ceyhan) hattının hem de Irak petrolünü taşıyan KERKÜK-YUMURTALIK hattının Akdeniz'e açılan küresel enerji terminalidir!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Adana Ceyhan (Haydar Aliyev & Yumurtalık) Deniz Terminali"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Uluslararası Ham Petrol Transit Hatları"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Adana Ceyhan'a Petrol Taşıyan 2 Hat: BTC (Azerbaycan) & Kerkük-Yumurtalık (Irak)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Boru Hatları",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Adana Ceyhan (Haydar Aliyev & Yumurtalık) Deniz Terminali",
+        "lat": 39.9,
+        "lon": 41.27
+      }
+    },
+    {
+      "id": "boru_maviakim_turkakim",
+      "name": "TürkAkım (Kırklareli Kıyıköy) & Mavi Akım (Samsun) Doğal Gaz Hatları",
+      "icon": null,
+      "category": "Boru Hatları",
+      "badge": "Rafineri & Boru Hatları",
+      "region": "",
+      "locationText": "Samsun (Mavi Akım) & Kırklareli Vize-Kıyıköy (TürkAkım)",
+      "lat": 41.63,
+      "lon": 28.09,
+      "elev": 40,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Rafineri & Boru Hatları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Rusya'dan Karadeniz'in altından geçerek doğrudan Türkiye'ye ulaşan iki büyük doğal gaz boru hattı vardır: 1) MAVİ AKIM (Samsun'dan giriş yapar, Ankara'ya iner), 2) TÜRKAKIM (Kırklareli Kıyıköy'den Trakya'ya giriş yapıp Avrupa'ya uzanır).",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Rusya'dan Karadeniz Altından Gelen 2 Doğal Gaz Hattı!"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Rusya ➔ Karadeniz Tabanı ➔ Türkiye & Avrupa"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Rus Gazını Karadeniz Altından Taşıyanlar: Mavi Akım (Samsun) & TürkAkım (Trakya)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Boru Hatları",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Rusya'dan Karadeniz Altından Gelen 2 Doğal Gaz Hattı!",
+        "lat": 41.29,
+        "lon": 36.33
+      }
+    },
+    {
+      "id": "nukleer_akkuyu",
+      "name": "Mersin Akkuyu Nükleer Güç Santrali (Türkiye'nin 1. Nükleer Santrali!)",
+      "icon": null,
+      "category": "Nükleer",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Mersin (Gülnar - Büyükeceli / Akkuyu)",
+      "lat": 36.14,
+      "lon": 33.54,
+      "elev": 25,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'nin ilk nükleer santrali olan MERSİN (AKKUYU) ve ikinci planlanan SİNOP nükleer santrallerinin yer seçiminde 2 TEMEL KRİTER belirleyici olmuştur: 1) Masif/sağlam zemin nedeniyle DEPREM RİSKİNİN AZ OLMASI, 2) Reaktörleri soğutmak için gereken bol SU KAYNAĞINA (deniz kıyısına) yakınlık!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Mersin Akkuyu NGS (Kuruluş: Deprem Riski Az + Deniz Suyu Soğutması!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Yakıt: Uranyum & Toryum • İklimden Bağımsız Baz Yük!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "1. Nükleer Santral = Mersin (Akkuyu) • 2. Planlanan = Sinop (İnceburun)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Nükleer",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Mersin Akkuyu NGS (Kuruluş: Deprem Riski Az + Deniz Suyu Soğutması!)",
+        "lat": 36.14,
+        "lon": 33.54
+      }
+    },
+    {
+      "id": "nukleer_sinop_eskisehir_toryum",
+      "name": "Sinop Nükleer Sahası & Eskişehir (Sivrihisar) Toryum / Yozgat Uranyum Yatağı",
+      "icon": null,
+      "category": "Nükleer",
+      "badge": "Yenilenemez (Fosil & Nükleer)",
+      "region": "",
+      "locationText": "Toryum (#1): Eskişehir (Sivrihisar-Kızılcaören) | Uranyum: Yozgat (Sorgun), Manisa (Salihli), Uşak, Aydın",
+      "lat": 39.45,
+      "lon": 31.53,
+      "elev": 950,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Yenilenemez (Fosil & Nükleer)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Nükleer enerji hammaddesi olan TORYUM rezervinde Türkiye dünyada ilk sıralardadır ve en büyük yatak ESKİŞEHİR (Sivrihisar - Kızılcaören), Malatya (Kuluncak) ve Isparta'dadır. URANYUM yatakları ise Yozgat (Sorgun), Manisa (Salihli-Köprübaşı), Aydın ve Uşak (Fakılı)'dadır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Sinop Nükleer Proje Sahası & Radyoaktif Rezervler"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Toryum Rezervinde Türkiye Dünya 2.'sidir (Eskişehir)!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Toryum = Eskişehir (Sivrihisar) • Uranyum = Yozgat (Sorgun) & Manisa (Köprübaşı)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Enerji Hammaddeleri",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/enerji-hammaddeleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Sinop Nükleer Proje Sahası & Radyoaktif Rezervler",
+        "lat": 42.02,
+        "lon": 35.15
+      }
+    },
+    {
+      "id": "jeotermal_denizli_saraykoy",
+      "name": "Kızıldere (Sarayköy - Denizli) Jeotermal Santrali (Türkiye'nin İLK Jeotermal Santrali!)",
+      "icon": null,
+      "category": "Jeotermal",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Denizli (Sarayköy - Kızıldere)",
+      "lat": 37.92,
+      "lon": 28.89,
+      "elev": 190,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM 2 BANKO BİLGİ: 1) Türkiye'de kırıklı (Horst-Graben) fay yapısı nedeniyle JEOTERMAL enerji potansiyeli ve üretimi %90'ın üzerinde EGE BÖLGESİ'ndedir! İlk kurulan santral DENİZLİ SARAYKÖY (KIZILDERE)'dir. 2) Yenilenebilir enerji kaynakları (HES, RES, GES, Jeotermal) içinde İKLİM VE HAVA KOŞULLARINDAN ETKİLENMEYEN tek kaynak JEOTERMAL enerjidir (Yer iç ısısına bağlıdır!).",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Denizli Sarayköy (Kızıldere) Jeotermal Santrali (İlk Santral!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Ege Kırıklı Horst-Graben Fay Hattı • İklimden Bağımsız Yenilenebilir!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "İlk Jeotermal = Denizli (Sarayköy/Kızıldere) • İklimden Etkilenmeyen Tek Yenilenebilir!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Jeotermal",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Denizli Sarayköy (Kızıldere) Jeotermal Santrali (İlk Santral!)",
+        "lat": 37.92,
+        "lon": 28.89
+      }
+    },
+    {
+      "id": "jeotermal_aydin_germencik",
+      "name": "Germencik, Salavatlı & Pamukören Jeotermal Santralleri (Aydın — Üretim #1!)",
+      "icon": null,
+      "category": "Jeotermal",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Aydın (Germencik - Sultanhisar Salavatlı - Kuyucak Pamukören) & Manisa (Alaşehir) & Çanakkale (Tuzla)",
+      "lat": 37.87,
+      "lon": 27.6,
+      "elev": 120,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İlk santral Denizli Sarayköy'de kurulmuş olsa da, günümüzde jeotermal kurulu gücü ve elektrik üretimi EN FAZLA olan ilimiz AYDIN'dır (Germencik, Salavatlı, Pamukören; ardından Denizli, Manisa Alaşehir ve Çanakkale Tuzla gelir).",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Aydın Germencik Jeotermal Santralleri (Kurulu Güçte #1 İl: Aydın!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Büyük Menderes Graben Fayı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "En Fazla Jeotermal Elektrik Üreten İl: AYDIN (Germencik)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Jeotermal",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Aydın Germencik Jeotermal Santralleri (Kurulu Güçte #1 İl: Aydın!)",
+        "lat": 37.87,
+        "lon": 27.6
+      }
+    },
+    {
+      "id": "hes_firat_ataturk_keban",
+      "name": "Fırat Nehri HES Zinciri: Atatürk (#1), Karakaya & Keban Barajları",
+      "icon": null,
+      "category": "Hidroelektrik (HES)",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Şanlıurfa - Adıyaman (Atatürk), Diyarbakır-Malatya (Karakaya), Elazığ (Keban)",
+      "lat": 37.48,
+      "lon": 38.32,
+      "elev": 540,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye ortalama yükseltisi fazla ve dağlık bir ülke olduğu için Avrupa'da Norveç ve Rusya'dan sonra hidroelektrik potansiyeli en yüksek ülkedir. Potansiyelde DOĞU ANADOLU 1., Marmara (yükselti azlığından!) sonuncudur. Tek başına en çok elektrik üreten barajımız Fırat üzerindeki ATATÜRK BARAJI'dır (Ardından Karakaya ve Keban gelir)!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Atatürk Barajı HES (2.400 MW ile Türkiye'nin En Büyük HES'i!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Yüksek Yatak Eğimi + Dar ve Derin Vadiler • Potansiyel #1 Doğu Anadolu!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "En Büyük HES = Atatürk Barajı (Fırat) • Potansiyel #1 Bölge = Doğu Anadolu!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Hidrolik",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Atatürk Barajı HES (2.400 MW ile Türkiye'nin En Büyük HES'i!)",
+        "lat": 38.8,
+        "lon": 38.75
+      }
+    },
+    {
+      "id": "hes_coruh_yusufeli_deriner",
+      "name": "Çoruh Nehri HES Zinciri: Yusufeli (En Yüksek Gövde: 275m!), Deriner & Borçka",
+      "icon": null,
+      "category": "Hidroelektrik (HES)",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Artvin (Yusufeli - Deriner - Borçka - Muratlı)",
+      "lat": 40.82,
+      "lon": 41.55,
+      "elev": 700,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "GÜNCEL ÖSYM REKORU: Artvin'de Çoruh Nehri üzerinde inşa edilen YUSUFELİ BARAJI (275 metre), aynı nehir üzerindeki Deriner Barajı'nı (249 m) geçerek TÜRKİYE'NİN GÖVDE YÜKSEKLİĞİ EN YÜKSEK BARAJI olmuştur!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Yusufeli Barajı (275 m Gövde Yüksekliği ile Türkiye 1.'si!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Dar ve Çok Derin Çentik (V) Vadi • Kemer Baraj Tipi"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Gövde Yüksekliği #1 Baraj = YUSUFELİ (275 m) • #2 = DERİNER (249 m) (Çoruh)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Hidrolik",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Yusufeli Barajı (275 m Gövde Yüksekliği ile Türkiye 1.'si!)",
+        "lat": 41.18,
+        "lon": 41.87
+      }
+    },
+    {
+      "id": "hes_dicle_ilisu_oymapinar",
+      "name": "Dicle Nehri (Ilısu / Veysel Eroğlu HES) & Manavgat (Oymapınar HES)",
+      "icon": null,
+      "category": "Hidroelektrik (HES)",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Mardin - Şırnak - Batman (Ilısu), Antalya (Oymapınar), Adana (Berke - Sır)",
+      "lat": 37.53,
+      "lon": 41.85,
+      "elev": 520,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Dicle Nehri üzerindeki en büyük barajımız ILISU (Prof. Dr. Veysel Eroğlu) Barajı'dır (Tarihi Hasankeyf sular altında kalmıştır). Antalya Manavgat üzerindeki OYMAPINAR HES ise Konya Seydişehir Alüminyum tesislerine elektrik sağlamak amacıyla kurulmuştur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Ilısu (Prof. Dr. Veysel Eroğlu) Barajı & Oymapınar HES"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Dicle Nehri üzerindeki En Büyük HES = Ilısu!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Dicle #1 = Ilısu (Veysel Eroğlu) • Manavgat = Oymapınar (Seydişehir Alüminyum İçin!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Hidrolik",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Ilısu (Prof. Dr. Veysel Eroğlu) Barajı & Oymapınar HES",
+        "lat": 36.9,
+        "lon": 31.52
+      }
+    },
+    {
+      "id": "res_izmir_alacati_balikesir",
+      "name": "Alaçatı (İzmir - İlk RES!), Balıkesir, Çanakkale & Manisa Rüzgar Santralleri",
+      "icon": null,
+      "category": "Rüzgar (RES)",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "1. İzmir (Çeşme Alaçatı - Urla - Bergama), 2. Balıkesir (Bandırma), 3. Çanakkale, 4. Manisa (Soma), 5. Hatay (Samandağ)",
+      "lat": 38.28,
+      "lon": 26.37,
+      "elev": 90,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de rüzgar enerjisi (RES) kurulu gücünde 1. EGE BÖLGESİ (İzmir #1, Manisa, Aydın), 2. MARMARA BÖLGESİ (Balıkesir, Çanakkale, İstanbul), Akdeniz'de ise Hatay (Samandağ/Belen) ve Osmaniye öndedir. Türkiye'nin İLK ticari rüzgar santrali 1998'de İZMİR ÇEŞME (ALAÇATI)'da kurulmuştur!",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "İzmir Çeşme Alaçatı (İlk RES - 1998) & Balıkesir/Çanakkale RES Kuşağı"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Batı Rüzgarları + Deniz Meltemi + Boğazlar Koridoru • Ege & Marmara #1!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "İlk RES = İzmir (Çeşme Alaçatı) • Bölge Sırası: 1. Ege, 2. Marmara!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Rüzgar",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İzmir Çeşme Alaçatı (İlk RES - 1998) & Balıkesir/Çanakkale RES Kuşağı",
+        "lat": 39.65,
+        "lon": 27.88
+      }
+    },
+    {
+      "id": "ges_konya_karapinar_guneydogu",
+      "name": "Karapınar Dev Güneş Santrali (Konya #1) & Şanlıurfa / Akdeniz GES Kuşağı",
+      "icon": null,
+      "category": "Güneş (GES) & Biyokütle",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "Kurulu Güç #1: Konya (Karapınar GES), Ankara, Şanlıurfa, Kayseri, Mersin, Antalya",
+      "lat": 37.71,
+      "lon": 33.55,
+      "elev": 1010,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Güneşlenme süresinin en fazla olduğu bölgelerimiz 1. GÜNEYDOĞU ANADOLU ve 2. AKDENİZ, bulutluluk nedeniyle EN AZ olduğu yer ise DOĞU KARADENİZ'dir! Geniş düz ve tarım dışı arazilerin uygunluğu sayesinde Türkiye'nin en büyük güneş enerjisi santrali KONYA KARAPINAR GES olmuştur.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Konya Karapınar GES (Avrupa ve Türkiye'nin En Büyük Güneş Santrali!)"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Enlem + Düşük Bulutluluk • Potansiyel #1 G.Doğu & Akdeniz • En Az: Doğu Karadeniz!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Güneş Potansiyeli #1: G.Doğu & Akdeniz • En Büyük GES: Konya (Karapınar) • En Az: D.Karadeniz!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Güneş",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Konya Karapınar GES (Avrupa ve Türkiye'nin En Büyük Güneş Santrali!)",
+        "lat": 37.16,
+        "lon": 38.79
+      }
+    },
+    {
+      "id": "biyokutle_ankara_istanbul",
+      "name": "Biyokütle (Biyogaz / Çöp Gazı & Bitkisel Atık) Santralleri (İstanbul, Ankara, Adana, Konya)",
+      "icon": null,
+      "category": "Güneş (GES) & Biyokütle",
+      "badge": "Yenilenebilir (Temiz Enerji)",
+      "region": "",
+      "locationText": "İstanbul (Odayeri/Kömürcüoda), Ankara (Mamak), Adana, Konya, İzmir, Samsun, Balıkesir",
+      "lat": 39.9,
+      "lon": 32.92,
+      "elev": 890,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Yenilenebilir (Temiz Enerji)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Bitkisel (kanola, aspir, mısır, ayçiçeği), hayvansal atıklar ve kentsel çöplerden elde edilen BİYOKÜTLE enerjisi; nüfusun yoğun olduğu metropollerde (İstanbul, Ankara, İzmir) ve tarım-hayvancılık merkezlerinde (Konya, Adana, Balıkesir, Samsun) hızla yaygınlaşmaktadır.",
+      "details": [
+        {
+          "label": "Santral / Tesis",
+          "value": "Büyükşehir Katı Atık (Çöp Gazı) & Tarımsal Biyokütle Tesisleri"
+        },
+        {
+          "label": "Jeolojik Bilgi",
+          "value": "Organik Atık, Mısır/Ayçiçeği/Kanola ve Hayvansal Gübre"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Biyokütle = Büyükşehir Çöp Tesisleri (İstanbul, Ankara) + Tarım/Hayvancılık Havzaları!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Enerji Bakanlığı: Biyokütle",
+          "url": "https://enerji.gov.tr/bilgi-merkezi-enerji"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Büyükşehir Katı Atık (Çöp Gazı) & Tarımsal Biyokütle Tesisleri",
+        "lat": 41.15,
+        "lon": 28.85
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "enerjikayn-q-1",
+      "question": "1. Türkiye'de doğal gazla çalışan termik santraller (Ovaakça - Bursa, Hamitabat - Kırklareli, Ambarlı - İstanbul) incelendiğinde, bunlardan hangisinin kuruluşunda 'HAMMADDEYE YAKINLIK' (yerli doğal gaz çıkarım sahasında bulunması) etkili olmuştur?",
+      "options": [
+        "A) İstanbul Ambarlı",
+        "B) Bursa Ovaakça",
+        "C) Kırklareli Hamitabat (Lüleburgaz)",
+        "D) İzmir Aliağa",
+        "E) Balıkesir Bandırma"
+      ],
+      "answer": 2,
+      "itemId": "dgaz_hamitabat",
+      "explanation": "O-H-A şifresiyle kodlanan doğal gaz santrallerimizden yalnızca Kırklareli Lüleburgaz'daki HAMİTABAT santrali yerli doğal gaz çıkarım sahasında (hammaddeye yakın) kurulmuştur!"
+    },
+    {
+      "id": "enerjikayn-q-2",
+      "question": "2. Aşağıdaki termik santrallerden hangisinde elektrik üretmek amacıyla kullanılan enerji kaynağı diğerlerinden FARKLIDIR?",
+      "options": [
+        "A) Afşin - Elbistan (Kahramanmaraş)",
+        "B) Soma (Manisa)",
+        "C) Yatağan (Muğla)",
+        "D) Tunçbilek (Kütahya)",
+        "E) Çatalağzı (Zonguldak)"
+      ],
+      "answer": 4,
+      "itemId": "taskomuru_catalagzi",
+      "explanation": "Afşin-Elbistan, Soma, Yatağan ve Tunçbilek III. Zaman LİNYİT kömürüyle çalışırken; Zonguldak'taki ÇATALAĞZI Termik Santrali I. Zaman TAŞKÖMÜRÜ ile çalışır!"
+    },
+    {
+      "id": "enerjikayn-q-3",
+      "question": "3. Türkiye'deki yenilenebilir enerji kaynakları (Hidroelektrik, Güneş, Rüzgar ve Jeotermal) içinde üretimi İKLİM VE HAVA KOŞULLARINDAN ETKİLENMEYEN ve dağılışı kırıklı yer yapısıyla (fay hatlarıyla) paralellik gösteren enerji kaynağı hangisidir?",
+      "options": [
+        "A) Hidroelektrik Enerjisi (HES)",
+        "B) Rüzgar Enerjisi (RES)",
+        "C) Güneş Enerjisi (GES)",
+        "D) Jeotermal Enerji (Denizli Sarayköy / Aydın Germencik)",
+        "E) Dalga Enerjisi"
+      ],
+      "answer": 3,
+      "itemId": "jeotermal_denizli_saraykoy",
+      "explanation": "Jeotermal enerji kaynağını yerin iç ısısından (fay hatlarından) aldığı için kuraklık, bulutluluk veya rüzgarsızlık gibi atmosferik/iklimsel olaylardan etkilenmez! En çok Ege Bölgesi'nde (Aydın Germencik, Denizli Sarayköy) üretilir."
+    },
+    {
+      "id": "enerjikayn-q-4",
+      "question": "4. Türkiye'deki petrol rafinerileri (Batman, İzmit İPRAŞ, İzmir Aliağa/STAR, Kırıkkale Orta Anadolu) incelendiğinde; kuruluşunda 'Hammaddeye Yakınlık' etkili olan rafineri ile deniz kıyısında olmayıp Ceyhan'dan boru hattıyla beslenen rafineri sırasıyla hangileridir?",
+      "options": [
+        "A) İzmit İPRAŞ — İzmir Aliağa",
+        "B) Batman Rafinerisi — Kırıkkale (Orta Anadolu) Rafinerisi",
+        "C) Kırıkkale — Batman",
+        "D) Mersin ATAŞ — İzmit İPRAŞ",
+        "E) İzmir STAR — Batman"
+      ],
+      "answer": 1,
+      "itemId": "petrol_batman_raman",
+      "explanation": "Batman Rafinerisi hammaddeye (Raman-Garzan petrol sahalarına) yakın kurulan TEK rafinerimizdir; Kırıkkale (Orta Anadolu) Rafinerisi ise iç kesimde güvenlik/pazar kriteriyle kurulmuş olup ham petrolü Adana Ceyhan'dan boru hattıyla alır."
+    },
+    {
+      "id": "enerjikayn-q-5",
+      "question": "5. Sıvı petrolün yer kabuğu çatlaklarında katılaşmasıyla oluşan 'Asfaltit' madeni Türkiye'de yalnızca hangi ilimizde çıkarılmakta ve oradaki termik santralde yakıt olarak kullanılmaktadır?",
+      "options": [
+        "A) Zonguldak (Çatalağzı)",
+        "B) Şırnak (Silopi)",
+        "C) Ankara (Çayırhan)",
+        "D) Sivas (Kangal)",
+        "E) Çanakkale (Çan)"
+      ],
+      "answer": 1,
+      "itemId": "asfaltit_silopi",
+      "explanation": "Katı petrol kökenli bir yakıt olan Asfaltit, Türkiye'de yalnızca ŞIRNAK (Silopi) çevresinde çıkarılır ve Silopi Termik Santrali'nde yakılır."
+    },
+    {
+      "id": "enerjikayn-q-6",
+      "question": "6. Azerbaycan'ın Hazar Denizi'ndeki Şahdeniz sahasından çıkarılan doğal gazı Gürcistan üzerinden Türkiye'ye (Ardahan'dan girip Eskişehir ve Edirne İpsala üzerinden Avrupa'ya) taşıyan dev uluslararası boru hattı projesi hangisidir?",
+      "options": [
+        "A) Mavi Akım",
+        "B) TürkAkım",
+        "C) TANAP (Trans Anadolu Doğal Gaz Boru Hattı)",
+        "D) Kerkük - Yumurtalık",
+        "E) Batman - Dörtyol"
+      ],
+      "answer": 2,
+      "itemId": "boru_tanap_bte",
+      "explanation": "Azerbaycan doğal gazını Türkiye üzerinden Avrupa'ya taşıyan Güney Gaz Koridoru'nun ana omurgası TANAP'tır (Trans Anadolu Doğal Gaz Boru Hattı). BTC ise Azerbaycan petrolünü Ceyhan'a taşır."
+    },
+    {
+      "id": "enerjikayn-q-7",
+      "question": "7. Türkiye'nin ilk nükleer güç santralinin Mersin (Akkuyu) ve ikinci planlanan santralin Sinop (İnceburun) kıyılarında kurulmasında aşağıdaki iki temel faktörden hangileri belirleyici olmuştur?",
+      "options": [
+        "A) Uranyum yataklarına yakınlık ve karasal iklim",
+        "B) Deprem (fay) riskinin az olması ve soğutma suyu için deniz kıyısında yer alması",
+        "C) Linyit yataklarına yakınlık ve yoğun nüfus",
+        "D) Jeotermal kaynakların varlığı ve rüzgar gücü",
+        "E) Taşkömürü limanlarına yakınlık"
+      ],
+      "answer": 1,
+      "itemId": "nukleer_akkuyu",
+      "explanation": "Nükleer santrallerin yer seçiminde 1) Masif/sağlam zemin nedeniyle deprem riskinin düşük olması, 2) Reaktör soğutma suyu için deniz kıyısında bulunması temel kriterdir."
+    },
+    {
+      "id": "enerjikayn-q-8",
+      "question": "8. Karadeniz'deki Sakarya Gaz Sahası'nda (Tuna-1 kuyusu ve çevresi) keşfedilen yerli doğal gazımız, deniz tabanından döşenen boru hattıyla hangi ilimizin kıyısındaki işleme tesisine çıkarılarak ulusal şebekeye bağlanmıştır?",
+      "options": [
+        "A) Samsun (Çarşamba)",
+        "B) Sinop (İnceburun)",
+        "C) Zonguldak (Çaycuma - Filyos)",
+        "D) Trabzon (Akçaabat)",
+        "E) Rize (Çayeli)"
+      ],
+      "answer": 2,
+      "itemId": "dgaz_sakarya_filos",
+      "explanation": "Karadeniz yerli doğal gazı Zonguldak'ın Çaycuma ilçesindeki FİLYOS Doğal Gaz İşleme Tesisi'nde karaya çıkarılmaktadır."
+    },
+    {
+      "id": "enerjikayn-q-9",
+      "question": "9. Artvin'de Çoruh Nehri üzerinde inşa edilen ve 275 metre gövde yüksekliği ile Türkiye'nin en yüksek barajı (dünyanın ise 5. en yüksek kemer barajı) unvanını alan hidroelektrik santralimiz hangisidir?",
+      "options": [
+        "A) Atatürk Barajı",
+        "B) Keban Barajı",
+        "C) Yusufeli Barajı",
+        "D) Ilısu (Veysel Eroğlu) Barajı",
+        "E) Oymapınar Barajı"
+      ],
+      "answer": 2,
+      "itemId": "hes_coruh_yusufeli_deriner",
+      "explanation": "Çoruh Nehri üzerindeki YUSUFELİ BARAJI (275 m), yine Çoruh üzerindeki Deriner Barajı'nı (249 m) geçerek Türkiye'nin gövde yüksekliği en yüksek barajı olmuştur. (Kurulu gücü ve göl alanı en büyük baraj ise Fırat üzerindeki Atatürk Barajı'dır)."
+    },
+    {
+      "id": "enerjikayn-q-10",
+      "question": "10. Güneşlenme süresi ve bulutluluk oranı dikkate alındığında, Türkiye'de Güneş Enerjisi (GES) potansiyelinin en yüksek olduğu bölgeler ile en düşük olduğu bölge/bölüm aşağıdakilerden hangisinde doğru verilmiştir?",
+      "options": [
+        "A) En Yüksek: Güneydoğu Anadolu ve Akdeniz — En Düşük: Doğu Karadeniz",
+        "B) En Yüksek: Marmara — En Düşük: İç Anadolu",
+        "C) En Yüksek: Karadeniz — En Düşük: Ege",
+        "D) En Yüksek: Doğu Anadolu — En Düşük: Akdeniz",
+        "E) En Yüksek: Trakya — En Düşük: Güneydoğu Anadolu"
+      ],
+      "answer": 0,
+      "itemId": "ges_konya_karapinar_guneydogu",
+      "explanation": "Enlem ve düşük bulutluluk nedeniyle güneş enerjisi potansiyeli en yüksek Güneydoğu Anadolu ve Akdeniz'de, her mevsim yağış ve bulutluluk nedeniyle en düşük Doğu Karadeniz'dedir."
+    },
+    {
+      "id": "enerjikayn-q-11",
+      "question": "11. Türkiye'de ilk ticari Rüzgar Enerjisi Santrali (RES) 1998 yılında hangi merkezde kurulmuştur ve günümüzde rüzgar enerjisi kurulu gücünde ilk iki sırada yer alan bölgelerimiz hangileridir?",
+      "options": [
+        "A) Konya Karapınar — İç Anadolu ve Doğu Anadolu",
+        "B) İzmir Çeşme (Alaçatı) — Ege ve Marmara",
+        "C) Rize Çayeli — Karadeniz ve Akdeniz",
+        "D) Batman Raman — Güneydoğu ve Doğu Anadolu",
+        "E) Denizli Sarayköy — Akdeniz ve İç Anadolu"
+      ],
+      "answer": 1,
+      "itemId": "res_izmir_alacati_balikesir",
+      "explanation": "İlk rüzgar santralimiz İzmir Çeşme (Alaçatı)'da kurulmuştur; rüzgar enerjisi üretiminde 1. Ege (İzmir, Manisa, Aydın), 2. Marmara (Balıkesir, Çanakkale) bölgeleridir."
+    },
+    {
+      "id": "enerjikayn-q-12",
+      "question": "12. Nükleer santrallerde yakıt hammaddesi olarak kullanılan radyoaktif minerallerden 'Toryum' (dünya rezervlerinde ilk sıralardayız) ve 'Uranyum' yataklarının Türkiye'deki en önemli merkezleri sırasıyla hangileridir?",
+      "options": [
+        "A) Toryum: Eskişehir (Sivrihisar) — Uranyum: Yozgat (Sorgun) ve Manisa (Salihli/Köprübaşı)",
+        "B) Toryum: Zonguldak — Uranyum: Bartın",
+        "C) Toryum: Rize — Uranyum: Artvin",
+        "D) Toryum: Edirne — Uranyum: Kırklareli",
+        "E) Toryum: Adana — Uranyum: Mersin"
+      ],
+      "answer": 0,
+      "itemId": "nukleer_sinop_eskisehir_toryum",
+      "explanation": "Toryum yataklarımızın en büyüğü Eskişehir (Sivrihisar - Kızılcaören), Uranyum yataklarımız ise Yozgat (Sorgun), Manisa (Salihli/Köprübaşı), Uşak ve Aydın'dadır."
+    }
+  ]
+}

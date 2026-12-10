@@ -1,0 +1,4501 @@
+{
+  "slug": "ekonomi",
+  "title": "Ekonomi & Tarım",
+  "subtitle": "Türkiye'de Nerede Ne Yetişir? Bölge 1.'leri & İstisnalar",
+  "badge": "EKONOMİ",
+  "accent": "#10b981",
+  "items": [
+    {
+      "id": "tutun",
+      "name": "Tütün",
+      "icon": "🍂",
+      "category": "Sanayi Bitkileri",
+      "badge": "Ege Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "Ege & Güneydoğu Anadolu",
+      "locationText": "Denizli (1.) & Adıyaman (2.)",
+      "lat": 37.77,
+      "lon": 29.08,
+      "elev": 420,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Ege",
+        "Güneydoğu Anadolu",
+        "Karadeniz",
+        "Devlet",
+        "Istisna"
+      ],
+      "exceptionNote": "1) BÖLGE vs İL AYRIMI: Tütün üretiminde BÖLGE 1.'Sİ açık ara EGE BÖLGESİ'dir (Denizli, Manisa, Uşak toplamı). İl bazında ise yıllarca Adıyaman 1. sırada yer almış, son TÜİK verisinde Denizli tekrar 1., Adıyaman 2. olmuştur. 2) YASAK BÖLGE İSTİSNASI: İklimi uygun olmasına rağmen kalitenin düşmesini önlemek amacıyla DEVLET KONTROLÜNDEDİR ve İÇ ANADOLU BÖLGESİ'NDE HİÇ YETİŞTİRİLMEZ!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada hem Ege (Denizli-Manisa-Uşak) hem Güneydoğu/Doğu (Adıyaman-Batman-Muş-Bitlis) hem de Orta Karadeniz (Samsun-Tokat) taranır. İç Anadolu'da tek bir nokta bile görürsen o harita tütün olamaz! ZÜHTÜ kodlamasının T'sidir.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Ege Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Denizli, 2. Adıyaman, 3. Manisa, 4. Uşak, 5. Batman / Muş / Samsun"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Adıyaman, Manisa, Uşak, Denizli, Batman, Muş, Bitlis, Samsun (Bafra), Tokat, Balıkesir"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kıraç toprak + Yetişme döneminde su, kurutma döneminde kesin yaz kuraklığı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        },
+        {
+          "title": "KPSS Ders Notu: Türkiye'de Tarım",
+          "url": "https://www.huseyinfarukyildirim.com/turkiyede-tarim-kpss-ders-notu/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Adıyaman (G.Doğu Lideri)",
+          "lat": 37.76,
+          "lon": 38.27
+        },
+        {
+          "name": "Manisa (Ege)",
+          "lat": 38.61,
+          "lon": 27.42
+        },
+        {
+          "name": "Uşak (Ege)",
+          "lat": 38.68,
+          "lon": 29.4
+        },
+        {
+          "name": "Samsun (Bafra) & Tokat",
+          "lat": 41.56,
+          "lon": 35.9
+        },
+        {
+          "name": "Muş & Bitlis & Batman",
+          "lat": 38.5,
+          "lon": 41.45
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: EGE (Denizli-Manisa-Uşak-Aydın)",
+          "pts": [
+            [
+              26.9,
+              39.2
+            ],
+            [
+              29.7,
+              39.1
+            ],
+            [
+              29.8,
+              37.3
+            ],
+            [
+              27.2,
+              37.3
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "YOĞUN TARALI ALAN: Adıyaman - Batman - Muş - Bitlis Kuşağı",
+          "pts": [
+            [
+              37.6,
+              38.1
+            ],
+            [
+              42.3,
+              38.9
+            ],
+            [
+              42.2,
+              37.5
+            ],
+            [
+              37.8,
+              37.3
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "ORTA KARADENİZ TARALI ALAN: Samsun (Bafra) - Tokat - Amasya",
+          "pts": [
+            [
+              35.1,
+              41.7
+            ],
+            [
+              37.1,
+              41.3
+            ],
+            [
+              36.9,
+              40.2
+            ],
+            [
+              35.2,
+              40.4
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA: İÇ ANADOLU'DA DEVLET POLİTİKASIYLA HİÇ EKİLMEZ!",
+          "pts": [
+            [
+              31.2,
+              39.9
+            ],
+            [
+              36.8,
+              39.8
+            ],
+            [
+              36.2,
+              37.6
+            ],
+            [
+              31.5,
+              37.7
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "aycicegi",
+      "name": "Ayçiçeği (Günebakan)",
+      "icon": "🌻",
+      "category": "Yağ Bitkileri",
+      "badge": "Marmara Bölgesi - Trakya (Türkiye 1.'si Bölge!)",
+      "region": "Marmara & İç Anadolu",
+      "locationText": "Konya (TÜİK 1.'si İl!) & Tekirdağ (2.)",
+      "lat": 41.25,
+      "lon": 27.2,
+      "elev": 110,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Marmara",
+        "İç Anadolu",
+        "GAP",
+        "Cumhuriyet",
+        "Istisna"
+      ],
+      "exceptionNote": "BÖLGE 1.'Sİ ≠ İL 1.'Sİ EN KRİTİK ÖRNEK: Ayçiçeğinde BÖLGE 1.'Sİ MARMARA (Trakya - Ergene Havzası)'dır; çünkü Tekirdağ, Edirne ve Kırklareli dar alanda yan yana çok yoğun üretim yapar. Ancak tek tek il bazında bakıldığında yüzölçümü devasa olan KONYA (KOP sulamasıyla) TÜİK İL 1.'SİDİR! Doğu Karadeniz kıyılarında ise yazlar yağışlı/bulutlu geçtiği için olgunlaşamaz.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Ergene Havzası'ndaki 'Vertisol (Taş doğuran / Dönen / Kara kepir)' topraklar ayçiçeği ve kanolanın ana vatanıdır. Haritada Trakya üçgeni simsiyah taranmışsa ve Konya + Adana işaretliyse cevap Ayçiçeğidir!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Marmara Bölgesi - Trakya (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Konya (İl 1.'si!), 2. Tekirdağ, 3. Edirne, 4. Kırklareli, 5. Adana"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya (İl 1.'si), Tekirdağ, Edirne, Kırklareli, Adana (Çukurova), Aksaray, Çorum"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Çimlenmede yağış/su, olgunlaşma döneminde bol güneş ve yaz kuraklığı (Vertisol toprak)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        },
+        {
+          "title": "KPSS Ders Notu: Türkiye'de Tarım",
+          "url": "https://www.huseyinfarukyildirim.com/turkiyede-tarim-kpss-ders-notu/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Konya (TÜİK İl 1.'si!)",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Tekirdağ (Trakya)",
+          "lat": 40.98,
+          "lon": 27.51
+        },
+        {
+          "name": "Edirne (Trakya)",
+          "lat": 41.67,
+          "lon": 26.55
+        },
+        {
+          "name": "Kırklareli (Trakya)",
+          "lat": 41.73,
+          "lon": 27.22
+        },
+        {
+          "name": "Adana (Çukurova)",
+          "lat": 37,
+          "lon": 35.32
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: MARMARA - TRAKYA (Ergene Havzası: Tekirdağ-Edirne-Kırklareli)",
+          "pts": [
+            [
+              26.1,
+              41.9
+            ],
+            [
+              28.4,
+              41.8
+            ],
+            [
+              28.2,
+              40.7
+            ],
+            [
+              26.2,
+              40.6
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🏆 İL 1.'Sİ İSTİSNASI: KONYA OVASI (KOP Sulamasıyla İl Bazında 1. Sırada!)",
+          "pts": [
+            [
+              31.6,
+              38.8
+            ],
+            [
+              34.2,
+              38.7
+            ],
+            [
+              34.1,
+              37.2
+            ],
+            [
+              31.7,
+              37.2
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "İKİNCİL TARALI ALAN: Çukurova (Adana) & Orta Karadeniz İç Kesimi (Çorum)",
+          "pts": [
+            [
+              34.7,
+              37.4
+            ],
+            [
+              36.3,
+              37.4
+            ],
+            [
+              36.1,
+              36.6
+            ],
+            [
+              34.8,
+              36.6
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA: DOĞU KARADENİZ KIYISINDA (Yaz Bulutluluğu Nedeniyle) YETİŞMEZ",
+          "pts": [
+            [
+              38.2,
+              41.2
+            ],
+            [
+              41.8,
+              41.5
+            ],
+            [
+              41.7,
+              40.6
+            ],
+            [
+              38.3,
+              40.5
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "findik",
+      "name": "Fındık (Dünya 1.'si)",
+      "icon": "🌰",
+      "category": "Meyve & Yemiş",
+      "badge": "Karadeniz Bölgesi (%80 Pay ile 1. Bölge)",
+      "region": "Karadeniz & Marmara",
+      "locationText": "Samsun (Güncel TÜİK 1.'si!) & Ordu-Giresun (Klasik Lider)",
+      "lat": 41.05,
+      "lon": 37.5,
+      "elev": 160,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Karadeniz",
+        "Marmara",
+        "Istisna"
+      ],
+      "exceptionNote": "1) GÜNCEL TÜİK SÜRPRİZİ: Ordu ve Giresun'da yaşanan zirai don ve kahverengi kokarca zararlısı nedeniyle son TÜİK verisinde 1. SAMSUN, 2. SAKARYA, 3. Giresun, 4. Ordu olmuştur! (Klasik/uzun yıllar ortalamasında Ordu 1.'dir, soruda ikisine de dikkat!). 2) KARADENİZ İÇ KESİM İSTİSNASI: Karadeniz Bölgesi'nde yer almasına rağmen denize kıyısı olmayan Çorum, Amasya, Tokat, Gümüşhane ve Bayburt'ta fındık yetişmez!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: En kaliteli fındık Giresun (Tombul) fındığıdır; Giresun dışındaki tüm fındıklara 'Levant Fındık' denir. Karadeniz'den sonra fındıkta 2. bölge MARMARA (Sakarya-Kocaeli)'dır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Karadeniz Bölgesi (%80 Pay ile 1. Bölge)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Samsun (Son TÜİK!), 2. Sakarya, 3. Giresun, 4. Ordu, 5. Düzce"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Samsun, Sakarya, Giresun (En Kaliteli Tombul Fındık), Ordu, Düzce, Trabzon, Kocaeli, Zonguldak, Bartın"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Karadeniz iklimi tanıtıcı ürünü; her mevsim nemli ve kışları ılıman kıyı kuşağı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        },
+        {
+          "title": "KPSS Ders Notu: Türkiye'de Tarım",
+          "url": "https://www.huseyinfarukyildirim.com/turkiyede-tarim-kpss-ders-notu/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Ordu (Klasik Lider)",
+          "lat": 40.98,
+          "lon": 37.88
+        },
+        {
+          "name": "Giresun (Kalite 1.'si)",
+          "lat": 40.91,
+          "lon": 38.38
+        },
+        {
+          "name": "Samsun (2025 TÜİK 1.'si!)",
+          "lat": 41.28,
+          "lon": 36.33
+        },
+        {
+          "name": "Sakarya (Marmara - 2. İl!)",
+          "lat": 40.77,
+          "lon": 30.4
+        },
+        {
+          "name": "Düzce & Kocaeli",
+          "lat": 40.84,
+          "lon": 31.15
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: DOĞU & ORTA KARADENİZ KIYI KUŞAĞI (Ordu-Giresun-Samsun-Trabzon)",
+          "pts": [
+            [
+              35.4,
+              41.6
+            ],
+            [
+              41.4,
+              41.4
+            ],
+            [
+              41.2,
+              40.6
+            ],
+            [
+              35.5,
+              40.7
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. YOĞUN TARALI ALAN: BATI KARADENİZ & DOĞU MARMARA (Sakarya-Düzce-Kocaeli-Zonguldak)",
+          "pts": [
+            [
+              29.8,
+              41.5
+            ],
+            [
+              32.6,
+              41.6
+            ],
+            [
+              32.4,
+              40.5
+            ],
+            [
+              29.9,
+              40.5
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ KARADENİZ İÇ KESİM İSTİSNASI: Çorum, Tokat, Amasya, Gümüşhane ve Bayburt'ta Karadeniz iklimi görülmediği için YETİŞMEZ!",
+          "pts": [
+            [
+              34.4,
+              40.6
+            ],
+            [
+              40.6,
+              40.5
+            ],
+            [
+              40.4,
+              39.8
+            ],
+            [
+              34.5,
+              39.9
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "kivi",
+      "name": "Kivi",
+      "icon": "🥝",
+      "category": "Meyve & Yemiş",
+      "badge": "Karadeniz Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "Karadeniz & Marmara",
+      "locationText": "Yalova (TÜİK 1.'si İl - %45+)",
+      "lat": 40.65,
+      "lon": 29.27,
+      "elev": 30,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Karadeniz",
+        "Marmara",
+        "Cumhuriyet",
+        "Istisna"
+      ],
+      "exceptionNote": "BÖLGE 1.'Sİ ≠ İL 1.'Sİ İSTİSNASI: Kivide tek başına en çok üreten il açık ara YALOVA (Marmara Bölgesi)'dır! Ancak Karadeniz kıyı kuşağındaki illerin (Samsun, Ordu, Rize, Trabzon, Giresun) üretimleri toplandığında BÖLGE 1.'Sİ KARADENİZ BÖLGESİ olmaktadır!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Cumhuriyet'ten çok sonra (1990'larda) tarımımıza giren en genç kültür bitkilerindendir. Haritada Yalova Körfezi ve Karadeniz kıyı şeridi birlikte taranır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Karadeniz Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Yalova (Marmara), 2. Samsun, 3. Bursa, 4. Ordu / Rize, 5. Mersin / Sakarya"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Yalova (İl 1.'si), Samsun, Bursa, Ordu, Rize, Sakarya, Trabzon, Giresun, Mersin"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Ilıman, nemli ve rüzgarsız kıyı iklimi (Cumhuriyet sonrası 1994+ ürünü)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Samsun (Karadeniz - 2. İl)",
+          "lat": 41.28,
+          "lon": 36.33
+        },
+        {
+          "name": "Ordu & Rize (Karadeniz 1. Bölge!)",
+          "lat": 41.02,
+          "lon": 40.52
+        },
+        {
+          "name": "Bursa & Sakarya (Marmara)",
+          "lat": 40.18,
+          "lon": 29.06
+        },
+        {
+          "name": "Mersin (Akdeniz)",
+          "lat": 36.8,
+          "lon": 34.63
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: KARADENİZ KIYI KUŞAĞI (Samsun-Ordu-Giresun-Trabzon-Rize Toplamı 1. Bölge!)",
+          "pts": [
+            [
+              35.5,
+              41.5
+            ],
+            [
+              41.5,
+              41.4
+            ],
+            [
+              41.3,
+              40.7
+            ],
+            [
+              35.6,
+              40.8
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🏆 İL 1.'Sİ İSTİSNASI: DOĞU MARMARA (Yalova + Bursa + Sakarya — Yalova Tek Başına İl 1.'si!)",
+          "pts": [
+            [
+              28.7,
+              40.9
+            ],
+            [
+              30.7,
+              40.9
+            ],
+            [
+              30.6,
+              40.1
+            ],
+            [
+              28.7,
+              40.1
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "kayisi",
+      "name": "Kayısı (Dünya 1.'si)",
+      "icon": "🍑",
+      "category": "Meyve & Yemiş",
+      "badge": "Doğu Anadolu (Klasik/Kuru 1.) & Akdeniz (2025 Don Sonrası 1.!)",
+      "region": "Doğu Anadolu & Akdeniz",
+      "locationText": "Malatya (Klasik/Kuru Dünya 1.'si) & Mersin (2025 TÜİK 1.'si!)",
+      "lat": 38.35,
+      "lon": 38.31,
+      "elev": 910,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Doğu Anadolu",
+        "Akdeniz",
+        "Mikroklima",
+        "Istisna"
+      ],
+      "exceptionNote": "2025/2026 TÜİK ÇOK KRİTİK DEĞİŞİM (ENGİN ERAYDIN UYARISI): Nisan 2025'te yaşanan şiddetli zirai don Malatya'daki 400-500 bin ton kayısıyı yaktığı için, don olayının görülmediği Akdeniz kıyısındaki MERSİN (Mut) son TÜİK verisinde 1. İL, AKDENİZ ise 1. BÖLGE olmuştur! Ayrıca Iğdır Ovası Doğu Anadolu'da çukurda kaldığı için MİKROKLİMA olarak kayısı yetiştirir.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Normal yıllarda kuru kayısı ve toplam ağaç sayısında Malatya Dünya 1.'sidir; ancak son açıklanan resmi TÜİK üretim tonajında don nedeniyle Mersin 1. sıraya çıkmıştır. Haritada Malatya, Mersin (Mut) ve Iğdır üçlüsünü mutlaka tanı!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Doğu Anadolu (Klasik/Kuru 1.) & Akdeniz (2025 Don Sonrası 1.!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "2025 TÜİK (Zirai Don Yılı): 1. Mersin (Mut), 2. Antalya, 3. Hatay, 4. Malatya, 5. Iğdır | Normal Yıllarda: 1. Malatya (%55+)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Malatya (Kuru Kayısı Merkezi), Mersin (Mut - Erkenci Yaş Kayısı), Iğdır (Şalak Kayısısı - Mikroklima), Elazığ (Baskil), Kahramanmaraş (Elbistan), Antalya, Hatay"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Karasal çukur ovalar (kuru kayısı) ve Akdeniz kıyı kuşağı (sofralık turfanda kayısı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Mersin - Mut (2025 TÜİK 1.'si / Turfanda)",
+          "lat": 36.64,
+          "lon": 33.43
+        },
+        {
+          "name": "Iğdır (Mikroklima Şalak Kayısısı)",
+          "lat": 39.92,
+          "lon": 44.04
+        },
+        {
+          "name": "Elazığ & K.Maraş",
+          "lat": 38.67,
+          "lon": 39.22
+        },
+        {
+          "name": "Hatay & Antalya (Kıyı Akdeniz)",
+          "lat": 36.5,
+          "lon": 36.15
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "ANA ÜRETİM HAVZASI: Yukarı Fırat (Malatya - Elazığ - Elbistan Çukur Ovaları)",
+          "pts": [
+            [
+              37.1,
+              39
+            ],
+            [
+              39.6,
+              38.9
+            ],
+            [
+              39.5,
+              37.9
+            ],
+            [
+              37.1,
+              37.9
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🏆 2025 TÜİK DON İSTİSNASI: AKDENİZ (Mersin Mut - Antalya - Hatay — Don Vurmadığı İçin 2025'te 1. Oldu!)",
+          "pts": [
+            [
+              30.5,
+              37.1
+            ],
+            [
+              36.4,
+              37
+            ],
+            [
+              36.2,
+              36
+            ],
+            [
+              30.5,
+              36.1
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🌴 MİKROKLİMA İSTİSNASI: IĞDIR OVASI (Çukurda Kaldığı İçin Korunaklı Mikroklima)",
+          "pts": [
+            [
+              43.4,
+              40.2
+            ],
+            [
+              44.6,
+              40.1
+            ],
+            [
+              44.5,
+              39.6
+            ],
+            [
+              43.4,
+              39.6
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "pamuk",
+      "name": "Pamuk (Beyaz Altın)",
+      "icon": "☁️",
+      "category": "Sanayi Bitkileri",
+      "badge": "Güneydoğu Anadolu Bölgesi (GAP ile Türkiye 1.'si Bölge!)",
+      "region": "Güneydoğu Anadolu, Ege & Akdeniz",
+      "locationText": "Şanlıurfa (Türkiye 1.'si - %42+)",
+      "lat": 37.15,
+      "lon": 38.85,
+      "elev": 480,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Güneydoğu Anadolu",
+        "Ege",
+        "Akdeniz",
+        "GAP",
+        "Mikroklima",
+        "Istisna"
+      ],
+      "exceptionNote": "1) GAP DEVRİMİ: GAP öncesinde pamukta Çukurova ve Ege 1. sırada iken, Atatürk Barajı ve Suruç/Harran tünelleriyle Güneydoğu Anadolu (Şanlıurfa 1., Diyarbakır 2.) birinciliği kapmıştır! 2) MİKROKLİMA İSTİSNASI: Doğu Anadolu yüksek ve soğuk olmasına rağmen çukurda kalan IĞDIR OVASI'nda mikroklima olarak pamuk yetişir! 3) Karadeniz kıyısında (yaz yağışı) ve İç Anadolu'da (yetersiz yaz sıcaklığı) yetişmez.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: 1856 İzmir-Aydın demiryolu, Aydın grabenindeki pamuğu İzmir Limanı'na taşımak için yapılmıştır; bu yüzden İzmir-Aydın pamukta her zaman ilk 5'tedir.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Güneydoğu Anadolu Bölgesi (GAP ile Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Şanlıurfa, 2. Diyarbakır, 3. Aydın, 4. Hatay (Amik), 5. Adana (Çukurova) / İzmir"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Şanlıurfa (Harran), Diyarbakır, Aydın (Büyük Menderes), Hatay (Amik), Adana (Çukurova), İzmir (Bakırçay/K.Menderes), Mardin, Iğdır (Mikroklima)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Yetişme döneminde tabandan bol sulama + Olgunlaşma ve hasat döneminde kesin yaz kuraklığı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Diyarbakır (2. İl)",
+          "lat": 37.91,
+          "lon": 40.23
+        },
+        {
+          "name": "Aydın (Ege Graben - 3. İl)",
+          "lat": 37.84,
+          "lon": 27.84
+        },
+        {
+          "name": "Hatay (Amik Ovası - 4. İl)",
+          "lat": 36.4,
+          "lon": 36.35
+        },
+        {
+          "name": "Adana (Çukurova - 5. İl)",
+          "lat": 37,
+          "lon": 35.32
+        },
+        {
+          "name": "Iğdır Ovası (Mikroklima İstisnası!)",
+          "lat": 39.92,
+          "lon": 44.04
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: GÜNEYDOĞU ANADOLU (GAP Havzası: Şanlıurfa - Diyarbakır - Mardin)",
+          "pts": [
+            [
+              37.8,
+              38.2
+            ],
+            [
+              41.3,
+              38.2
+            ],
+            [
+              41.2,
+              36.7
+            ],
+            [
+              37.9,
+              36.7
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. TARALI ALAN: KIYI EGE GRABEN OVALARI (Aydın B.Menderes - İzmir K.Menderes/Gediz)",
+          "pts": [
+            [
+              26.8,
+              38.9
+            ],
+            [
+              29.2,
+              38.7
+            ],
+            [
+              29.1,
+              37.3
+            ],
+            [
+              27,
+              37.4
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "3. TARALI ALAN: AKDENİZ (Çukurova Adana & Hatay Amik Ovası)",
+          "pts": [
+            [
+              34.9,
+              37.3
+            ],
+            [
+              36.7,
+              37.2
+            ],
+            [
+              36.5,
+              36.1
+            ],
+            [
+              35,
+              36.3
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🌴 MİKROKLİMA İSTİSNASI: IĞDIR OVASI (Doğu Anadolu'da Çukurda Kaldığı İçin Pamuk Yetişir!)",
+          "pts": [
+            [
+              43.4,
+              40.2
+            ],
+            [
+              44.6,
+              40.1
+            ],
+            [
+              44.5,
+              39.6
+            ],
+            [
+              43.4,
+              39.6
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "zeytin",
+      "name": "Zeytin (Sofralık & Yağlık)",
+      "icon": "🫒",
+      "category": "Yağ Bitkileri",
+      "badge": "Ege Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "Ege, Marmara & Akdeniz",
+      "locationText": "Aydın (Toplam & Yağlık 1.) / Manisa (Sofralık 1.)",
+      "lat": 37.85,
+      "lon": 27.84,
+      "elev": 70,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Ege",
+        "Marmara",
+        "Akdeniz",
+        "Mikroklima",
+        "Istisna"
+      ],
+      "exceptionNote": "1) MİKROKLİMA İSTİSNASI: Normalde Karadeniz ikliminde yetişmezken, Çoruh Vadisi'nde (Artvin - Yusufeli) dağlardan alçalan FÖN RÜZGARLARI kış ılıklığı sağladığı için mikroklima olarak zeytin yetişir! 2) Sofralıkta Manisa ve Bursa (Gemlik), yağlıkta ve toplamda Aydın ve İzmir 1. sıradadır. 3) Fizyolojik olarak 'Var yılı / Yok yılı (Periyodisite)' nedeniyle üretimi yıldan yıla dalgalanır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Güney Marmara'dan başlayıp Kıyı Ege ve Akdeniz kıyısını takip ederek Hatay-Kilis'e kadar uzanan kıyı şeridi + Artvin nokta atışı verilirse kesinlikle Zeytindir!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Ege Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Aydın, 2. İzmir, 3. Manisa (Sofralık 1.), 4. Muğla / Balıkesir, 5. Mersin / Hatay / Bursa"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Aydın, İzmir, Manisa (Akhisar), Muğla, Balıkesir (Edremit-Ayvalık), Bursa (Gemlik), Mersin, Hatay, Gaziantep-Kilis, Artvin (Yusufeli - Mikroklima)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Tipik Akdeniz iklimi bitkisi; kış ılıklığı şarttır, sıfırın altındaki don olayına dayanamaz"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Manisa (Sofralık Zeytin 1.)",
+          "lat": 38.61,
+          "lon": 27.42
+        },
+        {
+          "name": "İzmir (2. İl)",
+          "lat": 38.42,
+          "lon": 27.14
+        },
+        {
+          "name": "Bursa (Gemlik) & Balıkesir (Edremit)",
+          "lat": 40.43,
+          "lon": 29.15
+        },
+        {
+          "name": "Mersin & Hatay & G.Antep",
+          "lat": 36.5,
+          "lon": 36.15
+        },
+        {
+          "name": "Artvin - Yusufeli (Çoruh Mikroklima!)",
+          "lat": 40.82,
+          "lon": 41.55
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: KIYI EGE & GÜNEY MARMARA (Aydın-İzmir-Manisa-Muğla-Balıkesir-Bursa)",
+          "pts": [
+            [
+              26.2,
+              40.6
+            ],
+            [
+              29.4,
+              40.5
+            ],
+            [
+              29.1,
+              36.7
+            ],
+            [
+              26.6,
+              36.8
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. TARALI ALAN: AKDENİZ KIYI KUŞAĞI & KİLİS-ANTEP (Mersin-Adana-Hatay-Kilis)",
+          "pts": [
+            [
+              32.8,
+              37.1
+            ],
+            [
+              37.6,
+              37.1
+            ],
+            [
+              36.3,
+              35.9
+            ],
+            [
+              32.8,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🌴 MİKROKLİMA İSTİSNASI: ARTVİN - YUSUFELİ (Çoruh Vadisi Fön Rüzgarıyla Doğu Karadeniz'de Zeytin!)",
+          "pts": [
+            [
+              41.1,
+              41.3
+            ],
+            [
+              42.1,
+              41.3
+            ],
+            [
+              42,
+              40.6
+            ],
+            [
+              41.1,
+              40.6
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "misir",
+      "name": "Mısır (Dane)",
+      "icon": "🌽",
+      "category": "Tahıllar",
+      "badge": "İç Anadolu Bölgesi (KOP Sulamasıyla 1. Bölge!)",
+      "region": "İç Anadolu, Akdeniz & Güneydoğu Anadolu",
+      "locationText": "Konya (Türkiye 1.'si - ~2 Milyon Ton!)",
+      "lat": 37.65,
+      "lon": 32.85,
+      "elev": 1010,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Akdeniz",
+        "Güneydoğu Anadolu",
+        "GAP",
+        "Istisna"
+      ],
+      "exceptionNote": "DOĞAL ALAN ≠ TİCARİ LİDER İSTİSNASI: Mısırın Türkiye'deki DOĞAL yetişme alanı yaz yağışlarından dolayı Karadeniz Bölgesi'dir (sulama gerekmez ama halk kendi tükettiği için ticari değeri düşüktür). Günümüzde KOP ('KOP-CORN') sulamasıyla KONYA açık ara 1. İL, İÇ ANADOLU (Konya + Eskişehir + Karaman) ise 1. BÖLGE olmuştur! Adana (Çukurova) ve GAP (Urfa-Mardin) ise 2. ürün olarak üst sıralardadır.",
+      "kpssNote": "ENGİN ERAYDIN ŞİFRESİ: 'KOP-CORN (Konya Mısır)' ve 'GAP-CORN (Urfa-Mardin Mısır)'! Yağ ve yem sanayisi talebi nedeniyle sulanan tüm büyük ovalarda ekimi patlamıştır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (KOP Sulamasıyla 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Konya, 2. Adana, 3. Mardin, 4. Şanlıurfa, 5. Eskişehir / Karaman / Sakarya"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya (KOP - 1.), Adana (Çukurova - 2.), Mardin, Şanlıurfa (GAP), Eskişehir, Karaman, Sakarya, Osmaniye"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Doğal olarak yaz yağışı ister; ancak sulamayla sıcak ovalarda çok yüksek verim verir"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Adana (Çukurova - 2. İl)",
+          "lat": 37,
+          "lon": 35.32
+        },
+        {
+          "name": "Mardin & Şanlıurfa (GAP)",
+          "lat": 37.25,
+          "lon": 39.8
+        },
+        {
+          "name": "Eskişehir & Karaman (İç Anadolu)",
+          "lat": 39.77,
+          "lon": 30.52
+        },
+        {
+          "name": "Sakarya (Adapazarı Ovası)",
+          "lat": 40.77,
+          "lon": 30.4
+        },
+        {
+          "name": "Karadeniz Kıyısı (Doğal Yetişme - Tüketim)",
+          "lat": 41,
+          "lon": 39.72
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: İÇ ANADOLU - KOP HAVZASI ('KOP-CORN': Konya - Karaman - Eskişehir - Aksaray)",
+          "pts": [
+            [
+              30.3,
+              39.9
+            ],
+            [
+              34.4,
+              38.8
+            ],
+            [
+              34,
+              37
+            ],
+            [
+              31.2,
+              37.2
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. YOĞUN TARALI ALAN: ÇUKUROVA (Adana-Osmaniye) & GAP (Şanlıurfa-Mardin)",
+          "pts": [
+            [
+              35,
+              37.5
+            ],
+            [
+              41.2,
+              37.6
+            ],
+            [
+              41,
+              36.6
+            ],
+            [
+              35.1,
+              36.5
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🌧️ DOĞAL ALAN İSTİSNASI: KARADENİZ KIYISI (Yaz Yağışıyla Sulamasız Doğal Yetişir Ama Ticari Payı Düşüktür!)",
+          "pts": [
+            [
+              35.5,
+              41.6
+            ],
+            [
+              41.5,
+              41.4
+            ],
+            [
+              41.3,
+              40.7
+            ],
+            [
+              35.6,
+              40.8
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "kenevir_keten",
+      "name": "Kenevir & Keten",
+      "icon": "🌿",
+      "category": "Sanayi Bitkileri",
+      "badge": "İç Anadolu (Kenevir 2025 TÜİK 1.!) & Ege (Keten 1.)",
+      "region": "İç Anadolu, Karadeniz & Ege",
+      "locationText": "Konya (Kenevir 2025 TÜİK 1.!) / Afyon-Uşak (Keten 1.)",
+      "lat": 38.25,
+      "lon": 32.65,
+      "elev": 1010,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "İç Anadolu",
+        "Karadeniz",
+        "Ege",
+        "Devlet",
+        "Istisna"
+      ],
+      "exceptionNote": "2025/2026 TÜİK DEV DEĞİŞİM (ENGİN ERAYDIN UYARISI): Uyuşturucu elde edilebilmesi nedeniyle DEVLET KONTROLÜNDE olan Kenevirde yıllarca Samsun ve Kastamonu (Karadeniz) 1. sırada iken, son TÜİK verisinde devlet izniyle ekim yapılan KONYA hem il bazında 1. olmuş hem de İç Anadolu'yu 1. bölgeye taşımıştır! ('Kenevir iznini Konya'ya vir!'). Ketende ise Afyonkarahisar ve Uşak (Ege) 1. sıradadır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: 'Ke-Ke-Tü-Ha-Ça-Pi-Şe' devlet kontrolü şifresinin iki 'Ke'sidir. Kenevirde Konya + Amasya-Çorum-Samsun; Ketende ise Afyon-Uşak-Samsun öne çıkar.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu (Kenevir 2025 TÜİK 1.!) & Ege (Keten 1.)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Kenevir (Son TÜİK): 1. Konya, 2. Sakarya/Samsun, 3. Amasya, 4. Çorum, 5. Kütahya | Keten: 1. Afyonkarahisar / Uşak"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya (Kenevir Yeni 1.!), Samsun (Vezirköprü), Amasya, Çorum, Kastamonu, Kütahya | Keten: Afyonkarahisar, Uşak"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Devlet iznine tabi endüstriyel lif, tohum ve ilaç bitkisi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Samsun (Vezirköprü) & Amasya & Çorum",
+          "lat": 41.15,
+          "lon": 35.6
+        },
+        {
+          "name": "Kastamonu & Sinop",
+          "lat": 41.38,
+          "lon": 33.78
+        },
+        {
+          "name": "Afyonkarahisar & Uşak (Keten 1.)",
+          "lat": 38.75,
+          "lon": 30.54
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "exception",
+          "label": "🏆 2025 TÜİK SÜRPRİZİ: KONYA (Devlet İzniyle Kenevir Üretiminde 1. Sıraya Yükseldi!)",
+          "pts": [
+            [
+              31.8,
+              38.7
+            ],
+            [
+              33.8,
+              38.7
+            ],
+            [
+              33.7,
+              37.3
+            ],
+            [
+              31.8,
+              37.3
+            ]
+          ]
+        },
+        {
+          "type": "primary",
+          "label": "KLASİK KENEVİR HAVZASI: Orta/Batı Karadeniz (Samsun - Amasya - Çorum - Kastamonu)",
+          "pts": [
+            [
+              33.2,
+              41.7
+            ],
+            [
+              36.6,
+              41.6
+            ],
+            [
+              36.5,
+              40.3
+            ],
+            [
+              33.3,
+              40.4
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "KETEN 1. BÖLGE TARALI ALAN: İç Batı Anadolu (Afyonkarahisar - Uşak - Kütahya)",
+          "pts": [
+            [
+              29,
+              39.5
+            ],
+            [
+              31.2,
+              39.4
+            ],
+            [
+              31.1,
+              38.2
+            ],
+            [
+              29,
+              38.2
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "anason_aspir",
+      "name": "Anason & Aspir",
+      "icon": "🌼",
+      "category": "Sanayi Bitkileri",
+      "badge": "İç Anadolu Bölgesi (Her İkisinde 1. Bölge!)",
+      "region": "İç Anadolu & Akdeniz (Göller Yöresi)",
+      "locationText": "Konya (Anason 1.!) & Kayseri (Aspir 1. - 'Kayspir'!)",
+      "lat": 38.73,
+      "lon": 35.48,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "İç Anadolu",
+        "Akdeniz",
+        "Cumhuriyet",
+        "Istisna"
+      ],
+      "exceptionNote": "ENGİN ERAYDIN 2025/2026 GÜNCELLEMESİ: 1) ANASON: Eskiden Burdur 1. sırada iken son veride KONYA 1., Denizli 2., Burdur 3. sıraya yerleşmiştir (Göller Yöresi + Konya kuşağı). 2) ASPİR ('KAYSPİR'): Yağ ve biyodizel bitkisi olan Aspirde ise Ankara/Muş yerine KAYSERİ 1. sıraya ('Aspir = Kayspir'), Konya 2., Aksaray 3., Nevşehir 4. sıraya yerleşmiştir!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Bir soruda Burdur-Denizli-Afyon-Antalya-Konya yan yana verilmişse Anason; Kayseri-Nevşehir-Aksaray-Konya yan yana verilmişse Aspir ('Kayspir') işaretlenir!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (Her İkisinde 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Anason: 1. Konya, 2. Denizli, 3. Burdur, 4. Afyon, 5. Antalya | Aspir: 1. Kayseri, 2. Konya, 3. Aksaray, 4. Nevşehir, 5. Isparta"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Anason: Konya (Yeni 1.!), Denizli, Burdur, Afyonkarahisar, Antalya | Aspir: Kayseri ('Kayspir' 1.), Konya, Aksaray, Nevşehir, Ankara"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kuraklığa dayanıklı İç Anadolu ve Göller Yöresi geçiş iklimi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Konya (Anason 1. & Aspir 2.)",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Burdur & Denizli & Antalya (Anason Havzası)",
+          "lat": 37.72,
+          "lon": 30.29
+        },
+        {
+          "name": "Aksaray & Nevşehir (Aspir Havzası)",
+          "lat": 38.5,
+          "lon": 34.35
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "ASPİR 1. TARALI ALAN ('KAYSPİR'): Orta Kızılırmak & Konya (Kayseri - Nevşehir - Aksaray - Konya)",
+          "pts": [
+            [
+              32.2,
+              39.2
+            ],
+            [
+              36.2,
+              39.2
+            ],
+            [
+              36,
+              37.5
+            ],
+            [
+              32.2,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "ANASON TARALI ALAN: Göller Yöresi & Güneybatı (Konya - Burdur - Denizli - Afyon - Antalya)",
+          "pts": [
+            [
+              28.8,
+              38.8
+            ],
+            [
+              33.2,
+              38.5
+            ],
+            [
+              32.8,
+              36.8
+            ],
+            [
+              28.9,
+              36.9
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "bugday",
+      "name": "Buğday",
+      "icon": "🌾",
+      "category": "Tahıllar",
+      "badge": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "İç Anadolu & Güneydoğu Anadolu",
+      "locationText": "Konya (Türkiye 1.'si)",
+      "lat": 37.87,
+      "lon": 32.48,
+      "elev": 1016,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Güneydoğu Anadolu",
+        "GAP",
+        "Istisna"
+      ],
+      "exceptionNote": "1) İKLİM İSTİSNASI: Yaz kuraklığı istediği için her mevsim yağışlı DOĞU KARADENİZ KIYILARINDA ve yazları yağışlı/serin geçen ERZURUM-KARS PLATOLARINDA yetişmez! 2) EKONOMİK İSTİSNA: Akdeniz ve Ege kıyı ovalarında iklimi çok uygun olmasına rağmen çiftçiler sanayi bitkileri ve meyve-sebze ektiği için kıyı ovalarında ekim alanı dardır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Türkiye'de ekim alanı EN GENİŞ olan üründür. Eskişehir'de Eti, Ankara'da makarna, Konya'da Torku un/bisküvi fabrikalarının varlığı buğday tarımının sonucudur.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Konya, 2. Şanlıurfa, 3. Diyarbakır, 4. Ankara, 5. Mardin / Yozgat / Tekirdağ"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya (Torku), Şanlıurfa, Diyarbakır, Ankara (Nuh'un Ankara), Mardin, Yozgat, Eskişehir (Eti), Tekirdağ"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "İlkbahar yağışı (çimlenme) + Kesin yaz kuraklığı (olgunlaşma ve hasat)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Şanlıurfa (2. İl)",
+          "lat": 37.16,
+          "lon": 38.79
+        },
+        {
+          "name": "Diyarbakır & Mardin",
+          "lat": 37.91,
+          "lon": 40.23
+        },
+        {
+          "name": "Ankara & Eskişehir",
+          "lat": 39.92,
+          "lon": 32.85
+        },
+        {
+          "name": "Yozgat & Sivas",
+          "lat": 39.82,
+          "lon": 34.8
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: İÇ ANADOLU PLATOLARI (Konya - Ankara - Eskişehir - Yozgat - Aksaray)",
+          "pts": [
+            [
+              30.2,
+              40.2
+            ],
+            [
+              36.2,
+              40
+            ],
+            [
+              35.5,
+              37.3
+            ],
+            [
+              31.2,
+              37.3
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. YOĞUN TARALI ALAN: GÜNEYDOĞU ANADOLU (Şanlıurfa - Diyarbakır - Mardin) & TRAKYA",
+          "pts": [
+            [
+              37.8,
+              38.2
+            ],
+            [
+              41.5,
+              38.1
+            ],
+            [
+              41.3,
+              36.8
+            ],
+            [
+              37.9,
+              36.7
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İKLİM İSTİSNASI: DOĞU KARADENİZ KIYISI (Her Mevsim Yağış) ve ERZURUM-KARS'ta (Yaz Yağışı ve Kısa Yaz) YETİŞMEZ!",
+          "pts": [
+            [
+              38.5,
+              41.4
+            ],
+            [
+              43.5,
+              41.2
+            ],
+            [
+              43.3,
+              40
+            ],
+            [
+              38.6,
+              40.3
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "arpa",
+      "name": "Arpa",
+      "icon": "🌾",
+      "category": "Tahıllar",
+      "badge": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "İç Anadolu & Doğu Anadolu",
+      "locationText": "Konya (Türkiye 1.'si)",
+      "lat": 38.35,
+      "lon": 32.15,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "İç Anadolu",
+        "Doğu Anadolu",
+        "Istisna"
+      ],
+      "exceptionNote": "YÜKSELTİ İSTİSNASI: Buğdaydan sonra en çok üretilen 2. tahıldır. Yetişme süresi kısa (80-90 gün) olduğu için buğdayın yetişemediği yüksek ve serin Erzurum-Kars-Ardahan platolarında 2.200 metreye kadar yetişebilir!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: %90'ı hayvan yemi ve %10'u bira (malt) sanayisinde kullanılır. Haritada Konya-Ankara-Afyon-Sivas dörtlüsü yoğun taranır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Konya, 2. Ankara, 3. Afyonkarahisar, 4. Sivas, 5. Aksaray / Şanlıurfa / Kars"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya, Ankara, Afyonkarahisar, Sivas, Aksaray, Kayseri, Şanlıurfa, Kars-Ardahan"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Soğuğa ve kuraklığa buğdaydan daha dayanıklı (80-90 günde olgunlaşır)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Ankara (2. İl)",
+          "lat": 39.92,
+          "lon": 32.85
+        },
+        {
+          "name": "Afyonkarahisar (3. İl)",
+          "lat": 38.75,
+          "lon": 30.54
+        },
+        {
+          "name": "Sivas & Kayseri (4. İl)",
+          "lat": 39.75,
+          "lon": 37.01
+        },
+        {
+          "name": "Kars - Ardahan (Yüksek Plato İstisnası)",
+          "lat": 40.6,
+          "lon": 43.09
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: İÇ ANADOLU & İÇ BATI ANADOLU (Konya - Ankara - Afyon - Sivas - Aksaray)",
+          "pts": [
+            [
+              30,
+              40.3
+            ],
+            [
+              37.5,
+              40
+            ],
+            [
+              37,
+              37.4
+            ],
+            [
+              30.1,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🏔️ YÜKSELTİ İSTİSNASI: ERZURUM - KARS - ARDAHAN (Yetişme Süresi Kısa Olduğu İçin Buğdayın Yetişemediği Yüksek Platolarda Yetişir!)",
+          "pts": [
+            [
+              41.2,
+              41.2
+            ],
+            [
+              43.6,
+              41.1
+            ],
+            [
+              43.5,
+              39.8
+            ],
+            [
+              41.2,
+              39.9
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "pirinc",
+      "name": "Çeltik (Pirinç)",
+      "icon": "🍚",
+      "category": "Tahıllar",
+      "badge": "Marmara Bölgesi (Ergene-Meriç ile %60+ 1. Bölge!)",
+      "region": "Marmara & Karadeniz",
+      "locationText": "Edirne (Türkiye 1.'si - %42+)",
+      "lat": 41.35,
+      "lon": 26.55,
+      "elev": 40,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Marmara",
+        "Karadeniz",
+        "Devlet",
+        "Istisna"
+      ],
+      "exceptionNote": "1) DEVLET KONTROLÜ İSTİSNASI: Durgun su tavalarında Anofel cinsi sivrisinek üremesi ve SITMA HASTALIĞI riski nedeniyle yerleşim yerleri yakınında ekimi kanunen DEVLET KONTROLÜNDEDİR! 2) Fiziki coğrafyadaki AKARSU AĞI ile dağılışı birebir örtüşen tek tarım ürünüdür (Meriç, Ergene, Gönen, Kızılırmak, Yeşilırmak).",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada Yunanistan sınırındaki Meriç boyu (Edirne) ve Samsun-Çorum (Kızılırmak-Yeşilırmak) koyu taranmışsa hiç düşünme Çeltik (Pirinç) işaretle!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Marmara Bölgesi (Ergene-Meriç ile %60+ 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Edirne (Meriç-Ergene), 2. Samsun (Bafra-Çarşamba), 3. Balıkesir (Gönen), 4. Çanakkale, 5. Çorum (Osmancık)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Edirne (İpsala-Uzunköprü), Samsun (Terme-Bafra-Çarşamba), Balıkesir (Gönen-Manyas), Çanakkale (Biga), Çorum (Osmancık-Kargı), Sinop (Boyabat)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Yüksek sıcaklık + Su dolu alüvyal tavalar (Akarsu vadileriyle birebir paralellik gösterir!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Samsun (Bafra & Çarşamba - 2. İl)",
+          "lat": 41.56,
+          "lon": 35.9
+        },
+        {
+          "name": "Balıkesir (Gönen) & Çanakkale (Biga)",
+          "lat": 40.1,
+          "lon": 27.65
+        },
+        {
+          "name": "Çorum (Osmancık - Kızılırmak) & Sinop",
+          "lat": 40.97,
+          "lon": 34.8
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: MARMARA (Meriç - Ergene Havzası: Edirne & Güney Marmara Gönen-Biga)",
+          "pts": [
+            [
+              26.1,
+              41.8
+            ],
+            [
+              28.1,
+              41.4
+            ],
+            [
+              28,
+              40
+            ],
+            [
+              26.2,
+              40
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. YOĞUN TARALI ALAN: ORTA KARADENİZ AKARSU BOYLARI (Samsun Bafra/Çarşamba & Çorum Osmancık)",
+          "pts": [
+            [
+              34.3,
+              41.8
+            ],
+            [
+              36.9,
+              41.6
+            ],
+            [
+              36.7,
+              40.5
+            ],
+            [
+              34.4,
+              40.5
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "seker_pancari",
+      "name": "Şeker Pancarı",
+      "icon": "🍬",
+      "category": "Sanayi Bitkileri",
+      "badge": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "İç Anadolu",
+      "locationText": "Konya (Türkiye 1.'si - %32+)",
+      "lat": 38.05,
+      "lon": 32.95,
+      "elev": 1015,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "İç Anadolu",
+        "Devlet",
+        "Cumhuriyet",
+        "GAP",
+        "Istisna"
+      ],
+      "exceptionNote": "4 KRİTİK KPSS İSTİSNASI: 1) Karadeniz kıyılarında yağış fazla ve güneş az olduğu için pancar sulu kalır, şeker oranı düşer; bu yüzden KARADENİZ KIYISINDA YETİŞMEZ ve ŞEKER FABRİKASI YOKTUR! 2) Güneydoğu Anadolu'da ise aşırı buharlaşma ve çiftçilerin pamuk/mısır/fıstık tercih etmesi nedeniyle en az üretilir. 3) Çabuk bozulduğu için fabrikalar tarlaya yakın kurulur ve KOTA (Devlet Kontrolü) uygulanır. 4) Küspesi hayvan yemi olduğu için şeker fabrikalarının çevresinde BESİ HAYVANCILIĞI gelişmiştir!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Cumhuriyet'in ilk sanayi yatırımlarındandır (1926 Alpullu ve Uşak Şeker Fabrikaları). Haritada İç Anadolu tam taranmış, kıyı bölgeler ve Güneydoğu boş bırakılmışsa Şeker Pancarıdır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Konya (Torku), 2. Kayseri, 3. Yozgat, 4. Aksaray, 5. Eskişehir / Afyonkarahisar"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Konya, Kayseri, Yozgat, Aksaray, Eskişehir, Afyonkarahisar, Ankara, Karaman, Kütahya, Tokat (Turhal), Muş"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Sulama + Ilıman karasal iklim (Olgunlaşmada güneş ister, aşırı yağış şeker oranını düşürür)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Kayseri (2. İl)",
+          "lat": 38.73,
+          "lon": 35.48
+        },
+        {
+          "name": "Yozgat (3. İl)",
+          "lat": 39.82,
+          "lon": 34.8
+        },
+        {
+          "name": "Aksaray & Eskişehir & Afyon",
+          "lat": 39.77,
+          "lon": 30.52
+        },
+        {
+          "name": "Kırklareli (Alpullu - İlk Fabrika)",
+          "lat": 41.37,
+          "lon": 27.14
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: İÇ ANADOLU & İÇ BATI ANADOLU (Konya - Kayseri - Yozgat - Aksaray - Eskişehir - Afyon)",
+          "pts": [
+            [
+              30,
+              40.2
+            ],
+            [
+              36.5,
+              40.1
+            ],
+            [
+              36,
+              37.3
+            ],
+            [
+              30.2,
+              37.4
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA 1: DOĞU KARADENİZ KIYISINDA (Aşırı Yağıştan) ve GÜNEYDOĞU ANADOLU'DA (Aşırı Kuraklık & Pamuk/Mısır Tercihinden) YETİŞTİRİLMEZ!",
+          "pts": [
+            [
+              37.5,
+              38
+            ],
+            [
+              42,
+              38
+            ],
+            [
+              41.8,
+              36.7
+            ],
+            [
+              37.6,
+              36.7
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "cay",
+      "name": "Çay",
+      "icon": "🍵",
+      "category": "Sanayi Bitkileri",
+      "badge": "Karadeniz Bölgesi (%100 Doğu Karadeniz Bölümü!)",
+      "region": "Karadeniz",
+      "locationText": "Rize (Türkiye 1.'si - %65+)",
+      "lat": 41.02,
+      "lon": 40.52,
+      "elev": 120,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Karadeniz",
+        "Devlet",
+        "Mikroklima",
+        "Cumhuriyet"
+      ],
+      "exceptionNote": "EKİM ALANI EN DAR SANAYİ BİTKİSİ: Türkiye'de %100 oranında tek bir coğrafi bölümde (Doğu Karadeniz kıyı kuşağı: Gürcistan sınırı Sarp'tan Ordu Fatsa'ya kadar) yetişen üründür! Kalitenin korunması amacıyla DEVLET KONTROLÜNDEDİR ve yeşil çay yaprağı 24 saat içinde işlenmezse çürüdüğü için Çay Fabrikalarının tamamı Doğu Karadeniz'dedir.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: 1924'te Zihni Derin'in girişimleriyle Rize'de yetiştirilmeye başlanan Cumhuriyet dönemi ürünüdür (Mikroklima).",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Karadeniz Bölgesi (%100 Doğu Karadeniz Bölümü!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Rize, 2. Trabzon, 3. Artvin, 4. Giresun, 5. Ordu (Fatsa sınırına kadar)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Rize (Merkez-Çayeli-Pazar), Trabzon (Of-Sürmene), Artvin (Hopa-Arhavi), Giresun (Tirebolu), Ordu"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Her mevsim bol yağış (>1500 mm) + Kış ılıklığı + Yıkanmış kireçsiz ve tuzsuz asitli toprak"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Trabzon (2. İl)",
+          "lat": 41,
+          "lon": 39.72
+        },
+        {
+          "name": "Artvin (3. İl)",
+          "lat": 41.18,
+          "lon": 41.81
+        },
+        {
+          "name": "Giresun (4. İl)",
+          "lat": 40.91,
+          "lon": 38.38
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "TEK TARALI ALAN (%100 MONOKÜLTÜR): DOĞU KARADENİZ KIYI ŞERİDİ (Rize - Trabzon - Artvin - Giresun - Ordu)",
+          "pts": [
+            [
+              37.8,
+              41.5
+            ],
+            [
+              41.9,
+              41.6
+            ],
+            [
+              41.7,
+              40.7
+            ],
+            [
+              37.9,
+              40.7
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "hashas",
+      "name": "Haşhaş",
+      "icon": "🌺",
+      "category": "Sanayi Bitkileri",
+      "badge": "Ege Bölgesi (İç Batı Anadolu - Türkiye 1.'si Bölge!)",
+      "region": "Ege & İç Anadolu",
+      "locationText": "Afyonkarahisar (Türkiye 1.'si)",
+      "lat": 38.75,
+      "lon": 30.54,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Ege",
+        "İç Anadolu",
+        "Devlet",
+        "Istisna"
+      ],
+      "exceptionNote": "DEVLET KONTROLÜ & MONOPOL FABRİKA İSTİSNASI: Kapsülünden morfin (ağrı kesici ilaç hammaddesi) ve afyon/uyuşturucu üretildiği için BM sözleşmeleri ve TMO denetiminde sıkı DEVLET KONTROLÜNDEDİR. Türkiye'deki TEK işleme tesisi Afyon Bolvadin Alkoloid Fabrikası olduğu ve toprağı çok yorduğu için sadece Afyon ve çevresindeki izinli illerde nöbetleşe ekilir!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada Afyonkarahisar merkezli çiçek gibi açılan komşu iller (Uşak, Denizli, Konya, Burdur, Eskişehir) + Amasya taranmışsa Haşhaştır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Ege Bölgesi (İç Batı Anadolu - Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Afyonkarahisar, 2. Uşak, 3. Konya, 4. Denizli, 5. Amasya / Eskişehir / Burdur"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Afyonkarahisar (Bolvadin Alkoloid Fabrikası), Uşak, Konya, Denizli, Burdur, Isparta, Eskişehir, Kütahya, Amasya"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kapsül çizimi ve hasat döneminde yaz sıcaklığı ve kuraklık ister"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Uşak & Denizli (İç Batı Anadolu)",
+          "lat": 38.68,
+          "lon": 29.4
+        },
+        {
+          "name": "Konya & Eskişehir",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Amasya & Çorum (Orta Karadeniz İzinli Alan)",
+          "lat": 40.65,
+          "lon": 35.83
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: AFYONKARAHİSAR VE KOMŞU İLLERİ (Afyon - Uşak - Denizli - Konya - Eskişehir - Burdur)",
+          "pts": [
+            [
+              28.9,
+              39.6
+            ],
+            [
+              32.6,
+              39.4
+            ],
+            [
+              32.4,
+              37.4
+            ],
+            [
+              29,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "DEVLET İZİNLİ İKİNCİL ALAN: Orta Karadeniz İç Kesimi (Amasya - Çorum - Tokat)",
+          "pts": [
+            [
+              34.6,
+              41
+            ],
+            [
+              36.6,
+              40.9
+            ],
+            [
+              36.5,
+              40.1
+            ],
+            [
+              34.7,
+              40.1
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "gul_lavanta",
+      "name": "Gül & Lavanta",
+      "icon": "🌹",
+      "category": "Sanayi Bitkileri",
+      "badge": "Akdeniz Bölgesi (Göller Yöresi - %90+ 1. Bölge!)",
+      "region": "Akdeniz",
+      "locationText": "Isparta (Türkiye & Dünya 1.'si - %85+)",
+      "lat": 37.76,
+      "lon": 30.55,
+      "elev": 1035,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Akdeniz"
+      ],
+      "exceptionNote": "GÖLLER YÖRESİ MONOKÜLTÜRÜ: Isparta, dünya gül yağı ve kozmetik gül üretiminde 1. sıradadır; Türkiye üretiminde 2. sıradaki Burdur'un yaklaşık 12 katı üretim yapar! Lavanta üretiminde de Isparta (Keçiborlu Kuyucak köyü) Türkiye lideridir.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada sadece Göller Yöresi (Isparta-Burdur-Denizli-Afyon) nokta olarak taranmışsa Gül veya Lavantadır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (Göller Yöresi - %90+ 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Isparta (En yakın rakibinin 12 katı!), 2. Burdur, 3. Afyonkarahisar, 4. Denizli"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Isparta (Keçiborlu-Güneykent), Burdur, Afyonkarahisar, Denizli"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Göller Yöresi geçiş iklimine ve kireçli-kumlu yamaçlara uyumlu"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Burdur (2. İl)",
+          "lat": 37.72,
+          "lon": 30.29
+        },
+        {
+          "name": "Afyonkarahisar & Denizli",
+          "lat": 38.2,
+          "lon": 29.8
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: GÖLLER YÖRESİ (Isparta - Burdur - Denizli - Afyonkarahisar Dörtgeni)",
+          "pts": [
+            [
+              29.1,
+              38.6
+            ],
+            [
+              31.3,
+              38.6
+            ],
+            [
+              31.2,
+              37.2
+            ],
+            [
+              29.1,
+              37.2
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "soya_yerfistigi",
+      "name": "Soya Fasulyesi & Yer Fıstığı",
+      "icon": "🥜",
+      "category": "Yağ Bitkileri",
+      "badge": "Akdeniz Bölgesi (Çukurova - %90 Pay ile 1. Bölge!)",
+      "region": "Akdeniz",
+      "locationText": "Adana (Her İkisinde Türkiye 1.'si!)",
+      "lat": 37,
+      "lon": 35.32,
+      "elev": 25,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Akdeniz",
+        "Cumhuriyet",
+        "Istisna"
+      ],
+      "exceptionNote": "1) DOĞAL ALAN vs ÇUKUROVA İSTİSNASI: Soya fasulyesinin doğal yetişme alanı mısır gibi Karadeniz Bölgesi'dir; ancak Çukurova'da (Adana-Mersin-Osmaniye-Maraş) kışın ekilen buğdayın haziranda hasat edilmesinden sonra tarlaya '2. ÜRÜN (Anız Üstü)' olarak ekildiği için üretimin %90'ı Akdeniz'dedir! 2) Yer fıstığında Adana ve Osmaniye dışında ŞIRNAK 3. sıraya yükselmiştir!",
+      "kpssNote": "ENGİN ERAYDIN ŞİFRESİ: 'Adana Yağı = Soya Yağı + Fıstık Yağı + Mısır Yağı + Pamuk Yağı'! Yer fıstığı haritanın 'aşağı/güney' kuşağında (Antalya-Mersin-Adana-Osmaniye-Hatay-Şırnak) yetişir.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (Çukurova - %90 Pay ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Soya: 1. Adana, 2. Mersin, 3. K.Maraş, 4. Osmaniye, 5. Diyarbakır/Samsun | Yer Fıstığı: 1. Adana, 2. Osmaniye, 3. Şırnak, 4. Hatay, 5. Antalya"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Adana (Çukurova), Osmaniye (Yer Fıstığı 2.), Mersin (Soya 2.), Kahramanmaraş, Hatay, Şırnak, Diyarbakır, Samsun"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Yüksek yaz sıcaklığı, gevşek alüvyal toprak ve sulama (Buğday sonrası 2. ürün!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Osmaniye (Yer Fıstığı 2. & Soya 4.)",
+          "lat": 37.07,
+          "lon": 36.24
+        },
+        {
+          "name": "Mersin (Soya 2.) & K.Maraş (Soya 3.)",
+          "lat": 36.8,
+          "lon": 34.63
+        },
+        {
+          "name": "Şırnak & Diyarbakır (Güneydoğu)",
+          "lat": 37.52,
+          "lon": 42.45
+        },
+        {
+          "name": "Samsun (Soya Doğal Alanı)",
+          "lat": 41.28,
+          "lon": 36.33
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: ÇUKUROVA & DOĞU AKDENİZ (Adana - Osmaniye - Mersin - K.Maraş - Hatay)",
+          "pts": [
+            [
+              33.8,
+              37.8
+            ],
+            [
+              37.1,
+              37.7
+            ],
+            [
+              36.5,
+              36
+            ],
+            [
+              33.8,
+              36.2
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "GÜNEYDOĞU TARALI ALAN: Şırnak (Yer Fıstığı 3.!) & Diyarbakır (Soya 5.)",
+          "pts": [
+            [
+              39.8,
+              38.1
+            ],
+            [
+              42.8,
+              37.7
+            ],
+            [
+              42.6,
+              37.1
+            ],
+            [
+              39.8,
+              37.2
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "kanola_susam",
+      "name": "Kanola (Kolza) & Susam",
+      "icon": "🌼",
+      "category": "Yağ Bitkileri",
+      "badge": "Marmara (Kanola 1. Bölge) & Akdeniz (Susam 1. Bölge)",
+      "region": "Marmara & Akdeniz",
+      "locationText": "Tekirdağ (Kanola 1.) / Antalya (Susam 1.)",
+      "lat": 41.15,
+      "lon": 27.45,
+      "elev": 100,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Marmara",
+        "Akdeniz",
+        "Cumhuriyet"
+      ],
+      "exceptionNote": "ENGİN ERAYDIN NOTU: Kanola (Kolza/Rapiska), Trakya'da ilkbaharda tarlaları sapsarı yaptığı için 'Trakya'nın Sarı Kızı' olarak bilinir; Tekirdağ ve Edirne üretimin %75'ini karşılar, Konya 3. sıradadır. Susamda ise Antalya (Manavgat altın susamı), Adana ve Muğla öndedir.",
+      "kpssNote": "Haritada sadece Trakya yarımadası + Konya işaretliyse ve sanayi/yağ bitkisi soruluyorsa Kanola (Kolza)'dır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Marmara (Kanola 1. Bölge) & Akdeniz (Susam 1. Bölge)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Kanola: 1. Tekirdağ, 2. Edirne, 3. Konya, 4. İstanbul, 5. Kırklareli | Susam: 1. Antalya, 2. Adana, 3. Muğla, 4. Manisa, 5. Uşak"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Kanola ('Trakya'nın Sarı Kızı'): Tekirdağ, Edirne, Kırklareli, İstanbul, Konya | Susam: Antalya (Manavgat), Adana, Muğla (Gökova), Manisa"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kanola Trakya vertisol topraklarında; Susam ise sıcak Akdeniz-Ege kıyı ovalarında"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Edirne & Kırklareli & İstanbul (Kanola)",
+          "lat": 41.67,
+          "lon": 26.55
+        },
+        {
+          "name": "Konya (Kanola 3. İl)",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Antalya & Muğla & Adana (Susam Liderleri)",
+          "lat": 36.89,
+          "lon": 30.7
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "KANOLA 1. BÖLGE TARALI ALAN: TRAKYA ('Trakya'nın Sarı Kızı': Tekirdağ - Edirne - Kırklareli - İstanbul)",
+          "pts": [
+            [
+              26.1,
+              41.9
+            ],
+            [
+              28.9,
+              41.6
+            ],
+            [
+              28.8,
+              40.8
+            ],
+            [
+              26.2,
+              40.7
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "SUSAM 1. BÖLGE TARALI ALAN: AKDENİZ & GÜNEY EGE (Antalya - Muğla - Adana - Manisa)",
+          "pts": [
+            [
+              27.8,
+              37.4
+            ],
+            [
+              35.8,
+              37.2
+            ],
+            [
+              35.6,
+              36.1
+            ],
+            [
+              28,
+              36.2
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "incir",
+      "name": "İncir (Dünya 1.'si)",
+      "icon": "🟣",
+      "category": "Meyve & Yemiş",
+      "badge": "Ege Bölgesi (%75+ Pay ile 1. Bölge!)",
+      "region": "Ege & Marmara",
+      "locationText": "Aydın (Türkiye & Dünya 1.'si - %60+)",
+      "lat": 37.82,
+      "lon": 28.15,
+      "elev": 80,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Ege",
+        "Marmara"
+      ],
+      "exceptionNote": "KIŞ ILIKLIĞI KURALI: İncir kış ılıklığı istediği için İç Anadolu, Doğu Anadolu ve Karadeniz'in iç kesimlerinde ticari olarak yetişmez! Aydın (Sarılop kurutmalık incir) tek başına Türkiye üretiminin %60'ını karşılar; Bursa ise sofralık 'Siyah İncir' üretiminde markadır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Aydın'ın monokültür ürünüdür; ZÜHTÜ kodlamasının son harfidir.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Ege Bölgesi (%75+ Pay ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Aydın (Sarılop Kurutmalık), 2. İzmir, 3. Bursa (Siyah İncir), 4. Mersin, 5. Balıkesir"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Aydın (Büyük Menderes), İzmir (Tire-Ödemiş), Bursa (Mudanya - Siyah İncir), Mersin (Mut), Balıkesir, Hatay"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kış ılıklığı şarttır (don olayına çok duyarlıdır) ve kurutma döneminde yaz güneşi ister"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "İzmir (Küçük Menderes - 2. İl)",
+          "lat": 38.42,
+          "lon": 27.14
+        },
+        {
+          "name": "Bursa (Sofralık Siyah İncir - 3. İl!)",
+          "lat": 40.18,
+          "lon": 29.06
+        },
+        {
+          "name": "Mersin (4. İl)",
+          "lat": 36.8,
+          "lon": 34.63
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: BÜYÜK & KÜÇÜK MENDERES GRABENİ (Aydın - İzmir Monokültür Havzası)",
+          "pts": [
+            [
+              26.8,
+              38.5
+            ],
+            [
+              29.1,
+              38.4
+            ],
+            [
+              29,
+              37.4
+            ],
+            [
+              26.9,
+              37.4
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "2. ÖZEL TARALI ALAN: GÜNEY MARMARA (Bursa Siyah İnciri & Balıkesir)",
+          "pts": [
+            [
+              27.6,
+              40.5
+            ],
+            [
+              29.6,
+              40.5
+            ],
+            [
+              29.5,
+              39.8
+            ],
+            [
+              27.6,
+              39.8
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "uzum",
+      "name": "Üzüm (Kuru Üzüm Dünya 1.'si)",
+      "icon": "🍇",
+      "category": "Meyve & Yemiş",
+      "badge": "Ege Bölgesi (Türkiye 1.'si Bölge!)",
+      "region": "Ege, Akdeniz, İç Anadolu & Güneydoğu",
+      "locationText": "Manisa (Türkiye & Dünya 1.'si - Sultaniye Çekirdeksiz)",
+      "lat": 38.61,
+      "lon": 27.42,
+      "elev": 90,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Ege",
+        "Akdeniz",
+        "İç Anadolu",
+        "Istisna"
+      ],
+      "exceptionNote": "İKLİM İSTİSNASI: Elma ile birlikte Türkiye'de yayılış alanı EN GENİŞ olan meyvedir; ancak olgunlaşma ve kurutma döneminde güneş istediği için her mevsim bulutlu/yağışlı DOĞU KARADENİZ KIYILARINDA ve yazları kısa/serin geçen ERZURUM-KARS'ta yetişmez! Volkanik tüflü toprakları çok sevdiği için Kapadokya (Nevşehir) bağcılıkta ünlüdür.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Çekirdeksiz kuru üzümde Manisa (Gediz Ovası) tek başına Türkiye ve Dünya 1.'sidir; sofralık erkenci üzümde ise Mersin 2. sıradadır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Ege Bölgesi (Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Manisa, 2. Mersin (Tarsus - Turfanda), 3. Denizli, 4. İzmir, 5. Gaziantep / Mardin / Nevşehir"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Manisa (Gediz Ovası - Salihli/Alaşehir), Mersin (Tarsus), Denizli (Çal), İzmir, Nevşehir (Ürgüp-Kapadokya), Gaziantep, Mardin, Elazığ (Öküzgözü)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kış soğuğuna (-35°C) dayanıklı, kökleri derine indiği için kuraklığa dayanıklı; yaz güneşi ister"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Mersin (Tarsus Turfanda - 2. İl)",
+          "lat": 36.8,
+          "lon": 34.63
+        },
+        {
+          "name": "Denizli & İzmir (Ege - 3. & 4. İl)",
+          "lat": 37.77,
+          "lon": 29.08
+        },
+        {
+          "name": "Nevşehir (Kapadokya Volkanik Tüf)",
+          "lat": 38.62,
+          "lon": 34.71
+        },
+        {
+          "name": "Gaziantep & Mardin & Elazığ",
+          "lat": 37.06,
+          "lon": 37.38
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: EGE GRABENLERİ (Manisa Gediz Ovası - Denizli - İzmir)",
+          "pts": [
+            [
+              26.7,
+              39
+            ],
+            [
+              29.6,
+              38.9
+            ],
+            [
+              29.5,
+              37.4
+            ],
+            [
+              26.8,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "GENİŞ YAYILIŞ KUŞAĞI: Mersin (Tarsus) - Kapadokya (Nevşehir) - Güneydoğu (Antep-Mardin) - Elazığ",
+          "pts": [
+            [
+              33,
+              38.9
+            ],
+            [
+              41.2,
+              38.7
+            ],
+            [
+              41,
+              36.6
+            ],
+            [
+              33.2,
+              36.6
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA: DOĞU KARADENİZ KIYISINDA (Yaz Bulutluluğu/Yağışı) ve ERZURUM-KARS'TA (Şiddetli Soğuk) YETİŞMEZ!",
+          "pts": [
+            [
+              38.5,
+              41.4
+            ],
+            [
+              43.5,
+              41.2
+            ],
+            [
+              43.3,
+              40
+            ],
+            [
+              38.6,
+              40.3
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "turuncgiller",
+      "name": "Turunçgiller (Narenciye)",
+      "icon": "🍊",
+      "category": "Meyve & Yemiş",
+      "badge": "Akdeniz Bölgesi (%88 Pay ile 1. Bölge!)",
+      "region": "Akdeniz & Ege",
+      "locationText": "Adana & Mersin & Antalya (Alt Tür Liderleri)",
+      "lat": 36.8,
+      "lon": 34.63,
+      "elev": 20,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Akdeniz",
+        "Ege",
+        "Mikroklima",
+        "Istisna"
+      ],
+      "exceptionNote": "1) MİKROKLİMA İSTİSNASI: Doğu Karadeniz'de RİZE kıyılarında Kaçkar Dağları'ndan alçalan FÖN RÜZGARLARI kış ılıklığı yarattığı için mikroklima olarak turunçgil (özellikle mandalina) yetişir! 2) Kışları don görüldüğü için İç Anadolu, Doğu Anadolu ve Trakya'da yetişmez; Güney Marmara'da da zeytin kadar çıkamaz (Muğla-İzmir'e kadar yoğunlaşır).",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Limon'da Mersin, Portakal'da Antalya/Adana, Mandalina ve Greyfurt'ta Adana 1. sıradadır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (%88 Pay ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Adana (Mandalina & Greyfurt 1.), 2. Mersin (Limon 1.), 3. Antalya (Portakal 1.), 4. Hatay (Dörtyol), 5. Muğla (Köyceğiz-Finike)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Adana, Mersin, Antalya (Finike), Hatay (Dörtyol-Erzin), Muğla (Köyceğiz-Ortaca), İzmir, Aydın, Rize (Mikroklima)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kesin kış ılıklığı (0°C altına düşmeyen kış) + Yaz sıcaklığı ve sulama"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Adana (Mandalina & Greyfurt 1.)",
+          "lat": 37,
+          "lon": 35.32
+        },
+        {
+          "name": "Antalya (Portakal 1.)",
+          "lat": 36.89,
+          "lon": 30.7
+        },
+        {
+          "name": "Hatay (Dörtyol - 4. İl)",
+          "lat": 36.85,
+          "lon": 36.2
+        },
+        {
+          "name": "Muğla (Güney Ege - 5. İl)",
+          "lat": 37.21,
+          "lon": 28.36
+        },
+        {
+          "name": "Rize (Fön Rüzgarı Mikroklima İstisnası!)",
+          "lat": 41.02,
+          "lon": 40.52
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: AKDENİZ & GÜNEY EGE KIYI KUŞAĞI (Hatay - Adana - Mersin - Antalya - Muğla)",
+          "pts": [
+            [
+              28,
+              37.3
+            ],
+            [
+              36.5,
+              37.1
+            ],
+            [
+              36.2,
+              35.9
+            ],
+            [
+              28.1,
+              36.1
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🌴 MİKROKLİMA İSTİSNASI: RİZE KIYISI (Fön Rüzgarı Kış Ilıklığı Sağladığı İçin Mandalina Yetişir!)",
+          "pts": [
+            [
+              40.1,
+              41.3
+            ],
+            [
+              41.2,
+              41.3
+            ],
+            [
+              41.1,
+              40.8
+            ],
+            [
+              40.1,
+              40.8
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "muz_avokado",
+      "name": "Muz & Avokado",
+      "icon": "🍌",
+      "category": "Meyve & Yemiş",
+      "badge": "Akdeniz Bölgesi (%100 Pay ile Tek Bölge!)",
+      "region": "Akdeniz",
+      "locationText": "Mersin (Muz 1. - Anamur) & Antalya (Avokado 1. - Alanya/Gazipaşa)",
+      "lat": 36.08,
+      "lon": 32.83,
+      "elev": 15,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Akdeniz",
+        "Mikroklima",
+        "Cumhuriyet",
+        "Istisna"
+      ],
+      "exceptionNote": "MİKROKLİMA & İTHALAT İSTİSNASI: Muz ve Avokado tropikal kökenli bitkilerdir; Toros Dağları kuzeyden gelen soğuk havayı engellediği ve fön rüzgarları kış sıcaklığını artırdığı için Mersin (Anamur) ile Antalya (Gazipaşa-Alanya) kıyılarında MİKROKLİMA olarak yetişir! Son yıllarda örtü altı (sera) muzculukla Adana, Hatay ve Muğla'ya da yayılmıştır. Yerli üretim iç tüketimi karşılamadığı için MUZ İTHAL EDİLİR.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Muz, Avokado ve Turunçgil haritaları birbirinin ikizidir; hepsi kış ılıklığının en yüksek olduğu Akdeniz kıyı kuşağında toplanır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (%100 Pay ile Tek Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Mersin (Anamur-Bozyazı), 2. Antalya (Alanya-Gazipaşa), 3. Adana, 4. Hatay, 5. Muğla"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Mersin (Anamur-Bozyazı-Erdemli), Antalya (Gazipaşa-Alanya-Manavgat), Adana, Hatay (İskenderun-Arsuz), Muğla"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Tropikal sıcaklık, yüksek nem ve sıfır don olayı (Toroslar güneyi fön etkisi + Seracılık)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Antalya (Gazipaşa & Alanya - Avokado 1. / Muz 2.)",
+          "lat": 36.54,
+          "lon": 31.99
+        },
+        {
+          "name": "Adana & Hatay (Örtü Altı Muz/Avokado)",
+          "lat": 36.6,
+          "lon": 35.8
+        },
+        {
+          "name": "Muğla (Güney Kıyı)",
+          "lat": 36.65,
+          "lon": 29.12
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE MİKROKLİMA TARALI ALAN: AKDENİZ DAR KIYI ŞERİDİ (Anamur - Gazipaşa - Alanya - Adana - Hatay)",
+          "pts": [
+            [
+              31.2,
+              36.9
+            ],
+            [
+              36.3,
+              36.9
+            ],
+            [
+              36.1,
+              35.9
+            ],
+            [
+              31.2,
+              35.9
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "antep_fistigi",
+      "name": "Antep Fıstığı (Yeşil Altın)",
+      "icon": "🟢",
+      "category": "Meyve & Yemiş",
+      "badge": "Güneydoğu Anadolu Bölgesi (%92+ Pay ile 1. Bölge!)",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şanlıurfa (1.) & Gaziantep (2.)",
+      "lat": 37.16,
+      "lon": 38.4,
+      "elev": 580,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Güneydoğu Anadolu",
+        "Istisna"
+      ],
+      "exceptionNote": "İSİM vs LİDER İL İSTİSNASI: Adı 'Antep Fıstığı' olmasına rağmen üretim miktarında çoğunlukla ŞANLIURFA 1., GAZİANTEP 2., SİİRT 3., ADIYAMAN 4. sırada yer alır! (Zeytin gibi 'var yılı / yok yılı' periyodisitesi gösterdiği için bazı yıllarda Urfa ve Antep yer değiştirir). Bölgenin endemik/anavatan ağacıdır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada sadece Güneydoğu Anadolu (Urfa-Antep-Adıyaman-Siirt) boydan boya taranmışsa Antep Fıstığıdır (veya Kırmızı Mercimektir)!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Güneydoğu Anadolu Bölgesi (%92+ Pay ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Şanlıurfa, 2. Gaziantep, 3. Siirt (Siirt Fıstığı), 4. Adıyaman, 5. Kilis / Kahramanmaraş / Mersin"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Şanlıurfa (Birecik-Bozova-Halfeti), Gaziantep (Nizip-Karkamış), Siirt (Aydınlar/Tillo), Adıyaman (Besni), Kilis, Batman, Diyarbakır"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Şiddetli yaz kuraklığı, yüksek sıcaklık ve kireçli-taşlı kıraç toprak"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Gaziantep (2. İl)",
+          "lat": 37.06,
+          "lon": 37.38
+        },
+        {
+          "name": "Siirt (Siirt Fıstığı - 3. İl)",
+          "lat": 37.93,
+          "lon": 41.94
+        },
+        {
+          "name": "Adıyaman (4. İl)",
+          "lat": 37.76,
+          "lon": 38.27
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: GÜNEYDOĞU ANADOLU KUŞAĞI (Şanlıurfa - Gaziantep - Adıyaman - Siirt - Kilis)",
+          "pts": [
+            [
+              36.8,
+              38.1
+            ],
+            [
+              42.3,
+              38.1
+            ],
+            [
+              42.1,
+              36.7
+            ],
+            [
+              36.9,
+              36.7
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "elma",
+      "name": "Elma",
+      "icon": "🍎",
+      "category": "Meyve & Yemiş",
+      "badge": "Akdeniz Bölgesi (Isparta + Antalya + Mersin ile 1. Bölge!)",
+      "region": "Akdeniz & İç Anadolu",
+      "locationText": "Isparta (Türkiye 1.'si - %25+)",
+      "lat": 37.82,
+      "lon": 30.85,
+      "elev": 980,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Akdeniz",
+        "İç Anadolu",
+        "Istisna"
+      ],
+      "exceptionNote": "BÖLGE 1.'Sİ TUZAĞI (ENGİN ERAYDIN UYARISI): Öğrenciler elmayı genellikle İç Anadolu 1. sanır; ancak ISPARTA (1.), ANTALYA (3.) ve MERSİN (5.) Akdeniz Bölgesi sınırlarında yer aldığı için BÖLGE 1.'Sİ AKDENİZ BÖLGESİ'dir! İç Anadolu ise Karaman ve Niğde ile 2. bölgedir.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Türkiye'de tek başına üretimin dörtte birini Isparta karşılar. Haritada Isparta-Antalya-Denizli-Karaman-Niğde kuşağı taranmışsa Elmadır!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (Isparta + Antalya + Mersin ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Isparta, 2. Karaman, 3. Antalya, 4. Denizli, 5. Mersin / Niğde / Kayseri"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Isparta (Eğirdir-Gelendost), Karaman, Antalya (Elmalı-Korkuteli), Denizli (Çivril), Niğde, Mersin, Kayseri (Yahyalı), Amasya"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kış soğuğuna ve çiçek donlarına EN dayanıklı meyvedir (-35°C)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Karaman (İç Anadolu - 2. İl)",
+          "lat": 37.18,
+          "lon": 33.22
+        },
+        {
+          "name": "Antalya (Elmalı - 3. İl) & Denizli (4. İl)",
+          "lat": 36.74,
+          "lon": 29.92
+        },
+        {
+          "name": "Niğde & Kayseri (Orta Anadolu)",
+          "lat": 37.96,
+          "lon": 34.68
+        },
+        {
+          "name": "Amasya (Misket Elması)",
+          "lat": 40.65,
+          "lon": 35.83
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: GÖLLER YÖRESİ & ORTA TOROSLAR (Isparta - Karaman - Antalya - Denizli - Niğde - Mersin)",
+          "pts": [
+            [
+              29.2,
+              38.4
+            ],
+            [
+              35,
+              38.3
+            ],
+            [
+              34.8,
+              36.6
+            ],
+            [
+              29.3,
+              36.7
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "mercimek",
+      "name": "Kırmızı & Yeşil Mercimek",
+      "icon": "🫘",
+      "category": "Baklagiller",
+      "badge": "Güneydoğu Anadolu (Kırmızı 1. Bölge) & İç Anadolu (Yeşil 1. Bölge)",
+      "region": "Güneydoğu Anadolu & İç Anadolu",
+      "locationText": "Şanlıurfa (Kırmızı 1.) / Yozgat (Yeşil 1.!)",
+      "lat": 37.55,
+      "lon": 39.5,
+      "elev": 640,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Güneydoğu Anadolu",
+        "İç Anadolu",
+        "GAP",
+        "Istisna"
+      ],
+      "exceptionNote": "ÖSYM GAP İSTİSNASI: Kırmızı mercimek Güneydoğu Anadolu'nun (%95+) ürünüdür; ancak GAP ile sulamaya açılan ovalarda çiftçiler daha çok gelir getiren pamuk ve mısıra geçtiği için Kırmızı Mercimeğin ekim alanı daralmıştır! Yeşil mercimekte ise İç Anadolu (%85+) ve YOZGAT 1. sıradadır.",
+      "kpssNote": "ENGİN ERAYDIN ŞİFRESİ: 'Güneydoğu çok sıcak olduğu için mercimek sıcaktan kızarmış (Kırmızı Mercimek = Urfa/Diyarbakır); İç Anadolu daha serin olduğu için yeşil kalmış (Yeşil Mercimek = Yozgat/Konya)!'",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Güneydoğu Anadolu (Kırmızı 1. Bölge) & İç Anadolu (Yeşil 1. Bölge)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Kırmızı: 1. Şanlıurfa, 2. Diyarbakır, 3. Siirt, 4. Mardin, 5. Batman | Yeşil: 1. Yozgat, 2. Konya, 3. Çorum, 4. Kırşehir, 5. Ankara"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Kırmızı Mercimek: Şanlıurfa, Diyarbakır, Siirt, Mardin, Batman | Yeşil Mercimek: Yozgat, Konya, Çorum, Kırşehir, Ankara"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Türkiye'de kuraklığa EN dayanıklı ve su isteği en az olan tarım ürünüdür"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Diyarbakır & Mardin & Siirt (Kırmızı Mercimek)",
+          "lat": 37.91,
+          "lon": 40.23
+        },
+        {
+          "name": "Yozgat (Yeşil Mercimek 1.!)",
+          "lat": 39.82,
+          "lon": 34.8
+        },
+        {
+          "name": "Konya & Kırşehir & Çorum (Yeşil Mercimek)",
+          "lat": 39.15,
+          "lon": 34.16
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "KIRMIZI MERCİMEK TARALI ALAN ('Sıcaktan Kızarmış!'): Güneydoğu Anadolu (Şanlıurfa - Diyarbakır - Mardin - Batman - Siirt)",
+          "pts": [
+            [
+              38,
+              38.2
+            ],
+            [
+              42.2,
+              38.1
+            ],
+            [
+              42,
+              36.8
+            ],
+            [
+              38,
+              36.8
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "YEŞİL MERCİMEK TARALI ALAN: İç Anadolu (Yozgat 1. - Konya - Kırşehir - Çorum - Ankara)",
+          "pts": [
+            [
+              32,
+              40.6
+            ],
+            [
+              36,
+              40.5
+            ],
+            [
+              35.8,
+              37.6
+            ],
+            [
+              32.1,
+              37.6
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "nohut_fasulye_patates",
+      "name": "Nohut, Kuru Fasulye & Patates",
+      "icon": "🥔",
+      "category": "Baklagiller",
+      "badge": "İç Anadolu Bölgesi (Üçünde de Türkiye 1.'si Bölge!)",
+      "region": "İç Anadolu",
+      "locationText": "Ankara (Nohut 1.) / Niğde (Fasulye & Patates 1.!)",
+      "lat": 38.6,
+      "lon": 34.3,
+      "elev": 1120,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "İç Anadolu",
+        "GAP"
+      ],
+      "exceptionNote": "1) NOHUT: Türkiye'de en çok üretilen baklagildir; nadası azaltmak için buğdayla 'Nöbetleşe Ekim' yapılır (1. Ankara, 2. Yozgat, 3. Kırşehir). 2) PATATES & FASULYE: Volkanik tüflü-kumlu gevşek toprakları (Erciyes-Hasandağı çevresi: Niğde, Nevşehir, Kayseri, Konya ve Afyon) çok sever; her ikisinde de NİĞDE ve KONYA zirvededir!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Bakliyat (Nohut, Yeşil Mercimek, Kuru Fasulye) ve yumrulu bitkiler (Patates, Şeker Pancarı) haritalarında İç Anadolu tam taranır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu Bölgesi (Üçünde de Türkiye 1.'si Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Nohut: 1. Ankara, 2. Yozgat, 3. Kırşehir, 4. Konya, 5. Karaman | Kuru Fasulye & Patates: 1. Niğde, 2. Konya, 3. Afyon/Kayseri/Nevşehir"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Nohut: Ankara, Yozgat, Kırşehir, Konya, Karaman | Kuru Fasulye: Niğde, Konya, Nevşehir, Karaman, Bitlis | Patates: Niğde, Konya, Afyonkarahisar (Sandıklı-Şuhut), Kayseri, Nevşehir, İzmir (Ödemiş)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Nohut yarı kurak nöbetleşe ekimde; Patates ve Fasulye ise volkanik kumlu ve sulamalı arazide"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Ankara & Yozgat & Kırşehir (Nohut 1-2-3.)",
+          "lat": 39.92,
+          "lon": 32.85
+        },
+        {
+          "name": "Niğde & Nevşehir (Fasulye & Patates 1.)",
+          "lat": 37.96,
+          "lon": 34.68
+        },
+        {
+          "name": "Konya & Karaman (2. İl)",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Afyonkarahisar (Patates 3. İl) & Kayseri",
+          "lat": 38.75,
+          "lon": 30.54
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: İÇ ANADOLU PLATOLARI & KAPADOKYA VOLKANİK KUŞAĞI (Ankara - Yozgat - Kırşehir - Niğde - Nevşehir - Konya - Afyon)",
+          "pts": [
+            [
+              30.2,
+              40.3
+            ],
+            [
+              36.2,
+              40.1
+            ],
+            [
+              35.8,
+              37.1
+            ],
+            [
+              30.3,
+              37.3
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "seracilik_sebze",
+      "name": "Seracılık (Örtü Altı) & Turfanda Sebze",
+      "icon": "🍅",
+      "category": "Meyve & Yemiş",
+      "badge": "Akdeniz Bölgesi (%80+ Pay ile 1. Bölge!)",
+      "region": "Akdeniz & Ege",
+      "locationText": "Antalya (Türkiye 1.'si - %50+) & Mersin (2.)",
+      "lat": 36.89,
+      "lon": 30.7,
+      "elev": 30,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Akdeniz",
+        "Ege",
+        "Istisna"
+      ],
+      "exceptionNote": "3 KRİTİK ÖSYM SORUSU: 1) Akdeniz'de (Antalya 1.) seracılığın gelişmesinin temel nedeni KIŞ ILIKLIĞI ve GÜNEŞLİ GÜN SAYISININ FAZLALIĞI sayesinde ısıtma maliyetinin düşük olmasıdır. 2) Doğu Karadeniz kıyıları kışın ılık olmasına rağmen GÜNEŞLENME AZ (bulutlu) olduğu için seracılık gelişmemiştir! 3) İç Batı Anadolu'da (Afyon, Denizli) kışlar soğuk olmasına rağmen JEOTERMAL sıcak su kaynaklarıyla modern seracılık yapılır!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Antalya tek başına Türkiye örtü altı (sera) üretiminin yarısını karşılar.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Akdeniz Bölgesi (%80+ Pay ile 1. Bölge!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "1. Antalya, 2. Mersin, 3. Adana, 4. Muğla (Fethiye-Seydikemer), 5. İzmir / Aydın (Jeotermal Sera)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Antalya (Kumluca-Finike-Serik), Mersin, Adana, Muğla (Fethiye), Hatay, İzmir (Dikili), Afyonkarahisar-Denizli (Jeotermal)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Kış ılıklığı + Uzun güneşlenme süresi (Isıtma ve aydınlatma maliyetinin düşüklüğü)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Mersin & Adana (2. & 3. İl)",
+          "lat": 36.8,
+          "lon": 34.63
+        },
+        {
+          "name": "Muğla (Fethiye - 4. İl)",
+          "lat": 36.62,
+          "lon": 29.11
+        },
+        {
+          "name": "Afyon - Denizli - İzmir (Jeotermal Isıtmalı Sera!)",
+          "lat": 38.45,
+          "lon": 29.1
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "1. BÖLGE TARALI ALAN: AKDENİZ KIYI ŞERİDİ (Muğla Fethiye - Antalya Kumluca - Mersin - Adana - Hatay)",
+          "pts": [
+            [
+              28.8,
+              37.1
+            ],
+            [
+              36.4,
+              37
+            ],
+            [
+              36.1,
+              35.9
+            ],
+            [
+              28.9,
+              36
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "♨️ JEOTERMAL SERA İSTİSNASI: EGE & İÇ BATI ANADOLU (Afyon - Denizli - İzmir - Aydın'da Fay Kaynaklı Sıcak Suyla Kışın Sera Isıtması!)",
+          "pts": [
+            [
+              27,
+              38.9
+            ],
+            [
+              30.8,
+              38.9
+            ],
+            [
+              30.7,
+              37.7
+            ],
+            [
+              27.1,
+              37.7
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA: DOĞU KARADENİZ'DE Kışlar Ilık Olmasına Rağmen GÜNEŞLENME SÜRESİ AZ (Bulutlu) ve Arazi Engebeli Olduğu İçin Seracılık Gelişmemiştir!",
+          "pts": [
+            [
+              38.2,
+              41.3
+            ],
+            [
+              41.8,
+              41.5
+            ],
+            [
+              41.7,
+              40.6
+            ],
+            [
+              38.3,
+              40.5
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "sigir_manda",
+      "name": "Büyükbaş: Sığır (Besi/Mera) & Manda",
+      "icon": "🐄",
+      "category": "Hayvancılık",
+      "badge": "İç Anadolu (Besi Sığır 1.) & Doğu Anadolu (Mera Sığır 1.) & Karadeniz (Manda 1.)",
+      "region": "İç Anadolu, Doğu Anadolu & Karadeniz",
+      "locationText": "Konya (Sığır 1.'si!) / Samsun (Manda 1.'si!)",
+      "lat": 37.87,
+      "lon": 32.48,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "İç Anadolu",
+        "Doğu Anadolu",
+        "Karadeniz",
+        "Marmara",
+        "Istisna"
+      ],
+      "exceptionNote": "BESİ vs MERA AYRIMI (ENGİN ERAYDIN VURGUSU): 1) Doğu Anadolu'da (Erzurum-Kars-Ardahan) yaz yağışlarıyla oluşan gür Alpin Çayırlara bağlı MERA (OTLAK) sığırcılığı yapılır. 2) Batıda ve İç Anadolu'da ise şeker pancarı küspesi ve büyükşehir pazarına bağlı AHIR (BESİ) sığırcılığı yapılır ve toplam sığır sayısında KONYA 1. İLDİR! 3) MANDA sulak/bataklık alanları sever: 1. SAMSUN, ayrıca İstanbul, Diyarbakır, Bitlis ve Kayseri!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada Samsun + İstanbul + Diyarbakır + Bitlis + Kayseri işaretliyse kesinlikle MANDA (Su Sığırı) soruluyordur!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "İç Anadolu (Besi Sığır 1.) & Doğu Anadolu (Mera Sığır 1.) & Karadeniz (Manda 1.)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Sığır: 1. Konya, 2. Erzurum, 3. İzmir, 4. Kars, 5. Balıkesir / Diyarbakır | Manda: 1. Samsun, 2. Diyarbakır, 3. İstanbul, 4. Tokat/Bitlis, 5. Kayseri"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Sığır (Besi): Konya, İzmir, Balıkesir, Afyon | Sığır (Mera): Erzurum, Kars, Ardahan, Ağrı | Manda: Samsun (Kızılırmak Deltası), Diyarbakır, İstanbul (Çatalca-Arnavutköy), Bitlis, Kayseri"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Mera sığırcılığı yaz yağışlı Alpin çayırda; Besi sığırcılığı şeker fabrikası ve pazar çevresinde; Manda sulak alanlarda"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım ve Hayvancılık Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Erzurum & Kars & Ardahan (Mera Sığır 1. Bölge)",
+          "lat": 40.3,
+          "lon": 42.1
+        },
+        {
+          "name": "İzmir & Balıkesir (Modern Besi Sığır)",
+          "lat": 38.8,
+          "lon": 27.4
+        },
+        {
+          "name": "Samsun (Manda Türkiye 1.'si!)",
+          "lat": 41.56,
+          "lon": 35.9
+        },
+        {
+          "name": "İstanbul & Diyarbakır & Bitlis & Kayseri (Manda)",
+          "lat": 41.15,
+          "lon": 28.65
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "BESİ SIĞIRCILIĞI 1. TARALI ALAN: Konya - İzmir - Balıkesir (Şeker Pancarı Küspesi & Pazar Yakınlığı)",
+          "pts": [
+            [
+              31.5,
+              38.9
+            ],
+            [
+              34.2,
+              38.8
+            ],
+            [
+              34,
+              37.1
+            ],
+            [
+              31.6,
+              37.1
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "MERA SIĞIRCILIĞI TARALI ALAN: ERZURUM - KARS - ARDAHAN (Yaz Yağışları ve Alpin Çayırlar)",
+          "pts": [
+            [
+              40.5,
+              41.3
+            ],
+            [
+              43.7,
+              41.2
+            ],
+            [
+              43.5,
+              39.5
+            ],
+            [
+              40.6,
+              39.6
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🐃 MANDA TARALI ALANLARI: Samsun (Bafra 1.) - İstanbul - Diyarbakır - Bitlis - Kayseri (Sulak/Bataklık Alanlar)",
+          "pts": [
+            [
+              35.2,
+              41.8
+            ],
+            [
+              37,
+              41.5
+            ],
+            [
+              36.9,
+              40.8
+            ],
+            [
+              35.3,
+              40.9
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "koyun_keci",
+      "name": "Küçükbaş: Koyun, Kıl Keçisi & Tiftik Keçisi",
+      "icon": "🐑",
+      "category": "Hayvancılık",
+      "badge": "Doğu Anadolu & İç Anadolu (Koyun) | Akdeniz (Kıl Keçisi) | İç Anadolu (Tiftik)",
+      "region": "Doğu Anadolu, İç Anadolu & Akdeniz",
+      "locationText": "Van (Koyun 1. - 'Number Van'!) / Mersin (Kıl Keçisi 1.) / Ankara (Tiftik 1.)",
+      "lat": 38.5,
+      "lon": 43.38,
+      "elev": 1720,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Doğu Anadolu",
+        "İç Anadolu",
+        "Akdeniz",
+        "Istisna"
+      ],
+      "exceptionNote": "ENGİN ERAYDIN ŞİFRELERİ: 1) KOYUN: Bozkır bitki örtüsüyle birebir örtüşür; 1. VAN ('Number One = Number Van!'), 2. Konya, 3. Şanlıurfa'dır. Doğu ve Batı Karadeniz kıyılarında koyun çok azdır! İnce yünlü MERİNOS koyunu ise Bursa-Balıkesir (Güney Marmara)'dedir. 2) KIL KEÇİSİ: Maki ve çalı kemirdiği için engebeli TOROSLAR KUŞAĞINDA (Antalya-Mersin-Adana'dan Siirt-Şırnak'a kadar) yoğunlaşır; 1. MERSİN'dir. 3) TİFTİK (ANGORA) KEÇİSİ: Sadece ANKARA (1.) ve SİİRT-ŞIRNAK (2.) çevresinde yoğunlaşır!",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada sadece Ankara ve Siirt çevresi taranmışsa Tiftik Keçisi; Toroslar yayı taranmışsa Kıl Keçisi; Van + Konya + Urfa + Bursa taranmışsa Koyundur!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Doğu Anadolu & İç Anadolu (Koyun) | Akdeniz (Kıl Keçisi) | İç Anadolu (Tiftik)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Koyun: 1. Van, 2. Konya, 3. Şanlıurfa, 4. Diyarbakır/Ankara, 5. Balıkesir/Bursa (Merinos) | Kıl Keçisi: 1. Mersin, 2. Antalya, 3. Adana, 4. Şırnak/Siirt | Tiftik: 1. Ankara, 2. Siirt"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Koyun: Van, Konya, Şanlıurfa, Ankara, Ağrı, Muş, Balıkesir-Bursa (Merinos) | Kıl Keçisi: Mersin, Antalya, Adana, Kahramanmaraş, Şırnak, Siirt | Tiftik (Angora): Ankara, Siirt, Eskişehir"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Koyun bozkır (step) ve düz ovada; Kıl keçisi dağlık maki/çalılıkta (Toroslar); Merinos Güney Marmara'da"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım ve Hayvancılık Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Konya & Ankara & Şanlıurfa (Bozkır Koyun)",
+          "lat": 37.87,
+          "lon": 32.48
+        },
+        {
+          "name": "Bursa & Balıkesir (Merinos Koyunu)",
+          "lat": 40.18,
+          "lon": 29.06
+        },
+        {
+          "name": "Mersin & Antalya & Adana (Toroslar Kıl Keçisi 1.)",
+          "lat": 36.8,
+          "lon": 34.63
+        },
+        {
+          "name": "Ankara & Siirt (Tiftik / Angora Keçisi 1-2.)",
+          "lat": 39.92,
+          "lon": 32.85
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "KOYUN TARALI ALAN: Van Gölü Havzası ('Number Van' 1.) & İç Anadolu - Güneydoğu Bozkırları",
+          "pts": [
+            [
+              31.5,
+              39.8
+            ],
+            [
+              44.2,
+              39.5
+            ],
+            [
+              44,
+              37
+            ],
+            [
+              31.6,
+              37.2
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "KIL KEÇİSİ TARALI ALAN: TOROS DAĞLARI KUŞAĞI (Antalya - Mersin 1. - Adana - Maraş - Siirt - Şırnak)",
+          "pts": [
+            [
+              29.8,
+              37.8
+            ],
+            [
+              43,
+              38
+            ],
+            [
+              42.8,
+              36.2
+            ],
+            [
+              30,
+              36.2
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🐐 TİFTİK (ANGORA) KEÇİSİ ÖZEL ALANI: ANKARA (1.) ve SİİRT-ŞIRNAK (2.) — Dünyaya Ankara'dan Yayılan Endemik Tür!",
+          "pts": [
+            [
+              31.5,
+              40.4
+            ],
+            [
+              33.6,
+              40.4
+            ],
+            [
+              33.5,
+              39.2
+            ],
+            [
+              31.6,
+              39.2
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ İSTİSNA: DOĞU ve BATI KARADENİZ KIYILARINDA (Gür Orman ve Uzun Çayır Nedeniyle) Koyun Yetiştiriciliği Çok Azdır!",
+          "pts": [
+            [
+              31.5,
+              41.8
+            ],
+            [
+              41.8,
+              41.5
+            ],
+            [
+              41.6,
+              40.7
+            ],
+            [
+              31.6,
+              40.8
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "aricilik_ipek_kumes",
+      "name": "Arıcılık, İpek Böceği, Kümes & Balıkçılık",
+      "icon": "🐝",
+      "category": "Hayvancılık",
+      "badge": "Karadeniz & Ege (Arıcılık/Balıkçılık) | Marmara & Ege (Kümes) | Güneydoğu (İpek)",
+      "region": "Karadeniz, Ege, Marmara & Güneydoğu",
+      "locationText": "Ordu-Adana-Muğla (Bal) / Diyarbakır (İpek 1.) / Manisa-Balıkesir (Kümes)",
+      "lat": 37.21,
+      "lon": 28.36,
+      "elev": 660,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Karadeniz",
+        "Ege",
+        "Marmara",
+        "Güneydoğu Anadolu",
+        "Istisna"
+      ],
+      "exceptionNote": "ENGİN ERAYDIN 4 KRİTİK İSTİSNA: 1) ARICILIK: Bitki çeşitliliği olan dağlık alanlarda (1. Ordu, 2. Adana, 3. Muğla, Sivas, Siirt) gelişmiştir; ormanın az ve tarım ilaçlamasının yoğun olduğu Konya Ovası ve Trakya'da azdır! 2) İPEK BÖCEĞİ: Eskiden Bursa 1. iken günümüzde 1. DİYARBAKIR, 2. ANTALYA, ardından Ankara-Bilecik-Bolu gelir! 3) KÜMES HAYVANCILIĞI: İklimden etkilenmez! Nüfusun yoğun olduğu batıda (Manisa, Balıkesir, Sakarya, Bolu; yumurtada Afyon ve Konya) toplanmıştır; Doğu ve Güneydoğu'da en azdır. 4) BALIKÇILIK: Deniz balıkçılığında Karadeniz (%75), kültür balıkçılığında (çipura/levrek) MUĞLA 1. sıradadır.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada Diyarbakır 1. ve Antalya 2. olarak işaretlenmişse hiç düşünme İpek Böcekçiliği işaretle!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Karadeniz & Ege (Arıcılık/Balıkçılık) | Marmara & Ege (Kümes) | Güneydoğu (İpek)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Arıcılık: 1. Ordu, 2. Adana, 3. Muğla (Çam Balı), 4. Sivas, 5. Siirt (Pervari) | İpek Böceği: 1. Diyarbakır, 2. Antalya, 3. Ankara/Bilecik/Bolu | Kümes: Manisa, Balıkesir, Sakarya, Bolu, Afyon"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Arıcılık: Ordu, Adana, Muğla, Sivas, Siirt, Hakkari, Kars, Rize (Anzer) | İpek: Diyarbakır (Kulp), Antalya (Alanya), Bilecik, Bursa | Kümes: Manisa, Balıkesir, Bolu, Sakarya, Ankara, Konya (Yumurta) | Balıkçılık: Karadeniz (%75 Deniz), Muğla (Kültür 1.)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Arıcılık floraya/engebeye; İpek böceği dut ağacına; Kümes hayvancılığı ise tamamen NÜFUS/PAZAR yakınlığına bağlıdır"
+        }
+      ],
+      "links": [
+        {
+          "title": "Engin Eraydın 2026 TÜİK Tarım ve Hayvancılık Haritaları",
+          "url": "https://www.youtube.com/watch?v=QhL9QQy7ISA"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Ordu (Bal 1.) & Adana (2.) & Sivas & Siirt",
+          "lat": 40.98,
+          "lon": 37.88
+        },
+        {
+          "name": "Diyarbakır (İpek Böceği 1.!) & Antalya (2.)",
+          "lat": 37.91,
+          "lon": 40.23
+        },
+        {
+          "name": "Manisa - Balıkesir - Sakarya - Bolu (Kümes Hayvancılığı)",
+          "lat": 39.65,
+          "lon": 27.88
+        },
+        {
+          "name": "Trabzon-Rize (Deniz Balıkçılığı) & Muğla (Kültür Balıkçılığı 1.)",
+          "lat": 41,
+          "lon": 39.72
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "ARICILIK TARALI ALANLARI: Dağlık ve Çiçekli Bölgeler (Ordu 1. - Adana 2. - Muğla Menteşe 3. - Sivas - Siirt - Hakkari)",
+          "pts": [
+            [
+              36.5,
+              41.3
+            ],
+            [
+              40.8,
+              41.2
+            ],
+            [
+              40.5,
+              39.5
+            ],
+            [
+              36.6,
+              39.6
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "KÜMES HAYVANCILIĞI TARALI ALAN: Batıdaki Büyükşehir Pazar Çevresi (Manisa - Balıkesir - Bursa - Sakarya - Bolu - Afyon)",
+          "pts": [
+            [
+              27,
+              41
+            ],
+            [
+              31.8,
+              40.9
+            ],
+            [
+              31.5,
+              38.3
+            ],
+            [
+              27.1,
+              38.4
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🐛 İPEK BÖCEĞİ LİDERLERİ: 1. DİYARBAKIR (Kulp), 2. ANTALYA, 3. Ankara - Bilecik - Bolu",
+          "pts": [
+            [
+              39.6,
+              38.5
+            ],
+            [
+              41.3,
+              38.5
+            ],
+            [
+              41.2,
+              37.5
+            ],
+            [
+              39.6,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "forbidden",
+          "label": "⛔ ARICILIK İSTİSNASI: İÇ ANADOLU DÜZLÜKLERİ (Konya-Aksaray) ve TRAKYA'da (Orman Azlığı ve Tarımsal İlaçlama Nedeniyle) Arıcılık Azdır!",
+          "pts": [
+            [
+              31.8,
+              39
+            ],
+            [
+              34.5,
+              38.9
+            ],
+            [
+              34.4,
+              37.4
+            ],
+            [
+              31.9,
+              37.4
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "bor_maden",
+      "name": "Bor Mineralleri (%73 Dünya 1.), Mermer & Fosfat",
+      "icon": "💎",
+      "category": "Maden & Enerji",
+      "badge": "Güney Marmara & İç Batı Anadolu (Bor %100 Bu Havzada!)",
+      "region": "Marmara, Ege & İç Anadolu",
+      "locationText": "Eskişehir (Kırka) & Balıkesir (Bigadiç) & Kütahya (Emet) & Bursa (Kestelek)",
+      "lat": 39.28,
+      "lon": 30.18,
+      "elev": 850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Marmara",
+        "Ege",
+        "İç Anadolu"
+      ],
+      "exceptionNote": "KPSS MADEN İSTİSNALARI: 1) BOR ('B-E-B-ek'): Dünya rezervinin %73'ü sadece Balıkesir, Eskişehir, Bursa ve Kütahya dörtgenindedir! Bandırma'da borik asit fabrikası olduğu için ihracat limanı Bandırma'dır. 2) MERMER: Türkiye'nin maden ihracatında döviz getirisi 1. sırada olan doğal taştır (Afyon, Marmara Adası, Denizli, Elazığ). 3) FOSFAT: Tarımsal gübre hammaddesidir; Mardin Mazıdağı'nda çıkarılır ama tüketimi karşılamadığı için ithal edilir.",
+      "kpssNote": "ENGİN ERAYDIN HARİTA NOTU: Haritada Güney Marmara - İç Batı Anadolu dörtgeni (Balıkesir-Bursa-Kütahya-Eskişehir) taranmışsa kesinlikle BOR madenidir!",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Güney Marmara & İç Batı Anadolu (Bor %100 Bu Havzada!)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Bor Şifresi 'B-E-B-ek': 1. Eskişehir (Kırka), 2. Balıkesir (Bigadiç/Susurluk), 3. Kütahya (Emet), 4. Bursa (Kestelek) | Fosfat: Mardin (Mazıdağı)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Bor: Eskişehir (Kırka), Balıkesir (Bigadiç-Susurluk-Bandırma), Kütahya (Emet), Bursa (Mustafakemalpaşa-Kestelek) | Mermer: Afyon, Balıkesir (Marmara Adası), Elazığ (Vişne) | Fosfat: Mardin (Mazıdağı) | Trona: Ankara (Beypazarı-Kazan)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "3. Jeolojik Zaman (Tersiyer) kapalı göl havzalarında oluşmuş stratejik madenler"
+        }
+      ],
+      "links": [
+        {
+          "title": "Türkiye'nin Ekonomik Coğrafyası",
+          "url": "https://www.derscalisiyorum.com.tr/cografya-konu-anlatimi/turkiyenin-ekonomik-cografyasi.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Balıkesir (Bigadiç & Bandırma Bor İşleme)",
+          "lat": 39.65,
+          "lon": 27.88
+        },
+        {
+          "name": "Kütahya (Emet) & Bursa (Kestelek)",
+          "lat": 39.42,
+          "lon": 29.98
+        },
+        {
+          "name": "Afyonkarahisar (Mermer 1.) & Ankara Beypazarı (Trona)",
+          "lat": 38.75,
+          "lon": 30.54
+        },
+        {
+          "name": "Mardin - Mazıdağı (Fosfat Gübre Tesisi!)",
+          "lat": 37.47,
+          "lon": 40.48
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "BOR HAVZASI TARALI ALAN ('B-E-B-ek'): Balıkesir - Eskişehir - Bursa - Kütahya Dörtgeni (Dünya Rezervinin %73'ü!)",
+          "pts": [
+            [
+              27.6,
+              40.3
+            ],
+            [
+              31.2,
+              40.1
+            ],
+            [
+              31,
+              38.8
+            ],
+            [
+              27.7,
+              38.9
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🧪 FOSFAT İSTİSNASI: MARDİN - MAZIDAĞI (Suni Gübre Hammaddesi Çıkarılan ve İşlenen Merkez)",
+          "pts": [
+            [
+              39.8,
+              37.8
+            ],
+            [
+              41.2,
+              37.8
+            ],
+            [
+              41.1,
+              37.1
+            ],
+            [
+              39.8,
+              37.1
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "demir_bakir",
+      "name": "Demir, Bakır, Krom & Boksit (Metalik Madenler)",
+      "icon": "⛏️",
+      "category": "Maden & Enerji",
+      "badge": "Doğu Anadolu (Yukarı Fırat - Maden Çeşitliliği 1.!) & Karadeniz (Bakır)",
+      "region": "Doğu Anadolu & Karadeniz",
+      "locationText": "Sivas-Malatya (Demir) / Artvin-Kastamonu-Elazığ (Bakır & Krom)",
+      "lat": 39.37,
+      "lon": 38.11,
+      "elev": 1250,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Doğu Anadolu",
+        "Karadeniz",
+        "Istisna"
+      ],
+      "exceptionNote": "HAMMADDE ≠ FABRİKA İSTİSNALARI (ÖSYM BANKO!): 1) SAMSUN'da bakır madeni ÇIKMAZ; ancak Karadeniz'in en gelişmiş limanı olduğu için Kastamonu Küre ve Artvin Murgul'dan gelen bakırlar Samsun Karadeniz Bakır İşletmeleri'nde işlenir! 2) ZONGULDAK (Ereğli) ve KARABÜK'te demir madeni ÇIKMAZ; ancak demiri eritecek Taşkömürü (Enerji Kaynağı) orada olduğu için demir-çelik fabrikası oraya kurulmuştur! 3) İSKENDERUN (Hatay)'da ne demir ne taşkömürü çıkar; tamamen LİMAN/ULAŞIM avantajıyla Türkiye'nin en büyük demir-çelik tesisi kurulmuştur! 4) ANTALYA'da krom az çıkmasına rağmen ulaşım ve enerjiyle Ferrokrom tesisi kurulmuştur (Diğeri Elazığ Guleman).",
+      "kpssNote": "ENGİN ERAYDIN ŞİFRESİ: Maden çeşitliliği en fazla olan bölge Doğu Anadolu, bölüm Yukarı Fırat, il ise ELAZIĞ'dır! Boksit (Alüminyum) ise Konya Seydişehir'de çıkarılıp işlenir.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Doğu Anadolu (Yukarı Fırat - Maden Çeşitliliği 1.!) & Karadeniz (Bakır)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Demir ('Sa-M-B-A'): Sivas (Divriği), Malatya (Hekimhan), Balıkesir, Adana | Bakır ('KADER'): Kastamonu (Küre), Artvin (Murgul), Diyarbakır (Ergani), Elazığ (Maden), Rize (Çayeli)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Demir: Sivas (Divriği), Malatya (Hekimhan-Hasançelebi) | Bakır: Kastamonu (Küre), Artvin (Murgul), Rize (Çayeli), Elazığ (Maden), Diyarbakır (Ergani) | Krom: Elazığ (Guleman), Muğla (Fethiye-Köyceğiz) | Boksit: Konya (Seydişehir), Antalya (Akseki)"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Metalürji sanayisi hammaddeleri; enerji kaynağına veya limana göre işlenir"
+        }
+      ],
+      "links": [
+        {
+          "title": "Türkiye'nin Ekonomik Coğrafyası",
+          "url": "https://www.derscalisiyorum.com.tr/cografya-konu-anlatimi/turkiyenin-ekonomik-cografyasi.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Artvin (Murgul) & Rize (Çayeli) & Kastamonu (Küre) - Bakır",
+          "lat": 41.26,
+          "lon": 41.56
+        },
+        {
+          "name": "Elazığ (Maden/Guleman - Bakır & Krom & Kurşun)",
+          "lat": 38.67,
+          "lon": 39.22
+        },
+        {
+          "name": "Konya (Seydişehir - Boksit/Alüminyum) & Antalya (Akseki)",
+          "lat": 37.41,
+          "lon": 31.84
+        },
+        {
+          "name": "Samsun (Bakır Çıkmaz, Liman İzabe Tesisi Var!)",
+          "lat": 41.28,
+          "lon": 36.33
+        },
+        {
+          "name": "Karabük & Ereğli & İskenderun (Demir-Çelik Fabrikaları!)",
+          "lat": 41.2,
+          "lon": 32.62
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "DEMİR & KROM & BAKIR ANA HAVZASI: Yukarı Fırat (Sivas Divriği - Malatya Hekimhan - Elazığ Maden/Guleman - Ergani)",
+          "pts": [
+            [
+              36.8,
+              40
+            ],
+            [
+              40.6,
+              39.8
+            ],
+            [
+              40.4,
+              37.9
+            ],
+            [
+              36.9,
+              38
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "KARADENİZ BAKIR HAVZASI ('KADER'): Kastamonu (Küre) & Artvin (Murgul) - Rize (Çayeli)",
+          "pts": [
+            [
+              40.2,
+              41.6
+            ],
+            [
+              42.2,
+              41.5
+            ],
+            [
+              42,
+              40.7
+            ],
+            [
+              40.2,
+              40.7
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "🏭 FABRİKA ≠ MADEN İSTİSNASI: Samsun'da Bakır, Karabük-Ereğli-İskenderun'da Demir ÇIKMAZ; Ulaşım/Liman ve Enerji İçin Fabrikası Vardır!",
+          "pts": [
+            [
+              31.2,
+              41.7
+            ],
+            [
+              36.6,
+              41.7
+            ],
+            [
+              36.5,
+              41
+            ],
+            [
+              31.3,
+              41
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    },
+    {
+      "id": "enerji_petrol_komur",
+      "name": "Petrol, Doğalgaz, Taşkömürü, Linyit & Jeotermal",
+      "icon": "⚡",
+      "category": "Maden & Enerji",
+      "badge": "Güneydoğu (Petrol %100) | Batı Karadeniz (Taşkömürü %100) | Ege (Jeotermal %100)",
+      "region": "Güneydoğu Anadolu, Karadeniz & Ege",
+      "locationText": "Şırnak-Batman (Petrol) / Zonguldak (Taşkömürü) / Aydın (Jeotermal 1.)",
+      "lat": 37.88,
+      "lon": 41.13,
+      "elev": 650,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Güneydoğu Anadolu",
+        "Karadeniz",
+        "Ege",
+        "Istisna"
+      ],
+      "exceptionNote": "ENERJİ COĞRAFYASI İSTİSNALARI: 1) PETROL RAFİNERİLERİ: Hammaddeye (petrol kuyularına) yakın kurulan TEK rafineri BATMAN rafinerisidir! İzmit (İpraş), İzmir (Aliağa & STAR) ve Kırıkkale (Orta Anadolu) rafinerilerinde petrol çıkmaz, ulaşım/pazar/güvenlik için kurulmuştur (Mersin Ataş ise artık depolama tesisidir!). 2) JEOTERMAL ELEKTRİK santrallerinin tamamı kırıklı (horst-graben) fay yapısından dolayı EGE BÖLGESİ'ndedir (1. Aydın, 2. Denizli). 3) TAŞKÖMÜRÜ sadece Batı Karadeniz'de (Zonguldak-Bartın) çıkarılır.",
+      "kpssNote": "Şırnak Gabar Dağı keşfiyle Şırnak ve Batman Türkiye petrol üretiminin kalbidir; Karadeniz Sakarya Gaz Sahası ise Zonguldak Filyos'tan karaya çıkarılmaktadır.",
+      "details": [
+        {
+          "label": "1. Bölge",
+          "value": "Güneydoğu (Petrol %100) | Batı Karadeniz (Taşkömürü %100) | Ege (Jeotermal %100)"
+        },
+        {
+          "label": "İlk 5 / Merkezler",
+          "value": "Petrol: 1. Şırnak (Gabar) & Batman (Raman), 2. Adıyaman, 3. Diyarbakır | Taşkömürü: Zonguldak-Bartın | Linyit: K.Maraş (Afşin-Elbistan), Manisa (Soma), Muğla (Yatağan), Kütahya (Tunçbilek) | Jeotermal: 1. Aydın (Germencik), 2. Denizli (Sarayköy)"
+        },
+        {
+          "label": "Diğer İller",
+          "value": "Petrol: Şırnak (Gabar), Batman (Raman), Adıyaman, Diyarbakır | Rafineriler: İzmit (TÜPRAŞ), İzmir (Aliağa & STAR), Kırıkkale (Orta Anadolu), Batman | Doğalgaz: Zonguldak (Filyos-Sakarya Gaz Sahası), Kırklareli (Hamitabat), Tekirdağ (Hayrabolu) | Jeotermal: Aydın, Denizli, Manisa, Çanakkale"
+        },
+        {
+          "label": "İklim & Şartlar",
+          "value": "Taşkömürü 1. Zaman (Paleozoik); Linyit, Petrol, Doğalgaz ve Jeotermal 3. Zaman (Tersiyer)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Türkiye'nin Ekonomik Coğrafyası",
+          "url": "https://www.derscalisiyorum.com.tr/cografya-konu-anlatimi/turkiyenin-ekonomik-cografyasi.html"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": [
+        {
+          "name": "Zonguldak (Taşkömürü & Filyos Karadeniz Doğalgazı)",
+          "lat": 41.45,
+          "lon": 31.79
+        },
+        {
+          "name": "K.Maraş (Afşin-Elbistan En Büyük Linyit Havzası)",
+          "lat": 38.2,
+          "lon": 37.18
+        },
+        {
+          "name": "Aydın (Germencik) & Denizli (Sarayköy) - Jeotermal %100 Ege!",
+          "lat": 37.87,
+          "lon": 27.6
+        },
+        {
+          "name": "İzmit, İzmir (Aliağa) & Kırıkkale (Petrol Çıkmaz, Rafineri Var!)",
+          "lat": 40.76,
+          "lon": 29.94
+        }
+      ],
+      "hatchZones": [
+        {
+          "type": "primary",
+          "label": "PETROL HAVZASI TARALI ALAN (%100 Güneydoğu): Batman (Raman) - Şırnak (Gabar) - Adıyaman - Diyarbakır",
+          "pts": [
+            [
+              38,
+              38.3
+            ],
+            [
+              43,
+              38.1
+            ],
+            [
+              42.8,
+              37.1
+            ],
+            [
+              38.1,
+              37.2
+            ]
+          ]
+        },
+        {
+          "type": "secondary",
+          "label": "JEOTERMAL ENERJİ TARALI ALAN (%100 Batı Anadolu Kırıklı Fay Hattı): Aydın - Denizli - Manisa - İzmir",
+          "pts": [
+            [
+              26.8,
+              39
+            ],
+            [
+              29.6,
+              38.9
+            ],
+            [
+              29.5,
+              37.4
+            ],
+            [
+              26.9,
+              37.5
+            ]
+          ]
+        },
+        {
+          "type": "exception",
+          "label": "⛏️ TAŞKÖMÜRÜ & DOĞALGAZ ÖZEL HAVZASI: Zonguldak - Bartın (1. Zaman Taşkömürü & Filyos Karadeniz Gazı)",
+          "pts": [
+            [
+              31.2,
+              41.9
+            ],
+            [
+              32.9,
+              41.9
+            ],
+            [
+              32.8,
+              41.1
+            ],
+            [
+              31.2,
+              41.1
+            ]
+          ]
+        }
+      ],
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "ekonomi-q-1",
+      "question": "1. Akarsu boylarındaki su dolu tavalarda yetiştirilen, sivrisinek üremesi ve SITMA hastalığı riski nedeniyle yerleşim alanları yakınında ekimi DEVLET KONTROLÜNDE olan ve Edirne'nin (Meriç-Ergene) tek başına üretimin yarısından fazlasını karşıladığı tarım ürünü hangisidir?",
+      "options": [
+        "A) Mısır",
+        "B) Çeltik (Pirinç)",
+        "C) Ayçiçeği",
+        "D) Şeker Pancarı",
+        "E) Soya Fasulyesi"
+      ],
+      "answer": 1,
+      "itemId": "pirinc",
+      "explanation": "Çeltik (Pirinç), durgun sularda sıtma riski oluşturduğu için sağlık gerekçesiyle devlet kontrolündedir ve Edirne (Meriç-Ergene havzası) üretimde açık ara 1. sıradadır."
+    },
+    {
+      "id": "ekonomi-q-2",
+      "question": "2. GAP (Güneydoğu Anadolu Projesi) öncesinde üretimde Ege Bölgesi 1. sırada iken, Atatürk Barajı ve sulama tünellerinin devreye girmesiyle Güneydoğu Anadolu'nun (özellikle Şanlıurfa'nın) 1. sıraya yükseldiği, ayrıca Iğdır Ovası'nda mikroklima olarak yetişen sanayi bitkisi hangisidir?",
+      "options": [
+        "A) Tütün",
+        "B) Kırmızı Mercimek",
+        "C) Pamuk",
+        "D) Şeker Pancarı",
+        "E) Yer Fıstığı"
+      ],
+      "answer": 2,
+      "itemId": "pamuk",
+      "explanation": "Pamuk yüksek yaz sıcaklığı ve tabandan sulama ister. GAP ile birlikte Şanlıurfa Türkiye pamuk üretiminin yaklaşık %40-45'ini karşılayarak liderliğe yerleşmiştir."
+    },
+    {
+      "id": "ekonomi-q-3",
+      "question": "3. Türkiye'nin iklim ve toprak koşullarına genel olarak uyum sağlamasına rağmen, kalitenin korunması amacıyla DEVLET KONTROLÜNDE tutulan ve devlet politikası gereği İÇ ANADOLU BÖLGESİ'NDE HİÇ YETİŞTİRİLMEYEN sanayi bitkisi hangisidir?",
+      "options": [
+        "A) Haşhaş",
+        "B) Şeker Pancarı",
+        "C) Ayçiçeği",
+        "D) Tütün",
+        "E) Nohut"
+      ],
+      "answer": 3,
+      "itemId": "tutun",
+      "explanation": "Tütün, Türk tütününün kalitesinin düşmemesi için devlet kontrolündedir ve İç Anadolu Bölgesi'nde üretimi yapılmayan tek sanayi bitkisidir."
+    },
+    {
+      "id": "ekonomi-q-4",
+      "question": "4. Hasat edildikten sonra çabuk bozulduğu için fabrikaları üretim alanlarının hemen yanına kurulan, KOTA nedeniyle devlet kontrolünde olan ve küspesi hayvan yemi olarak kullanıldığı için fabrikalarının çevresinde BESİ HAYVANCILIĞININ geliştiği ürün hangisidir?",
+      "options": [
+        "A) Buğday",
+        "B) Şeker Pancarı",
+        "C) Pamuk",
+        "D) Ayçiçeği",
+        "E) Mısır"
+      ],
+      "answer": 1,
+      "itemId": "seker_pancari",
+      "explanation": "Şeker pancarı çabuk bozulur, kotalıdır, Konya 1. sıradadır ve küspesi hayvan yemi olduğu için şeker fabrikalarının çevresinde besi/ahır hayvancılığı gelişmiştir."
+    },
+    {
+      "id": "ekonomi-q-5",
+      "question": "5. Kış ılıklığı isteyen tipik Akdeniz iklimi bitkisi olup, Çoruh Vadisi'nde (Artvin-Yusufeli) fön rüzgarları etkisiyle MİKROKLİMA olarak da yetişen ve 'var yılı / yok yılı' şeklinde devirli üretim gösteren ürün hangisidir?",
+      "options": [
+        "A) Fındık",
+        "B) Zeytin",
+        "C) İncir",
+        "D) Kivi",
+        "E) Kayısı"
+      ],
+      "answer": 1,
+      "itemId": "zeytin",
+      "explanation": "Zeytin devirli üretim gösterir, sofralıkta Manisa/Güney Marmara, yağlıkta Aydın/Kıyı Ege öndedir ve Artvin Yusufeli'nde mikroklima olarak yetişir."
+    },
+    {
+      "id": "ekonomi-q-6",
+      "question": "6. Cumhuriyet'in ilanından sonra Zihni Derin'in girişimleriyle üretimine başlanan, kireçsiz yıkanmış asitli toprak ve her mevsim yağış isteyen, Türkiye'de ekim alanı en dar olan ve tamamı Doğu Karadeniz'de yetişen ürün hangisidir?",
+      "options": [
+        "A) Fındık",
+        "B) Kivi",
+        "C) Çay",
+        "D) Kenevir",
+        "E) Mısır"
+      ],
+      "answer": 2,
+      "itemId": "cay",
+      "explanation": "Çay, Türkiye'de sadece Doğu Karadeniz kıyı kuşağında (1. Rize) yetişir, Cumhuriyet sonrası üründür ve kalite nedeniyle devlet kontrolündedir."
+    },
+    {
+      "id": "ekonomi-q-7",
+      "question": "7. Türkiye'deki tarım ürünleri arasında kuraklığa en dayanıklı olanlardan biri olmasına rağmen, GAP ile sulamanın yaygınlaşması sonucunda çiftçilerin pamuk ve mısıra yönelmesiyle Güneydoğu Anadolu'daki ekim alanı oransal olarak daralan ürün hangisidir?",
+      "options": [
+        "A) Kırmızı Mercimek",
+        "B) Antep Fıstığı",
+        "C) Soya Fasulyesi",
+        "D) Yer Fıstığı",
+        "E) Mısır"
+      ],
+      "answer": 0,
+      "itemId": "mercimek",
+      "explanation": "Kırmızı mercimek kuraklığa çok dayanıklıdır; ancak GAP ile sulamaya geçilen tarlalarda çiftçiler ekonomik getirisi daha yüksek olan pamuk ve mısır ekmeye başlamıştır."
+    },
+    {
+      "id": "ekonomi-q-8",
+      "question": "8. Türkiye'nin dünya üretiminin ve ihracatının yaklaşık %65-70'ini tek başına karşıladığı, Karadeniz ikliminin tanıtıcı ürünü olup Ordu, Samsun, Sakarya ve Giresun'da yoğunlaşan ürün hangisidir?",
+      "options": [
+        "A) Kayısı",
+        "B) İncir",
+        "C) Fındık",
+        "D) Üzüm",
+        "E) Elma"
+      ],
+      "answer": 2,
+      "itemId": "findik",
+      "explanation": "Fındık üretiminde Türkiye dünya lideridir; Ordu 1. sırada yer alır, Batı Karadeniz/Doğu Marmara'da ise Sakarya ve Düzce önemli üretim merkezleridir."
+    },
+    {
+      "id": "ekonomi-q-9",
+      "question": "9. Doğal yetişme alanı yaz yağışlarından dolayı Karadeniz Bölgesi olmasına rağmen, sulama projeleri (KOP ve GAP) ve yem/yağ sanayisi talebi nedeniyle ticari üretimde Konya ve Adana'nın ilk sıralarda yer aldığı tahıl hangisidir?",
+      "options": [
+        "A) Arpa",
+        "B) Buğday",
+        "C) Mısır",
+        "D) Çavdar",
+        "E) Yulaf"
+      ],
+      "answer": 2,
+      "itemId": "misir",
+      "explanation": "Mısır doğal olarak Karadeniz'de yetişse de, Karadeniz'de iç tüketim amaçlıdır; sulamayla Konya (1.) ve Adana/Mardin/Şanlıurfa ticari üretimde zirvededir."
+    },
+    {
+      "id": "ekonomi-q-10",
+      "question": "10. Dünya kuru üretiminde ve ihracatında Türkiye'nin 1. sırada olduğu, Malatya Ovası'nın tek başına üretimin yarısından fazlasını karşıladığı ve ilkbahar geç donlarına çok duyarlı olan meyve hangisidir?",
+      "options": [
+        "A) Elma",
+        "B) Kayısı",
+        "C) Üzüm",
+        "D) İncir",
+        "E) Antep Fıstığı"
+      ],
+      "answer": 1,
+      "itemId": "kayisi",
+      "explanation": "Kayısıda Malatya açık ara 1. sıradadır; sofralık erkenci (turfanda) kayısıda ise Mersin (Mut) öne çıkar."
+    },
+    {
+      "id": "ekonomi-q-11",
+      "question": "11. Dünya rezervlerinin yaklaşık %73'ünün Türkiye'de bulunduğu, Eskişehir (Kırka), Balıkesir (Bigadiç-Susurluk), Kütahya (Emet) ve Bursa (Kestelek) havzalarından çıkarılan stratejik maden hangisidir?",
+      "options": [
+        "A) Krom",
+        "B) Boksit",
+        "C) Bor Mineralleri",
+        "D) Bakır",
+        "E) Fosfat"
+      ],
+      "answer": 2,
+      "itemId": "bor_maden",
+      "explanation": "Bor mineralleri (B-E-B-ek: Balıkesir, Eskişehir, Bursa, Kütahya) Türkiye'nin dünya rezerv lideri olduğu en stratejik madendir."
+    },
+    {
+      "id": "ekonomi-q-12",
+      "question": "12. Modern kapalı tesislerde yürütüldüğü için İKLİM ve BİTKİ ÖRTÜSÜNDEN BAĞIMSIZ olan, büyük tüketim pazarlarına yakınlık nedeniyle Manisa, Balıkesir, Bolu ve Sakarya çevresinde yoğunlaşan ekonomik faaliyet hangisidir?",
+      "options": [
+        "A) Mera Hayvancılığı",
+        "B) Arıcılık",
+        "C) İpek Böcekçiliği",
+        "D) Kümes Hayvancılığı",
+        "E) Kıl Keçisi Yetiştiriciliği"
+      ],
+      "answer": 3,
+      "itemId": "aricilik_ipek_kumes",
+      "explanation": "Kümes hayvancılığı ve besi hayvancılığı kapalı tesislerde yapıldığı için iklimden etkilenmez; büyükşehir pazarlarına yakınlık temel dağılış faktörüdür."
+    }
+  ]
+}

@@ -1,0 +1,1502 @@
+{
+  "slug": "orman",
+  "title": "Ormanlar & Bitki Örtüsü",
+  "subtitle": "İğne/Geniş Yapraklı Ormanlar, Endemik & Relikt Türler",
+  "badge": "ORMANLAR",
+  "accent": "#16a34a",
+  "items": [
+    {
+      "id": "mese_dogu_tunceli",
+      "name": "Meşe Ormanları (Doğu ve Güneydoğu Toroslar — Türkiye #1 Ağaç!)",
+      "icon": null,
+      "category": "Meşe",
+      "badge": "Geniş Yapraklı • MEŞE (%29,42 ile Türkiye 1.'si!)",
+      "region": "Doğu Anadolu",
+      "locationText": "Tunceli - Bingöl - Bitlis - Hakkari - Şırnak",
+      "lat": 38.95,
+      "lon": 40.35,
+      "elev": 1650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EN BÜYÜK ÇELDİRİCİSİ: 'Türkiye ormanlarında yayılış alanı en fazla olan ağaç türü hangisidir?' sorusunun cevabı Kızılçam değil, %29,42 (6,74 milyon ha) ile MEŞE'dir! İklim ve toprak seçiciliği az olduğu için Türkiye'nin her bölgesinde yetişir; özellikle Doğu Anadolu'da (Tunceli, Bingöl, Bitlis, Hakkari) geniş saf meşe ormanları oluşturur.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌳 Meşe (Palamut, Mazı, Tüylü ve Brantii Meşesi)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "Alt Sınır: 1.250 m (Kuraklık) • Üst Sınır: 2.500 m"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta (Kuraklığa ve Soğuğa Dayanıklı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "OGM: Türkiye Orman Varlığı",
+          "url": "https://www.ogm.gov.tr/tr/ormanlarimiz-sitesi/TurkiyeOrmanVarligi/Yayinlar/2020%20T%C3%BCrkiye%20Orman%20Varl%C4%B1%C4%9F%C4%B1.pdf"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mese_trakya_icbati",
+      "name": "Meşe Ormanları (Trakya, Güney Marmara & İç Batı Anadolu)",
+      "icon": null,
+      "category": "Meşe",
+      "badge": "Geniş Yapraklı • Meşe (Palamut ve Saçlı Meşe)",
+      "region": "Marmara & Ege",
+      "locationText": "Kırklareli - Edirne - Balıkesir - Çanakkale - Kütahya",
+      "lat": 40.15,
+      "lon": 27.65,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Trakya (Ergene çevresi), Güney Marmara ve İç Batı Anadolu eşiğinde (Kütahya-Uşak-Afyon) meşe korulukları çok yaygındır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌳 Palamut Meşesi, Saçlı Meşe, Macar Meşesi"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "200 - 1.400 m Yamaç ve Plato Kuşağı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kizilcam_antalya_mersin",
+      "name": "Kızılçam Ormanları (Akdeniz Kıyı & Toros Etekleri — İbreli #1!)",
+      "icon": null,
+      "category": "Kızılçam",
+      "badge": "İğne Yapraklı #1 • KIZILÇAM (%22,74 — Yangına En Hassas!)",
+      "region": "Akdeniz (%19,6 Orman Payı ile 2. Bölge)",
+      "locationText": "Antalya - Mersin - Adana - Hatay - Kahramanmaraş",
+      "lat": 36.85,
+      "lon": 31.35,
+      "elev": 750,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO BİLGİ: 1) Türkiye'de İĞNE YAPRAKLI (İBRELİ) ağaçlar içinde EN ÇOK bulunan ağaç KIZILÇAM'dır (%22,74 - genel sıralamada Meşe'den sonra 2. sırada!). 2) Işık ve sıcaklık isteği yüksektir, Akdeniz ikliminin asli ağacıdır. 3) Reçineli kozalakları ve yaz kuraklığı nedeniyle ORMAN YANGINLARINA EN DUYARLI ağaç türüdür! Tahrip edildiği yerlerde MAKİ oluşur.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Kızılçam (Pinus brutia) — Akdeniz İkliminin Asli Ağacı"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 1.200 m (Makinin Üzerindeki Kuşak)"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 ÇOK YÜKSEK (Yaz Kuraklığı + Reçineli Kozalak)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "OGM: Türkiye Orman Varlığı",
+          "url": "https://www.ogm.gov.tr/tr/ormanlarimiz-sitesi/TurkiyeOrmanVarligi/Yayinlar/2020%20T%C3%BCrkiye%20Orman%20Varl%C4%B1%C4%9F%C4%B1.pdf"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kizilcam_mugla_ege",
+      "name": "Kızılçam Ormanları (Muğla Menteşe & Kıyı Ege — Muğla %68 Orman!)",
+      "icon": null,
+      "category": "Kızılçam",
+      "badge": "İğne Yapraklı #1 • Kızılçam (Muğla %68 Orman Oranı!)",
+      "region": "Ege (%15,9 Orman Payı ile 3. Bölge)",
+      "locationText": "Muğla - Aydın - İzmir - Manisa - Balıkesir",
+      "lat": 37.22,
+      "lon": 28.35,
+      "elev": 620,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Muğla (Menteşe Yöresi), Kızılçam ormanlarının en yoğun olduğu illerimizden biridir ve orman yangını riskinin Türkiye'de en yüksek olduğu alandır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Kızılçam (Pinus brutia)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 1.000 m Kıyı ve Dağ Yamaçları"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 ÇOK YÜKSEK (Muğla - Marmaris - Milas Kuşağı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "karacam_icbati_kutahya",
+      "name": "Karaçam Ormanları (İç Batı Anadolu: Kütahya - Eskişehir - Afyon)",
+      "icon": null,
+      "category": "Karaçam",
+      "badge": "İğne Yapraklı #2 (Genel #3) • KARAÇAM (%18,31)",
+      "region": "Ege / İç Anadolu Eşiği",
+      "locationText": "Kütahya (Domaniç/Tavşanlı) - Eskişehir (Çatacık) - Afyon - Denizli",
+      "lat": 39.42,
+      "lon": 29.85,
+      "elev": 1300,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM SIRALAMASI: KARAÇAM (%18,31 - 4,2 milyon ha), Türkiye'de Meşe ve Kızılçam'dan sonra EN ÇOK BULUNAN 3. AĞAÇ TÜRÜDÜR (İğne yapraklılar içinde Kızılçam'dan sonra 2. sıradadır!). Kızılçam'a göre soğuğa ve kuraklığa çok daha dayanıklı olduğu için iç bölgelerdeki dağlarda (Kütahya, Eskişehir, Bolu, Kastamonu, Ankara Kızılcahamam) ve Torosların yükseklerinde yetişir.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Anadolu Karaçamı (Pinus nigra)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "800 - 2.000 m (Soğuğa ve Kuraklığa Dayanıklı)"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "OGM: Türkiye Orman Varlığı",
+          "url": "https://www.ogm.gov.tr/tr/ormanlarimiz-sitesi/TurkiyeOrmanVarligi/Yayinlar/2020%20T%C3%BCrkiye%20Orman%20Varl%C4%B1%C4%9F%C4%B1.pdf"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "karacam_bolu_ankara",
+      "name": "Karaçam Ormanları (Bolu - Kastamonu - Ankara Kızılcahamam/Beynam)",
+      "icon": null,
+      "category": "Karaçam",
+      "badge": "İğne Yapraklı • Karaçam (Karasal Geçiş Kuşağı)",
+      "region": "Karadeniz / İç Anadolu Kuzeyi",
+      "locationText": "Bolu - Kastamonu - Çankırı - Ankara (Kızılcahamam)",
+      "lat": 40.48,
+      "lon": 32.65,
+      "elev": 1380,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Karadeniz'in iç kesimlerinde (Bolu, Kastamonu, Çankırı) ve İç Anadolu'nun kuzey dağlarında (Ankara Kızılcahamam, Beynam, Yozgat Çamlığı) en baskın iğne yapraklı ağaç Karaçam'dır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Karaçam (Pinus nigra)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.000 - 1.900 m İç Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kayin_bati_karadeniz",
+      "name": "Doğu Kayını Ormanları (Batı Karadeniz: Karabük Yenice - Bolu - Kastamonu)",
+      "icon": null,
+      "category": "Kayın",
+      "badge": "Geniş Yapraklı #2 (Genel #4) • DOĞU KAYINI (%8,19)",
+      "region": "Karadeniz (#1 Orman Bölgesi: %24,4)",
+      "locationText": "Karabük - Bolu (Yedigöller) - Zonguldak - Bartın - Kastamonu",
+      "lat": 41.22,
+      "lon": 32.45,
+      "elev": 950,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO AĞACI: DOĞU KAYINI (%8,19 - 1,87 milyon ha), Türkiye'de Meşe'den sonra en çok bulunan 2. geniş yapraklı (genel sıralamada 4.) ağaçtır! Serin ve bol yağışlı Karadeniz iklimini sever; Batı ve Doğu Karadeniz dağlarının denize bakan kuzey yamaçlarında ve Yıldız Dağları'nda gür ormanlar oluşturur. (Karabük ~%72 ile yüzölçümüne göre orman oranı 1. ildir!)",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🍂 Doğu Kayını (Fagus orientalis) — Karadeniz'in Sembol Ağacı"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 1.250 m Kuzey Bakılı Nemli ve Serin Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Çok Düşük (Nemli Orman)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "OGM: Türkiye Orman Varlığı",
+          "url": "https://www.ogm.gov.tr/tr/ormanlarimiz-sitesi/TurkiyeOrmanVarligi/Yayinlar/2020%20T%C3%BCrkiye%20Orman%20Varl%C4%B1%C4%9F%C4%B1.pdf"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kayin_dogu_orta_karadeniz",
+      "name": "Doğu Kayını Ormanları (Orta ve Doğu Karadeniz Kıyı Yamaçları)",
+      "icon": null,
+      "category": "Kayın",
+      "badge": "Geniş Yapraklı • Doğu Kayını (Karadeniz Kıyı Kuşağı)",
+      "region": "Karadeniz",
+      "locationText": "Ordu - Giresun - Trabzon - Rize - Sinop",
+      "lat": 40.92,
+      "lon": 38.45,
+      "elev": 850,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta ve Doğu Karadeniz'de deniz seviyesinden (0 m) başlayıp 1.000-1.200 m'ye kadar çıkan geniş yapraklı orman kuşağının ana ağacı Doğu Kayını'dır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🍂 Doğu Kayını (Fagus orientalis)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 1.200 m Nemli Kıyı Yamaçları"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Çok Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ardic_toros_ic",
+      "name": "Ardıç Ormanları (Toroslar, Göller Yöresi ve İç/Doğu Anadolu — #5 Ağaç!)",
+      "icon": null,
+      "category": "Ardıç",
+      "badge": "İğne Yapraklı • ARDIÇ (%6,42 ile Türkiye 5.'si!)",
+      "region": "Akdeniz & İç Anadolu",
+      "locationText": "Isparta - Burdur - Konya - Karaman - Niğde - Kahramanmaraş",
+      "lat": 37.45,
+      "lon": 32.15,
+      "elev": 1550,
+      "physColor": null,
+      "color": "#14b8a6",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "OGM resmi verilerine göre ARDIÇ (%6,42 - 1,47 milyon ha), Türkiye'de Meşe, Kızılçam, Karaçam ve Kayın'dan sonra EN ÇOK BULUNAN 5. AĞAÇ TÜRÜDÜR! Kuraklığa, soğuğa ve taşlık-kayalık arazilere çok dayanıklıdır; Ardıç kuşu tohumlarını sindirim sisteminden geçirerek çimlenmesini sağlar.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌿 Boylu Ardıç, Kokulu Ardıç, Adi Ardıç (Juniperus)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.000 - 2.200 m Kayalık ve Kurak Dağ Yamaçları"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "OGM: Türkiye Orman Varlığı",
+          "url": "https://www.ogm.gov.tr/tr/ormanlarimiz-sitesi/TurkiyeOrmanVarligi/Yayinlar/2020%20T%C3%BCrkiye%20Orman%20Varl%C4%B1%C4%9F%C4%B1.pdf"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "saricam_sarikamis",
+      "name": "Sarıçam Ormanları (Kars Sarıkamış - Ardahan - Erzurum Oltu)",
+      "icon": null,
+      "category": "Sarıçam",
+      "badge": "İğne Yapraklı • SARIÇAM (2.700-2.800m En Yüksek Üst Sınır!)",
+      "region": "Doğu Anadolu",
+      "locationText": "Kars (Sarıkamış) - Ardahan (Göle) - Erzurum (Şenkaya)",
+      "lat": 40.35,
+      "lon": 42.58,
+      "elev": 2350,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de soğuğa en dayanıklı çam türü SARIÇAM'dır. Normalde enleme göre orman üst sınırı güneyden kuzeye düşer; ANCAK Türkiye'de orman üst sınırının EN YÜKSEK olduğu yer Doğu Anadolu'daki SARIKAMIŞ SARIÇAM ORMANLARIDIR (2.700 - 2.800 m)! Nedeni yükselti ve şiddetli karasallığa bağlı yüksek yaz sıcaklığıdır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "❄️ Sarıçam (Pinus sylvestris) — Soğuğa En Dayanıklı Çam"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "Alt Sınır: 1.900 m • Üst Sınır: 2.700 - 2.800 m (REKOR!)"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "❄️ Çok Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "saricam_karadeniz_yuksek",
+      "name": "Sarıçam Ormanları (Kuzey Anadolu Yüksekleri: Bolu - Gümüşhane - Sivas)",
+      "icon": null,
+      "category": "Sarıçam",
+      "badge": "İğne Yapraklı • Sarıçam (Yüksek Dağ İbrelisi)",
+      "region": "Karadeniz (Yüksek Dağ Kuşağı)",
+      "locationText": "Bolu (Aladağ) - Kastamonu - Gümüşhane - Sivas (Koyulhisar)",
+      "lat": 40.42,
+      "lon": 39.25,
+      "elev": 1850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Sarıçam sadece Sarıkamış'ta değil; Kuzey Anadolu Dağları'nın (Bolu, Kastamonu-Ilgaz, Gümüşhane, Bayburt, Sivas kuzeyi) 1.400 m üzerindeki soğuk zirve kuşaklarında da yaygındır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "❄️ Sarıçam (Pinus sylvestris)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.400 - 2.200 m Yüksek Dağ Kuşağı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "❄️ Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "dogu_ladini_rize_artvin",
+      "name": "Doğu Ladini Ormanları (Ordu - Giresun - Trabzon - Rize - Artvin)",
+      "icon": null,
+      "category": "Doğu Ladini",
+      "badge": "İğne Yapraklı • DOĞU LADİNİ (Sadece Doğu Karadeniz!)",
+      "region": "Karadeniz (YALNIZCA Doğu Karadeniz Bölümü!)",
+      "locationText": "Artvin (Şavşat/Borçka) - Rize - Trabzon - Giresun - Ordu",
+      "lat": 40.88,
+      "lon": 41.05,
+      "elev": 1600,
+      "physColor": null,
+      "color": "#0284c7",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO HARİTA SORUSU: Doğu Ladini (Picea orientalis), Türkiye'de doğal olarak YALNIZCA Doğu Karadeniz Bölümü'nde (Ordu Melet Irmağı'ndan başlayıp Giresun, Trabzon, Rize ve Artvin'e kadar) 1.000-2.000 m arasındaki çok nemli ve sisli kuzey yamaçlarda yetişir! Başka hiçbir bölgemizde doğal ladin ormanı yoktur!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Doğu Ladini (Picea orientalis)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.000 - 2.000 m Çok Nemli ve Sisli Kuzey Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Çok Düşük (Yıl Boyu Yağışlı ve Sisli)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "toros_sediri_akdeniz",
+      "name": "Toros Sediri / Katran Ağacı Ormanları (Batı ve Orta Toroslar)",
+      "icon": null,
+      "category": "Toros Sediri",
+      "badge": "İğne Yapraklı • TOROS SEDİRİ (1.200-2.100m Yüksek Toroslar)",
+      "region": "Akdeniz (Toros Dağları Yüksek Kuşağı)",
+      "locationText": "Antalya (Elmalı/Finike) - Mersin (Anamur) - Adana - Maraş",
+      "lat": 36.68,
+      "lon": 30.05,
+      "elev": 1650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO İBRELİSİ: Toros Sediri (Halk arasında Katran ağacı), Akdeniz Bölgesi'nde Toros Dağları'nın 1.200 - 2.100 m arasındaki yüksek karstik yamaçlarında (Kızılçam kuşağının üzerinde!) yetişir. Özellikle Antalya Elmalı (Çığlıkara) ve Mersin-Adana-Maraş Toroslarında yaygındır. (Ayrıca Tokat-Erbaa ve Niksar'da relikt/kalıntı olarak bulunur!).",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🏔️ Toros Sediri / Lübnan Sediri (Cedrus libani)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.200 - 2.100 m (Kızılçam Kuşağının Üstü!)"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Düşük - Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "goknar_bati_karadeniz_uludag",
+      "name": "Göknar (Köknar) Ormanları (Uludağ & Batı Karadeniz Endemik Göknarı)",
+      "icon": null,
+      "category": "Göknar",
+      "badge": "İğne Yapraklı • GÖKNAR / KÖKNAR (Uludağ Göknarı Endemik!)",
+      "region": "Marmara & Batı Karadeniz",
+      "locationText": "Bursa (Uludağ) - Bolu - Kastamonu (Ilgaz) - Karabük",
+      "lat": 40.65,
+      "lon": 31.65,
+      "elev": 1500,
+      "physColor": null,
+      "color": "#22c55e",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Göknar (Köknar), nem isteği yüksek ve gölgeye dayanıklı bir iğne yapraklı ağaçtır. Türkiye'de 4 önemli türü vardır ve ikisi ENDEMİKTİR: 1) Kazdağı Göknarı (Balıkesir-Çanakkale - Endemik), 2) Uludağ Göknarı (Bursa Uludağ ve Batı Karadeniz Bolu-Kastamonu - Endemik), 3) Doğu Karadeniz Göknarı, 4) Toros Göknarı.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Uludağ Göknarı (Abies bornmuelleriana) & Doğu Karadeniz Göknarı"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.000 - 2.000 m Nemli ve Gölge/Kuzey Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Endemik Bitkiler",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_endemik_bitkiler_listesi"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "goknar_kazdagi",
+      "name": "Kazdağı Göknarı Ormanı (Balıkesir - Çanakkale Kazdağları Endemiği)",
+      "icon": null,
+      "category": "Göknar",
+      "badge": "ENDEMİK İĞNE YAPRAKLI • Kazdağı Göknarı (Abies equi-trojani)",
+      "region": "Marmara (Kazdağları Milli Parkı)",
+      "locationText": "Balıkesir (Edremit) - Çanakkale (Bayramiç)",
+      "lat": 39.72,
+      "lon": 26.85,
+      "elev": 1350,
+      "physColor": null,
+      "color": "#22c55e",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM ENDEMİK SORUSU: Kazdağı Göknarı (Abies equi-trojani), dünyada yalnızca Balıkesir-Çanakkale sınırındaki Kazdağları'nda yetişen endemik bir göknar türümüzdür.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🧬 Kazdağı Göknarı (Endemik), Karaçam, Kayın"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.000 - 1.750 m Kuzey Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Endemik Bitkiler",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_endemik_bitkiler_listesi"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "goknar_toros",
+      "name": "Toros Göknarı Ormanları (Orta Toroslar: Mersin - Adana - Konya)",
+      "icon": null,
+      "category": "Göknar",
+      "badge": "İğne Yapraklı • Toros Göknarı (Abies cilicica)",
+      "region": "Akdeniz",
+      "locationText": "Mersin - Adana - Karaman - Antalya (Akseki)",
+      "lat": 36.95,
+      "lon": 34.15,
+      "elev": 1600,
+      "physColor": null,
+      "color": "#22c55e",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Torosların yüksek kuşağında (1.200-2.100 m) Toros Sediri ve Karaçam ile birlikte iğne yapraklı orman kuşağını oluşturur.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌲 Toros Göknarı (Toros Sediri ile Karışık veya Saf)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.200 - 2.100 m Yüksek Toros Kuşağı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Düşük - Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "fistik_cami_kozak",
+      "name": "Fıstık Çamı Ormanları (İzmir Bergama Kozak Yaylası & Aydın Koçarlı)",
+      "icon": null,
+      "category": "Fıstık Çamı",
+      "badge": "İğne Yapraklı • FISTIK ÇAMI (Kozak Yaylası — Çam Fıstığı #1!)",
+      "region": "Ege & Güney Marmara",
+      "locationText": "İzmir (Bergama - Kozak Yaylası) - Aydın (Koçarlı) - Muğla",
+      "lat": 39.22,
+      "lon": 27.08,
+      "elev": 550,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "İğne Yapraklı (İbreli)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EKONOMİK ORMAN ÜRÜNÜ SORUSU: Şemsiye görünümündeki FISTIK ÇAMI (Pinus pinea), Türkiye'de en yoğun olarak İzmir Bergama (KOZAK YAYLASI), Aydın (Koçarlı/Söke) ve Muğla çevresinde yetişir. Kozalaklarından çıkarılan 'Çam Fıstığı (Küneri)' çok değerli bir ihracat ve gıda ürünüdür!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌰 Fıstık Çamı / Şemsiye Çamı (Pinus pinea)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 800 m Granit/Kumtaşı Anakayalı Akdeniz İklimi"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 Yüksek"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kestane_ihlamur_karadeniz",
+      "name": "Kestane, Gürgen, Ihlamur & Kızılağaç Ormanları (Karadeniz & Marmara)",
+      "icon": null,
+      "category": "Kestane & Ihlamur",
+      "badge": "Geniş Yapraklı • Kestane, Gürgen, Ihlamur & Kızılağaç",
+      "region": "Karadeniz & Marmara Kıyı Kuşağı",
+      "locationText": "Bursa - Yalova - Bartın - Sinop - Ordu - Giresun",
+      "lat": 41.55,
+      "lon": 35.15,
+      "elev": 550,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Karadeniz ve Marmara'nın 0-1.000 m arasındaki geniş yapraklı orman kuşağında Kayın ile birlikte Kestane, Gürgen, Ihlamur, Dişbudak ve Kızılağaç yetişir.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌰 Anadolu Kestanesi, Ihlamur, Doğu Gürgeni, Kızılağaç"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 1.000 m Nemli Kıyı Kuşağı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "longoz_igneada_acarlar",
+      "name": "Longoz (Subasar) Ormanları (Kırklareli İğneada, Sakarya Acarlar & Sinop)",
+      "icon": null,
+      "category": "Longoz",
+      "badge": "Geniş Yapraklı • LONGOZ / SUBASAR ORMANI (Tabanı Su Altında!)",
+      "region": "Marmara & Karadeniz Kıyıları",
+      "locationText": "Kırklareli (İğneada) - Sakarya (Acarlar) - Sinop (Sarıkum)",
+      "lat": 41.85,
+      "lon": 27.95,
+      "elev": 20,
+      "physColor": null,
+      "color": "#0ea5e9",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Akarsuların denize döküldüğü kıyılarda kumulların önü kapatmasıyla tabanı su altında kalan gür geniş yapraklı ormanlara LONGOZ (SUBASAR) ORMANI denir. Türkiye'deki başlıca longozlar: 1) Kırklareli İğneada (En büyüğü - Milli Park), 2) Sakarya Karasu Acarlar Longozu, 3) Sinop Sarıkum, 4) Bursa Karacabey.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌊 Dişbudak, Kızılağaç, Karaağaç, Kayın, Meşe"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 m Kıyı Kumulu Gerisi Alüvyal Bataklık Tabanı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "💧 Çok Düşük (Su Altında)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sigla_mugla_koycegiz",
+      "name": "Sığla (Günlük) Ağacı Ormanları (Muğla Köyceğiz - Fethiye - Marmaris)",
+      "icon": null,
+      "category": "Sığla Ağacı",
+      "badge": "ENDEMİK & RELİKT AĞAÇ • Anadolu Sığla (Günlük) Ağacı!",
+      "region": "Ege / Akdeniz Sınırı",
+      "locationText": "Muğla (Köyceğiz - Fethiye - Dalaman - Marmaris)",
+      "lat": 36.96,
+      "lon": 28.68,
+      "elev": 120,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM'NİN EN ÇOK SORDUĞU ENDEMİK AĞAÇ: Sığla (Günlük) ağacı dünyada doğal olarak özellikle Muğla çevresinde (Köyceğiz Gölü, Fethiye, Dalaman, Marmaris) yetişen hem ENDEMİK hem de III. Zaman'dan kalma RELİKT bir ağaçtır! Gövdesinden elde edilen sığla yağı parfümeri ve ilaç sanayiinde kullanılır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🧬 Anadolu Sığla Ağacı (Liquidambar orientalis)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 400 m Taban Suyu Yüksek Dere ve Göl Kıyıları"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 Yüksek (Muğla Kuşağı)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Endemik Bitkiler",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_endemik_bitkiler_listesi"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kasnak_mesesi_isparta",
+      "name": "Kasnak Meşesi Ormanı (Isparta Eğirdir - Göller Yöresi Endemiği)",
+      "icon": null,
+      "category": "Kasnak & İspir Meşesi",
+      "badge": "ENDEMİK AĞAÇ • Kasnak Meşesi (Isparta Eğirdir!)",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Isparta (Eğirdir - Yukarıgökdere) - Konya - Kütahya",
+      "lat": 37.75,
+      "lon": 30.82,
+      "elev": 1450,
+      "physColor": null,
+      "color": "#d946ef",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO EŞLEŞTİRMESİ: 'Göller Yöresi'nde (Isparta Eğirdir / Kovada çevresi) yetişen endemik meşe türü hangisidir?' Cevap: KASNAK MEŞESİ (Quercus vulcanica)!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🧬 Kasnak Meşesi (Quercus vulcanica)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.300 - 1.800 m Dağlık Karstik Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Endemik Bitkiler",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_endemik_bitkiler_listesi"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ispir_mesesi_yozgat_kastamonu",
+      "name": "İspir Meşesi & Yozgat Çamlığı (Kastamonu - Yozgat - Çoruh Endemiği)",
+      "icon": null,
+      "category": "Kasnak & İspir Meşesi",
+      "badge": "ENDEMİK & RELİKT • İspir Meşesi & Yozgat Çamlığı (#1 Milli Park)",
+      "region": "İç Anadolu / Karadeniz / Doğu Anadolu",
+      "locationText": "Yozgat (Çamlık) - Kastamonu - Erzurum (İspir)",
+      "lat": 39.82,
+      "lon": 34.8,
+      "elev": 1380,
+      "physColor": null,
+      "color": "#d946ef",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İspir Meşesi (Kastamonu, Yozgat ve Erzurum-İspir çevresi) Türkiye'nin önemli endemik meşe türlerindendir. Ayrıca Yozgat Çamlığı (1958) Türkiye'nin İLK MİLLİ PARKIDIR ve antropojen bozkırın ortasında kalmış relikt karaçam/meşe ormanıdır.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🧬 İspir Meşesi (Quercus macranthera) & Relikt Karaçam"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.200 - 1.900 m Yüksek Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌤️ Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        },
+        {
+          "title": "Vikipedi: Relikt Bitki",
+          "url": "https://tr.wikipedia.org/wiki/Relikt_bitki"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "datca_hurmasi_mugla",
+      "name": "Datça Hurması (Muğla Datça & Antalya Teke Yarımadası Endemiği)",
+      "icon": null,
+      "category": "Datça Hurması",
+      "badge": "ENDEMİK & RELİKT • Datça Hurması (Phoenix theophrasti)",
+      "region": "Ege / Akdeniz",
+      "locationText": "Muğla (Datça - Bodrum) - Antalya (Finike/Kumluca)",
+      "lat": 36.74,
+      "lon": 27.68,
+      "elev": 150,
+      "physColor": null,
+      "color": "#ec4899",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Muğla'nın Datça (Reşadiye) Yarımadası ve Antalya Teke Yarımadası'nda yetişen endemik ve relikt bir palmiye/hurma türüdür.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌴 Datça Hurması (Avrupa ve Türkiye'nin Tek Doğal Palmiyesi)"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 350 m Sarp Kıyı Kanyonları ve Dere Boyları"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 Yüksek"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Endemik Bitkiler",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_endemik_bitkiler_listesi"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "relikt_coruh_kelkit",
+      "name": "Çoruh ve Kelkit Vadileri Relikt (Kalıntı) Akdeniz Bitkileri",
+      "icon": null,
+      "category": "Relikt Alanlar",
+      "badge": "RELİKT (KALINTI) BİTKİ • Karadeniz Vadilerinde Akdeniz Türleri!",
+      "region": "Karadeniz (İç Vadi Olukları)",
+      "locationText": "Artvin (Çoruh Vadisi) - Tokat (Erbaa/Niksar) - Sinop (Boyabat)",
+      "lat": 40.68,
+      "lon": 36.62,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO RELİKT SORUSU: Karadeniz Bölgesi'nde yer alan Çoruh Vadisi (Artvin-Yusufeli), Kelkit Vadisi (Tokat-Erbaa / Niksar - dünyada en kuzeydeki doğal Toros Sediri kalıntısı!) ve Sinop-Boyabat oluğunda Akdeniz iklimine ait KIZILÇAM, SEDİR, ZEYTİN, SANDAL ve KOCAYEMİŞ görülmesi RELİKT (KALINTI) bitki örneğidir!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🕰️ Kızılçam, Toros Sediri (Erbaa), Zeytin, Sandal, Kocayemiş"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "300 - 900 m Kuytu Fön Etkili Akarsu Vadileri"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Relikt Bitki",
+          "url": "https://tr.wikipedia.org/wiki/Relikt_bitki"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "relikt_amanos_kayin",
+      "name": "Amanos (Nur) Dağları & Toroslar Relikt Karadeniz Bitkileri",
+      "icon": null,
+      "category": "Relikt Alanlar",
+      "badge": "RELİKT (KALINTI) BİTKİ • Akdeniz Dağlarında Kayın & Göknar!",
+      "region": "Akdeniz (Adana Bölümü)",
+      "locationText": "Hatay - Osmaniye - Kahramanmaraş - Adana",
+      "lat": 36.75,
+      "lon": 36.25,
+      "elev": 1450,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Endemik & Relikt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİĞİ: Normalde Karadeniz iklimine ait olan KAYIN, GÖKNAR, IHLAMUR ve FINDIK gibi türlerin Akdeniz Bölgesi'ndeki Amanos (Nur) Dağları ve Torosların yüksek-nemli yamaçlarında görülmesi RELİKT (KALINTI) bitki kanıtıdır!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🕰️ Doğu Kayını, Göknar, Porsuk, Ihlamur, Fındık"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "1.300 - 2.000 m Denize Bakan Nemli Yamaçlar"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🟠 Orta"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Relikt Bitki",
+          "url": "https://tr.wikipedia.org/wiki/Relikt_bitki"
+        },
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "maki_garig_akdeniz_ege",
+      "name": "Maki ve Garig (Frigana) Kuşağı (Kızılçam Tahribi — Akdeniz/Ege/Marmara)",
+      "icon": null,
+      "category": "Maki & Psödomaki",
+      "badge": "ÇALI FORMASYONU • Maki (Kızılçam Tahribi) & Garig (Maki Tahribi)",
+      "region": "Akdeniz, Ege ve Güney Marmara Kıyıları",
+      "locationText": "Mersin - Antalya - Muğla - İzmir - Balıkesir",
+      "lat": 36.45,
+      "lon": 33.95,
+      "elev": 350,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kızılçam ormanlarının tahribiyle oluşan herdem yeşil bodur çalılara MAKİ (Zeytin, Defne, Mersin, Keçiboynuzu/Harnup, Kocayemiş, Sandal, Zakkum); makinin tahribiyle oluşan dikenli çalılara ise GARİG / FRİGANA (Lavanta, Kekik, Funda, Tüylü Laden) denir. Makinin üst sınırı ENLEM nedeniyle güneyden kuzeye (Akdeniz 1000m ➔ Ege 600m ➔ Marmara 400m) alçalır!",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌿 Maki: Zeytin, Defne, Keçiboynuzu, Kocayemiş, Zakkum | Garig: Lavanta, Kekik"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "Enlem Sınırı: Akdeniz 800-1000m ➔ Ege 500-600m ➔ Marmara 300-400m"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🔥 Yüksek"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "psodomaki_karadeniz",
+      "name": "Psödomaki - Yalancı Maki Kuşağı (Karadeniz Kıyı Orman Tahribi)",
+      "icon": null,
+      "category": "Maki & Psödomaki",
+      "badge": "ÇALI FORMASYONU • Psödomaki / Yalancı Maki (Karadeniz Kıyısı)",
+      "region": "Karadeniz Kıyı Şeridi",
+      "locationText": "Trabzon - Giresun - Ordu - Samsun - Sinop - Zonguldak",
+      "lat": 41.05,
+      "lon": 37.85,
+      "elev": 200,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Geniş Yapraklı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Karadeniz kıyılarında nemli geniş yapraklı ormanların tahrip edilmesiyle ortaya çıkan çalı topluluğuna PSÖDOMAKİ (Yalancı Maki) denir. Başlıca türleri: Fındık, Kızılcık, Böğürtlen, Orman Gülü, Şimşir ve Yabani Elma.",
+      "details": [
+        {
+          "label": "Ağaç Türleri",
+          "value": "🌿 Fındık, Kızılcık, Böğürtlen, Orman Gülü (Komar), Şimşir, Muşmula"
+        },
+        {
+          "label": "Sınır / Dağılış",
+          "value": "0 - 350 m Karadeniz Kıyı Kuşağı"
+        },
+        {
+          "label": "Yangın Riski",
+          "value": "🌧️ Düşük"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye Florası",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Ormanlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "orman-q-1",
+      "question": "1. Orman Genel Müdürlüğü (OGM) resmi verilerine göre Türkiye ormanlarında yayılış alanı (hektar) bakımından ilk üç sırada yer alan ağaç türleri aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+      "options": [
+        "A) Kızılçam — Sarıçam — Doğu Ladini",
+        "B) Meşe (%29,4) — Kızılçam (%22,7) — Karaçam (%18,3)",
+        "C) Kayın — Gürgen — Kestane",
+        "D) Karaçam — Toros Sediri — Fıstık Çamı",
+        "E) Meşe — Kayın — Doğu Ladini"
+      ],
+      "answer": 1,
+      "itemId": "mese_dogu_tunceli",
+      "explanation": "Türkiye'de en geniş yayılışa sahip ağaç türleri sırasıyla: 1. Meşe (%29,42), 2. Kızılçam (%22,74 - İbrelilerde 1.), 3. Karaçam (%18,31), 4. Kayın (%8,19) ve 5. Ardıç (%6,42) şeklindedir."
+    },
+    {
+      "id": "orman-q-2",
+      "question": "2. Türkiye'de doğal olarak YALNIZCA Doğu Karadeniz Bölümü'nde (Ordu Melet Irmağı'ndan başlayıp Giresun, Trabzon, Rize ve Artvin'e kadar olan yüksek ve nemli yamaçlarda) yayılış gösteren iğne yapraklı ağaç türü hangisidir?",
+      "options": [
+        "A) Kızılçam",
+        "B) Karaçam",
+        "C) Doğu Ladini",
+        "D) Fıstık Çamı",
+        "E) Toros Sediri"
+      ],
+      "answer": 2,
+      "itemId": "dogu_ladini_rize_artvin",
+      "explanation": "Doğu Ladini (Picea orientalis), yüksek nem ve sis isteği nedeniyle Türkiye'de doğal olarak yalnızca Doğu Karadeniz dağlarının 1.000-2.000 m kuşağında yetişir."
+    },
+    {
+      "id": "orman-q-3",
+      "question": "3. İzmir Bergama (Kozak Yaylası), Aydın (Koçarlı) ve Muğla çevresinde yaygın olan; şemsiye görünümündeki tepesi ve kozalaklarından elde edilen 'çam fıstığı (küneri)' ile yüksek ekonomik değer taşıyan iğne yapraklı ağaç türü hangisidir?",
+      "options": [
+        "A) Sarıçam",
+        "B) Fıstık Çamı (Pinus pinea)",
+        "C) Doğu Ladini",
+        "D) Uludağ Göknarı",
+        "E) Kasnak Meşesi"
+      ],
+      "answer": 1,
+      "itemId": "fistik_cami_kozak",
+      "explanation": "Fıstık Çamı (Pinus pinea), özellikle İzmir Bergama (Kozak Yaylası) ve Aydın çevresinde yetişen ve kozalaklarından çam fıstığı elde edilen önemli bir türümüzdür."
+    },
+    {
+      "id": "orman-q-4",
+      "question": "4. Akdeniz Bölgesi'nde Toros Dağları'nın 1.200 – 2.100 metreleri arasındaki yüksek karstik yamaçlarda (Kızılçam kuşağının üzerinde) geniş ormanlar oluşturan, Tokat-Erbaa (Kelkit Vadisi) çevresinde ise relikt (kalıntı) olarak rastlanan iğne yapraklı ağaç türü hangisidir?",
+      "options": [
+        "A) Toros Sediri (Katran Ağacı)",
+        "B) Doğu Ladini",
+        "C) Sığla Ağacı",
+        "D) Datça Hurması",
+        "E) Kızılağaç"
+      ],
+      "answer": 0,
+      "itemId": "toros_sediri_akdeniz",
+      "explanation": "Toros Sediri (Cedrus libani / Katran ağacı), Antalya Elmalı (Çığlıkara), Mersin, Adana ve Kahramanmaraş Toroslarının yüksek kuşağında yetişir; Tokat Erbaa/Niksar'da ise relikt olarak bulunur."
+    },
+    {
+      "id": "orman-q-5",
+      "question": "5. Enlem etkisine göre orman üst sınırının güneyden kuzeye doğru alçalması beklenirken, Türkiye'de orman üst sınırının en yüksek olduğu yerin (2.700 - 2.800 m) Kars-Sarıkamış olmasını sağlayan ve soğuğa en dayanıklı olan çam türü hangisidir?",
+      "options": [
+        "A) Kızılçam",
+        "B) Fıstık Çamı",
+        "C) Halep Çamı",
+        "D) Sarıçam",
+        "E) Sahil Çamı"
+      ],
+      "answer": 3,
+      "itemId": "saricam_sarikamis",
+      "explanation": "Soğuğa en dayanıklı çam türü olan Sarıçam (Pinus sylvestris), Kars-Sarıkamış'ta şiddetli karasallığa bağlı yüksek yaz sıcaklığı sayesinde 2.700 - 2.800 metreye kadar çıkar."
+    },
+    {
+      "id": "orman-q-6",
+      "question": "6. Gövdesinden elde edilen yağ ilaç ve parfümeri (kozmetik) sanayiinde koku sabitleyici olarak kullanılan, dünyada yalnızca Muğla çevresinde (Köyceğiz, Fethiye, Dalaman, Marmaris) doğal olarak yetişen endemik ve relikt ağaç türü aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Kasnak Meşesi",
+        "B) Sığla (Günlük) Ağacı",
+        "C) İspir Meşesi",
+        "D) Kazdağı Göknarı",
+        "E) Doğu Kayını"
+      ],
+      "answer": 1,
+      "itemId": "sigla_mugla_koycegiz",
+      "explanation": "Anadolu Sığla (Günlük) ağacı (Liquidambar orientalis), Muğla (Köyceğiz, Fethiye, Marmaris) çevresinde taban suyu yüksek alanlarda yetişen en ünlü endemik ağacımızdır."
+    },
+    {
+      "id": "orman-q-7",
+      "question": "7. İç Batı Anadolu eşiğinde (Kütahya Domaniç/Tavşanlı, Eskişehir Çatacık), Bolu-Kastamonu çevresinde ve Ankara Kızılcahamam'da geniş yer kaplayan, Kızılçam'a göre soğuğa ve kuraklığa daha dayanıklı olup Türkiye'de en çok bulunan 3. ağaç türü (%18,31) aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Karaçam",
+        "B) Doğu Ladini",
+        "C) Fıstık Çamı",
+        "D) Sığla Ağacı",
+        "E) Datça Hurması"
+      ],
+      "answer": 0,
+      "itemId": "karacam_icbati_kutahya",
+      "explanation": "Karaçam (%18,31), Meşe ve Kızılçam'dan sonra Türkiye'de en çok bulunan 3. ağaç türüdür ve iç bölgelere geçiş kuşaklarındaki dağlarda çok yaygındır."
+    },
+    {
+      "id": "orman-q-8",
+      "question": "8. Karadeniz iklim kuşağının (özellikle Batı Karadeniz'de Karabük Yenice, Bolu Yedigöller, Kastamonu ve Marmara'da Yıldız Dağları) en karakteristik geniş yapraklı ağacı olan ve Türkiye genelinde %8,19 pay ile 4. sırada yer alan ağaç türü hangisidir?",
+      "options": [
+        "A) Kızılçam",
+        "B) Doğu Kayını",
+        "C) Toros Sediri",
+        "D) Fıstık Çamı",
+        "E) Sarıçam"
+      ],
+      "answer": 1,
+      "itemId": "kayin_bati_karadeniz",
+      "explanation": "Doğu Kayını (Fagus orientalis), serin ve nemli Karadeniz ikliminin asli geniş yapraklı ağacıdır; Meşe'den sonra en yaygın 2. geniş yapraklı (genelde 4.) türümüzdür."
+    },
+    {
+      "id": "orman-q-9",
+      "question": "9. Karadeniz Bölgesi'nde yer alan Çoruh Vadisi (Artvin) ve Kelkit Vadisi'nde (Tokat-Erbaa) Kızılçam, Sedir ve Zeytin gibi Akdeniz bitkilerinin; Akdeniz Bölgesi'ndeki Amanos (Nur) Dağları'nda ise Kayın ve Göknar gibi Karadeniz bitkilerinin görülmesi aşağıdakilerden hangisiyle açıklanır?",
+      "options": [
+        "A) Antropojen Bozkır",
+        "B) Relikt (Kalıntı) Bitki",
+        "C) Alpin Çayır",
+        "D) Garig (Frigana)",
+        "E) Halofit Bitki"
+      ],
+      "answer": 1,
+      "itemId": "relikt_coruh_kelkit",
+      "explanation": "Geçmiş jeolojik dönemlerdeki (IV. Zaman) iklim değişimleri sırasında kuytu vadilere veya yüksek dağ yamaçlarına sığınarak günümüze ulaşan bitkilere RELİKT (KALINTI) bitki denir."
+    },
+    {
+      "id": "orman-q-10",
+      "question": "10. Akdeniz ve Ege kıyılarında yaz kuraklığının belirgin olması ve bu bölgelerdeki baskın iğne yapraklı ağaç türünün reçineli kozalaklara sahip olması nedeniyle orman yangını riski çok yüksektir. Bu yangınlara en duyarlı olan ve tahrip edildiğinde yerini makiye bırakan ağaç türü hangisidir?",
+      "options": [
+        "A) Doğu Kayını",
+        "B) Kızılçam",
+        "C) Doğu Ladini",
+        "D) Kızılağaç",
+        "E) Gürgen"
+      ],
+      "answer": 1,
+      "itemId": "kizilcam_antalya_mersin",
+      "explanation": "Akdeniz iklim kuşağının asli ağacı olan Kızılçam (%22,74 ile iğne yapraklılarda 1. sırada), yüksek reçine oranı ve yaz kuraklığı nedeniyle orman yangınlarına karşı en hassas ağaç türüdür."
+    },
+    {
+      "id": "orman-q-11",
+      "question": "11. Kırklareli (İğneada), Sakarya (Acarlar) ve Sinop (Sarıkum) kıyılarında akarsuların getirdiği alüvyonların kıyı kumullarıyla kapanması sonucu tabanı su altında kalan geniş yapraklı (dişbudak, kızılağaç, kayın) ormanlara ne ad verilir?",
+      "options": [
+        "A) Antropojen Bozkır",
+        "B) Garig (Frigana)",
+        "C) Longoz (Subasar) Ormanları",
+        "D) Tayga Ormanları",
+        "E) Alpin Çayırlar"
+      ],
+      "answer": 2,
+      "itemId": "longoz_igneada_acarlar",
+      "explanation": "Tabanı su altında bulunan kıyı ormanlarına LONGOZ (SUBASAR) ormanı denir. Türkiye'nin en büyük longozu Kırklareli İğneada'dadır."
+    },
+    {
+      "id": "orman-q-12",
+      "question": "12. Aşağıdaki 'Endemik Ağaç Türü — Yetiştiği Yöre' eşleştirmelerinden hangisi YANLIŞTIR?",
+      "options": [
+        "A) Sığla (Günlük) Ağacı — Muğla (Köyceğiz - Fethiye)",
+        "B) Kasnak Meşesi — Isparta (Eğirdir / Göller Yöresi)",
+        "C) Kazdağı Göknarı — Balıkesir / Çanakkale (Kazdağları)",
+        "D) Datça Hurması — Muğla (Datça) ve Teke Yarımadası",
+        "E) İspir Meşesi — Şanlıurfa (Harran Ovası)"
+      ],
+      "answer": 4,
+      "itemId": "kasnak_mesesi_isparta",
+      "explanation": "İspir Meşesi Kastamonu, Yozgat ve Erzurum-İspir (Çoruh) çevresinde yetişir; kurak Harran Ovası'nda yetişmez."
+    }
+  ]
+}

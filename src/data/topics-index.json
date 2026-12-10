@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "ekonomi",
+    "title": "Ekonomi & Tarım",
+    "subtitle": "Türkiye'de Nerede Ne Yetişir? Bölge 1.'leri & İstisnalar",
+    "badge": "EKONOMİ",
+    "accent": "#10b981",
+    "itemCount": 34,
+    "quizCount": 12
+  },
+  {
+    "slug": "daglar",
+    "title": "Dağlar & Geçitler",
+    "subtitle": "Kıvrım, Kırık (Horst-Graben) & Volkanik Dağlar",
+    "badge": "DAĞLAR",
+    "accent": "#f59e0b",
+    "itemCount": 38,
+    "quizCount": 12
+  },
+  {
+    "slug": "akarsular",
+    "title": "Akarsular & Barajlar",
+    "subtitle": "Açık/Kapalı Havzalar, Rejimler, HES & Deltalar",
+    "badge": "AKARSULAR",
+    "accent": "#38bdf8",
+    "itemCount": 28,
+    "quizCount": 12
+  },
+  {
+    "slug": "goller",
+    "title": "Göller & Oluşumları",
+    "subtitle": "Tektonik, Karstik, Volkanik & Set Gölleri",
+    "badge": "GÖLLER",
+    "accent": "#0ea5e9",
+    "itemCount": 42,
+    "quizCount": 12
+  },
+  {
+    "slug": "ovalar",
+    "title": "Ovalar",
+    "subtitle": "Delta, Tektonik (KAF-DAF-BAF), Karstik & Dağ Eteği",
+    "badge": "OVALAR",
+    "accent": "#22c55e",
+    "itemCount": 39,
+    "quizCount": 12
+  },
+  {
+    "slug": "platolar",
+    "title": "Platolar",
+    "subtitle": "Tabaka Düzlüğü, Karstik, Aşınım & Volkanik Platolar",
+    "badge": "PLATOLAR",
+    "accent": "#eab308",
+    "itemCount": 20,
+    "quizCount": 12
+  },
+  {
+    "slug": "madenler",
+    "title": "Madenler",
+    "subtitle": "Metalik & Endüstriyel Madenler ve İzabe Tesisleri",
+    "badge": "MADENLER",
+    "accent": "#a855f7",
+    "itemCount": 33,
+    "quizCount": 12
+  },
+  {
+    "slug": "enerjikayn",
+    "title": "Enerji Kaynakları",
+    "subtitle": "Fosil, Yenilenebilir Santraller & Boru Hatları",
+    "badge": "ENERJİ",
+    "accent": "#f97316",
+    "itemCount": 31,
+    "quizCount": 12
+  },
+  {
+    "slug": "orman",
+    "title": "Ormanlar & Bitki Örtüsü",
+    "subtitle": "İğne/Geniş Yapraklı Ormanlar, Endemik & Relikt Türler",
+    "badge": "ORMANLAR",
+    "accent": "#16a34a",
+    "itemCount": 27,
+    "quizCount": 12
+  }
+]

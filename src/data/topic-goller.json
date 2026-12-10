@@ -1,0 +1,2416 @@
+{
+  "slug": "goller",
+  "title": "Göller & Oluşumları",
+  "subtitle": "Tektonik, Karstik, Volkanik & Set Gölleri",
+  "badge": "GÖLLER",
+  "accent": "#0ea5e9",
+  "items": [
+    {
+      "id": "van",
+      "name": "Van Gölü",
+      "icon": null,
+      "category": "Karma",
+      "badge": "Karma (Tektonik + Volkanik Set)",
+      "region": "Doğu Anadolu",
+      "locationText": "Van - Bitlis",
+      "lat": 38.63,
+      "lon": 42.82,
+      "elev": 650,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Karma",
+        "Tektonik",
+        "Volkanik Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Türkiye'nin en büyük ve en derin gölüdür; dünyanın en büyük sodalı gölüdür. Muş-Van tektonik çukurluğunun önünün Nemrut Volkanı'ndan çıkan lavlarla kapanmasıyla oluştuğundan KARMA OLUŞUMLU kabul edilir. Gideğeni yoktur (Kapalı havza). Sadece İnci Kefali yaşar; Tatvan-Van arasında feribotla demiryolu taşımacılığı yapılır ve Akdamar Adası buradadır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Sodalı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "3.713 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "451 m (En Derin)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Van Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Van_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tuz",
+      "name": "Tuz Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "İç Anadolu",
+      "locationText": "Konya - Aksaray - Ankara",
+      "lat": 38.83,
+      "lon": 33.38,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Türkiye'nin 2. büyük gölüdür. Derinliği çok az (sığ) olduğu ve şiddetli buharlaşmaya maruz kaldığı için YIL İÇİNDE ALANI EN ÇOK DEĞİŞEN göldür. Türkiye tuz ihtiyacının büyük kısmını karşılar ve flamingoların kuluçka alanıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Konya Kapalı Havzası)"
+        },
+        {
+          "label": "Alan",
+          "value": "1.500 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "1.5 - 2 m (Çok Sığ)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "beysehir",
+      "name": "Beyşehir Gölü",
+      "icon": null,
+      "category": "Karma",
+      "badge": "Karma (Tektonik + Karstik)",
+      "region": "Akdeniz / İç Anadolu",
+      "locationText": "Konya - Isparta",
+      "lat": 37.78,
+      "lon": 31.52,
+      "elev": 650,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Karma",
+        "Tektonik",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Türkiye'nin 3. büyük gölü ve EN BÜYÜK TATLI SU GÖLÜDÜR. Hem tektonik çökme hem de karstik erime etkili olduğu için karma oluşumludur. Gideğeni Çarşamba Suyu'dur (Mavi Tünel / Konya Ovası sulamasında kullanılır). Göl içinde Mada Adası bulunur.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Çarşamba Suyu (Konya Ovası'na)"
+        },
+        {
+          "label": "Alan",
+          "value": "656 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "10 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Beyşehir Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Bey%C5%9Fehir_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "egirdir",
+      "name": "Eğirdir Gölü",
+      "icon": null,
+      "category": "Karma",
+      "badge": "Karma (Tektonik + Karstik)",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Isparta",
+      "lat": 38.05,
+      "lon": 30.87,
+      "elev": 650,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Karma",
+        "Tektonik",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Türkiye'nin 2. büyük tatlı su gölüdür (kuzeyine Hoyran, güneyine Eğirdir denir). Tektonik + Karstik karma oluşumludur. Gideğeni olan Kovada Kanalı ile sularını Kovada Gölü'ne ve oradan Aksu Çayı ile Akdeniz'e ulaştırır (Açık havza). Gideğeninden ELEKTRİK ENERJİSİ üretilir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Kovada Kanalı ➔ Aksu Çayı"
+        },
+        {
+          "label": "Alan",
+          "value": "468 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "16.5 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Eğirdir Gölü",
+          "url": "https://tr.wikipedia.org/wiki/E%C4%9Firdir_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "Vikipedi: Göller Yöresi",
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6ller_Y%C3%B6resi"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kovada",
+      "name": "Kovada Gölü",
+      "icon": null,
+      "category": "Karma",
+      "badge": "Karma (Tektonik + Karstik)",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Isparta",
+      "lat": 37.63,
+      "lon": 30.88,
+      "elev": 650,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Karma",
+        "Tektonik",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Eğirdir Gölü'nün devamı niteliğinde tektonik-karstik (karma) bir göldür. Milli Park statüsündedir ve sularından hidroelektrik (Kovada I-II HES) üretilir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Aksu Çayı (Akdeniz)"
+        },
+        {
+          "label": "Alan",
+          "value": "28 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "7 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Göller Yöresi",
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6ller_Y%C3%B6resi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "iznik",
+      "name": "İznik Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Marmara (Güney Marmara)",
+      "locationText": "Bursa",
+      "lat": 40.43,
+      "lon": 29.52,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Marmara Bölgesi'nin en büyük, Türkiye'nin 5. büyük doğal gölüdür. Kuzey Anadolu Fay Hattı (KAF) güney kolu üzerinde oluşan tektonik bir göldür. Gideğeni Garsak Deresi ile Gemlik Körfezi'ne dökülür, bu yüzden suları tatlıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Garsak (Karsak) Deresi ➔ Gemlik Körfezi"
+        },
+        {
+          "label": "Alan",
+          "value": "298 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "80 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: İznik Gölü",
+          "url": "https://tr.wikipedia.org/wiki/%C4%B0znik_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sapanca",
+      "name": "Sapanca Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Marmara",
+      "locationText": "Sakarya - Kocaeli",
+      "lat": 40.72,
+      "lon": 30.25,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KAF hattı üzerindeki tektonik olukta yer alır. Fazla sularını doğudaki Çark Suyu gideğeni ile Sakarya Nehri'ne boşaltır. Tatlı su gölüdür, Adapazarı ve Kocaeli'nin içme/kullanma suyunu sağlar.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Çark Suyu ➔ Sakarya Nehri"
+        },
+        {
+          "label": "Alan",
+          "value": "45 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "52 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Sapanca Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Sapanca_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "manyas",
+      "name": "Manyas (Kuş) Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Marmara (Güney Marmara)",
+      "locationText": "Balıkesir",
+      "lat": 40.19,
+      "lon": 27.97,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Güney Marmara tektonik göllerindendir (KUSİ şifresindeki Kuş Gölü). Gideğeni vardır, suları tatlıdır. Kuş Cenneti Milli Parkı ve uluslararası RAMSAR sözleşmesi koruma alanıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Karadere ➔ Susurluk Çayı"
+        },
+        {
+          "label": "Alan",
+          "value": "166 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "4 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "uluabat",
+      "name": "Uluabat (Apolyont) Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Marmara (Güney Marmara)",
+      "locationText": "Bursa",
+      "lat": 40.17,
+      "lon": 28.6,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Güney Marmara tektonik göllerindendir. Mustafakemalpaşa Çayı göle dökülür ve alüvyonlarla gölü hızla doldurmaktadır. Gideğeni Susurluk Çayı'na bağlanır (tatlı su). Gölyazı yarımadası ve nilüfer çiçekleriyle ünlüdür.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Uluabat Deresi ➔ Susurluk Çayı"
+        },
+        {
+          "label": "Alan",
+          "value": "135 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "6 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "burdur",
+      "name": "Burdur Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Burdur - Isparta",
+      "lat": 37.75,
+      "lon": 30.18,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Göller Yöresi'nde yer alan derin bir TEKTONİK göldür. Gideğeni olmadığı için kapalı havzadır ve suları ACI (arsenik/sülfatlı) özelliktedir. Dikkuyruk ördeğinin kışlama alanıdır (Ramsar alanı) ve endemik Burdur dişli sazancığı yaşar.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "200 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "110 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Göller Yöresi",
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6ller_Y%C3%B6resi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "acigol_afyon",
+      "name": "Acıgöl (Çardak)",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Ege / Akdeniz Sınırı",
+      "locationText": "Afyonkarahisar - Denizli",
+      "lat": 37.82,
+      "lon": 29.88,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Tektonik kökenli kapalı havza gölüdür. Türkiye'de sodyum sülfat (deterjan, cam ve kağıt sanayii hammaddesi) üretiminin yapıldığı en önemli göldür. (Not: Konya Karapınar'daki volkanik maar olan Acıgöl ile karıştırılmamalıdır!)",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "59 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "2 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aksehir",
+      "name": "Akşehir Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "İç Anadolu",
+      "locationText": "Konya - Afyonkarahisar",
+      "lat": 38.53,
+      "lon": 31.43,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Sultan Dağları eteklerinde Akarçay Kapalı Havzası'nın son noktası olan tektonik bir göldür. Nasreddin Hoca'nın maya çaldığı göl olarak bilinir; gideğeni olmadığı için suları hafif tuzlu/acıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Akarçay Kapalı Havzası)"
+        },
+        {
+          "label": "Alan",
+          "value": "350 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "5 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "eber",
+      "name": "Eber Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "Ege / İç Anadolu",
+      "locationText": "Afyonkarahisar",
+      "lat": 38.63,
+      "lon": 31.15,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Akarçay'ın beslediği tektonik bir göldür. Fazla sularını Akşehir Gölü'ne aktardığı için suları tatlımsıdır, kamış ve sazlıklarla kaplıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Taşkın Kanalı ➔ Akşehir Gölü"
+        },
+        {
+          "label": "Alan",
+          "value": "101 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "6 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "seyfe",
+      "name": "Seyfe Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl",
+      "region": "İç Anadolu",
+      "locationText": "Kırşehir",
+      "lat": 39.2,
+      "lon": 34.4,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kırşehir'de yer alan tektonik kapalı havza gölüdür. Uluslararası RAMSAR Sözleşmesi ile korunan önemli bir kuş cennetidir (Flamingo üreme alanı).",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "62 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "2 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hazar",
+      "name": "Hazar Gölü",
+      "icon": null,
+      "category": "Tektonik",
+      "badge": "Tektonik Göl (DAF Hattı)",
+      "region": "Doğu Anadolu",
+      "locationText": "Elazığ",
+      "lat": 38.48,
+      "lon": 39.4,
+      "elev": 650,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Anadolu Fay Hattı (DAF) üzerinde oluşmuş derin bir tektonik göldür. Dicle Nehri'nin kaynak kollarına yakındır. Göl yüzeyinin altından açılan tünellerle Hazar I ve II HES'lerinde ELEKTRİK ENERJİSİ üretilir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Sodalı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Hazar HES Tünelleri / Dicle Sızıntısı"
+        },
+        {
+          "label": "Alan",
+          "value": "81 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "213 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Hazar Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Hazar_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "salda",
+      "name": "Salda Gölü",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik Göl",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Burdur (Yeşilova)",
+      "lat": 37.55,
+      "lon": 29.68,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KPSS TUZAĞI: İsmi nedeniyle bazen krater gölü sanılsa da Salda Gölü KARSTİK oluşumlu bir göldür! Türkiye'nin en derin göllerinden biridir (184 m). Hidromanyezit stromatolitleri (beyaz kumsalları) nedeniyle NASA tarafından Mars'taki Jezero Krateri araştırmalarında referans alınmıştır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza - Hafif Sodalı/Magnezyumlu)"
+        },
+        {
+          "label": "Alan",
+          "value": "45 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "184 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Salda Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Salda_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kestel",
+      "name": "Kestel & Avlan Gölleri",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik (Polye) Gölü",
+      "region": "Akdeniz",
+      "locationText": "Burdur / Antalya (Elmalı)",
+      "lat": 37.38,
+      "lon": 30.05,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Toroslar'da kireçtaşı (kalker) erimesiyle oluşan polye tabanlarındaki karstik göllerdir. Düden adı verilen su yutanlarla yeraltından beslenir ve boşalırlar. Avlan Gölü geçmişte kurutulmuş, iklim bozulunca yeniden su tutulmuştur.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Düdenlerle Yeraltı Akışı"
+        },
+        {
+          "label": "Alan",
+          "value": "18 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "5 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Göller Yöresi",
+          "url": "https://tr.wikipedia.org/wiki/G%C3%B6ller_Y%C3%B6resi"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kizoren",
+      "name": "Kızören & Timraş Obruk Gölleri",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik (Obruk) Gölü",
+      "region": "İç Anadolu",
+      "locationText": "Konya",
+      "lat": 38.14,
+      "lon": 33.18,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Obruk Platosu'nda yeraltı mağara tavanlarının çökmesiyle oluşan derin obrukların tabanında taban suyunun yüzeye çıkmasıyla oluşan KARSTİK göllerdir. Kızören Obruğu Ramsar alanıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yeraltı Suyu Bağlantılı"
+        },
+        {
+          "label": "Alan",
+          "value": "0.5 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "145 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        },
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hafik",
+      "name": "Hafik & Tödürge Gölleri",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik (Jips / Alçıtaşı) Gölü",
+      "region": "İç Anadolu (Yukarı Kızılırmak)",
+      "locationText": "Sivas",
+      "lat": 39.85,
+      "lon": 37.38,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM DETAYI: Akdeniz'deki kalker (kireçtaşı) karstından farklı olarak Sivas çevresindeki Hafik, Tödürge ve Lota gölleri JİPS (ALÇITAŞI) KARSTI erimesiyle oluşmuş karstik göllerdir!",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Kızılırmak Bağlantısı"
+        },
+        {
+          "label": "Alan",
+          "value": "3.5 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "6 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "nemrut",
+      "name": "Nemrut Krater (Kaldera) Gölü",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik (Kaldera) Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Bitlis (Tatvan)",
+      "lat": 38.62,
+      "lon": 42.23,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Bitlis'in Tatvan ilçesindeki Nemrut Volkanı'nın zirvesindeki dev kaldera (çöküntü krateri) içinde yer alan Türkiye'nin en büyük VOLKANİK (Kaldera) gölüdür. İçinde hem soğuk hem de ılıman su gölleri bulunur; Avrupalı Seçkin Destinasyonlar (EDEN) ödüllüdür. (Adıyaman'daki Nemrut Dağı tümülüsü ile karıştırılmamalıdır!)",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Kar ve Yağmur Beslemeli"
+        },
+        {
+          "label": "Alan",
+          "value": "12 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "155 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Nemrut Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Nemrut_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "meke",
+      "name": "Meke Krater Gölü (Meke Tuzlası)",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik (Maar) Gölü",
+      "region": "İç Anadolu",
+      "locationText": "Konya (Karapınar)",
+      "lat": 37.68,
+      "lon": 33.64,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Volkanik gaz patlamasıyla oluşan çukurluğun (MAAR) suyla dolması ve ardından ortasında ikinci bir volkan konisinin yükselmesiyle oluşmuştur. Kuşbakışı görüntüsü nedeniyle 'Dünyanın Nazar Boncuğu' olarak bilinir. Hemen yakınındaki Karapınar Acıgöl de bir maar gölüdür.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "0.5 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "12 m (Kuruma Tehlikesi)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Meke Krater Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Meke_Krater_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "golcuk_isparta",
+      "name": "Gölcük Gölü (Isparta)",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik (Maar/Kaldera) Gölü",
+      "region": "Akdeniz (Göller Yöresi)",
+      "locationText": "Isparta",
+      "lat": 37.73,
+      "lon": 30.49,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Göller Yöresi'nde karstik ve tektonik göllerin arasında yer alan VOLKANİK (Maar/Krater) kökenli bir göldür! (Bolu'daki yapay Gölcük veya Elazığ'daki tektonik Hazar/Gölcük ile karıştırılmamalıdır.)",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Dip Kaynakları"
+        },
+        {
+          "label": "Alan",
+          "value": "1.1 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "32 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kackar_sirk",
+      "name": "Kaçkar & Cilo Buzul (Sirk) Gölleri",
+      "icon": null,
+      "category": "Buzul",
+      "badge": "Buzul (Sirk) Gölü",
+      "region": "Karadeniz & Doğu Anadolu",
+      "locationText": "Rize - Artvin - Hakkari",
+      "lat": 40.83,
+      "lon": 41.15,
+      "elev": 650,
+      "physColor": null,
+      "color": "#e2e8f0",
+      "tags": [
+        "Buzul"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "IV. Jeolojik Zaman (Kuaterner) buzullaşmasında yüksek dağ zirvelerinde (2.200 m üstü: Kaçkar, Cilo/Sat, Aladağlar, Bolkar, Erciyes, Bingöl, Uludağ - Kilimli, Aynalı, Karagöl, Deniz Gölü) buzulların oyduğu çanaklarda (sirk) oluşan tatlı su gölleridir. Yıldız (Istranca) ve Canik dağlarında yükselti az olduğu için buzul gölü GÖRÜLMEZ!",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Dağ Dereleri"
+        },
+        {
+          "label": "Alan",
+          "value": "Küçük Çanaklar"
+        },
+        {
+          "label": "Derinlik",
+          "value": "10 - 30 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tortum",
+      "name": "Tortum Gölü",
+      "icon": null,
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set Gölü",
+      "region": "Doğu Anadolu / Karadeniz Sınırı",
+      "locationText": "Erzurum (Uzundere)",
+      "lat": 40.62,
+      "lon": 41.63,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kemerlidağ'dan kopan büyük bir heyelan kütlesinin Tortum Çayı vadisini kapatmasıyla oluşmuş HEYELAN SET gölüdür. Fazla suları heyelan seddini aşarak 48 metreden dökülür ve Türkiye'nin en yüksek şelalelerinden TORTUM ŞELALESİ'ni oluşturur; ayrıca hidroelektrik (HES) üretilir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Tortum Çayı ➔ Çoruh Nehri"
+        },
+        {
+          "label": "Alan",
+          "value": "8 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "100 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Tortum Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Tortum_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sera",
+      "name": "Sera Gölü",
+      "icon": null,
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set Gölü",
+      "region": "Karadeniz",
+      "locationText": "Trabzon (Akçaabat)",
+      "lat": 40.98,
+      "lon": 39.61,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "1950 yılında aşırı yağışlar sonucu Sera Deresi vadisinde meydana gelen büyük heyelanla sadece birkaç gün içinde oluşmuş genç bir HEYELAN SET gölüdür.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Sera Deresi ➔ Karadeniz"
+        },
+        {
+          "label": "Alan",
+          "value": "0.15 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "20 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "abant",
+      "name": "Abant & Yedigöller",
+      "icon": null,
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set Gölü",
+      "region": "Karadeniz (Batı Karadeniz)",
+      "locationText": "Bolu",
+      "lat": 40.6,
+      "lon": 31.28,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz'de Bolu çevresindeki Abant, Yedigöller ve Sülüklü göllerinin tamamı HEYELAN SET gölüdür. (Amasya'daki Borabay ve Tokat'taki Zinav da heyelan settir). Karadeniz'de eğim ve yağış fazla olduğu için heyelan set gölleri en çok bu bölgededir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Abant Deresi ➔ Filyos / Devrek Çayı"
+        },
+        {
+          "label": "Alan",
+          "value": "1.25 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "18 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "cildir",
+      "name": "Çıldır Gölü",
+      "icon": null,
+      "category": "Volkanik Set",
+      "badge": "Volkanik (Lav) Set Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Ardahan - Kars",
+      "lat": 41.04,
+      "lon": 43.25,
+      "elev": 650,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Volkanik Set",
+        "Karma"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Anadolu'nun en büyük TATLI SU gölüdür ve 2. büyük gölüdür. Lav akıntısı ve molozların vadi önünü kapatmasıyla oluşmuş VOLKANİK (LAV) SET gölüdür. Gideğeni (Arpaçay'a bağlanan kol) olduğu için suları tatlıdır. Kışın yüzeyi tamamen donar, üzerinde atlı kızak ve buz altı balıkçılığı yapılır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Telek (Kars) Çayı ➔ Arpaçay (Kura-Aras)"
+        },
+        {
+          "label": "Alan",
+          "value": "123 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "42 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Çıldır Gölü",
+          "url": "https://tr.wikipedia.org/wiki/%C3%87%C4%B1ld%C4%B1r_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ercek",
+      "name": "Erçek Gölü",
+      "icon": null,
+      "category": "Volkanik Set",
+      "badge": "Volkanik (Lav) Set Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Van",
+      "lat": 38.67,
+      "lon": 43.58,
+      "elev": 650,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Volkanik Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Van Gölü'nün doğusunda volkanik lavların vadiyi kapatmasıyla oluşmuş VOLKANİK (LAV) SET gölüdür. Gideğeni olmadığı için suları sodalıdır; flamingoların ve kuş türlerinin önemli konaklama alanıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Sodalı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yok (Kapalı Havza)"
+        },
+        {
+          "label": "Alan",
+          "value": "106 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "40 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "nazik",
+      "name": "Nazik Gölü",
+      "icon": null,
+      "category": "Volkanik Set",
+      "badge": "Volkanik (Lav) Set Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Bitlis (Ahlat)",
+      "lat": 38.85,
+      "lon": 42.28,
+      "elev": 650,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Volkanik Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Nemrut ve Süphan volkanlarından çıkan lavların vadiyi kapatmasıyla oluşmuş VOLKANİK SET gölüdür. Fazla sularını bir gideğenle Van Gölü'ne boşalttığı için suları TATLIDIR!",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Gideğen Deresi ➔ Van Gölü"
+        },
+        {
+          "label": "Alan",
+          "value": "48 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "50 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hacli",
+      "name": "Haçlı (Bulanık) Gölü",
+      "icon": null,
+      "category": "Volkanik Set",
+      "badge": "Volkanik (Lav) Set Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Muş (Bulanık)",
+      "lat": 39.02,
+      "lon": 42.02,
+      "elev": 650,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Volkanik Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Muş Bulanık'ta volkanik lavların vadi önünü kapatmasıyla oluşmuş VOLKANİK (LAV) SET gölüdür. Gideğeni Murat Nehri'ne bağlandığı için suları tatlıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Şeyhtokum Deresi ➔ Murat Nehri"
+        },
+        {
+          "label": "Alan",
+          "value": "27 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "7 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "balik",
+      "name": "Balık Gölü (Ağrı)",
+      "icon": null,
+      "category": "Volkanik Set",
+      "badge": "Volkanik (Lav) Set Gölü",
+      "region": "Doğu Anadolu",
+      "locationText": "Ağrı (Taşlıçay - Doğubayazıt)",
+      "lat": 39.77,
+      "lon": 43.57,
+      "elev": 650,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Volkanik Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ağrı'da Aras Dağları üzerinde lav setiyle oluşan ve 2.241 m rakımıyla Türkiye'nin EN YÜKSEKTE YER ALAN VOLKANİK SET göllerinden biridir. Gideğeni olduğu için suları tatlıdır ve kırmızı benekli alabalığıyla ünlüdür.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Gürgürbaba Suyu ➔ Aras Havzası"
+        },
+        {
+          "label": "Alan",
+          "value": "30 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "37 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "borabay",
+      "name": "Borabay & Zinav Gölleri",
+      "icon": null,
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set Gölü",
+      "region": "Karadeniz (Orta Karadeniz)",
+      "locationText": "Amasya (Taşova) / Tokat (Reşadiye)",
+      "lat": 40.8,
+      "lon": 36.15,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta Karadeniz'de Amasya'daki Borabay Gölü ve Tokat'taki Zinav Gölü, vadi yamaçlarının heyelanla kayıp akarsu önünü kapatmasıyla oluşmuş HEYELAN SET gölleridir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Yeşilırmak Kolları"
+        },
+        {
+          "label": "Alan",
+          "value": "0.04 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "11 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "terkos",
+      "name": "Terkos (Durusu) Gölü",
+      "icon": null,
+      "category": "Kıyı Set",
+      "badge": "Kıyı Set (Lagün) Gölü",
+      "region": "Marmara",
+      "locationText": "İstanbul (Çatalca - Arnavutköy)",
+      "lat": 41.32,
+      "lon": 28.55,
+      "elev": 650,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Kıyı Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Karadeniz kıyısında dalgaların oluşturduğu kıyı kordonuyla denizden ayrılan bir LAGÜN (Kıyı Set) gölüdür. İstanbul'un en önemli tatlı su (içme suyu) rezervlerinden biridir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Karadeniz Bağlantısı"
+        },
+        {
+          "label": "Alan",
+          "value": "39 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "11 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "akyatan",
+      "name": "Akyatan & Akyayan Lagünleri",
+      "icon": null,
+      "category": "Kıyı Set",
+      "badge": "Kıyı Set (Lagün) Gölü",
+      "region": "Akdeniz (Çukurova Deltası)",
+      "locationText": "Adana (Karataş - Yumurtalık)",
+      "lat": 36.63,
+      "lon": 35.26,
+      "elev": 650,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Kıyı Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Seyhan ve Ceyhan nehirlerinin oluşturduğu Çukurova Deltası kıyısında dalga biriktirmesiyle oluşmuş Türkiye'nin en büyük LAGÜN (Kıyı Set) göllerindendir ve RAMSAR alanıdır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Akdeniz Kanalı"
+        },
+        {
+          "label": "Alan",
+          "value": "49 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "4 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sugla",
+      "name": "Suğla Gölü",
+      "icon": null,
+      "category": "Karstik",
+      "badge": "Karstik (Polye) Gölü",
+      "region": "İç Anadolu / Akdeniz Sınırı",
+      "locationText": "Konya (Seydişehir)",
+      "lat": 37.33,
+      "lon": 32.02,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Karstik",
+        "Karma"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Beyşehir Gölü'nden çıkan Çarşamba Suyu'nun beslediği karstik polye gölüdür. Tabanındaki karstik düdenler su yuttuğu için kurak yıllarda alanı çok daralır; günümüzde çevresi seddelerle çevrilerek Konya Ovası sulama rezervuarı haline getirilmiştir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Çarşamba Suyu (Mavi Tünel / APA Barajı)"
+        },
+        {
+          "label": "Alan",
+          "value": "25 - 80 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "10 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bafa",
+      "name": "Bafa (Çamiçi) Gölü",
+      "icon": null,
+      "category": "Alüvyal Set",
+      "badge": "Alüvyal Set Gölü",
+      "region": "Ege",
+      "locationText": "Aydın - Muğla",
+      "lat": 37.5,
+      "lon": 27.46,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Alüvyal Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİĞİ: Antik çağda Ege Denizi'nin bir körfezi (Latmos Körfezi) iken, BÜYÜK MENDERES Nehri'nin taşıdığı alüvyonlarla körfez ağzının kapanması sonucu denizden koparak oluşmuş ALÜVYAL SET gölüdür! (Dalga biriktirmesi değil akarsu alüvyonu kapattığı için lagün değil, alüvyal set gölüdür).",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Büyük Menderes Nehri Bağlantısı"
+        },
+        {
+          "label": "Alan",
+          "value": "65 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "21 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Bafa Gölü",
+          "url": "https://tr.wikipedia.org/wiki/Bafa_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "koycegiz",
+      "name": "Köyceğiz Gölü",
+      "icon": null,
+      "category": "Alüvyal Set",
+      "badge": "Alüvyal Set Gölü",
+      "region": "Ege / Akdeniz Sınırı",
+      "locationText": "Muğla",
+      "lat": 36.91,
+      "lon": 28.65,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Alüvyal Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Dalaman ve Namnam çaylarının taşıdığı alüvyonlarla eski bir körfezin önünün kapanması sonucu oluşmuş ALÜVYAL SET gölüdür. Sularını kıvrımlı Dalyan Kanalı (gideğen) üzerinden Caretta caretta üreme alanı olan İztuzu Plajı'ndan Akdeniz'e boşaltır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Dalyan Kanalı ➔ İztuzu Plajı (Akdeniz)"
+        },
+        {
+          "label": "Alan",
+          "value": "52 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "32 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mogan_eymir",
+      "name": "Mogan & Eymir Gölleri",
+      "icon": null,
+      "category": "Alüvyal Set",
+      "badge": "Alüvyal Set Gölleri",
+      "region": "İç Anadolu",
+      "locationText": "Ankara (Gölbaşı)",
+      "lat": 39.77,
+      "lon": 32.79,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Alüvyal Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ankara yakınlarında yan derelerin getirdiği alüvyonların ana vadiyi kapatmasıyla oluşmuş ALÜVYAL SET gölleridir. Mogan Gölü fazla sularını Eymir Gölü'ne aktarır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Mogan ➔ Eymir ➔ İmrahor Deresi (Ankara Çayı)"
+        },
+        {
+          "label": "Alan",
+          "value": "5.6 km² & 1.3 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "4 - 5 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Süleyman Şen: Türkiye'nin Gölleri",
+          "url": "https://www.suleymansen.com/?pnum=364&pt=T%C3%BCrkiye%27nin+G%C3%B6lleri"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "uzungol",
+      "name": "Uzungöl",
+      "icon": null,
+      "category": "Alüvyal Set",
+      "badge": "Alüvyal / Heyelan Set Gölü",
+      "region": "Karadeniz",
+      "locationText": "Trabzon (Çaykara)",
+      "lat": 40.62,
+      "lon": 40.29,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Alüvyal Set",
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KPSS ÖNEMLİ DETAY: Haldizen Deresi vadisinin yamaçlardan inen rüsubat/alüvyon ve yamaç döküntüleriyle kapanması sonucu oluşmuştur. Güncel MEB ve akademik kaynaklarda ALÜVYAL SET (bazı klasik kaynaklarda Heyelan Set) gölleri içinde değerlendirilir.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Haldizen Deresi ➔ Solaklı Çayı (Karadeniz)"
+        },
+        {
+          "label": "Alan",
+          "value": "0.2 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "15 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "buyukcekmece",
+      "name": "Büyükçekmece, Küçükçekmece & Terkos (Durusu)",
+      "icon": null,
+      "category": "Kıyı Set",
+      "badge": "Kıyı Set (Lagün / Deniz Kulağı)",
+      "region": "Marmara (Çatalca Yarımadası)",
+      "locationText": "İstanbul",
+      "lat": 41.04,
+      "lon": 28.56,
+      "elev": 650,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Kıyı Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Dalga ve akıntıların taşıdığı kumların koy/körfez önünü kıyı kordonu ile kapatması sonucu oluşan KIYI SET (LAGÜN / DENİZ KULAĞI) gölleridir. (Ayrıca Adana Çukurova'daki Akyatan ve Akyayan gölleri de lagündür). Terkos ve Büyükçekmece İstanbul'a içme suyu sağlar.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Marmara ve Karadeniz Bağlantısı"
+        },
+        {
+          "label": "Alan",
+          "value": "39 km² (Terkos) / 28 km² (B.Çekmece)"
+        },
+        {
+          "label": "Derinlik",
+          "value": "8 - 11 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Büyükçekmece Gölü",
+          "url": "https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk%C3%A7ekmece_G%C3%B6l%C3%BC"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "otlukbeli",
+      "name": "Otlukbeli Gölü",
+      "icon": null,
+      "category": "Traverten Set",
+      "badge": "Traverten Set Gölü (TEK ÖRNEK!)",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzincan (Otlukbeli)",
+      "lat": 40.01,
+      "lon": 40,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f472b6",
+      "tags": [
+        "Traverten Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KPSS BANKO BİLGİ: Erzincan'daki Otlukbeli Gölü, sıcak maden sularının biriktirdiği kırmızı kalker/traverten setinin dere önünü kapatmasıyla oluşmuş TÜRKİYE'NİN TEK TRAVERTEN SET GÖLÜ ve dünyanın nadir doğal anıtlarından biridir!",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Maden Suyu / Karstik Kaynak"
+        },
+        {
+          "label": "Alan",
+          "value": "0.01 km²"
+        },
+        {
+          "label": "Derinlik",
+          "value": "18 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ataturk_baraji",
+      "name": "Atatürk, Keban & Karakaya Baraj Gölleri",
+      "icon": null,
+      "category": "Baraj",
+      "badge": "Yapay (Baraj) Gölü",
+      "region": "Güneydoğu & Doğu Anadolu",
+      "locationText": "Adıyaman - Şanlıurfa - Elazığ - Malatya",
+      "lat": 37.56,
+      "lon": 38.52,
+      "elev": 650,
+      "physColor": null,
+      "color": "#6366f1",
+      "tags": [
+        "Baraj"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Fırat Nehri üzerindeki Atatürk Baraj Gölü (817 km², Adıyaman-Şanlıurfa-Diyarbakır), Türkiye'nin EN BÜYÜK YAPAY (BARAJ) GÖLÜDÜR (Beyşehir'den bile büyüktür!). GAP sulaması, hidroelektrik üretimi, kültür balıkçılığı ve feribot taşımacılığında kullanılır.",
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Gideğen",
+          "value": "Fırat Nehri (Basra Körfezi Açık Havzası)"
+        },
+        {
+          "label": "Alan",
+          "value": "817 km² (Atatürk Barajı)"
+        },
+        {
+          "label": "Derinlik",
+          "value": "160 m"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Göller",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_g%C3%B6ller_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Göller",
+          "url": "https://kpsscografya.com.tr/konu/goller/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "goller-q-1",
+      "question": "1. Aşağıdaki göllerden hangisi oluşumu bakımından 'Karma Oluşumlu' (Tektonik çukurluğun volkanik lav setiyle kapanması) özelliğe sahiptir ve Türkiye'nin en büyük gölüdür?",
+      "options": [
+        "A) Tuz Gölü",
+        "B) Beyşehir Gölü",
+        "C) Van Gölü",
+        "D) Çıldır Gölü",
+        "E) Salda Gölü"
+      ],
+      "answer": 2,
+      "itemId": "van",
+      "explanation": "Van Gölü, Muş-Van tektonik oluğunun önünün Nemrut Volkanı'ndan çıkan lavlarla kapanması sonucu oluştuğu için KARMA OLUŞUMLU (Tektonik + Volkanik Set) kabul edilir."
+    },
+    {
+      "id": "goller-q-2",
+      "question": "2. Bir gölün sularının tatlı veya tuzlu/acı olmasında en temel belirleyici faktör aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Gölün deniz seviyesinden yüksekliği (rakımı)",
+        "B) Gölün gideğeninin (göl ayağının) olup olmaması",
+        "C) Gölde yapılan balıkçılık faaliyetleri",
+        "D) Gölün bulunduğu coğrafi bölge",
+        "E) Göl çanağının derinliği"
+      ],
+      "answer": 1,
+      "itemId": "beysehir",
+      "explanation": "Fazla sularını bir gideğen (göl ayağı) aracılığıyla dışarı boşaltan göllerin (Açık havza: Beyşehir, Eğirdir, İznik, Sapanca, Çıldır vb.) suları yenilendiği için TATLIDIR. Gideğeni olmayan kapalı havza gölleri ise tuzlu, acı veya sodalıdır."
+    },
+    {
+      "id": "goller-q-3",
+      "question": "3. Antik Çağ'da Ege Denizi'nin bir körfezi (Latmos Körfezi) iken Büyük Menderes Nehri'nin taşıdığı alüvyonlarla önünün kapanması sonucu oluşan alüvyal set gölü hangisidir?",
+      "options": [
+        "A) Terkos (Durusu) Gölü",
+        "B) Manyas Gölü",
+        "C) Bafa (Çamiçi) Gölü",
+        "D) Salda Gölü",
+        "E) Abant Gölü"
+      ],
+      "answer": 2,
+      "itemId": "bafa",
+      "explanation": "Bafa (Çamiçi) Gölü, Büyük Menderes Nehri'nin taşıdığı alüvyonlarla Latmos Körfezi'nin önünün kapanması sonucu oluşmuş tipik bir ALÜVYAL SET gölüdür."
+    },
+    {
+      "id": "goller-q-4",
+      "question": "4. NASA tarafından Mars'taki Jezero Krateri'ne mineral ve tortul benzerliği nedeniyle incelenen, Burdur'un Yeşilova ilçesindeki 'Salda Gölü'nün oluşum kökeni nedir?",
+      "options": [
+        "A) Volkanik (Krater) Gölü",
+        "B) Karstik Göl",
+        "C) Kıyı Set (Lagün) Gölü",
+        "D) Heyelan Set Gölü",
+        "E) Buzul (Sirk) Gölü"
+      ],
+      "answer": 1,
+      "itemId": "salda",
+      "explanation": "ÖSYM Tuzağı! Salda Gölü krater gölü değil, Batı Toroslar'daki eriyebilen kayaçlarda oluşan derin bir KARSTİK göldür."
+    },
+    {
+      "id": "goller-q-5",
+      "question": "5. Aşağıdaki göl gruplarından hangisinin tamamından gideğenleri veya tünelleri aracılığıyla elektrik enerjisi (HES) elde edilmektedir?",
+      "options": [
+        "A) Tuz - Burdur - Acıgöl",
+        "B) Manyas - Uluabat - İznik",
+        "C) Hazar - Eğirdir - Kovada - Tortum",
+        "D) Salda - Kestel - Avlan",
+        "E) Meke - Nemrut - Gölcük"
+      ],
+      "answer": 2,
+      "itemId": "egirdir",
+      "explanation": "HEKT şifresiyle kodlanan Hazar, Eğirdir, Kovada ve Tortum (ayrıca Çıldır) göllerinin sularından hidroelektrik enerjisi üretilir."
+    },
+    {
+      "id": "goller-q-6",
+      "question": "6. Volkanik gaz patlamasıyla oluşan çukurluğun suyla dolması ve ortasında ikinci bir volkan konisinin yükselmesiyle oluşan, 'Dünyanın Nazar Boncuğu' olarak bilinen maar gölü hangisidir?",
+      "options": [
+        "A) Nemrut Gölü",
+        "B) Meke Tuzlası (Gölü)",
+        "C) Çıldır Gölü",
+        "D) Otlukbeli Gölü",
+        "E) Hazar Gölü"
+      ],
+      "answer": 1,
+      "itemId": "meke",
+      "explanation": "Konya Karapınar'daki Meke Gölü (Meke Tuzlası), iki aşamalı volkanik faaliyetle oluşmuş dünyaca ünlü bir MAAR gölüdür."
+    },
+    {
+      "id": "goller-q-7",
+      "question": "7. Aşağıdaki göllerden hangisi Doğu Anadolu Bölgesi'ndeki volkanik (lav) set göllerinden biri DEĞİLDİR?",
+      "options": [
+        "A) Erçek Gölü",
+        "B) Nazik Gölü",
+        "C) Çıldır Gölü",
+        "D) Balık Gölü",
+        "E) Tortum Gölü"
+      ],
+      "answer": 4,
+      "itemId": "tortum",
+      "explanation": "Erçek, Nazik, Çıldır, Haçlı ve Balık gölleri volkanik (lav) set gölüdür; Erzurum Uzundere'deki Tortum Gölü ise HEYELAN SET gölüdür."
+    },
+    {
+      "id": "goller-q-8",
+      "question": "8. Erzincan'da maden sularının çökerttiği kalker/traverten setinin küçük bir dere önünü kapatmasıyla oluşan Türkiye'nin tek 'Traverten Set Gölü' hangisidir?",
+      "options": [
+        "A) Sera Gölü",
+        "B) Otlukbeli Gölü",
+        "C) Hafik Gölü",
+        "D) Borabay Gölü",
+        "E) Eymir Gölü"
+      ],
+      "answer": 1,
+      "itemId": "otlukbeli",
+      "explanation": "Erzincan Otlukbeli Gölü, Türkiye'nin bilinen tek doğal traverten set gölüdür."
+    },
+    {
+      "id": "goller-q-9",
+      "question": "9. Sivas çevresinde yer alan Hafik, Tödürge ve Lota göllerinin oluşumunda aşağıdaki kayaç türlerinden hangisinin karstik erimesi etkili olmuştur?",
+      "options": [
+        "A) Granit",
+        "B) Bazalt",
+        "C) Jips (Alçıtaşı)",
+        "D) Obsidyen",
+        "E) Kumtaşı"
+      ],
+      "answer": 2,
+      "itemId": "hafik",
+      "explanation": "Sivas çevresinde jips (alçıtaşı) arazisi geniş yer kapladığı için Hafik, Tödürge ve Lota gölleri JİPS KARSTI sonucunda oluşmuştur."
+    },
+    {
+      "id": "goller-q-10",
+      "question": "10. Güney Marmara'da Kuzey Anadolu Fay Hattı (KAF) uzantısında dizilmiş olan 'Manyas, Uluabat, İznik ve Sapanca' göllerinin ortak oluşum kökeni nedir?",
+      "options": [
+        "A) Kıyı Set (Lagün)",
+        "B) Tektonik",
+        "C) Alüvyal Set",
+        "D) Karstik",
+        "E) Buzul (Sirk)"
+      ],
+      "answer": 1,
+      "itemId": "iznik",
+      "explanation": "Güney Marmara'daki Kuş (Manyas), Uluabat, Sapanca ve İznik (KUSİ / MUKASİT) gölleri tektonik çöküntü gölleridir ve gideğenleri olduğu için suları tatlıdır."
+    },
+    {
+      "id": "goller-q-11",
+      "question": "11. Türkiye'nin en büyük tatlı su gölü olan ve sularını Çarşamba Suyu gideğeni ile Konya Ovası'na aktaran göl aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Eğirdir Gölü",
+        "B) Beyşehir Gölü",
+        "C) İznik Gölü",
+        "D) Çıldır Gölü",
+        "E) Sapanca Gölü"
+      ],
+      "answer": 1,
+      "itemId": "beysehir",
+      "explanation": "Beyşehir Gölü (656 km²), Türkiye'nin 3. büyük gölü ve EN BÜYÜK TATLI SU GÖLÜDÜR."
+    },
+    {
+      "id": "goller-q-12",
+      "question": "12. Aşağıdaki dağlarımızdan hangisinde yükseltinin az olması nedeniyle buzul (sirk) göllerine rastlanmaz?",
+      "options": [
+        "A) Kaçkar Dağları",
+        "B) Cilo (Buzul) Dağları",
+        "C) Aladağlar",
+        "D) Yıldız (Istranca) Dağları",
+        "E) Uludağ"
+      ],
+      "answer": 3,
+      "itemId": "kackar_sirk",
+      "explanation": "Yıldız (Istranca) Dağları (1.031 m) ve Canik Dağları Kuaterner buzul sınırının (2.200 m) altında kaldığı için buzul gölü barındırmaz."
+    }
+  ]
+}

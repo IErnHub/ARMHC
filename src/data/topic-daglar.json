@@ -1,0 +1,2050 @@
+{
+  "slug": "daglar",
+  "title": "Dağlar & Geçitler",
+  "subtitle": "Kıvrım, Kırık (Horst-Graben) & Volkanik Dağlar",
+  "badge": "DAĞLAR",
+  "accent": "#f59e0b",
+  "items": [
+    {
+      "id": "agri",
+      "name": "Büyük & Küçük Ağrı Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Stratovolkan)",
+      "region": "Doğu Anadolu",
+      "locationText": "Ağrı - Iğdır",
+      "lat": 39.7,
+      "lon": 44.3,
+      "elev": 5137,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "5.137 m ile Türkiye'nin EN YÜKSEK DAĞIDIR (Atatürk Zirvesi). III. Zaman sonu - IV. Zaman başında oluşmuş sönmüş bir tabakalı (stratovolkan) yanardağdır. Zirvesinde Türkiye'nin en büyük güncel TAKKE BUZULU (10 km²) yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "5.137 m (Türkiye 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Doğubayazıt / Gürbulak Güzergahı"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Güncel Takke Buzulu Var"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Dağlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_da%C4%9Flar_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "cilo",
+      "name": "Cilo (Buzul) & Sat Dağları (Uludoruk)",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Güneydoğu Toroslar)",
+      "region": "Doğu Anadolu (Hakkari Bölümü)",
+      "locationText": "Hakkari",
+      "lat": 37.48,
+      "lon": 44,
+      "elev": 4135,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO TUZAĞI: Türkiye'nin en yüksek (Ağrı) ve 3. en yüksek (Süphan) dağı volkanik iken, 2. EN YÜKSEK DAĞI olan Cilo (Buzul) Dağı (Uludoruk/Reşko Tepe - 4.135 m) VOLKANİK DEĞİL, Güneydoğu Toroslar kuşağında bir KIVRIM DAĞIDIR! Türkiye'nin en uzun vadi buzulu (Uludoruk Buzulu) buradadır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "4.135 m (Türkiye 2. / En Yüksek Kıvrım)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Zap Vadisi Geçişleri"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Güncel Vadi Buzulları & Sirk Gölleri"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Cilo Dağı",
+          "url": "https://tr.wikipedia.org/wiki/Cilo_Da%C4%9F%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "suphan",
+      "name": "Süphan Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Stratovolkan)",
+      "region": "Doğu Anadolu",
+      "locationText": "Bitlis (Adilcevaz) - Ağrı (Patnos)",
+      "lat": 38.93,
+      "lon": 42.83,
+      "elev": 4058,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Van Gölü'nün hemen kuzeyinde yükselen Türkiye'nin 3. EN YÜKSEK dağıdır (4.058 m) ve 2. en yüksek volkanik dağıdır. Zirvesinde güncel buzul ve krater gölleri yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "4.058 m (Türkiye 3.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Van Gölü Kuzey Kıyı Yolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Güncel Buzul & Sirk Gölü Var"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kackar",
+      "name": "Kaçkar (Rize) Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Kuzey Anadolu)",
+      "region": "Karadeniz (Doğu Karadeniz)",
+      "locationText": "Rize - Artvin",
+      "lat": 40.83,
+      "lon": 41.15,
+      "elev": 3932,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kuzey Anadolu Kıvrım Dağları'nın ve Karadeniz Bölgesi'nin EN YÜKSEK zirvesidir (3.932 m). Kıyıya paralel ve hemen kıyı gerisinde çok yüksek uzandığı için Türkiye'de yamaç (orografik) yağışlarının en fazla olduğu yerdir; iç kesimlere inen hava FÖN rüzgarı oluşturur. Güncel buzul ve sirk gölleri vardır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.932 m (Karadeniz 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Ovit Tüneli (Rize - Erzurum)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Güncel Buzul, Sirk Gölleri & Horn Zirve"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kuzey Anadolu Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Kuzey_Anadolu_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "erciyes",
+      "name": "Erciyes Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Stratovolkan)",
+      "region": "İç Anadolu",
+      "locationText": "Kayseri",
+      "lat": 38.53,
+      "lon": 35.45,
+      "elev": 3917,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Buzul Var",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İç Anadolu Bölgesi'nin EN YÜKSEK dağıdır (3.917 m). Püskürttüğü tüf ve bazaltlar Ürgüp-Göreme (Kapadokya) peribacalarının oluşmasını sağlamıştır! Kuzey yamacında küçük bir güncel vadi buzulu bulunur ve Türkiye'nin en gelişmiş kış turizmi/kayak merkezlerindendir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.917 m (İç Anadolu 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛷️ Erciyes Kış Turizmi / Kayak Merkezi"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Kuzey Yamacında Vadi Buzulu Var"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Erciyes",
+          "url": "https://tr.wikipedia.org/wiki/Erciyes"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aladaglar",
+      "name": "Aladağlar (Demirkazık Zirvesi)",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Orta Toroslar)",
+      "region": "Akdeniz / İç Anadolu (Orta Toroslar)",
+      "locationText": "Niğde - Kayseri - Adana",
+      "lat": 37.83,
+      "lon": 35.15,
+      "elev": 3756,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta Toroslar'ın en yüksek kütlesidir (Demirkazık Zirvesi - 3.756 m). Güncel buzullar, buzul vadileri ve sirk gölleri bulunur; dağcılık sporunun en önemli merkezlerindendir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.756 m (Orta Toroslar 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Gülek Geçidi Kuzeyi"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Güncel Buzul & Yedigöller Sirk Alanı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Toros Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Toros_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bolkar",
+      "name": "Bolkar Dağları (Medetsiz Tepe)",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Orta Toroslar)",
+      "region": "Akdeniz / İç Anadolu (Orta Toroslar)",
+      "locationText": "Mersin - Niğde - Konya",
+      "lat": 37.25,
+      "lon": 34.36,
+      "elev": 3524,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta Toroslar'da yer alır; Aladağlar ile Bolkar Dağları arasındaki GÜLEK GEÇİDİ (Pozantı), Çukurova'yı (Adana) İç Anadolu'ya bağlayan en stratejik tarihi geçittir. Üzerinde Karagöl ve Çiniligöl gibi buzul (sirk) gölleri vardır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.524 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Gülek Geçidi (Adana - İç Anadolu)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul Şekilleri & Sirk Gölleri (Karagöl, Çiniligöl)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Bolkar Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Bolkar_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tendurek",
+      "name": "Tendürek Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Kalkan / Tabakalı)",
+      "region": "Doğu Anadolu",
+      "locationText": "Ağrı (Doğubayazıt) - Van (Çaldıran)",
+      "lat": 39.35,
+      "lon": 43.87,
+      "elev": 3533,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Anadolu volkan dizisinde (Nemrut-Süphan-Tendürek-Ağrı) yer alır. Türkiye'de volkanik etkinliği (sıcak su buharı ve kükürtlü gaz çıkışı) en yakın zamana kadar hissedilen genç volkanlarımızdandır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.533 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Tendürek Geçidi (Van - Ağrı)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Sıcak Buhar/Gaz Çıkışı Nedeniyle Kar Tutماز"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Dağlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_da%C4%9Flar_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "nemrut_volkan",
+      "name": "Nemrut Volkanı (Bitlis)",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Kaldera Volkanı)",
+      "region": "Doğu Anadolu",
+      "locationText": "Bitlis (Tatvan - Ahlat)",
+      "lat": 38.65,
+      "lon": 42.23,
+      "elev": 2948,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM DİKKAT: Adıyaman'daki Kommagene tümülüsü olan Nemrut Dağı (kıvrım) ile KARIŞTIRILMAMALIDIR! Bitlis Tatvan'daki Nemrut Dağı VOLKANİKTİR; Türkiye'de tarihsel dönemde en son püsküren yanardağdır (1441), zirvesinde Nemrut Kaldera Gölü vardır ve lavları Van Gölü'nün önünü kapatmıştır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.948 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Tatvan - Ahlat Havzası"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Kaldera İçinde Sıcak & Soğuk Göller"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hasan_melendiz",
+      "name": "Hasan Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Stratovolkan)",
+      "region": "İç Anadolu (Orta Kızılırmak)",
+      "locationText": "Aksaray - Niğde",
+      "lat": 38.13,
+      "lon": 34.16,
+      "elev": 3268,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "İç Anadolu'da Tuz Gölü güneydoğusundaki kırık hattı boyunca Erciyes ile birlikte uzanan sönmüş volkanik dağlardır. Melendiz Çayı'nın açtığı Ihlara Vadisi bu volkanik tüfler içinde oluşmuştur.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.268 m (Hasan) / 2.963 m (Melendiz)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Aksaray - Niğde Havzası"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Mevsimlik Kar Örtüsü"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "karadag_karacadag_konya",
+      "name": "Karadağ & Karacadağ (Konya)",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Sönmüş Koni & Maar)",
+      "region": "İç Anadolu (Konya Bölümü)",
+      "locationText": "Karaman - Konya (Karapınar)",
+      "lat": 37.4,
+      "lon": 33.15,
+      "elev": 2271,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İç Anadolu volkanik dizisinin en güneybatı ucunda (Konya-Karaman) yer alırlar. Karapınar çevresindeki Meke Tuzlası ve Acıgöl maarları bu volkanik sahadadır. (Güneydoğu Anadolu'daki Şanlıurfa-Diyarbakır Karacadağ ile isim benzerliğine dikkat!).",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.271 m (Karadağ) / 2.025 m (Karacadağ)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Karapınar Volkanik Sahası (Meke & Acıgöl)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "karacadag_urfadiyarbakir",
+      "name": "Karacadağ (Güneydoğu Anadolu)",
+      "icon": null,
+      "category": "Kalkan Volkan",
+      "badge": "Volkanik — Kalkan (Yayvan) Volkan",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şanlıurfa - Diyarbakır - Mardin",
+      "lat": 37.67,
+      "lon": 39.83,
+      "elev": 1957,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Güneydoğu Anadolu'daki tek volkanik dağdır. Lavları çok akıcı (bazaltik) olduğu için üst üste yığılmak yerine geniş bir alana yayılmış ve Türkiye'nin EN YAYVAN (KALKAN BİÇİMLİ) VOLKANI oluşmuştur (%2 eğim, 120 km çap).",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.957 m (En Yayvan Kalkan Volkan)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Şanlıurfa - Diyarbakır Karayolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Yükselti Az — Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Karaca Dağ",
+          "url": "https://tr.wikipedia.org/wiki/Karaca_Da%C4%9F"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kula",
+      "name": "Kula Volkanik Tepeleri (Yanık Ülke)",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik — Genç Koniler (Jeopark)",
+      "region": "Ege",
+      "locationText": "Manisa (Kula - Salihli)",
+      "lat": 38.58,
+      "lon": 28.52,
+      "elev": 850,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO BİLGİ: Manisa Kula'daki 70'e yakın küçük volkanik koni (Divlit tepeleri), IV. Jeolojik Zaman'da (Kuaterner) oluşmuş TÜRKİYE'NİN EN GENÇ VOLKANİK ARAZİSİDİR! Strabon tarafından 'Katakekaumene (Yanık Ülke)' olarak adlandırılmıştır ve Türkiye'nin ilk UNESCO Küresel Jeoparkıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "~850 m (Türkiye'nin En Genç Volkanı!)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "İzmir - Uşak - Ankara Yolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "uludag",
+      "name": "Uludağ (Keşiş Dağı)",
+      "icon": null,
+      "category": "İç Püskürük",
+      "badge": "İç Püskürük (Batolit / Derinlik Volkanizması)",
+      "region": "Marmara (Güney Marmara)",
+      "locationText": "Bursa",
+      "lat": 40.07,
+      "lon": 29.22,
+      "elev": 2543,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Buzul Var",
+        "Kayak",
+        "Masif"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİK TUZAĞI: Uludağ dış püskürük bir yanardağ DEĞİLDİR; magmanın yeryüzüne çıkmadan yer kabuğu içinde yavaşça soğuyup katılaşmasıyla (Granit Batolit - İç Püskürük / Derinlik Volkanizması) oluşmuştur! Marmara Bölgesi'nin en yüksek dağıdır (2.543 m). Güncel buzul yoktur ancak IV. Zaman'dan kalma BUZUL (SİRK) GÖLLERİ (Aynalı, Kilimli, Karagöl) vardır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.543 m (Marmara Bölgesi 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛷️ Türkiye'nin En Büyük Kış Turizmi Merkezi"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Kuaterner Buzul (Sirk) Gölleri (Kilimli, Aynalı, Karagöl)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'deki Dağlar",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_da%C4%9Flar_listesi"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kaz",
+      "name": "Kazdağları (İda Dağı)",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık (Horst) Dağı",
+      "region": "Marmara / Ege Sınırı",
+      "locationText": "Çanakkale - Balıkesir (Edremit)",
+      "lat": 39.7,
+      "lon": 26.83,
+      "elev": 1774,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok",
+        "Kıyıya Dik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Anadolu'da kuzeyden güneye sıralanan kırık (horst) dağlarının ('Kazma Yutmuş Boz Aydın Menteşe') EN KUZEYDE yer alanıdır. Edremit Graben Ovası'nın kuzeyinde yükselir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.774 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Edremit Körfezi Kuzeyi"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Yükselti Az — Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yunt",
+      "name": "Yunt Dağı",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık (Horst) Dağı",
+      "region": "Ege",
+      "locationText": "Manisa - İzmir (Bergama/Kınık)",
+      "lat": 38.82,
+      "lon": 27.28,
+      "elev": 1076,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok",
+        "Kıyıya Dik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kuzeyinde Bakırçay Grabeni, güneyinde Gediz Grabeni yer alan ve denize dik uzanan horst kütlesidir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.076 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Bakırçay ile Gediz Grabenleri Arası"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "melendiz",
+      "name": "Melendiz Dağı",
+      "icon": null,
+      "category": "Volkanik",
+      "badge": "Volkanik Dağ (Stratovolkan)",
+      "region": "İç Anadolu",
+      "locationText": "Niğde - Aksaray",
+      "lat": 38.08,
+      "lon": 34.62,
+      "elev": 2963,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [],
+      "exceptionNote": null,
+      "kpssNote": "Hasan Dağı ile Erciyes arasında yer alan sönmüş volkanik dağdır; buradan doğan Melendiz Çayı tüfleri aşındırarak ünlü Ihlara Vadisi'ni oluşturmuştur.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.963 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Ihlara Vadisi Kaynağı"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Mevsimlik Kar Örtüsü"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ilgaz",
+      "name": "Ilgaz Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı",
+      "region": "Karadeniz (Batı Karadeniz)",
+      "locationText": "Kastamonu - Çankırı",
+      "lat": 41.05,
+      "lon": 33.78,
+      "elev": 2587,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz'in orta sırasını oluşturur; Kastamonu ile Çankırı (İç Anadolu) arasındaki ulaşım Ilgaz 15 Temmuz İstiklal Tüneli ile sağlanır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.587 m (Büyükhacet Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Ilgaz 15 Temmuz İstiklal Tüneli"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "⛷️ Ilgaz Kış Turizmi & Milli Parkı"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Ilgaz Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Ilgaz_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "palandoken",
+      "name": "Palandöken Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzurum",
+      "lat": 39.82,
+      "lon": 41.28,
+      "elev": 3176,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Erzurum'un hemen güneyinde yükselen ve Türkiye'nin en uzun kayak pistlerine sahip kış turizmi merkezidir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.176 m (Büyükejder Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Erzurum - Bingöl Karayolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul İzleri & Palandöken Kayak Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "sultan_daglari",
+      "name": "Sultan Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Masif Çekirdekli Kıvrım Dağı",
+      "region": "Akdeniz / İç Anadolu Sınırı",
+      "locationText": "Afyonkarahisar - Konya - Isparta",
+      "lat": 38.32,
+      "lon": 31.25,
+      "elev": 2581,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Masif"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Göller Yöresi'nin doğusunda Eber ve Akşehir tektonik oluğunun güneyinde uzanan yaşlı (Paleozoik çekirdekli) kıvrım dağıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.581 m (Gelincikana Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Eber-Akşehir ile Beyşehir Havzaları Arası"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Zirvede Buzul Sirk İzleri"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Toros Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Toros_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "nemrut_adiyaman",
+      "name": "Nemrut Dağı (Adıyaman - Kommagene)",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Kommagene Anıtı)",
+      "region": "Güneydoğu Anadolu (GD Toroslar)",
+      "locationText": "Adıyaman (Kahta)",
+      "lat": 37.98,
+      "lon": 38.74,
+      "elev": 2150,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EN BÜYÜK İSİM TUZAĞI: Adıyaman Kahta'daki Nemrut Dağı (2.150 m) VOLKANİK DEĞİLDİR! Güneydoğu Toroslar kıvrım kuşağı üzerindedir ve zirvesinde Kommagene Krallığı'na ait UNESCO Dünya Mirası dev heykeller/tümülüs bulunur. (Volkanik ve kaldera göllü olan Nemrut Dağı Bitlis Tatvan'dadır!).",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.150 m (UNESCO Dünya Mirası Tümülüsü)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Kahta - Malatya Dağ Yolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "madra_yunt",
+      "name": "Madra Dağı",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık (Horst) Dağları",
+      "region": "Ege",
+      "locationText": "Balıkesir - İzmir - Manisa",
+      "lat": 39.2,
+      "lon": 27.15,
+      "elev": 1344,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok",
+        "Kıyıya Dik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ege'de denize DİK uzanan horst kütleleridir. Madra Dağı ile Yunt Dağı arasında BAKIRÇAY GRABENİ; Yunt Dağı ile Bozdağlar arasında ise GEDİZ GRABENİ yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.344 m (Madra) / 1.076 m (Yunt)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Bakırçay ve Gediz Grabenleri Arası"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bozdaglar",
+      "name": "Bozdağlar",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık (Horst) Dağı",
+      "region": "Ege",
+      "locationText": "İzmir (Ödemiş) - Manisa (Salihli)",
+      "lat": 38.35,
+      "lon": 28.1,
+      "elev": 2159,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok",
+        "Kıyıya Dik",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Gediz Grabeni (kuzeyinde) ile Küçük Menderes Grabeni (güneyinde) arasında denize dik uzanan horst kütlesidir. Batı ucunda İzmir ile Manisa'yı bağlayan SABUNCUBELİ TÜNELİ yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.159 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Sabuncubeli Tüneli (İzmir-Manisa) & Bozdağ Kayak"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aydin_daglari",
+      "name": "Aydın Dağları",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık (Horst) Dağı",
+      "region": "Ege",
+      "locationText": "Aydın - İzmir (Tire)",
+      "lat": 37.95,
+      "lon": 28.05,
+      "elev": 1831,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok",
+        "Kıyıya Dik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Küçük Menderes Grabeni (kuzeyinde) ile Büyük Menderes Grabeni (güneyinde) arasında denize dik uzanan horst dağıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.831 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Selatin Tüneli (İzmir - Aydın Otoyolu)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mentese",
+      "name": "Menteşe Dağları & Honaz Dağı",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Kırık Dağ (Kıyıya PARALEL!)",
+      "region": "Ege (Menteşe Yöresi)",
+      "locationText": "Muğla - Denizli",
+      "lat": 37.25,
+      "lon": 28.55,
+      "elev": 2528,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Masif"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM EN ÇOK SORULAN EGE İSTİSNASI: Ege Bölgesi'ndeki diğer horst dağları (Kaz, Madra, Yunt, Boz, Aydın) denize DİK uzanırken, Muğla'daki MENTEŞE DAĞLARI kıyıya PARALEL uzanır! Bu nedenle Menteşe Yöresi Ege'nin en çok yamaç yağışı alan (1000 mm+) yeridir ve iç kesimlerle ulaşımı zordur. Denizli'deki Honaz Dağı (2.528 m) ise Ege Bölgesi'nin en yüksek noktasıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.966 m (Menteşe) / 2.528 m (Honaz - Ege 1.)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Sakar Geçidi (Muğla - Gökova)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Honaz'da Zayıf Sirk İzleri"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "nur_amanos",
+      "name": "Nur (Amanos / Gavur) Dağları",
+      "icon": null,
+      "category": "Kırık",
+      "badge": "Orojenez — Akdeniz'deki TEK Kırık (Horst) Dağ!",
+      "region": "Akdeniz (Adana Bölümü)",
+      "locationText": "Hatay - Osmaniye - Gaziantep",
+      "lat": 36.75,
+      "lon": 36.25,
+      "elev": 2240,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Akdeniz Bölgesi'ndeki Toros dağlarının tamamı KIVRIM dağı iken, Hatay'da İskenderun Körfezi ile Amik Grabeni arasında uzanan NUR (AMANOS) DAĞLARI bir KIRIK (HORST) DAĞIDIR! Üzerindeki BELEN GEÇİDİ İskenderun'u Antakya'ya (Amik Ovası) bağlar.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.240 m (Bozdağ / Mığır Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Belen Geçidi (İskenderun - Antakya) & Bahçe Tüneli"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Nur Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Nur_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yildiz",
+      "name": "Yıldız (Istranca) Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": " I. Zaman Masif & Kıvrım Dağı",
+      "region": "Marmara (Yıldız Dağları Bölümü)",
+      "locationText": "Kırklareli - Tekirdağ",
+      "lat": 41.78,
+      "lon": 27.52,
+      "elev": 1031,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Yok",
+        "Masif"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Trakya'nın Karadeniz kıyısına paralel uzanan I. Jeolojik Zaman (Paleozoik) yaşlı MASİF kütlesidir. En yüksek yeri Mahya Dağı (1.031 m) olduğu için Kuaterner buzul sınırının (2.200 m) altında kalmış ve üzerinde HİÇBİR BUZUL ŞEKLİ OLUŞMAMIŞTIR! Karadeniz'e bakan yamaçları bol yağış alır ve gür ormanlarla kaplıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "1.031 m (Mahya Dağı)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Dereköy Sınır Yolu"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Yükselti Az (1.031m) — Buzul Şekli Yok!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kuzey Anadolu Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Kuzey_Anadolu_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kure_ilgaz",
+      "name": "Küre (İsfendiyar) Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Batı Karadeniz)",
+      "region": "Karadeniz (Batı Karadeniz)",
+      "locationText": "Kastamonu - Sinop - Bartın",
+      "lat": 41.72,
+      "lon": 33.65,
+      "elev": 2019,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz'de kıyıdan içeriye doğru 3 sıra halinde (1. Küre, 2. Ilgaz, 3. Köroğlu) kıyıya paralel uzanırlar. İnebolu Limanı'nı Kastamonu'ya bağlayan ECEVİT GEÇİDİ Küre Dağları'nda, Kastamonu'yu Çankırı'ya bağlayan ILGAZ TÜNELİ ise Ilgaz Dağları'ndadır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.019 m (Küre) / 2.587 m (Ilgaz - Büyükhacet)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Ecevit Geçidi & Ilgaz 15 Temmuz İstiklal Tüneli"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "Ilgaz'da Zayıf Periglasyal / Kayak Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Ilgaz Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Ilgaz_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bolu_koroglu",
+      "name": "Bolu & Köroğlu Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım & Volkanik Katkılı",
+      "region": "Karadeniz (Batı Karadeniz)",
+      "locationText": "Bolu - Düzce - Ankara",
+      "lat": 40.58,
+      "lon": 31.85,
+      "elev": 2400,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Karadeniz'in en iç sırasını oluşturur. Üzerinde Türkiye'nin en önemli kış turizmi merkezlerinden KARTALKAYA KAYAK MERKEZİ ve İstanbul'u Ankara'ya bağlayan stratejik BOLU DAĞI TÜNELİ yer alır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.400 m (Köroğlu Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Bolu Dağı Tüneli (İstanbul - Ankara Otoyolu)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "⛷️ Kartalkaya Kış Turizmi Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kuzey Anadolu Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Kuzey_Anadolu_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "canik",
+      "name": "Canik Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Orta Karadeniz)",
+      "region": "Karadeniz (Orta Karadeniz)",
+      "locationText": "Samsun - Ordu - Amasya - Tokat",
+      "lat": 40.88,
+      "lon": 36.45,
+      "elev": 1500,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM FAVORİ SORUSU: Orta Karadeniz'deki Canik Dağları'nın yükseltisi az (~1.500 m) ve kıyıdan içeride (geride) olmasının 5 BÜYÜK SONUCU: 1) Orta Karadeniz'de yağış azalır (700 mm), 2) Nemli iklim iç kesimlere (Amasya-Tokat) sokulabilir, 3) İç kesimlerle ulaşım kolaydır (Samsun Limanı'nın hinterlandı geniştir!), 4) Kıta sahanlığı geniştir ve Bafra-Çarşamba deltaları oluşmuştur, 5) Buzul şekli görülmez!",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "~1.500 m (Alçak ve Kıyıdan Geride!)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Samsun - Amasya (Kavak) Doğal Ulaşım Koridoru"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Yükselti Az (1.500m) — Buzul Şekli Yok!"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kuzey Anadolu Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Kuzey_Anadolu_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "giresun_zigana",
+      "name": "Giresun, Zigana (Kalkanlı) & Trabzon Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı",
+      "region": "Karadeniz (Doğu Karadeniz)",
+      "locationText": "Giresun - Trabzon - Gümüşhane",
+      "lat": 40.62,
+      "lon": 39.4,
+      "elev": 3107,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Karadeniz kıyı sıradağlarıdır. Trabzon Limanı'nı Gümüşhane ve Erzurum üzerinden İran'a (Gürbulak) bağlayan tarihi İpek Yolu üzerindeki ZİGANA (KALKANLI) GEÇİDİ ve Türkiye'nin en uzun çift tüplü karayolu tüneli olan Yeni Zigana Tüneli (14.5 km) buradadır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.107 m (Abdal Musa / Kümbet)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Zigana (Kalkanlı) Tüneli (Trabzon - Gümüşhane)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Sirk İzleri & Yaylalar"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Kuzey Anadolu Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Kuzey_Anadolu_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kop_mescit_palandoken",
+      "name": "Kop & Mescit Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (İç Sıra)",
+      "region": "Doğu Anadolu / Karadeniz Sınırı",
+      "locationText": "Bayburt - Erzurum",
+      "lat": 40.32,
+      "lon": 40.85,
+      "elev": 3255,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Karadeniz ile Erzurum-Kars bölümünü ayıran sıradağlardır. Bayburt ile Erzurum arasında KOP GEÇİDİ yer alır. Erzurum güneyindeki PALANDÖKEN DAĞLARI ise Türkiye'nin kar kalitesi en yüksek kış turizmi/kayak merkezlerindendir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.176 m (Palandöken) / 3.255 m (Mescit)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Kop Geçidi (Bayburt - Erzurum)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul Şekilleri & Palandöken Kayak Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yalnizcam_allahuekber",
+      "name": "Yalnızçam & Allahuekber Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım & Volkanik Plato",
+      "region": "Doğu Anadolu (Erzurum-Kars) / Karadeniz",
+      "locationText": "Artvin - Ardahan - Kars (Sarıkamış)",
+      "lat": 40.65,
+      "lon": 42.52,
+      "elev": 3167,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Karadeniz'in nemli iklimini Ardahan-Kars sert karasal ikliminden ayırır. Kars Sarıkamış ve Allahuekber Dağları sarıçam ormanları ve kristal kar (kayak merkezi) özelliğiyle ünlüdür.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.167 m (Yalnızçam) / 3.120 m (Allahuekber)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Çam Geçidi (Artvin-Ardahan) & Cankurtaran"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Kristal Kar & Sarıkamış Kış Turizmi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "beydaglari",
+      "name": "Beydağları & Akdağlar (Batı Toroslar)",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Batı Toroslar)",
+      "region": "Akdeniz (Antalya Bölümü)",
+      "locationText": "Antalya - Muğla",
+      "lat": 36.6,
+      "lon": 30.12,
+      "elev": 3086,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Kayak"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Antalya Körfezi'nin batısında uzanan Batı Toroslar'ın en yüksek kütlesidir. Antalya'yı Göller Yöresi'ne (Isparta-Burdur) ve İç Anadolu'ya bağlayan ÇUBUK GEÇİDİ Batı Toroslar üzerindedir.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.086 m (Kızlar Sivrisi)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Çubuk Geçidi (Antalya ➔ Burdur/Isparta)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul Şekilleri & Saklıkent Kayak Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Toros Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Toros_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "geyik_dedegol",
+      "name": "Geyik, Dedegöl & Sultan Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Batı & Orta Toroslar)",
+      "region": "Akdeniz / İç Anadolu",
+      "locationText": "Antalya - Konya - Isparta - Karaman",
+      "lat": 37.05,
+      "lon": 32.15,
+      "elev": 2992,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var",
+        "Kayak",
+        "Masif"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Torosların doğu kanadını ve Orta Toroslara geçişi oluştururlar. Silifke'yi (Mersin) Karaman'a bağlayan SERTAVUL GEÇİDİ bu kuşaktadır. Isparta'daki Davraz Dağı önemli bir kış turizmi merkezidir; Sultan Dağları ise yaşlı (masif) çekirdekli kıvrım dağıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.992 m (Dedegöl) / 2.877 m (Geyik)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "⛩️ Sertavul Geçidi (Mersin/Silifke ➔ Karaman)"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul Sirk İzleri & Davraz Kayak Merkezi"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Toros Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Toros_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tahtali_binboga",
+      "name": "Tahtalı, Binboğa & Engizek Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrım Dağı (Orta & GD Toroslar)",
+      "region": "Akdeniz / Doğu Anadolu Sınırı",
+      "locationText": "Kayseri - Adana - Kahramanmaraş - Adıyaman",
+      "lat": 38.15,
+      "lon": 36.5,
+      "elev": 2957,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta Torosların kuzeydoğuya doğru uzanan kolları ile Güneydoğu Torosların başlangıcını oluştururlar. Seyhan ve Ceyhan nehirlerinin kaynak kolları bu dağlardan doğar.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.957 m"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Göksun - Kahramanmaraş Tünelleri"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Yüksek Zirvelerde Sirk İzleri"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Toros Dağları",
+          "url": "https://tr.wikipedia.org/wiki/Toros_Da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "munzur_mercan",
+      "name": "Mercan (Munzur) & Bingöl Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — İç Doğu Anadolu Kıvrım Kuşağı",
+      "region": "Doğu Anadolu (Yukarı Fırat)",
+      "locationText": "Erzincan - Tunceli - Bingöl",
+      "lat": 39.35,
+      "lon": 39.5,
+      "elev": 3462,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Var"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Anadolu'nun orta kuşağındaki yüksek kıvrım dağlarıdır. Munzur Vadisi Milli Parkı, buzul (sirk) gölleri ve zengin endemik florasıyla ünlüdür.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "3.462 m (Akbaba Tepe)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "Pülümür & Sakaltutan Geçitleri"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "❄️ Buzul (Sirk) Gölleri & Karstik Gözeler"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "murat_egrioz",
+      "name": "Murat, Eğrigöz, Simav & Sündiken Dağları",
+      "icon": null,
+      "category": "Kıvrım",
+      "badge": "Orojenez — Kıvrımlı / Kırıklı Eşik Dağları",
+      "region": "Ege (İç Batı Anadolu) & İç Anadolu",
+      "locationText": "Kütahya - Uşak - Eskişehir",
+      "lat": 38.95,
+      "lon": 29.62,
+      "elev": 2309,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Buzul Yok"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "İç Batı Anadolu eşiğinde yer alan Murat Dağı (Kütahya-Uşak), Gediz, Susurluk, Sakarya (Porsuk) ve Büyük Menderes (Banaz) havzalarını birbirinden ayıran önemli bir su bölümü (kaynak) dağıdır.",
+      "details": [
+        {
+          "label": "Yükselti",
+          "value": "2.309 m (Murat Dağı)"
+        },
+        {
+          "label": "Geçit / Tünel",
+          "value": "İç Batı Anadolu Eşiği"
+        },
+        {
+          "label": "Buzul Durumu",
+          "value": "🚫 Buzul Şekli Yok (Termal Kaynaklar Var)"
+        }
+      ],
+      "links": [
+        {
+          "title": "Vikipedi: Türkiye'nin Dağları",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27nin_da%C4%9Flar%C4%B1"
+        },
+        {
+          "title": "KPSS Coğrafya: Dağlar",
+          "url": "https://kpsscografya.com.tr/konu/daglar/"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "daglar-q-1",
+      "question": "1. Türkiye'nin en yüksek zirvesi olan Büyük Ağrı Dağı (5.137 m) volkanik kökenli iken, Türkiye'nin ikinci en yüksek dağı olan Cilo (Buzul / Uludoruk - 4.135 m) Dağı'nın oluşum kökeni nedir?",
+      "options": [
+        "A) Kalkan Volkan",
+        "B) Orojenez — Kıvrım Dağı",
+        "C) Orojenez — Kırık (Horst) Dağı",
+        "D) İç Püskürük (Batolit)",
+        "E) Maar Volkanı"
+      ],
+      "answer": 1,
+      "itemId": "cilo",
+      "explanation": "ÖSYM Tuzağı! Hakkari'deki Cilo (Buzul) Dağı volkanik değil, Güneydoğu Toroslar kuşağında yer alan Türkiye'nin en yüksek KIVRIM dağıdır!"
+    },
+    {
+      "id": "daglar-q-2",
+      "question": "2. Akdeniz Bölgesi'ndeki Toros sıradağları genel olarak kıvrım (antiklinal) yapısında olmasına rağmen, bölgede kırık (horst) yapısıyla ayrılan dağ kütlesi ve üzerindeki geçit hangisidir?",
+      "options": [
+        "A) Beydağları — Çubuk Geçidi",
+        "B) Bolkar Dağları — Gülek Geçidi",
+        "C) Nur (Amanos) Dağları — Belen Geçidi",
+        "D) Geyik Dağları — Sertavul Geçidi",
+        "E) Aladağlar — Pozantı Geçidi"
+      ],
+      "answer": 2,
+      "itemId": "nur_amanos",
+      "explanation": "Hatay'daki Nur (Amanos) Dağları Akdeniz'deki tek kırık (horst) dağdır ve üzerindeki Belen Geçidi İskenderun'u Antakya'ya (Amik Grabeni) bağlar."
+    },
+    {
+      "id": "daglar-q-3",
+      "question": "3. Marmara Bölgesi'nin en yüksek noktası olan Bursa Uludağ'ın (2.543 m) oluşum mekanizması aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Lavların yeryüzüne çıkarak üst üste yığılması (Dış püskürük koni)",
+        "B) Magmanın yüzeye çıkmadan yer kabuğu içinde soğuyup katılaşması (İç püskürük / Batolit)",
+        "C) Kalkerli tabakaların karstik erimeyle çökmesi",
+        "D) Akıcı bazalt lavlarının kalkan oluşturması",
+        "E) IV. Zaman'da Kuaterner maar patlaması"
+      ],
+      "answer": 1,
+      "itemId": "uludag",
+      "explanation": "Uludağ bir dış püskürük yanardağ konisi değil, magmanın derinlerde soğumasıyla oluşan İÇ PÜSKÜRÜK (Batolit / Derinlik Volkanizması) bir kütledir."
+    },
+    {
+      "id": "daglar-q-4",
+      "question": "4. Ege Bölgesi'nde kırılma (faylanma) sonucu oluşan horst dağlarından hangisi, diğerlerinden farklı olarak kıyı çizgisine PARALEL uzandığı için arkasındaki iç kesimlere ulaşımı zorlaştırır ve bol yamaç yağışı alır?",
+      "options": [
+        "A) Kaz Dağları",
+        "B) Madra Dağı",
+        "C) Yunt Dağı",
+        "D) Bozdağlar",
+        "E) Menteşe Dağları"
+      ],
+      "answer": 4,
+      "itemId": "mentese",
+      "explanation": "Kaz, Madra, Yunt, Bozdağlar ve Aydın dağları kıyıya dik uzanırken, Muğla'daki Menteşe Dağları kıyıya PARALEL uzanır!"
+    },
+    {
+      "id": "daglar-q-5",
+      "question": "5. Aşağıdaki dağlarımızdan hangilerinin zirvelerinde yükseltinin az olması nedeniyle Kuaterner'den kalma buzul aşındırma/biriktirme şekillerine (sirk gölü, moren vb.) RASTLANMAZ?",
+      "options": [
+        "A) Kaçkar ve Cilo Dağları",
+        "B) Erciyes ve Aladağlar",
+        "C) Yıldız (Istranca) ve Canik Dağları",
+        "D) Uludağ ve Bolkar Dağları",
+        "E) Ağrı ve Süphan Dağları"
+      ],
+      "answer": 2,
+      "itemId": "canik",
+      "explanation": "Yıldız Dağları (1.031 m), Canik Dağları (~1.500 m) ve Ege'deki horst dağları (Kaz, Madra, Yunt, Boz, Aydın) buzul sınırının (2.200 m) altında kaldığı için buzul şekli barındırmaz."
+    },
+    {
+      "id": "daglar-q-6",
+      "question": "6. Güneydoğu Anadolu Bölgesi'nde Diyarbakır ile Şanlıurfa arasında yükselen ve akıcı bazaltik lavların geniş bir alana yayılmasıyla oluşan Türkiye'nin en yayvan 'Kalkan Volkanı' hangisidir?",
+      "options": [
+        "A) Tendürek Dağı",
+        "B) Karacadağ",
+        "C) Nemrut Dağı",
+        "D) Hasan Dağı",
+        "E) Melendiz Dağı"
+      ],
+      "answer": 1,
+      "itemId": "karacadag_urfadiyarbakir",
+      "explanation": "Şanlıurfa-Diyarbakır arasındaki Karacadağ (1.957 m), Türkiye'nin en yayvan kalkan biçimli volkanıdır."
+    },
+    {
+      "id": "daglar-q-7",
+      "question": "7. Manisa'nın Kula ilçesi çevresinde yer alan, IV. Jeolojik Zaman'da (Kuaterner) oluşmuş Türkiye'nin EN GENÇ volkanik konileri aşağıdakilerden hangisiyle anılır?",
+      "options": [
+        "A) Erciyes Kalderası",
+        "B) Kula Divlit Tepeleri (Yanık Ülke / Katakekaumene)",
+        "C) Göreme Peribacaları",
+        "D) Meke Tuzlası",
+        "E) Uludağ Batoliti"
+      ],
+      "answer": 1,
+      "itemId": "kula",
+      "explanation": "Kula Volkanik Jeoparkı (Yanık Ülke), Türkiye'nin en genç volkanik konilerine ve fosil insan ayak izlerine ev sahipliği yapar."
+    },
+    {
+      "id": "daglar-q-8",
+      "question": "8. Orta Karadeniz'de Samsun Limanı'nın iç kesimlerle (Amasya-Tokat) ulaşımının kolay olması, kıta sahanlığının geniş olması ve yıllık yağış miktarının Doğu/Batı Karadeniz'den az olmasının temel nedeni nedir?",
+      "options": [
+        "A) Kızılırmak ve Yeşilırmak'ın rejiminin düzenli olması",
+        "B) Canik Dağları'nın yükseltisinin az olması ve kıyıdan geride uzanması",
+        "C) Kırıklı (horst-graben) dağ yapısının görülmesi",
+        "D) Fön rüzgarlarının etkili olması",
+        "E) Volkanik arazilerin geniş yer kaplaması"
+      ],
+      "answer": 1,
+      "itemId": "canik",
+      "explanation": "Orta Karadeniz'deki Canik Dağları alçak (~1.500 m) ve kıyıdan geride uzandığı için ulaşım kolaydır, yağış daha azdır ve Bafra-Çarşamba deltaları oluşmuştur."
+    },
+    {
+      "id": "daglar-q-9",
+      "question": "9. Akdeniz Bölgesi'nde kıyı ile iç kesimler arasındaki ulaşımı sağlayan 'Çubuk - Sertavul - Gülek - Belen' geçitlerinin BATIDAN DOĞUYA doğru sıralanışı hangi şifreyi verir?",
+      "options": [
+        "A) Belen - Gülek - Sertavul - Çubuk",
+        "B) Çubuk (Antalya) - Sertavul (Mersin) - Gülek (Adana) - Belen (Hatay)",
+        "C) Sertavul - Çubuk - Gülek - Belen",
+        "D) Çubuk - Gülek - Sertavul - Belen",
+        "E) Gülek - Sertavul - Çubuk - Belen"
+      ],
+      "answer": 1,
+      "itemId": "bolkar",
+      "explanation": "'ÇOK SERT GÜLEK BELEN' şifresiyle batıdan doğuya: Çubuk (Antalya-Isparta), Sertavul (Mersin-Karaman), Gülek (Adana-Niğde), Belen (İskenderun-Antakya)."
+    },
+    {
+      "id": "daglar-q-10",
+      "question": "10. Doğu Anadolu ve İç Anadolu bölgelerindeki volkanik dağların (Nemrut-Süphan-Tendürek-Ağrı ve Karadağ-Karacadağ-Hasan-Melendiz-Erciyes) bir çizgi/hat boyunca sıralanmış olması aşağıdakilerden hangisinin kanıtıdır?",
+      "options": [
+        "A) Buzul aşındırmasının etkili olduğunun",
+        "B) Bölgesel kırık (fay) hatları boyunca magmanın yüzeye çıktığının",
+        "C) Karstik erime çukurlarının varlığının",
+        "D) Rüzgar erozyonunun yönünün",
+        "E) Akarsuların denge profiline ulaştığının"
+      ],
+      "answer": 1,
+      "itemId": "suphan",
+      "explanation": "Volkanik dağların çizgisel bir hat boyunca dizilmesi, yer kabuğundaki ana kırık (fay) hatlarını takip ettiklerinin kanıtıdır."
+    },
+    {
+      "id": "daglar-q-11",
+      "question": "11. Trabzon Limanı'nı Gümüşhane ve Erzurum üzerinden İran transit yoluna bağlayan Karadeniz'deki en önemli geçit ikilisi aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Ecevit — Ilgaz",
+        "B) Çubuk — Sertavul",
+        "C) Zigana (Kalkanlı) — Kop",
+        "D) Gülek — Belen",
+        "E) Sabuncubeli — Sakar"
+      ],
+      "answer": 2,
+      "itemId": "giresun_zigana",
+      "explanation": "Trabzon-Gümüşhane arasındaki Zigana (Kalkanlı) Tüneli ve Bayburt-Erzurum arasındaki Kop Geçidi, tarihi İran transit ticaret yolunun en kritik geçitleridir."
+    },
+    {
+      "id": "daglar-q-12",
+      "question": "12. Bitlis Tatvan'daki 'Nemrut Dağı' ile Adıyaman Kahta'daki 'Nemrut Dağı' karşılaştırıldığında aşağıdakilerden hangisi DOĞRUDUR?",
+      "options": [
+        "A) Her ikisi de volkanik kaldera dağıdır.",
+        "B) Bitlis'teki Nemrut volkanik (kaldera göllü) bir dağdır; Adıyaman'daki Nemrut ise Güneydoğu Toroslar'da üzerinde Kommagene tümülüsü bulunan kıvrım dağıdır.",
+        "C) Her ikisinde de güncel takke buzulu vardır.",
+        "D) Her ikisi de kırık (horst) dağıdır.",
+        "E) Adıyaman'daki Nemrut Dağı Van Gölü'nün oluşumunu sağlamıştır."
+      ],
+      "answer": 1,
+      "itemId": "nemrut_volkan",
+      "explanation": "Bitlis'teki Nemrut Dağı (2.948 m) volkanik bir kaldera dağıdır ve lavları Van Gölü'nü oluşturmuştur; Adıyaman'daki Nemrut Dağı (2.150 m) ise Güneydoğu Toroslar üzerinde UNESCO Dünya Mirası Kommagene heykellerinin bulunduğu kıvrım dağıdır."
+    }
+  ]
+}

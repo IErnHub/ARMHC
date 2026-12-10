@@ -1,0 +1,1824 @@
+{
+  "slug": "madenler",
+  "title": "Madenler",
+  "subtitle": "Metalik & Endüstriyel Madenler ve İzabe Tesisleri",
+  "badge": "MADENLER",
+  "accent": "#a855f7",
+  "items": [
+    {
+      "id": "bakir_kure",
+      "name": "Küre Bakır Yatağı (Kastamonu)",
+      "icon": null,
+      "category": "Bakır",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Kastamonu (Küre)",
+      "lat": 41.8,
+      "lon": 33.72,
+      "elev": 950,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Kastamonu Küre'de çıkarılan bakır cevheri, Kastamonu'da değil SAMSUN'daki Karadeniz Bakır İşletmelerinde (İzabe Tesisi) işlenir! Bunun temel nedeni Samsun'un LİMAN ve ULAŞIM (hinterlant) avantajıdır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Samsun Bakır İzabe Tesisi (Liman!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Elektrik-Elektronik, Kablo ve İletken Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "KADER Şifresi (Kastamonu-Küre)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Samsun Bakır İzabe Tesisi (Liman!)",
+        "lat": 41.29,
+        "lon": 36.33
+      }
+    },
+    {
+      "id": "bakir_murgul",
+      "name": "Murgul Bakır Yatağı & İzabesi (Artvin)",
+      "icon": null,
+      "category": "Bakır",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Artvin (Murgul - Cerattepe)",
+      "lat": 41.27,
+      "lon": 41.56,
+      "elev": 1100,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Doğu Karadeniz Türkiye bakır rezervinin en zengin olduğu bölümdür! Artvin Murgul'da çıkarılan bakır yine Murgul'daki izabe tesisinde (hammadde yakınlığı) işlenir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Murgul Bakır İşletmesi (Hammadde Yakını)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Elektrik, Kablo, Kimya (Sülfürik Asit)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "KADER Şifresi (Artvin-Murgul)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Murgul Bakır İşletmesi (Hammadde Yakını)",
+        "lat": 41.27,
+        "lon": 41.56
+      }
+    },
+    {
+      "id": "bakir_maden_ergani",
+      "name": "Maden (Elazığ) & Ergani (Diyarbakır) Bakır Yatağı",
+      "icon": null,
+      "category": "Bakır",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Elazığ (Maden) & Diyarbakır (Ergani)",
+      "lat": 38.39,
+      "lon": 39.67,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Anadolu'da tarih öncesi çağlardan beri işletilen en eski bakır havzalarından biridir. Elazığ (Maden) ve Diyarbakır (Ergani) bakır yatakları KADER şifresinin 'D' ve 'E' harflerini oluşturur.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Elazığ Maden Bakır İşletmesi"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Elektrik-Elektronik & Metalurji"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "KADER Şifresi (Diyarbakır-Ergani & Elazığ-Maden)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Elazığ Maden Bakır İşletmesi",
+        "lat": 38.39,
+        "lon": 39.67
+      }
+    },
+    {
+      "id": "bakir_cayeli",
+      "name": "Çayeli Bakır Yatağı (Rize)",
+      "icon": null,
+      "category": "Bakır",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Rize (Çayeli)",
+      "lat": 40.98,
+      "lon": 40.73,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "KADER şifresinin 'R' harfidir. Rize Çayeli ve Giresun Espiye/Tirebolu Doğu Karadeniz'in önemli bakır-çinko yataklarıdır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Samsun İzabe / Hopa Limanı İhracatı"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Konsantre Bakır ve Çinko Üretimi"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "KADER Şifresi (Rize-Çayeli)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Samsun İzabe / Hopa Limanı İhracatı",
+        "lat": 41.29,
+        "lon": 36.33
+      }
+    },
+    {
+      "id": "demir_divrigi",
+      "name": "Divriği Demir Yatağı (Sivas #1)",
+      "icon": null,
+      "category": "Demir",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Sivas (Divriği - Gürün)",
+      "lat": 39.37,
+      "lon": 38.11,
+      "elev": 1250,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de demir rezervinin EN FAZLA olduğu yer Doğu Anadolu'dur (Yukarı Fırat). Sivas Divriği'de çıkarılan demir cevheri demiryolu ile taşkömürü (enerji kaynağı) bulunan KARABÜK (KARDEMİR), ZONGULDAK EREĞLİ (ERDEMİR) ve liman kenti İSKENDERUN (İSDEMİR) demir-çelik fabrikalarına taşınır!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Karabük (KARDEMİR) & İskenderun (İSDEMİR)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Demir-Çelik, İnşaat, Otomotiv ve Ray Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "SAMİ Şifresi (Sivas-Divriği • Türkiye #1)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Karabük (KARDEMİR) & İskenderun (İSDEMİR)",
+        "lat": 41.2,
+        "lon": 32.62
+      }
+    },
+    {
+      "id": "demir_hekimhan",
+      "name": "Hekimhan & Hasançelebi Demir Yatağı (Malatya)",
+      "icon": null,
+      "category": "Demir",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Malatya (Hekimhan - Hasançelebi)",
+      "lat": 38.81,
+      "lon": 37.93,
+      "elev": 1180,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Sivas Divriği ile birlikte Türkiye'nin en büyük demir yatağıdır! Malatya Hekimhan ve Hasançelebi'den çıkarılan demir cevheri ağırlıklı olarak demiryoluyla Türkiye'nin en büyük demir-çelik fabrikası olan İSKENDERUN (İSDEMİR)'e gönderilir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "İskenderun Demir-Çelik (İSDEMİR - Liman!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Demir-Çelik ve Ağır Sanayi"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "SAMİ Şifresi (Malatya-Hekimhan)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İskenderun Demir-Çelik (İSDEMİR - Liman!)",
+        "lat": 36.72,
+        "lon": 36.18
+      }
+    },
+    {
+      "id": "demir_adana_feke",
+      "name": "Feke - Saimbeyli - Mansurlu Demir Yatağı (Adana)",
+      "icon": null,
+      "category": "Demir",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Adana (Feke - Saimbeyli) & Kayseri (Yahyalı)",
+      "lat": 37.82,
+      "lon": 35.91,
+      "elev": 980,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Orta Toroslar kuşağında Adana (Feke, Saimbeyli) ve Kayseri (Yahyalı) çevresinde çıkarılan demir cevheri İskenderun Demir-Çelik fabrikasında işlenir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "İskenderun Demir-Çelik Fabrikası (İSDEMİR)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Yassı ve Uzun Çelik Üretimi"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "SAMİ Şifresi (Adana-Feke/Saimbeyli)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İskenderun Demir-Çelik Fabrikası (İSDEMİR)",
+        "lat": 36.72,
+        "lon": 36.18
+      }
+    },
+    {
+      "id": "demir_eymir_camdagi",
+      "name": "Eymir (Balıkesir), Torbalı (İzmir) & Çamdağı (Sakarya) Demir",
+      "icon": null,
+      "category": "Demir",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Balıkesir (Edremit-Eymir), İzmir (Torbalı), Sakarya (Çamdağı)",
+      "lat": 39.58,
+      "lon": 27.12,
+      "elev": 450,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Batı Anadolu'daki başlıca demir yatakları Balıkesir (Eymir), İzmir (Torbalı), Kütahya (Simav) ve Sakarya (Çamdağı)'dır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Ereğli (ERDEMİR) & İzmir Aliağa Çelik"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Demir-Çelik Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "SAMİ Şifresi (İzmir-Balıkesir-Sakarya)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Ereğli (ERDEMİR) & İzmir Aliağa Çelik",
+        "lat": 41.28,
+        "lon": 31.42
+      }
+    },
+    {
+      "id": "krom_guleman",
+      "name": "Guleman (Alacakaya) Krom Yatağı & Ferrokrom Tesisi (Elazığ)",
+      "icon": null,
+      "category": "Krom",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Elazığ (Guleman / Alacakaya)",
+      "lat": 38.46,
+      "lon": 39.86,
+      "elev": 1150,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Krom, demir-çeliğin sertleştirilmesi ve PASLANMAZ ÇELİK üretiminde kullanılır. Türkiye'de kromun işlendiği SADECE 2 FERROKROM TESİSİ vardır: 1) Elazığ Ferrokrom (Guleman kromuna yakın), 2) Antalya Ferrokrom!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Elazığ Ferrokrom Fabrikası (Hammadde Yakını!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Paslanmaz Çelik, Silah ve Metal Kaplama Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "2 Ferrokrom Tesisinden Biri: Elazığ!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Elazığ Ferrokrom Fabrikası (Hammadde Yakını!)",
+        "lat": 38.67,
+        "lon": 39.22
+      }
+    },
+    {
+      "id": "krom_mugla_fethiye",
+      "name": "Fethiye - Köyceğiz - Dalaman Krom Yatağı (Muğla)",
+      "icon": null,
+      "category": "Krom",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Muğla (Fethiye - Köyceğiz - Dalaman) & Denizli (Acıpayam)",
+      "lat": 36.82,
+      "lon": 28.95,
+      "elev": 420,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Güneybatı Anadolu (Muğla Fethiye, Köyceğiz, Dalaman, Marmaris ve Denizli Acıpayam) zengin krom yataklarına sahiptir ve burada çıkarılan krom ANTALYA FERROKROM FABRİKASINDA işlenir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Antalya Ferrokrom Fabrikası (Liman/Ulaşım!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Paslanmaz Çelik ve İhracat"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "2 Ferrokrom Tesisinden Biri: Antalya!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Antalya Ferrokrom Fabrikası (Liman/Ulaşım!)",
+        "lat": 36.9,
+        "lon": 30.69
+      }
+    },
+    {
+      "id": "krom_kop_bursa",
+      "name": "Kop Dağı (Bayburt-Erzincan), Aladağ (Adana) & Orhaneli (Bursa) Krom",
+      "icon": null,
+      "category": "Krom",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Bayburt - Erzincan (Kop Dağı), Adana (Aladağ/Karsantı), Bursa (Orhaneli)",
+      "lat": 40.02,
+      "lon": 40.52,
+      "elev": 1850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Elazığ ve Muğla dışında; Kop Dağı (Bayburt-Erzincan), Adana (Aladağ-Pozantı), Bursa (Orhaneli) ve Eskişehir (Mihalıççık) önemli krom çıkarım alanlarımızdır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Elazığ Ferrokrom / İhracat Limanları"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Metalurji ve Refrakter (Ateşe Dayanıklı Tuğla)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Kuzeydoğu, Adana ve Güney Marmara Kromu"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Elazığ Ferrokrom / İhracat Limanları",
+        "lat": 38.67,
+        "lon": 39.22
+      }
+    },
+    {
+      "id": "bor_kirka",
+      "name": "Kırka Bor Yatağı ve Tesisleri (Eskişehir — Dünya #1!)",
+      "icon": null,
+      "category": "Bor",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Eskişehir (Seyitgazi - Kırka)",
+      "lat": 39.28,
+      "lon": 30.53,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM DÜNYA REKORU SORUSU: Türkiye dünya BOR rezervlerinin yaklaşık %73'üne sahip olarak DÜNYA 1.'SİDİR! Eskişehir Kırka (Tinkal), Balıkesir Bigadiç-Susurluk, Kütahya Emet (Kolemanit) ve Bursa Mustafakemalpaşa-Kestelek olmak üzere tamamı Güney Marmara - İç Batı Anadolu çevresindedir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Kırka Eti Maden Bor İşletmesi & Bandırma Limanı"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Roket/Jet Yakıtı, Cam Yünü, Porselen, Deterjan (BORON)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "BEBEK Şifresi • Dünya Bor Rezervinin %73'ü Türkiye'de!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Kırka Eti Maden Bor İşletmesi & Bandırma Limanı",
+        "lat": 40.35,
+        "lon": 27.97
+      }
+    },
+    {
+      "id": "bor_bigadic_bandirma",
+      "name": "Bigadiç & Susurluk Bor Yatağı (Balıkesir)",
+      "icon": null,
+      "category": "Bor",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Balıkesir (Bigadiç - Susurluk) & Bursa (Mustafakemalpaşa-Kestelek)",
+      "lat": 39.4,
+      "lon": 28.13,
+      "elev": 350,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM İŞLEME TESİSİ SORUSU: İç kesimlerde çıkarılan bor mineralleri, liman ve ulaşım kolaylığı nedeniyle Balıkesir BANDIRMA'daki Bor ve Asit Fabrikalarında işlenerek ihraç edilir!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Bandırma Bor ve Asit Fabrikaları (Balıkesir)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Borik Asit, Tarım İlacı, Nükleer Koruyucu, Cam"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "BEBEK Şifresi (Balıkesir-Bigadiç & Bursa-Kestelek)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Bandırma Bor ve Asit Fabrikaları (Balıkesir)",
+        "lat": 40.35,
+        "lon": 27.97
+      }
+    },
+    {
+      "id": "bor_emet",
+      "name": "Emet Bor (Kolemanit) Yatağı (Kütahya)",
+      "icon": null,
+      "category": "Bor",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Kütahya (Emet - Hisarcık)",
+      "lat": 39.34,
+      "lon": 29.26,
+      "elev": 900,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kütahya Emet ve Hisarcık, dünyanın en zengin kolemanit (bor) yataklarına sahiptir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Emet Bor İşletmesi & Bandırma Bor Fabrikası"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Özel Cam, Seramik, Elektronik ve Savunma Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "BEBEK Şifresi (Kütahya-Emet)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Emet Bor İşletmesi & Bandırma Bor Fabrikası",
+        "lat": 40.35,
+        "lon": 27.97
+      }
+    },
+    {
+      "id": "boksit_seydisehir",
+      "name": "Seydişehir Boksit Yatağı & Alüminyum Tesisi (Konya)",
+      "icon": null,
+      "category": "Boksit",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Konya (Seydişehir) & Antalya (Akseki)",
+      "lat": 37.42,
+      "lon": 31.85,
+      "elev": 1120,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO SORUSU: Alüminyumun hammaddesi BOKSİT'tir! En büyük yataklarımız Konya (Seydişehir) ve Antalya (Akseki)'dedir. Türkiye'nin TEK entegre alüminyum fabrikası KONYA SEYDİŞEHİR'dedir (Yüksek elektrik ihtiyacını Manavgat üzerindeki Oymapınar HES'ten karşılar!).",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Konya Seydişehir Alüminyum Tesisleri (Tek Entegre Tesis!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Uçak Gövdesi, Otomotiv, İnşaat Dış Cephe, Ambalaj (Folyo/Kutu)"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Boksit = Alüminyum • Merkez: Seydişehir & Akseki!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Konya Seydişehir Alüminyum Tesisleri (Tek Entegre Tesis!)",
+        "lat": 37.42,
+        "lon": 31.85
+      }
+    },
+    {
+      "id": "boksit_milas_kokaksu",
+      "name": "Milas (Muğla), Saimbeyli (Adana) & Kokaksu (Zonguldak) Boksit",
+      "icon": null,
+      "category": "Boksit",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Muğla (Milas), Adana (Saimbeyli), Gaziantep (İslahiye), Zonguldak (Kokaksu)",
+      "lat": 37.31,
+      "lon": 27.78,
+      "elev": 300,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Seydişehir ve Akseki dışında Muğla (Milas), Adana (Saimbeyli), Gaziantep (İslahiye) ve Zonguldak (Kokaksu) boksit çıkarılan diğer sahalardır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Konya Seydişehir Alüminyum Tesisleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Hafif Metal, Havacılık ve Otomotiv Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Diğer Boksit Yatakları: Milas, Saimbeyli, İslahiye, Kokaksu"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Konya Seydişehir Alüminyum Tesisleri",
+        "lat": 37.42,
+        "lon": 31.85
+      }
+    },
+    {
+      "id": "kursun_cinko_keban",
+      "name": "Keban (Elazığ) & Yahyalı (Kayseri) Kurşun-Çinko Yatağı",
+      "icon": null,
+      "category": "Kurşun-Çinko",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Elazığ (Keban), Kayseri (Yahyalı), Yozgat (Akdağmadeni)",
+      "lat": 38.79,
+      "lon": 38.74,
+      "elev": 950,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Kurşun ve Çinko metamorfik arazilerde genellikle bir arada (kompleks cevher olarak) bulunur. En önemli çıkarım ve işleme merkezleri ELAZIĞ (Keban) ve KAYSERİ (Yahyalı - İncesu) ile Yozgat (Akdağmadeni), Rize (Çayeli) ve Balıkesir (Balya)'dır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Elazığ (Keban) & Kayseri Çinko-Kurşun İşletmeleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Akü İmalatı,Mühimmat, Galvanizleme (Pas Önleme), Radyasyon Yalıtımı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Kurşun ve Çinko Doğada Birlikte Bulunur (Keban & Yahyalı)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Elazığ (Keban) & Kayseri Çinko-Kurşun İşletmeleri",
+        "lat": 38.72,
+        "lon": 35.48
+      }
+    },
+    {
+      "id": "barit_alanya_gazipasa",
+      "name": "Alanya - Gazipaşa (Antalya) & Elbistan (Maraş) Barit Yatağı",
+      "icon": null,
+      "category": "Barit",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Antalya (Alanya - Gazipaşa), Kahramanmaraş (Elbistan), Muş, Eskişehir",
+      "lat": 36.54,
+      "lon": 32.05,
+      "elev": 380,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KULLANIM ALANI SORUSU: Barit, özgül ağırlığı çok yüksek olduğu için (%85-90 oranında) PETROL VE DOĞALGAZ SONDAJ KUYULARINDA basınç dengeleyici sondaj çamuru olarak kullanılır! En çok Antalya (Alanya-Gazipaşa), Muş, Kahramanmaraş (Elbistan) ve Konya (Hüyük)'te çıkarılır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Antalya, Elbistan ve Muş Barit Öğütme Tesisleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🛢️ Petrol ve Doğalgaz Sondaj Çamuru (%85!), Röntgen İlacı, Boya"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Barit = Sondaj Çamuru (Ağırlaştırıcı Madde)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Antalya, Elbistan ve Muş Barit Öğütme Tesisleri",
+        "lat": 36.9,
+        "lon": 30.69
+      }
+    },
+    {
+      "id": "barit_mus",
+      "name": "Muş Barit Yatağı ve Öğütme Tesisi",
+      "icon": null,
+      "category": "Barit",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Muş",
+      "lat": 38.74,
+      "lon": 41.49,
+      "elev": 1350,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Muş'ta çıkarılan barit, Güneydoğu Anadolu'daki (Batman, Adıyaman, Diyarbakır) petrol arama ve sondaj kuyularında yoğun olarak kullanılır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Muş Barit İşletmesi (Batman/G.Doğu Petrol Sondajlarına Yakın!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "Petrol Sondajı, Lastik ve Cam Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Doğu Anadolu'nun En Önemli Barit Merkezi: Muş"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Muş Barit İşletmesi (Batman/G.Doğu Petrol Sondajlarına Yakın!)",
+        "lat": 37.88,
+        "lon": 41.13
+      }
+    },
+    {
+      "id": "fosfat_mazidagi",
+      "name": "Mazıdağı Fosfat Yatağı & Gübre Tesisleri (Mardin #1)",
+      "icon": null,
+      "category": "Fosfat",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Mardin (Mazıdağı), Adıyaman, Bingöl, Bitlis, Şanlıurfa",
+      "lat": 37.47,
+      "lon": 40.48,
+      "elev": 980,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO EŞLEŞTİRME: Fosfat, tarımda kullanılan SUNİ (KİMYASAL) GÜBRENİN ana hammaddesidir! Türkiye'deki en büyük yatak ve fabrika MARDİN (MAZIDAĞI)'dadır (Ayrıca Adıyaman, Bingöl ve Bitlis'te rezerv vardır). Üretimimiz tüketimi karşılamadığı için Fas ve Tunus'tan da ithal edilir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Mardin Mazıdağı Eti Bakır / Gübre Entegre Tesisleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🌱 Suni (Kimyasal) Gübre Hammaddesi (%85), Yem ve Kimya"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Fosfat = Suni Gübre • #1 Merkez: Mardin (Mazıdağı)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Mardin Mazıdağı Eti Bakır / Gübre Entegre Tesisleri",
+        "lat": 37.47,
+        "lon": 40.48
+      }
+    },
+    {
+      "id": "kukurt_keciborlu",
+      "name": "Keçiborlu (Isparta) & Sarayköy (Denizli) Kükürt Yatağı",
+      "icon": null,
+      "category": "Kükürt",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Isparta (Keçiborlu), Denizli (Sarayköy), Muğla (Milas)",
+      "lat": 37.94,
+      "lon": 30.3,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#fde047",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİĞİ: Türkiye'de doğal kükürt yatakları denince akla ilk gelen yer ISPARTA (KEÇİBORLU) ve Denizli (Sarayköy)'dür! Kükürt işletmesi rezerv azalmasıyla kapatılmış olup günümüzde kükürt ihtiyacı petrol rafinerilerinden yan ürün olarak elde edilmektedir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Keçiborlu (Tarihi Tesis - Günümüzde Rafineri Yan Ürünü)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🍇 Bağ-Bahçe Tarım İlacı (Göztaşı), Gübre, Barut ve Kimya"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Kükürt = Isparta (Keçiborlu)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Keçiborlu (Tarihi Tesis - Günümüzde Rafineri Yan Ürünü)",
+        "lat": 37.94,
+        "lon": 30.3
+      }
+    },
+    {
+      "id": "civa_odemis_sarayonu",
+      "name": "Ödemiş-Karaburun (İzmir) & Sarayönü (Konya) Cıva Yatağı",
+      "icon": null,
+      "category": "Cıva",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "İzmir (Ödemiş - Karaburun), Konya (Sarayönü), Manisa (Alaşehir), Uşak",
+      "lat": 38.23,
+      "lon": 27.97,
+      "elev": 620,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO BİLGİ: Doğada oda sıcaklığında SIVI halde bulunan TEK METAL maden CIVA'dır! Başlıca yatakları İzmir (Ödemiş, Karaburun) ve Konya (Sarayönü - Ladik) çevresindedir (Ağır metal zehirlenmesi riski nedeniyle kullanımı uluslararası sözleşmelerle sınırlandırılmıştır).",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Konya Sarayönü & İzmir Ödemiş Tesisleri (Çevre Kısıtlı)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🌡️ Doğadaki TEK SIVI METAL • Termometre, Barometre, Dişçilik, Ayna"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Cıva = Tek Sıvı Metal (İzmir Ödemiş/Karaburun & Konya Sarayönü)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Konya Sarayönü & İzmir Ödemiş Tesisleri (Çevre Kısıtlı)",
+        "lat": 38.26,
+        "lon": 32.4
+      }
+    },
+    {
+      "id": "mermer_afyon_marmara",
+      "name": "Afyonkarahisar (İscehisar) & Marmara Adası (Balıkesir) Mermer",
+      "icon": null,
+      "category": "Mermer",
+      "badge": "Değerli & Sanayi Taşları",
+      "region": "",
+      "locationText": "1. Afyonkarahisar (İscehisar), 2. Balıkesir (Marmara Adası), 3. Muğla, 4. Bilecik, 5. Elazığ (Vişne), 6. Denizli",
+      "lat": 38.86,
+      "lon": 30.74,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#f8fafc",
+      "tags": [
+        "Değerli & Sanayi Taşları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM İHRACAT REKORU: Kalkerin (kireçtaşı) yüksek sıcaklık ve basınç altında başkalaşmasıyla (METAMORFİZMA) oluşan MERMER (Doğaltaş), Türkiye'nin yurt dışına yaptığı maden ihracatında (döviz gelirinde) 1. SIRADADIR! Afyonkarahisar, Balıkesir (Marmara Adası - adını mermerden alır), Muğla, Bilecik ve Elazığ (Vişne çürüğü mermeri) en ünlü merkezlerdir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Afyon, Muğla, Bilecik Mermer İşleme & İzmir/Gemlik İhracat Limanları"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🏛️ İnşaat, Kaplama ve Dekorasyon • Türkiye Maden İhracatında #1!"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Maden İhracatımızda Döviz Getirisi #1: Doğaltaş / Mermer!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        },
+        {
+          "title": "Vikipedi: Türkiye'de Madencilik",
+          "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27de_madencilik"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Afyon, Muğla, Bilecik Mermer İşleme & İzmir/Gemlik İhracat Limanları",
+        "lat": 38.42,
+        "lon": 27.14
+      }
+    },
+    {
+      "id": "tuz_tuzgolu_camalti",
+      "name": "Tuz Gölü (Konya-Aksaray-Ankara) & İzmir Çamaltı Deniz Tuzlası",
+      "icon": null,
+      "category": "Tuz",
+      "badge": "Değerli & Sanayi Taşları",
+      "region": "",
+      "locationText": "Göl Tuzu: Tuz Gölü (#1) | Deniz Tuzu: İzmir Çamaltı (Çiğli) | Kaya Tuzu: Çankırı, Kars (Kağızman), Iğdır, Nevşehir, Yozgat",
+      "lat": 38.83,
+      "lon": 33.38,
+      "elev": 905,
+      "physColor": null,
+      "color": "#93c5fd",
+      "tags": [
+        "Değerli & Sanayi Taşları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM 3'LÜ TUZ AYRIMI: 1) Göl Tuzu: Tuz Gölü (Türkiye üretiminin yarıdan fazlasını karşılar), 2) Deniz Tuzu: İzmir Çiğli ÇAMALTI TUZLASI (En büyük deniz tuzlamız!), 3) Kaya Tuzu (III. Zaman Tersiyer): Çankırı, Kars (Kağızman), Iğdır (Tuzluca), Nevşehir (Gülşehir - Hacıbektaş), Yozgat (Sekili).",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Tuz Gölü (Kaldırım/Kayacık/Yavşan), İzmir Çamaltı & Çankırı Kaya Tuzu"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🧂 Gıda, Kimya (Soda/Klor), Dericilik, Kışın Karayolu Buz Çözücü"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Göl Tuzu = Tuz Gölü • Deniz Tuzu = İzmir Çamaltı • Kaya Tuzu = Çankırı!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Tuz Gölü (Kaldırım/Kayacık/Yavşan), İzmir Çamaltı & Çankırı Kaya Tuzu",
+        "lat": 38.5,
+        "lon": 26.92
+      }
+    },
+    {
+      "id": "zimpara_mentese_aydin",
+      "name": "Muğla (Milas-Yatağan), Aydın (Söke) & İzmir (Tire) Zımpara Taşı",
+      "icon": null,
+      "category": "Zımpara Taşı",
+      "badge": "Değerli & Sanayi Taşları",
+      "region": "",
+      "locationText": "Muğla (Milas - Yatağan), Aydın (Söke - Karacasu), İzmir (Tire), Denizli, Manisa",
+      "lat": 37.55,
+      "lon": 27.85,
+      "elev": 400,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Değerli & Sanayi Taşları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Elmastan sonra en sert minerallerden biri olan Zımpara Taşı, Türkiye'de neredeyse tamamen EGE BÖLGESİ'nde (Menteşe Masifi çevresi: Muğla Milas, Aydın Söke, İzmir Tire ve Denizli) çıkarılır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "İzmir ve Güllük Limanları Üzerinden İşleme / İhracat"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "⚙️ Metal ve Ahşap Aşındırıcı, Kesici ve Cilalayıcı Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Zımpara Taşı = %100'e Yakını Ege Bölgesi (Menteşe Masifi)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "İzmir ve Güllük Limanları Üzerinden İşleme / İhracat",
+        "lat": 38.42,
+        "lon": 27.14
+      }
+    },
+    {
+      "id": "luletasi_eskisehir",
+      "name": "Lületaşı (Eskişehir — Beyaz Altın / Deniz Köpüğü)",
+      "icon": null,
+      "category": "Lületaşı & Oltu",
+      "badge": "Değerli & Sanayi Taşları",
+      "region": "",
+      "locationText": "Eskişehir (Alpu - Sarıcakaya - Mihalıççık)",
+      "lat": 39.77,
+      "lon": 30.52,
+      "elev": 790,
+      "physColor": null,
+      "color": "#c084fc",
+      "tags": [
+        "Değerli & Sanayi Taşları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO EŞLEŞTİRME: İşlenmesi çok kolay, gözenekli ve beyaz renkli bir süs taşı olan LÜLETAŞI, dünyada ve Türkiye'de ticari olarak YALNIZCA ESKİŞEHİR çevresinde çıkarılır!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Eskişehir Lületaşı İşleme Atölyeleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "💎 Pipo, Takı, Süs Eşyası ve Dekoratif Sanatlar"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Lületaşı = %100 Eskişehir!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Eskişehir Lületaşı İşleme Atölyeleri",
+        "lat": 39.77,
+        "lon": 30.52
+      }
+    },
+    {
+      "id": "oltutasi_erzurum",
+      "name": "Oltu Taşı (Erzurum Oltu — Siyah Kehribar)",
+      "icon": null,
+      "category": "Lületaşı & Oltu",
+      "badge": "Değerli & Sanayi Taşları",
+      "region": "",
+      "locationText": "Erzurum (Oltu)",
+      "lat": 40.54,
+      "lon": 41.99,
+      "elev": 1380,
+      "physColor": null,
+      "color": "#c084fc",
+      "tags": [
+        "Değerli & Sanayi Taşları"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BANKO EŞLEŞTİRME: Karbonlaşmış fosil ağaç reçinesi/kömür türü olan parlak siyah renkli OLTU TAŞI, Türkiye'de YALNIZCA ERZURUM'un OLTU ilçesinde çıkarılır!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Erzurum Oltu Taşı İşleme Merkezleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "📿 Tesbih, Takı, Ziynet ve Süs Eşyası"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Oltu Taşı = %100 Erzurum (Oltu)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Erzurum Oltu Taşı İşleme Merkezleri",
+        "lat": 39.9,
+        "lon": 41.27
+      }
+    },
+    {
+      "id": "trona_beypazari",
+      "name": "Trona (Doğal Soda Külü) Yatağı (Ankara Beypazarı & Kazan)",
+      "icon": null,
+      "category": "Trona & Feldspat",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Ankara (Beypazarı & Kahramankazan)",
+      "lat": 40.16,
+      "lon": 31.92,
+      "elev": 700,
+      "physColor": null,
+      "color": "#2dd4bf",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM SON YILLARIN FAVORİSİ: Cam ve deterjan sanayiinin en önemli hammaddesi olan TRONA (Doğal Soda Külü), Türkiye'de ANKARA (Beypazarı ve Kahramankazan) yataklarında çıkarılır ve çözelti madenciliğiyle işlenerek dünyaya ihraç edilir!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Beypazarı & Kazan Soda Külü Üretim Tesisleri (Dünya İhracat Lideri!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🧪 Düz Cam, Şişe Camı, Deterjan, Kimya ve Kağıt Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Trona (Soda Külü) = Ankara (Beypazarı & Kazan)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Beypazarı & Kazan Soda Külü Üretim Tesisleri (Dünya İhracat Lideri!)",
+        "lat": 40.16,
+        "lon": 31.92
+      }
+    },
+    {
+      "id": "feldspat_cine_milas",
+      "name": "Feldspat & Kuvars Kumları (Aydın Çine - Muğla Milas - Manisa)",
+      "icon": null,
+      "category": "Trona & Feldspat",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Aydın (Çine), Muğla (Milas - Yatağan), Manisa (Demirci), Kütahya (Simav)",
+      "lat": 37.61,
+      "lon": 28.06,
+      "elev": 350,
+      "physColor": null,
+      "color": "#2dd4bf",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM BİLGİSİ: Seramik, porselen ve cam sanayiinin temel hammaddesi olan FELDSPAT üretiminde Türkiye dünya liderlerindendir! En zengin yataklar Menderes Masifi'nde (Aydın Çine, Muğla Milas, Manisa Demirci ve Kütahya Simav) yer alır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Bilecik/Kütahya/Çanakkale Seramik Fabrikaları & Güllük Limanı İhracatı"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🏺 Seramik, Porselen, Cam, Kaynak Elektrotu ve Boya Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Feldspat = Seramik ve Cam Hammaddesi (Menderes Masifi #1)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Bilecik/Kütahya/Çanakkale Seramik Fabrikaları & Güllük Limanı İhracatı",
+        "lat": 37.24,
+        "lon": 27.6
+      }
+    },
+    {
+      "id": "manganez_eregli_denizli",
+      "name": "Manganez Yatağı (Zonguldak Ereğli - Denizli Tavas - Artvin - Adana)",
+      "icon": null,
+      "category": "Manganez & Volfram",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Denizli (Tavas), Zonguldak (Ereğli), Artvin (Borçka), Adana (Ceyhan), Burdur",
+      "lat": 37.57,
+      "lon": 29.07,
+      "elev": 850,
+      "physColor": null,
+      "color": "#f472b6",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Manganez, krom ve volfram gibi demir-çelik sanayiinde çeliğe sertlik ve dayanıklılık kazandırmak için kullanılır. Başlıca yatakları Denizli (Tavas), Zonguldak (Ereğli), Adana, Burdur ve Artvin'dedir.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Demir-Çelik Fabrikaları (Ereğli, Karabük, İskenderun)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🔩 Demiri Çeliğe Dönüştüren Sertleştirici Alaşım Elementi"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Manganez = Çeliğe Sertlik Veren Maden (Denizli, Ereğli, Adana)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Demir-Çelik Fabrikaları (Ereğli, Karabük, İskenderun)",
+        "lat": 41.28,
+        "lon": 31.42
+      }
+    },
+    {
+      "id": "volfram_uludag",
+      "name": "Volfram (Tungsten) Yatağı (Bursa Uludağ — Ampul & Özel Çelik)",
+      "icon": null,
+      "category": "Manganez & Volfram",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Bursa (Uludağ), Elazığ (Keban), Kırıkkale (Keskin)",
+      "lat": 40.07,
+      "lon": 29.22,
+      "elev": 2100,
+      "physColor": null,
+      "color": "#f472b6",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "ÖSYM KLASİK EŞLEŞTİRMESİ: Erime noktası çok yüksek olduğu için elektrik ampulü telleri, kesici alet uçları ve özel sanayi çeliğinde kullanılan VOLFRAM (TUNGSTEN) denince KPSS'de ilk akla gelen yer BURSA (ULUDAĞ)'dır!",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Uludağ Tesisleri (Tarihi İşletme)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "💡 Isıya En Dayanıklı Metal • Ampul Teli, Zırh Delici Mermi, Matkap Ucu"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Volfram (Tungsten) = Bursa (Uludağ)!"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Uludağ Tesisleri (Tarihi İşletme)",
+        "lat": 40.18,
+        "lon": 29.06
+      }
+    },
+    {
+      "id": "asbest_eskisehir_sivas",
+      "name": "Asbest (Amyant) Yatağı (Eskişehir - Sivas - Bursa - Hatay - Erzincan)",
+      "icon": null,
+      "category": "Asbest & Antimon",
+      "badge": "Metal Dışı (Endüstriyel)",
+      "region": "",
+      "locationText": "Eskişehir (Mihalıççık), Sivas, Bursa (Orhaneli), Erzincan, Hatay, Muğla",
+      "lat": 39.87,
+      "lon": 31.49,
+      "elev": 1100,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Metal Dışı (Endüstriyel)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Asbest (Amyant), çok yüksek sıcaklığa ve aşınmaya dayanıklı lifli bir mineraldir (itfaiye elbisesi, fren balatası). Ancak solunduğunda akciğer kanserine yol açtığı için üretimi ve kullanımı büyük ölçüde yasaklanmıştır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Endüstriyel Yalıtım (Kanserojen Olduğu İçin Sınırlandırılmıştır!)"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🧤 Yanmaz İtfaiyeci Elbisesi, Fren Balatası, Isı Yalıtımı"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Asbest (Amyant) = Yanmaz Lifli Mineral (Kanserojen Risk!)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Endüstriyel Yalıtım (Kanserojen Olduğu İçin Sınırlandırılmıştır!)",
+        "lat": 39.77,
+        "lon": 30.52
+      }
+    },
+    {
+      "id": "antimon_tokat_balikesir",
+      "name": "Antimon Yatağı (Tokat Turhal - Balıkesir İvrindi - Kütahya - Niğde)",
+      "icon": null,
+      "category": "Asbest & Antimon",
+      "badge": "Metalik Madenler",
+      "region": "",
+      "locationText": "Tokat (Turhal), Balıkesir (İvrindi), Kütahya (Gediz), İzmir (Ödemiş), Niğde",
+      "lat": 40.38,
+      "lon": 36.08,
+      "elev": 680,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Metalik Madenler"
+      ],
+      "exceptionNote": null,
+      "kpssNote": "Ateşe dayanıklı boya, matbaa harfleri, akü ve askeri mühimmat yapımında kullanılan Antimon; en çok Tokat (Turhal), Balıkesir (İvrindi), Kütahya (Gediz) ve Niğde çevresinde çıkarılır.",
+      "details": [
+        {
+          "label": "İzabe / İşleme",
+          "value": "Tokat (Turhal) & Balıkesir Antimon Tesisleri"
+        },
+        {
+          "label": "Kullanım Alanı",
+          "value": "🔋 Akü, Matbaa Harfleri, Paslanmaz Metal, İlaç ve Boya Sanayii"
+        },
+        {
+          "label": "KPSS Şifresi",
+          "value": "Antimon = Tokat (Turhal) & Balıkesir (İvrindi)"
+        }
+      ],
+      "links": [
+        {
+          "title": "MTA: Türkiye Maden Yatakları",
+          "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
+        }
+      ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": {
+        "name": "Tokat (Turhal) & Balıkesir Antimon Tesisleri",
+        "lat": 40.38,
+        "lon": 36.08
+      }
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "madenler-q-1",
+      "question": "1. Kastamonu'nun Küre ilçesinde çıkarılan bakır cevherinin Kastamonu'da işlenmeyip Samsun'daki Karadeniz Bakır İşletmelerinde (İzabe Tesisi) işlenmesinin temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Samsun'da taşkömürü yataklarının bulunması",
+        "B) Samsun'un gelişmiş liman ve ulaşım (hinterlant) olanaklarına sahip olması",
+        "C) Küre'de işgücünün çok pahalı olması",
+        "D) Samsun'da bakır rezervinin Küre'den fazla olması",
+        "E) İklim koşullarının Samsun'da kurak olması"
+      ],
+      "answer": 1,
+      "itemId": "bakir_kure",
+      "explanation": "Kastamonu Küre'de çıkarılan bakır, liman ve demiryolu/karayolu ulaşım avantajı (hinterlandı) nedeniyle Samsun'daki bakır izabe tesisinde işlenir."
+    },
+    {
+      "id": "madenler-q-2",
+      "question": "2. Sivas (Divriği) ve Malatya (Hekimhan - Hasançelebi) çevresinde çıkarılan demir cevherinin önemli bir kısmının Batı Karadeniz'deki Karabük (KARDEMİR) ve Zonguldak Ereğli (ERDEMİR) demir-çelik fabrikalarına taşınmasının temel nedeni nedir?",
+      "options": [
+        "A) Yüksek fırınlarda demiri eritmek için gereken taşkömürü (enerji kaynağı) yataklarının Zonguldak çevresinde bulunması",
+        "B) Doğu Anadolu'da demir tenörünün düşük olması",
+        "C) Batı Karadeniz'de nüfusun çok yoğun olması",
+        "D) Akarsu taşımacılığından yararlanılması",
+        "E) Bölgede boksit yataklarının bulunması"
+      ],
+      "answer": 0,
+      "itemId": "demir_divrigi",
+      "explanation": "Karabük ve Ereğli'de demir madeni çıkarılmamasına rağmen demir-çelik fabrikalarının kurulma nedeni ZONGULDAK TAŞKÖMÜRÜ (ENERJİ KAYNAĞI) YAKINLIĞIDIR!"
+    },
+    {
+      "id": "madenler-q-3",
+      "question": "3. Demir-çelik sanayiinde paslanmaz çelik üretiminde kullanılan krom madeninin işlendiği Türkiye'deki İKİ 'Ferrokrom' tesisi hangi illerimizde bulunmaktadır?",
+      "options": [
+        "A) Sivas ve Samsun",
+        "B) Elazığ ve Antalya",
+        "C) Konya ve Mardin",
+        "D) Balıkesir ve Kütahya",
+        "E) Artvin ve Kastamonu"
+      ],
+      "answer": 1,
+      "itemId": "krom_guleman",
+      "explanation": "Türkiye'de kromun işlendiği 2 Ferrokrom tesisi vardır: 1) Elazığ Ferrokrom (Guleman kromuna yakın), 2) Antalya Ferrokrom (Liman/ulaşım ve Fethiye-Köyceğiz-Acıpayam kromuna yakın)."
+    },
+    {
+      "id": "madenler-q-4",
+      "question": "4. Türkiye'nin dünya rezervlerinde yaklaşık %73 pay ile 1. sırada yer aldığı; Eskişehir (Kırka), Balıkesir (Bigadiç, Susurluk), Kütahya (Emet) ve Bursa (Mustafakemalpaşa-Kestelek) çevresinde çıkarılıp Bandırma'da işlenen stratejik maden hangisidir?",
+      "options": [
+        "A) Boksit",
+        "B) Fosfat",
+        "C) Bor Mineralleri",
+        "D) Barit",
+        "E) Krom"
+      ],
+      "answer": 2,
+      "itemId": "bor_kirka",
+      "explanation": "BEBEK (Balıkesir, Eskişehir, Bursa, Kütahya) şifresiyle kodlanan Bor minerallerinde Türkiye dünya rezerv 1.'sidir ve ihracat için Bandırma'daki tesislerde işlenir."
+    },
+    {
+      "id": "madenler-q-5",
+      "question": "5. Alüminyumun hammaddesi olan ve Türkiye'de en çok Konya (Seydişehir) ile Antalya (Akseki) çevresinde çıkarılıp Seydişehir Alüminyum Tesislerinde işlenen maden aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Barit",
+        "B) Boksit",
+        "C) Manganez",
+        "D) Antimon",
+        "E) Feldspat"
+      ],
+      "answer": 1,
+      "itemId": "boksit_seydisehir",
+      "explanation": "Alüminyumun hammaddesi BOKSİT'tir. En büyük yataklarımız Konya (Seydişehir) ve Antalya (Akseki)'dedir; Türkiye'nin tek entegre alüminyum tesisi Konya Seydişehir'dedir."
+    },
+    {
+      "id": "madenler-q-6",
+      "question": "6. Özgül ağırlığının yüksek olması nedeniyle üretiminin yaklaşık %85-90'ı petrol ve doğalgaz sondaj kuyularında 'sondaj çamuru' hazırlamak amacıyla kullanılan ve Antalya (Alanya-Gazipaşa), Muş ile Kahramanmaraş (Elbistan) çevresinde çıkarılan maden hangisidir?",
+      "options": [
+        "A) Barit",
+        "B) Cıva",
+        "C) Lületaşı",
+        "D) Kükürt",
+        "E) Zımpara Taşı"
+      ],
+      "answer": 0,
+      "itemId": "barit_alanya_gazipasa",
+      "explanation": "Barit, yüksek yoğunluğu nedeniyle petrol ve doğalgaz sondajlarında kuyu basıncını dengeleyen sondaj çamuru yapımında kullanılır (Alanya-Gazipaşa, Muş, Elbistan)."
+    },
+    {
+      "id": "madenler-q-7",
+      "question": "7. Suni (kimyasal) gübre sanayiinin ana hammaddesi olan ve Türkiye'de en zengin yatakları ile işleme tesisleri Mardin'in Mazıdağı ilçesinde bulunan maden hangisidir?",
+      "options": [
+        "A) Volfram",
+        "B) Fosfat",
+        "C) Krom",
+        "D) Boksit",
+        "E) Cıva"
+      ],
+      "answer": 1,
+      "itemId": "fosfat_mazidagi",
+      "explanation": "Fosfat gübre sanayiinin temel hammaddesidir ve Türkiye'de en çok Mardin (Mazıdağı), Adıyaman ve Bingöl çevresinde bulunur."
+    },
+    {
+      "id": "madenler-q-8",
+      "question": "8. Aşağıdaki 'Maden Türü — Çıkarıldığı Başlıca Yöre' eşleştirmelerinden hangisi YANLIŞTIR?",
+      "options": [
+        "A) Lületaşı — Eskişehir",
+        "B) Oltu Taşı — Erzurum (Oltu)",
+        "C) Cıva (Sıvı Metal) — İzmir (Ödemiş/Karaburun) ve Konya (Sarayönü)",
+        "D) Kükürt — Isparta (Keçiborlu)",
+        "E) Bakır — Kırklareli (Ergene Havzası)"
+      ],
+      "answer": 4,
+      "itemId": "luletasi_eskisehir",
+      "explanation": "Bakır KADER (Kastamonu-Küre, Artvin-Murgul, Diyarbakır-Ergani, Elazığ-Maden, Rize-Çayeli) illerinde çıkarılır; Ergene Havzası'nda bakır yatağı yoktur."
+    },
+    {
+      "id": "madenler-q-9",
+      "question": "9. Türkiye'nin yurt dışına yaptığı maden ve taş ihracatında döviz getirisi bakımından 1. sırada yer alan; Afyonkarahisar (İscehisar), Balıkesir (Marmara Adası), Muğla, Bilecik ve Elazığ'da yoğun olarak çıkarılan başkalaşım (metamorfik) taşı hangisidir?",
+      "options": [
+        "A) Zımpara Taşı",
+        "B) Mermer (Doğaltaş)",
+        "C) Oltu Taşı",
+        "D) Kaya Tuzu",
+        "E) Asbest"
+      ],
+      "answer": 1,
+      "itemId": "mermer_afyon_marmara",
+      "explanation": "Mermer (doğaltaş), Türkiye'nin maden ihracat gelirlerinde 1. sıradadır."
+    },
+    {
+      "id": "madenler-q-10",
+      "question": "10. Cam, deterjan ve kimya sanayiinin çok önemli bir hammaddesi olan 'Trona (Doğal Soda Külü)' Türkiye'de en yoğun olarak hangi ilimizin ilçelerinde çıkarılıp işlenmektedir?",
+      "options": [
+        "A) Ankara (Beypazarı ve Kahramankazan)",
+        "B) Rize (Çayeli ve Pazar)",
+        "C) Antalya (Alanya ve Kaş)",
+        "D) Edirne (İpsala ve Uzunköprü)",
+        "E) Trabzon (Akçaabat ve Maçka)"
+      ],
+      "answer": 0,
+      "itemId": "trona_beypazari",
+      "explanation": "Trona (doğal soda külü), Ankara'nın Beypazarı ve Kahramankazan ilçelerindeki dev yataklardan çıkarılıp işlenmektedir."
+    },
+    {
+      "id": "madenler-q-11",
+      "question": "11. Madencilik terminolojisinde; maden ocağından taş ve toprakla karışık olarak çıkarılan işlenmemiş ham cevhere '.........', cevherin içindeki saf metal oranına (yüzdesine) ise '.........' adı verilir. Boşluklara sırasıyla hangileri gelmelidir?",
+      "options": [
+        "A) İzabe — Rezerv",
+        "B) Tüvenan — Tenör",
+        "C) Konsantre — Galeri",
+        "D) Лаpуa — Dolin",
+        "E) Antiklinal — Senklinal"
+      ],
+      "answer": 1,
+      "itemId": "demir_divrigi",
+      "explanation": "ÖSYM Kavram Sorusu: Ham cevhere TÜVENAN, cevher içindeki saf metal oranına ise TENÖR denir."
+    },
+    {
+      "id": "madenler-q-12",
+      "question": "12. Türkiye'de deniz suyundan tuz üretilen en büyük tuzlamız olan 'Çamaltı Tuzlası' hangi ilimizde yer almaktadır?",
+      "options": [
+        "A) Çankırı",
+        "B) İzmir (Çiğli)",
+        "C) Konya (Cihanbeyli)",
+        "D) Kars (Kağızman)",
+        "E) Iğdır (Tuzluca)"
+      ],
+      "answer": 1,
+      "itemId": "tuz_tuzgolu_camalti",
+      "explanation": "Tuz Gölü göl tuzu, Çankırı/Kars/Iğdır kaya tuzu, İzmir Çiğli'deki Çamaltı Tuzlası ise Türkiye'nin en büyük DENİZ TUZU üretim merkezidir."
+    }
+  ]
+}
