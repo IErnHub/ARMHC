@@ -1,0 +1,107 @@
+# KPSS Coğrafya — Etkileşimli Harita & Oyunlaştırma Platformu
+
+**Web Programlama Final Projesi** — KPSS'ye hazırlanan öğrencilerin Türkiye coğrafyasını 7 Coğrafi Bölgeli etkileşimli 3D harita üzerinden çalışmasını, dilsiz harita ve konu testleriyle pratik yapmasını ve sunucu taraflı oyunlaştırma mekanikleriyle motivasyonunu korumasını sağlayan full-stack web uygulaması.
+
+---
+
+## 1. Projenin Amacı ve Hedef Kullanıcısı
+
+- **Hedef Kullanıcı:** KPSS (Lisans, Ön Lisans, Ortaöğretim) ve YKS Coğrafya sınavlarına hazırlanan öğrenciler.
+- **Oyunlaştırılan Etkinlik:** Harita üzerinde konum bulma (dilsiz harita), konu kartlarını inceleme, çoktan seçmeli KPSS soru çözümü ve günlük çalışma alışkanlığı kazanma.
+- **Kapsanan Harita Konuları (9 Modül):**
+  1. Ekonomi & Tarım Ürünleri (`ekonomi`)
+  2. Dağlar & Geçitler (`daglar`)
+  3. Akarsular & Barajlar (`akarsular`)
+  4. Göller & Oluşumları (`goller`)
+  5. Ovalar (`ovalar`)
+  6. Platolar (`platolar`)
+  7. Madenler (`madenler`)
+  8. Enerji Kaynakları (`enerjikayn`)
+  9. Ormanlar & Bitki Örtüsü (`orman`)
+
+---
+
+## 2. Teknoloji Yığını
+
+- **Frontend & Backend:** Next.js (App Router) + TypeScript
+- **Arayüz:** Tailwind CSS (Responsive: mobil, tablet, masaüstü + Dark Mode desteği)
+- **Veritabanı & ORM:** PostgreSQL + Prisma ORM (migration ve `prisma/seed.ts`)
+- **Kimlik Doğrulama:** Auth.js / NextAuth (hash'lenmiş parolalar, `PLAYER` ve `ADMIN` rolleri)
+- **Dağıtım:** Vercel + Yönetilen PostgreSQL (Neon / Supabase)
+
+---
+
+## 3. Oyunlaştırma Tasarımı
+
+> **Güvenlik Kuralı:** Tüm puan (XP), seviye, seri (streak) ve rozet hesaplamaları **yalnızca sunucuda** (Route Handler / Server Action) yapılır. İstemci sadece kullanıcının tamamladığı eylemi bildirir.
+
+### Seçilen Ögeler
+
+| Öge | Tür | Uygulama |
+| --- | --- | --- |
+| **Puan (XP)** | Zorunlu | Harita keşfi, dilsiz harita doğrulaması ve test sorularından sunucuda XP kazanımı ve geçmiş kaydı |
+| **Seviye** | Zorunlu | Toplam XP'ye göre 5+ seviye; profil ve üst çubukta mevcut seviye ve sonraki seviyeye kalan puan |
+| **Rozet / Başarım** | Zorunlu | Sunucu tarafından otomatik kontrol edilen en az 5 konu/başarı rozeti |
+| **Liderlik Tablosu** | Zorunlu | Haftalık ve Tüm Zamanlar sıralaması |
+| **Günlük Seri (Streak)** | Seçmeli | Art arda aktif çalışma günü takibi; gün kaçırıldığında sıfırlanma |
+| **İlerleme Çubuğu** | Seçmeli | Konu bazlı tamamlanma yüzdesi ve seviye ilerleme çubuğu |
+| **Görevler / Meydan Okumalar** | Seçmeli | Yönetici tarafından tanımlanan süreli KPSS çalışma görevleri |
+| **Anlık Geri Bildirim** | Seçmeli | Puan kazanımı, seviye atlama ve rozet açılışında görsel bildirim |
+
+### Puan (XP) Kuralları
+
+| Eylem | Kazanılan XP | Açıklama |
+| --- | --- | --- |
+| Konu haritasında öğe keşfi | `+5 XP` | Her benzersiz harita öğesi için günde 1 kez |
+| Dilsiz haritada doğru konum seçimi | `+20 XP` | Harita üzerinde hedef bölge/merkezi doğru bulma |
+| KPSS test sorusu doğru cevabı | `+15 XP` | Konu içi quiz sorusu doğru yanıtı |
+| Günlük seri (Streak) bonusu | `+25 XP` | Arka arkaya her gün ilk doğru etkinlikte |
+| Yönetici görevi tamamlama | `+50 XP` | Süreli görev şartı sağlandığında |
+
+### Seviye Eşikleri
+
+| Seviye | Unvan | Gerekli Toplam XP |
+| --- | --- | --- |
+| 1 | Harita Çırağı | `0 XP` |
+| 2 | Bölge Kaşifi | `150 XP` |
+| 3 | Coğrafya Yolcusu | `400 XP` |
+| 4 | Anadolu Uzmanı | `800 XP` |
+| 5 | KPSS Harita Ustası | `1.500 XP` |
+
+### Rozetler ve Kazanma Koşulları
+
+| Rozet | Kazanma Koşulu (Sunucu Kontrolü) |
+| --- | --- |
+| **İlk Adım** | İlk harita etkinliğini tamamlama |
+| **Dilsiz Harita Avcısı** | Dilsiz haritada arka arkaya 5 doğru tahmin |
+| **Ekonomi & Tarım Ustası** | Ekonomi modülündeki tüm soruları doğru çözme |
+| **7 Bölge Fatihi** | 7 farklı coğrafi bölgeden en az 1 öğe doğrulama |
+| **Seri Çalışkan** | 7 günlük kesintisiz çalışma serisine ulaşma |
+
+---
+
+## 4. Kurulum ve Yerelde Çalıştırma
+
+```bash
+# 1. Depoyu klonlayın
+git clone https://github.com/IErnHub/ARMHC.git
+cd ARMHC
+
+# 2. Bağımlılıkları yükleyin
+npm install
+
+# 3. Geliştirme sunucusunu başlatın
+npm run dev
+```
+
+Tarayıcıda `http://localhost:3000` adresini açın. *(Veritabanı ve ortam değişkenleri `.env` dosyasında saklanır ve GitHub'a yüklenmez.)*
+
+---
+
+## 5. Proje Takvimi
+
+- **Hafta 10:** Next.js + TypeScript + Tailwind kurulumu, konu ve oyunlaştırma tasarımı (`README.md`)
+- **Hafta 11:** PostgreSQL + Prisma şeması (en az 5 ilişkili tablo), ilk migration, `seed.ts` ve ER diyagramı
+- **Hafta 13:** Auth.js giriş/kayıt + sunucu taraflı harita eylemi, XP ve rozet açma akışı
+- **Hafta 14:** Yönetici paneli, liderlik tablosu, Vercel + Neon/Supabase canlı dağıtımı
+- **Hafta 15:** Son kontroller, ekran görüntüleri ve 7 dakikalık canlı demo sunumu
