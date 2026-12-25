@@ -2,6 +2,9 @@
 
 **Web Programlama Final Projesi** — KPSS'ye hazırlanan öğrencilerin Türkiye coğrafyasını 7 Coğrafi Bölgeli etkileşimli 3D harita üzerinden çalışmasını, dilsiz harita ve konu testleriyle pratik yapmasını ve sunucu taraflı oyunlaştırma mekanikleriyle motivasyonunu korumasını sağlayan full-stack web uygulaması.
 
+- **Canlı Uygulama (Vercel):** https://armhc.vercel.app
+- **GitHub Deposu:** https://github.com/IErnHub/ARMHC
+
 ---
 
 ## 1. Projenin Amacı ve Hedef Kullanıcısı
