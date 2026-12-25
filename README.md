@@ -174,7 +174,30 @@ erDiagram
 
 ---
 
-## 6. Proje Takvimi
+## 6. Ekran Görüntüleri
+
+### Masaüstü (Koyu ve Açık Tema)
+
+| Koyu Tema (Masaüstü) | Açık Tema (Masaüstü) |
+| --- | --- |
+| ![Masaüstü Koyu Tema](public/screenshots/desktop-dark.png) | ![Masaüstü Açık Tema](public/screenshots/desktop-light.png) |
+
+### Mobil (Koyu ve Açık Tema)
+
+| Koyu Tema (Mobil) | Açık Tema (Mobil) |
+| --- | --- |
+| ![Mobil Koyu Tema](public/screenshots/mobile-dark.png) | ![Mobil Açık Tema](public/screenshots/mobile-light.png) |
+
+---
+
+## 7. Kullanılan Kütüphaneler ve Yapay Zekâ Desteği
+
+- **Açık Kaynak Kütüphaneler:** `next` (App Router), `react`, `tailwindcss`, `prisma` / `@prisma/client`, `next-auth` (Auth.js v5), `bcryptjs`, `zod`, `tsx`.
+- **Yapay Zekâ Araçları:** Faz-1 HTML harita prototiplerinin Next.js/TypeScript bileşenlerine dönüştürülmesi, Prisma şema tasarımı, Auth.js yapılandırması ve dokümantasyon düzenlemesinde yapay zekâ destekli kodlama asistanından yararlanılmış; tüm kodlar yerelde ve canlıda test edilerek doğrulanmıştır.
+
+---
+
+## 8. Proje Takvimi
 
 - **Hafta 10:** Next.js + TypeScript + Tailwind kurulumu, konu ve oyunlaştırma tasarımı (`README.md`)
 - **Hafta 11:** PostgreSQL + Prisma şeması (en az 5 ilişkili tablo), ilk migration, `seed.ts` ve ER diyagramı
