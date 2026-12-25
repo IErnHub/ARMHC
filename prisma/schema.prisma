@@ -1,0 +1,99 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  PLAYER
+  ADMIN
+}
+
+model User {
+  id           String          @id @default(cuid())
+  name         String
+  email        String          @unique
+  passwordHash String
+  role         Role            @default(PLAYER)
+  totalXp      Int             @default(0)
+  streakDays   Int             @default(1)
+  lastActiveAt DateTime        @default(now())
+  createdAt    DateTime        @default(now())
+  updatedAt    DateTime        @updatedAt
+
+  activities   ActivityLog[]
+  badges       UserBadge[]
+  challenges   UserChallenge[]
+}
+
+model ActivityLog {
+  id         String   @id @default(cuid())
+  userId     String
+  actionType String
+  topicSlug  String
+  itemId     String?
+  region     String?
+  xpEarned   Int
+  createdAt  DateTime @default(now())
+
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([createdAt])
+}
+
+model Badge {
+  id          String      @id @default(cuid())
+  code        String      @unique
+  name        String
+  description String
+  icon        String
+  ruleType    String      @default("MANUAL")
+  threshold   Int         @default(1)
+  createdAt   DateTime    @default(now())
+
+  users       UserBadge[]
+}
+
+model UserBadge {
+  id         String   @id @default(cuid())
+  userId     String
+  badgeId    String
+  unlockedAt DateTime @default(now())
+
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge      Badge    @relation(fields: [badgeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, badgeId])
+}
+
+model Challenge {
+  id          String          @id @default(cuid())
+  title       String
+  description String
+  topicSlug   String?
+  targetCount Int             @default(5)
+  xpReward    Int             @default(50)
+  startsAt    DateTime        @default(now())
+  endsAt      DateTime
+  isActive    Boolean         @default(true)
+  createdAt   DateTime        @default(now())
+
+  progresses  UserChallenge[]
+}
+
+model UserChallenge {
+  id          String    @id @default(cuid())
+  userId      String
+  challengeId String
+  progress    Int       @default(0)
+  completedAt DateTime?
+
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  challenge   Challenge @relation(fields: [challengeId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, challengeId])
+}

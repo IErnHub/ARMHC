@@ -98,7 +98,80 @@ Tarayıcıda `http://localhost:3000` adresini açın. *(Veritabanı ve ortam de�
 
 ---
 
-## 5. Proje Takvimi
+## 5. Veritabanı ER Diyagramı (PostgreSQL + Prisma)
+
+```mermaid
+erDiagram
+    User ||--o{ ActivityLog : "records"
+    User ||--o{ UserBadge : "earns"
+    Badge ||--o{ UserBadge : "awarded_to"
+    User ||--o{ UserChallenge : "tracks"
+    Challenge ||--o{ UserChallenge : "has_progress"
+
+    User {
+        string id PK
+        string name
+        string email UK
+        string passwordHash
+        enum role "PLAYER | ADMIN"
+        int totalXp
+        int streakDays
+        datetime lastActiveAt
+    }
+    ActivityLog {
+        string id PK
+        string userId FK
+        string actionType
+        string topicSlug
+        string itemId
+        string region
+        int xpEarned
+        datetime createdAt
+    }
+    Badge {
+        string id PK
+        string code UK
+        string name
+        string description
+        string icon
+        string ruleType
+        int threshold
+    }
+    UserBadge {
+        string id PK
+        string userId FK
+        string badgeId FK
+        datetime unlockedAt
+    }
+    Challenge {
+        string id PK
+        string title
+        string description
+        string topicSlug
+        int targetCount
+        int xpReward
+        datetime endsAt
+        boolean isActive
+    }
+    UserChallenge {
+        string id PK
+        string userId FK
+        string challengeId FK
+        int progress
+        datetime completedAt
+    }
+```
+
+### Demo Hesapları (`prisma/seed.ts`)
+
+| Rol | E-posta | Parola |
+| --- | --- | --- |
+| **Oyuncu (`PLAYER`)** | `eren@kpss.app` | `Player123!` |
+| **Yönetici (`ADMIN`)** | `admin@kpss.app` | `Admin123!` |
+
+---
+
+## 6. Proje Takvimi
 
 - **Hafta 10:** Next.js + TypeScript + Tailwind kurulumu, konu ve oyunlaştırma tasarımı (`README.md`)
 - **Hafta 11:** PostgreSQL + Prisma şeması (en az 5 ilişkili tablo), ilk migration, `seed.ts` ve ER diyagramı
