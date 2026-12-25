@@ -1,19 +1,96 @@
 "use client";
 
+import Link from "next/link";
+import { useEffect, useState } from "react";
 import { useSessionStats } from "@/lib/client-storage";
 import {
   ACTION_XP_RULES,
   BADGE_RULES,
   computeLevelProgress,
   LEVEL_THRESHOLDS,
+  type LevelProgress,
 } from "@/lib/gamification";
 
+interface DbProfileResponse {
+  authenticated: boolean;
+  user?: {
+    name: string;
+    email: string;
+    role: string;
+    totalXp: number;
+    streakDays: number;
+    level: LevelProgress;
+  };
+  unlockedBadgeCodes?: string[];
+  allBadges?: {
+    id: string;
+    code: string;
+    name: string;
+    description: string;
+    icon: string;
+  }[];
+  activities?: {
+    id: string;
+    actionType: string;
+    topicSlug: string;
+    itemId: string | null;
+    xpEarned: number;
+    createdAt: string;
+  }[];
+  challenges?: {
+    id: string;
+    title: string;
+    description: string;
+    targetCount: number;
+    xpReward: number;
+    progress: number;
+    completed: boolean;
+  }[];
+}
+
 export default function ProfilePage() {
-  const stats = useSessionStats();
-  const level = computeLevelProgress(stats.totalXp);
+  const localStats = useSessionStats();
+  const [dbProfile, setDbProfile] = useState<DbProfileResponse | null>(null);
+
+  useEffect(() => {
+    fetch("/api/profile")
+      .then((r) => r.json())
+      .then((data: DbProfileResponse) => setDbProfile(data))
+      .catch(() => {});
+  }, []);
+
+  const isAuthed = Boolean(dbProfile?.authenticated && dbProfile.user);
+  const totalXp = isAuthed
+    ? dbProfile!.user!.totalXp
+    : localStats.totalXp;
+  const streakDays = isAuthed
+    ? dbProfile!.user!.streakDays
+    : localStats.streakDays;
+  const level = isAuthed
+    ? dbProfile!.user!.level
+    : computeLevelProgress(localStats.totalXp);
+  const unlockedCodes = isAuthed
+    ? dbProfile!.unlockedBadgeCodes ?? []
+    : localStats.unlockedBadgeCodes;
+  const badgesList =
+    isAuthed && dbProfile?.allBadges?.length ? dbProfile.allBadges : BADGE_RULES;
 
   return (
     <div className="mx-auto max-w-5xl space-y-6 px-4 py-6">
+      {!isAuthed && (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs text-amber-900 dark:text-amber-200">
+          <span>
+            Şu an misafir oturumundaki ilerlemeyi görüyorsun. Puanlarının veritabanına kaydedilmesi için giriş yapabilirsin.
+          </span>
+          <Link
+            href="/giris"
+            className="rounded-lg bg-emerald-600 px-3 py-1.5 font-bold text-white hover:bg-emerald-500"
+          >
+            Giriş Yap
+          </Link>
+        </div>
+      )}
+
       <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
@@ -21,15 +98,18 @@ export default function ProfilePage() {
               Seviye {level.level} • {level.title}
             </span>
             <h1 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
-              Oyuncu Profili &amp; Başarımlar
+              {isAuthed ? dbProfile!.user!.name : "Oyuncu Profili & Başarımlar"}
             </h1>
             <p className="text-xs text-slate-600 dark:text-slate-400">
-              Keşfedilen Bölge: {stats.discoveredRegions.length}/7 • Toplam Etkinlik: {stats.totalActions} • Seri: 🔥 {stats.streakDays} gün
+              {isAuthed
+                ? `${dbProfile!.user!.email} • Rol: ${dbProfile!.user!.role} • `
+                : `Keşfedilen Bölge: ${localStats.discoveredRegions.length}/7 • `}
+              Seri: 🔥 {streakDays} gün
             </p>
           </div>
           <div className="text-right">
             <div className="text-3xl font-black text-emerald-600 dark:text-emerald-400">
-              {stats.totalXp} XP
+              {totalXp} XP
             </div>
             <div className="text-xs text-slate-500 dark:text-slate-400">
               {level.nextLevelXp
@@ -47,14 +127,57 @@ export default function ProfilePage() {
         </div>
       </section>
 
+      {isAuthed && dbProfile?.challenges && dbProfile.challenges.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">
+            🎯 Aktif Görevler
+          </h2>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            {dbProfile.challenges.map((ch) => {
+              const pct = Math.min(
+                100,
+                Math.round((ch.progress / ch.targetCount) * 100)
+              );
+              return (
+                <div
+                  key={ch.id}
+                  className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950"
+                >
+                  <div className="flex items-center justify-between font-bold text-slate-900 dark:text-white">
+                    <span>{ch.title}</span>
+                    <span className="text-emerald-600 dark:text-emerald-400">
+                      +{ch.xpReward} XP
+                    </span>
+                  </div>
+                  <p className="mt-1 text-[11px] text-slate-600 dark:text-slate-400">
+                    {ch.description}
+                  </p>
+                  <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                    <div
+                      className="h-full bg-emerald-500"
+                      style={{ width: `${pct}%` }}
+                    />
+                  </div>
+                  <div className="mt-1 text-[11px] text-slate-500">
+                    {ch.completed
+                      ? "✅ Tamamlandı"
+                      : `${Math.min(ch.progress, ch.targetCount)} / ${ch.targetCount}`}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       <section className="grid grid-cols-1 gap-4 md:grid-cols-2">
         <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">
-            🏅 Rozetler ({stats.unlockedBadgeCodes.length}/{BADGE_RULES.length})
+            🏅 Rozetler ({unlockedCodes.length}/{badgesList.length})
           </h2>
           <div className="space-y-2">
-            {BADGE_RULES.map((b) => {
-              const unlocked = stats.unlockedBadgeCodes.includes(b.code);
+            {badgesList.map((b) => {
+              const unlocked = unlockedCodes.includes(b.code);
               return (
                 <div
                   key={b.code}
@@ -128,6 +251,30 @@ export default function ProfilePage() {
           </div>
         </div>
       </section>
+
+      {isAuthed && dbProfile?.activities && dbProfile.activities.length > 0 && (
+        <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">
+            📜 Son Puan Geçmişi
+          </h2>
+          <div className="space-y-1.5 text-xs">
+            {dbProfile.activities.map((a) => (
+              <div
+                key={a.id}
+                className="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-950"
+              >
+                <span>
+                  <strong>{a.topicSlug}</strong> • {a.actionType}
+                  {a.itemId ? ` (${a.itemId})` : ""}
+                </span>
+                <span className="font-bold text-emerald-600 dark:text-emerald-400">
+                  +{a.xpEarned} XP
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

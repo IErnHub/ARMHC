@@ -1,0 +1,113 @@
+"use server";
+
+import { revalidatePath } from "next/cache";
+import { z } from "zod";
+import { auth } from "@/auth";
+import { prisma } from "@/lib/prisma";
+
+async function requireAdmin() {
+  const session = await auth();
+  const role = (session?.user as { role?: string } | undefined)?.role;
+  if (!session?.user?.id || role !== "ADMIN") {
+    throw new Error("Bu işlem için Yönetici (ADMIN) yetkisi gereklidir.");
+  }
+  if (!process.env.DATABASE_URL) {
+    throw new Error("Veritabanı bağlantısı (.env DATABASE_URL) ayarlanmamış.");
+  }
+}
+
+const badgeSchema = z.object({
+  code: z
+    .string()
+    .trim()
+    .min(2)
+    .max(32)
+    .regex(/^[A-Z0-9_]+$/, "Kod yalnızca BÜYÜK HARF, rakam ve _ içerebilir."),
+  name: z.string().trim().min(2).max(60),
+  description: z.string().trim().min(4).max(200),
+  icon: z.string().trim().min(1).max(8),
+  ruleType: z.string().trim().min(2).max(40).default("MANUAL"),
+  threshold: z.coerce.number().int().min(1).max(10000).default(1),
+});
+
+export async function createBadgeAction(formData: FormData) {
+  await requireAdmin();
+  const parsed = badgeSchema.parse({
+    code: formData.get("code"),
+    name: formData.get("name"),
+    description: formData.get("description"),
+    icon: formData.get("icon") || "🏅",
+    ruleType: formData.get("ruleType") || "MANUAL",
+    threshold: formData.get("threshold") || 1,
+  });
+
+  await prisma.badge.create({ data: parsed });
+  revalidatePath("/yonetici");
+  revalidatePath("/profil");
+}
+
+export async function deleteBadgeAction(formData: FormData) {
+  await requireAdmin();
+  const id = z.string().min(1).parse(formData.get("id"));
+  await prisma.badge.delete({ where: { id } });
+  revalidatePath("/yonetici");
+  revalidatePath("/profil");
+}
+
+const challengeSchema = z.object({
+  title: z.string().trim().min(3).max(100),
+  description: z.string().trim().min(5).max(250),
+  topicSlug: z.string().trim().optional(),
+  targetCount: z.coerce.number().int().min(1).max(500),
+  xpReward: z.coerce.number().int().min(5).max(1000),
+  daysValid: z.coerce.number().int().min(1).max(365).default(14),
+});
+
+export async function createChallengeAction(formData: FormData) {
+  await requireAdmin();
+  const parsed = challengeSchema.parse({
+    title: formData.get("title"),
+    description: formData.get("description"),
+    topicSlug: formData.get("topicSlug") || undefined,
+    targetCount: formData.get("targetCount"),
+    xpReward: formData.get("xpReward"),
+    daysValid: formData.get("daysValid") || 14,
+  });
+
+  const endsAt = new Date(
+    Date.now() + parsed.daysValid * 24 * 60 * 60 * 1000
+  );
+
+  await prisma.challenge.create({
+    data: {
+      title: parsed.title,
+      description: parsed.description,
+      topicSlug: parsed.topicSlug || null,
+      targetCount: parsed.targetCount,
+      xpReward: parsed.xpReward,
+      endsAt,
+      isActive: true,
+    },
+  });
+  revalidatePath("/yonetici");
+  revalidatePath("/profil");
+}
+
+export async function toggleChallengeAction(formData: FormData) {
+  await requireAdmin();
+  const id = z.string().min(1).parse(formData.get("id"));
+  const current = await prisma.challenge.findUnique({ where: { id } });
+  if (!current) return;
+  await prisma.challenge.update({
+    where: { id },
+    data: { isActive: !current.isActive },
+  });
+  revalidatePath("/yonetici");
+}
+
+export async function deleteChallengeAction(formData: FormData) {
+  await requireAdmin();
+  const id = z.string().min(1).parse(formData.get("id"));
+  await prisma.challenge.delete({ where: { id } });
+  revalidatePath("/yonetici");
+}

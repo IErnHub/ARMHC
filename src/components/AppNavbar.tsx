@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { signOut, useSession } from "next-auth/react";
 import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -14,7 +15,12 @@ const NAV_LINKS = [
 
 export function AppNavbar() {
   const pathname = usePathname();
+  const { data: session } = useSession();
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  const user = session?.user as
+    | { name?: string | null; role?: string }
+    | undefined;
 
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
@@ -35,6 +41,9 @@ export function AppNavbar() {
 
         <nav className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((link) => {
+            if (link.href === "/yonetici" && user?.role !== "ADMIN") {
+              return null;
+            }
             const active =
               link.href === "/"
                 ? pathname === "/" || pathname.startsWith("/harita")
@@ -56,6 +65,37 @@ export function AppNavbar() {
         </nav>
 
         <div className="flex items-center gap-2">
+          {user ? (
+            <div className="hidden items-center gap-2 sm:flex">
+              <span className="rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-2.5 py-1 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">
+                {user.name ?? "Oyuncu"}
+                {user.role === "ADMIN" ? " (Yönetici)" : ""}
+              </span>
+              <button
+                type="button"
+                onClick={() => signOut({ callbackUrl: "/" })}
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                Çıkış
+              </button>
+            </div>
+          ) : (
+            <div className="hidden items-center gap-1.5 sm:flex">
+              <Link
+                href="/giris"
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                Giriş
+              </Link>
+              <Link
+                href="/kayit"
+                className="rounded-lg bg-emerald-600 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-emerald-500"
+              >
+                Kayıt Ol
+              </Link>
+            </div>
+          )}
+
           <ThemeToggle />
           <button
             type="button"
@@ -71,6 +111,9 @@ export function AppNavbar() {
       {mobileOpen && (
         <nav className="flex flex-wrap gap-1.5 border-t border-slate-200 bg-slate-50 px-4 py-2.5 md:hidden dark:border-slate-800 dark:bg-slate-900">
           {NAV_LINKS.map((link) => {
+            if (link.href === "/yonetici" && user?.role !== "ADMIN") {
+              return null;
+            }
             const active =
               link.href === "/"
                 ? pathname === "/" || pathname.startsWith("/harita")
@@ -90,6 +133,24 @@ export function AppNavbar() {
               </Link>
             );
           })}
+          {!user && (
+            <>
+              <Link
+                href="/giris"
+                onClick={() => setMobileOpen(false)}
+                className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+              >
+                Giriş
+              </Link>
+              <Link
+                href="/kayit"
+                onClick={() => setMobileOpen(false)}
+                className="rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-semibold text-white"
+              >
+                Kayıt Ol
+              </Link>
+            </>
+          )}
         </nav>
       )}
     </header>
