@@ -54,6 +54,34 @@ export async function deleteBadgeAction(formData: FormData) {
   revalidatePath("/profil");
 }
 
+const updateBadgeSchema = z.object({
+  id: z.string().min(1),
+  name: z.string().trim().min(2).max(60),
+  description: z.string().trim().min(4).max(200),
+  icon: z.string().trim().min(1).max(8),
+});
+
+export async function updateBadgeAction(formData: FormData) {
+  await requireAdmin();
+  const parsed = updateBadgeSchema.parse({
+    id: formData.get("id"),
+    name: formData.get("name"),
+    description: formData.get("description"),
+    icon: formData.get("icon") || "🏅",
+  });
+
+  await prisma.badge.update({
+    where: { id: parsed.id },
+    data: {
+      name: parsed.name,
+      description: parsed.description,
+      icon: parsed.icon,
+    },
+  });
+  revalidatePath("/yonetici");
+  revalidatePath("/profil");
+}
+
 const challengeSchema = z.object({
   title: z.string().trim().min(3).max(100),
   description: z.string().trim().min(5).max(250),
@@ -110,4 +138,35 @@ export async function deleteChallengeAction(formData: FormData) {
   const id = z.string().min(1).parse(formData.get("id"));
   await prisma.challenge.delete({ where: { id } });
   revalidatePath("/yonetici");
+}
+
+const updateChallengeSchema = z.object({
+  id: z.string().min(1),
+  title: z.string().trim().min(3).max(100),
+  description: z.string().trim().min(5).max(250),
+  targetCount: z.coerce.number().int().min(1).max(500),
+  xpReward: z.coerce.number().int().min(5).max(1000),
+});
+
+export async function updateChallengeAction(formData: FormData) {
+  await requireAdmin();
+  const parsed = updateChallengeSchema.parse({
+    id: formData.get("id"),
+    title: formData.get("title"),
+    description: formData.get("description"),
+    targetCount: formData.get("targetCount"),
+    xpReward: formData.get("xpReward"),
+  });
+
+  await prisma.challenge.update({
+    where: { id: parsed.id },
+    data: {
+      title: parsed.title,
+      description: parsed.description,
+      targetCount: parsed.targetCount,
+      xpReward: parsed.xpReward,
+    },
+  });
+  revalidatePath("/yonetici");
+  revalidatePath("/profil");
 }

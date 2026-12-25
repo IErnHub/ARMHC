@@ -7,6 +7,8 @@ import {
   deleteBadgeAction,
   deleteChallengeAction,
   toggleChallengeAction,
+  updateBadgeAction,
+  updateChallengeAction,
 } from "@/app/actions/admin";
 import { prisma } from "@/lib/prisma";
 
@@ -101,25 +103,65 @@ async function AdminContent() {
             {badges.map((b) => (
               <div
                 key={b.id}
-                className="flex items-center justify-between rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950"
+                className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950"
               >
-                <div>
-                  <div className="font-bold text-slate-900 dark:text-white">
-                    {b.icon} {b.name} ({b.code})
+                <div className="flex items-center justify-between gap-2">
+                  <div>
+                    <div className="font-bold text-slate-900 dark:text-white">
+                      {b.icon} {b.name} ({b.code})
+                    </div>
+                    <div className="text-[11px] text-slate-600 dark:text-slate-400">
+                      {b.description}
+                    </div>
                   </div>
-                  <div className="text-[11px] text-slate-600 dark:text-slate-400">
-                    {b.description}
-                  </div>
+                  <form action={deleteBadgeAction}>
+                    <input type="hidden" name="id" value={b.id} />
+                    <button
+                      type="submit"
+                      className="rounded bg-rose-600 px-2 py-1 text-[11px] font-semibold text-white hover:bg-rose-500"
+                    >
+                      Sil
+                    </button>
+                  </form>
                 </div>
-                <form action={deleteBadgeAction}>
-                  <input type="hidden" name="id" value={b.id} />
-                  <button
-                    type="submit"
-                    className="rounded bg-rose-600 px-2 py-1 text-[11px] font-semibold text-white hover:bg-rose-500"
+
+                <details className="mt-2">
+                  <summary className="cursor-pointer text-[11px] font-semibold text-emerald-600 hover:underline dark:text-emerald-400">
+                    Düzenle
+                  </summary>
+                  <form
+                    action={updateBadgeAction}
+                    className="mt-2 space-y-1.5 border-t border-slate-200 pt-2 dark:border-slate-800"
                   >
-                    Sil
-                  </button>
-                </form>
+                    <input type="hidden" name="id" value={b.id} />
+                    <div className="grid grid-cols-4 gap-1.5">
+                      <input
+                        name="icon"
+                        defaultValue={b.icon}
+                        required
+                        className="rounded border border-slate-300 bg-white px-2 py-1 text-center dark:border-slate-700 dark:bg-slate-900"
+                      />
+                      <input
+                        name="name"
+                        defaultValue={b.name}
+                        required
+                        className="col-span-3 rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                      />
+                    </div>
+                    <input
+                      name="description"
+                      defaultValue={b.description}
+                      required
+                      className="w-full rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                    />
+                    <button
+                      type="submit"
+                      className="rounded bg-emerald-600 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-emerald-500"
+                    >
+                      Değişiklikleri Kaydet
+                    </button>
+                  </form>
+                </details>
               </div>
             ))}
           </div>
@@ -178,37 +220,87 @@ async function AdminContent() {
             {challenges.map((ch) => (
               <div
                 key={ch.id}
-                className="flex items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950"
+                className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs dark:border-slate-800 dark:bg-slate-950"
               >
-                <div>
-                  <div className="font-bold text-slate-900 dark:text-white">
-                    {ch.title} (+{ch.xpReward} XP)
+                <div className="flex items-center justify-between gap-2">
+                  <div>
+                    <div className="font-bold text-slate-900 dark:text-white">
+                      {ch.title} (+{ch.xpReward} XP)
+                    </div>
+                    <div className="text-[11px] text-slate-600 dark:text-slate-400">
+                      Hedef: {ch.targetCount} • Durum:{" "}
+                      {ch.isActive ? "Aktif" : "Pasif"}
+                    </div>
                   </div>
-                  <div className="text-[11px] text-slate-600 dark:text-slate-400">
-                    Hedef: {ch.targetCount} • Durum:{" "}
-                    {ch.isActive ? "Aktif" : "Pasif"}
+                  <div className="flex items-center gap-1.5">
+                    <form action={toggleChallengeAction}>
+                      <input type="hidden" name="id" value={ch.id} />
+                      <button
+                        type="submit"
+                        className="rounded bg-slate-700 px-2 py-1 text-[11px] font-semibold text-white hover:bg-slate-600"
+                      >
+                        {ch.isActive ? "Pasif Yap" : "Aktif Yap"}
+                      </button>
+                    </form>
+                    <form action={deleteChallengeAction}>
+                      <input type="hidden" name="id" value={ch.id} />
+                      <button
+                        type="submit"
+                        className="rounded bg-rose-600 px-2 py-1 text-[11px] font-semibold text-white hover:bg-rose-500"
+                      >
+                        Sil
+                      </button>
+                    </form>
                   </div>
                 </div>
-                <div className="flex items-center gap-1.5">
-                  <form action={toggleChallengeAction}>
+
+                <details className="mt-2">
+                  <summary className="cursor-pointer text-[11px] font-semibold text-emerald-600 hover:underline dark:text-emerald-400">
+                    Düzenle
+                  </summary>
+                  <form
+                    action={updateChallengeAction}
+                    className="mt-2 space-y-1.5 border-t border-slate-200 pt-2 dark:border-slate-800"
+                  >
                     <input type="hidden" name="id" value={ch.id} />
+                    <input
+                      name="title"
+                      defaultValue={ch.title}
+                      required
+                      className="w-full rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                    />
+                    <input
+                      name="description"
+                      defaultValue={ch.description}
+                      required
+                      className="w-full rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                    />
+                    <div className="grid grid-cols-2 gap-1.5">
+                      <input
+                        name="targetCount"
+                        type="number"
+                        min={1}
+                        defaultValue={ch.targetCount}
+                        required
+                        className="rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                      />
+                      <input
+                        name="xpReward"
+                        type="number"
+                        min={5}
+                        defaultValue={ch.xpReward}
+                        required
+                        className="rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
+                      />
+                    </div>
                     <button
                       type="submit"
-                      className="rounded bg-slate-700 px-2 py-1 text-[11px] font-semibold text-white hover:bg-slate-600"
+                      className="rounded bg-emerald-600 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-emerald-500"
                     >
-                      {ch.isActive ? "Pasif Yap" : "Aktif Yap"}
+                      Değişiklikleri Kaydet
                     </button>
                   </form>
-                  <form action={deleteChallengeAction}>
-                    <input type="hidden" name="id" value={ch.id} />
-                    <button
-                      type="submit"
-                      className="rounded bg-rose-600 px-2 py-1 text-[11px] font-semibold text-white hover:bg-rose-500"
-                    >
-                      Sil
-                    </button>
-                  </form>
-                </div>
+                </details>
               </div>
             ))}
           </div>
