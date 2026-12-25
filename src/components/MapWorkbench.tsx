@@ -75,6 +75,28 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
   const isDark = useIsDarkTheme();
   const stats = useSessionStats();
   const exploredIdsRef = useRef<Set<string>>(new Set());
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/profile")
+      .then((r) => r.json())
+      .then((data) => {
+        if (!active || !data?.authenticated || !data?.user) return;
+        saveSessionStats({
+          totalXp: data.user.totalXp,
+          totalActions: data.activities?.length ?? 0,
+          blindCorrectCount: 0,
+          econQuizCorrectCount: 0,
+          discoveredRegions: [],
+          streakDays: data.user.streakDays,
+          unlockedBadgeCodes: data.unlockedBadgeCodes ?? [],
+        });
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
   const [toast, setToast] = useState<{
     title: string;
     subtitle: string;
