@@ -8,20 +8,34 @@ import {
   computeLevelProgress,
   evaluateUnlockedBadgeCodes,
   type LevelProgress,
-  type StudyActionType,
 } from "@/lib/gamification";
 import { getTopicData, isValidTopicSlug } from "@/lib/geo/topics-loader";
 import { prisma } from "@/lib/prisma";
+
+import { randomBytes, randomInt } from "node:crypto";
+import { issueRound, verifyRound } from "@/lib/blind-round";
+
+const roundKey = process.env.AUTH_SECRET || randomBytes(32).toString("hex");
+
+export async function startBlindRound(slug: string, visible: string[]) {
+  if (!isValidTopicSlug(slug)) throw new Error("Geçersiz konu");
+  const ids = new Set(z.array(z.string()).max(200).parse(visible));
+  const pool = getTopicData(slug).items.filter(item => ids.has(item.id));
+  if (!pool.length) throw new Error("Hedef bulunamadı");
+  const itemId = pool[randomInt(pool.length)].id;
+  const user = (await auth())?.user?.id ?? "guest";
+  return { itemId, round: issueRound(roundKey, user, slug, itemId) };
+}
 
 const studyInputSchema = z.object({
   actionType: z.enum([
     "EXPLORE_ITEM",
     "BLIND_MAP_CORRECT",
     "QUIZ_CORRECT",
-    "DAILY_STREAK_BONUS",
-    "CHALLENGE_COMPLETE",
+
   ]),
   topicSlug: z.string().min(1),
+  round: z.string().max(160).optional(),
   itemId: z.string().optional(),
   quizId: z.string().optional(),
   chosenOptionIndex: z.number().int().min(0).max(10).optional(),
@@ -104,9 +118,16 @@ export async function recordStudyAction(
   let earnedXp = 0;
   let isCorrect: boolean | undefined;
   let explanation: string | undefined;
-  const reason = ACTION_XP_RULES[input.actionType as StudyActionType].label;
+  const reason = ACTION_XP_RULES[input.actionType].label;
   let regionName: string | null = null;
   let resolvedItemId = input.itemId ?? null;
+
+  const userId = (await auth())?.user?.id;
+  let roundId: string | null = null;
+  if (input.actionType === "BLIND_MAP_CORRECT") {
+    roundId = verifyRound(roundKey, userId ?? "guest", input.topicSlug, input.itemId ?? "", input.round ?? "");
+    if (!roundId) throw new Error("Hedef geçersiz veya süresi dolmuş.");
+  }
 
   if (input.actionType === "QUIZ_CORRECT") {
     const question = topic.quizzes.find((q) => q.id === input.quizId);
@@ -155,14 +176,10 @@ export async function recordStudyAction(
         stats.discoveredRegions.push(regionName);
       }
     }
-  } else {
-    earnedXp = ACTION_XP_RULES[input.actionType].xp;
-    stats.totalActions += 1;
   }
 
   // Persist to PostgreSQL if authenticated and DATABASE_URL is configured
-  const session = await auth();
-  const userId = session?.user?.id;
+
 
   if (userId && process.env.DATABASE_URL) {
     const dbUser = await prisma.user.findUnique({
@@ -191,6 +208,7 @@ export async function recordStudyAction(
       await prisma.activityLog.create({
         data: {
           userId: dbUser.id,
+          id: roundId ?? undefined,
           actionType: input.actionType,
           topicSlug: input.topicSlug,
           itemId: resolvedItemId,

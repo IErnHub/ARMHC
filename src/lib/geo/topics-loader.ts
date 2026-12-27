@@ -27,7 +27,7 @@ export const TURKEY_GEO = turkeyGeoJson as unknown as TurkeyGeoData;
 export const TOPICS_INDEX = topicsIndexJson as GeoTopicSummary[];
 
 export function isValidTopicSlug(slug: string): slug is GeoTopicSlug {
-  return slug in TOPICS_MAP;
+  return Object.prototype.hasOwnProperty.call(TOPICS_MAP, slug);
 }
 
 export function getTopicData(slug: GeoTopicSlug): GeoTopicData {

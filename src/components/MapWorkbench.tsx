@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { recordStudyAction } from "@/app/actions/study";
+import { recordStudyAction, startBlindRound, type StudyActionInput } from "@/app/actions/study";
 import {
   saveSessionStats,
   useIsDarkTheme,
@@ -10,7 +10,6 @@ import {
 import {
   BADGE_RULES,
   computeLevelProgress,
-  type StudyActionType,
 } from "@/lib/gamification";
 import {
   DEFAULT_CAMERA,
@@ -124,13 +123,14 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
   const triggerServerAction = useCallback(
     async (
-      actionType: StudyActionType,
-      opts?: { itemId?: string; quizId?: string; chosenOptionIndex?: number }
+      actionType: StudyActionInput["actionType"],
+      opts?: { round?: string; itemId?: string; quizId?: string; chosenOptionIndex?: number }
     ) => {
       try {
         const res = await recordStudyAction({
           actionType,
           topicSlug: topic.slug,
+          round: opts?.round,
           itemId: opts?.itemId,
           quizId: opts?.quizId,
           chosenOptionIndex: opts?.chosenOptionIndex,
@@ -156,6 +156,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
         return res;
       } catch {
+        showToast("Puan kaydı doğrulanamadı", "Bağlantını kontrol edip tekrar dene.", "error");
         return null;
       }
     },
@@ -210,11 +211,23 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
     [topic.slug, triggerServerAction]
   );
 
-  const pickNextBlindTarget = useCallback(() => {
+  const round = useRef("");
+  const requestNumber = useRef(0);
+  const pickNextBlindTarget = useCallback(async () => {
+    const request = ++requestNumber.current;
+    setBlindTarget(null);
     const pool = filteredItems.length > 0 ? filteredItems : topic.items;
-    const candidate = pool[Math.floor(Math.random() * pool.length)] ?? null;
-    setBlindTarget(candidate);
-  }, [filteredItems, topic.items]);
+    try {
+      const result = await startBlindRound(topic.slug, pool.map(item => item.id));
+      if (request !== requestNumber.current) return;
+      round.current = result.round;
+      setBlindTarget(pool.find(item => item.id === result.itemId) ?? null);
+    } catch {
+      if (request !== requestNumber.current) return;
+      setBlindQuizActive(false);
+      showToast("Hedef yüklenemedi", "Dilsiz haritayı tekrar aç.", "error");
+    }
+  }, [filteredItems, topic, showToast]);
 
   const toggleBlindQuiz = () => {
     const next = !blindQuizActive;
@@ -222,6 +235,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
     if (next) {
       pickNextBlindTarget();
     } else {
+      requestNumber.current++;
       setBlindTarget(null);
     }
   };
@@ -384,11 +398,13 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
     if (!closest) return;
 
+    if (blindQuizActive && !blindTarget) return;
     if (blindQuizActive && blindTarget) {
       if (closest.item.id === blindTarget.id) {
-        selectItem(closest.item, false);
+        setSelectedItem(closest.item);
         void triggerServerAction("BLIND_MAP_CORRECT", {
           itemId: closest.item.id,
+          round: round.current,
         });
         pickNextBlindTarget();
       } else {
@@ -421,7 +437,11 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
       quizId: currentQuestion.id,
       chosenOptionIndex: optIdx,
     });
-    const correct = res?.isCorrect ?? optIdx === currentQuestion.answer;
+    if (!res) {
+      setQuizSelectedOpt(null);
+      return;
+    }
+    const correct = res.isCorrect === true;
     if (correct) {
       setQuizCorrectTotal((c) => c + 1);
     }
