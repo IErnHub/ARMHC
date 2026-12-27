@@ -15,3 +15,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## ARMHC
+
+Başlamadan önce [ortak proje notlarını](PROJECT_CONTEXT.md) ve [görevleri](docs/TASKS.md) oku. Mevcut Next.js yönergelerini uygula.
+
+Codex ana ajandır. Karmaşık işlerde Gemini'nin bağımsız görüşü için proje kökünde agy models ile hesaptaki Gemini model kimliğini doğrula. agy -p ile tek bir inceleme isteği gönder, --model gemini-4-neon-low kullan (mevcut değilse agy models listesinden Gemini seç), --mode plan ve --output-format json kullan. İstekte yalnızca ilgili dosyaları belirt. Dosya değişikliği, komut çalıştırma, gizli dosya okuma ve başka ajana görev verme isteme. Gizli bilgileri ve demo hesaplarını paylaşma. Yanıtı öneri olarak değerlendir. Basit işlerde ek çağrı yapma.
