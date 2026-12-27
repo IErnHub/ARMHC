@@ -1,5 +1,7 @@
 # ARMHC ortak proje notları
 
+5.1 incelemesi [ekran ölçümleri ve tasarım önerileri](docs/UI_REVIEW.md) ile tamamlandı. 5.2 için öneri haritayı ilk ekrana almak. Arayüz uygulamasına henüz başlanmadı.
+
 KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
 ## Nereden başlamalı
