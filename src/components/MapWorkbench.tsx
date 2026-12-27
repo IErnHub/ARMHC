@@ -137,7 +137,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
           currentStats: stats,
         });
 
-        saveSessionStats(res.updatedStats);
+        if (res.accepted) saveSessionStats(res.updatedStats);
 
         if (res.newlyUnlockedBadges.length > 0) {
           const b = res.newlyUnlockedBadges[0];
@@ -202,10 +202,12 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
         cameraRef.current.panY = (item.lat - 39.0) * 16;
       }
 
-      const exploreKey = `${topic.slug}:${item.id}`;
+      const exploreKey = `${new Date().toISOString().slice(0, 10)}:${topic.slug}:${item.id}`;
       if (!exploredIdsRef.current.has(exploreKey)) {
         exploredIdsRef.current.add(exploreKey);
-        void triggerServerAction("EXPLORE_ITEM", { itemId: item.id });
+        void triggerServerAction("EXPLORE_ITEM", { itemId: item.id }).then(result => {
+          if (!result) exploredIdsRef.current.delete(exploreKey);
+        });
       }
     },
     [topic.slug, triggerServerAction]

@@ -182,166 +182,189 @@ export async function recordStudyAction(
 
 
   if (userId && process.env.DATABASE_URL) {
-    const dbUser = await prisma.user.findUnique({
-      where: { id: userId },
-      include: {
-        badges: { include: { badge: true } },
-      },
-    });
-
-    if (dbUser) {
-      const now = new Date();
-      let nextStreak = dbUser.streakDays;
-      let streakBonus = 0;
-
-      if (!isSameUtcDay(dbUser.lastActiveAt, now)) {
-        if (isYesterdayUtc(dbUser.lastActiveAt, now)) {
-          nextStreak += 1;
-          streakBonus = ACTION_XP_RULES.DAILY_STREAK_BONUS.xp;
-        } else {
-          nextStreak = 1;
-        }
-      }
-
-      const totalEarnedNow = earnedXp + streakBonus;
-
-      await prisma.activityLog.create({
-        data: {
-          userId: dbUser.id,
-          id: roundId ?? undefined,
-          actionType: input.actionType,
-          topicSlug: input.topicSlug,
-          itemId: resolvedItemId,
-          region: regionName,
-          xpEarned: totalEarnedNow,
+    return prisma.$transaction(async (prisma) => {
+      // Serialize awards for this player, including concurrent tabs.
+      await prisma.$queryRaw`SELECT id FROM "User" WHERE id = ${userId} FOR UPDATE`;
+      const dbUser = await prisma.user.findUnique({
+        where: { id: userId },
+        include: {
+          badges: { include: { badge: true } },
         },
       });
 
-      const updatedUser = await prisma.user.update({
-        where: { id: dbUser.id },
-        data: {
-          totalXp: { increment: totalEarnedNow },
-          streakDays: nextStreak,
-          lastActiveAt: now,
-        },
-      });
-
-      // Compute DB stats for automatic badge checks
-      const [totalActionsDb, blindCountDb, econQuizCountDb, regionGroups] =
-        await Promise.all([
-          prisma.activityLog.count({ where: { userId: dbUser.id } }),
-          prisma.activityLog.count({
-            where: { userId: dbUser.id, actionType: "BLIND_MAP_CORRECT" },
-          }),
-          prisma.activityLog.count({
-            where: {
-              userId: dbUser.id,
-              actionType: "QUIZ_CORRECT",
-              topicSlug: "ekonomi",
-            },
-          }),
-          prisma.activityLog.findMany({
-            where: { userId: dbUser.id, region: { not: null } },
-            distinct: ["region"],
-            select: { region: true },
-          }),
-        ]);
-
-      const existingCodes = dbUser.badges.map((ub) => ub.badge.code);
-      const qualifiedCodes = evaluateUnlockedBadgeCodes({
-        totalActions: totalActionsDb,
-        blindCorrectCount: blindCountDb,
-        econQuizCorrectCount: econQuizCountDb,
-        discoveredRegionsCount: regionGroups.length,
-        streakDays: updatedUser.streakDays,
-      });
-
-      const newCodes = qualifiedCodes.filter((c) => !existingCodes.includes(c));
-      const newlyUnlockedBadges: StudyActionResult["newlyUnlockedBadges"] = [];
-
-      if (newCodes.length > 0) {
-        const dbBadges = await prisma.badge.findMany({
-          where: { code: { in: newCodes } },
-        });
-        for (const badge of dbBadges) {
-          await prisma.userBadge.upsert({
-            where: {
-              userId_badgeId: { userId: dbUser.id, badgeId: badge.id },
-            },
-            update: {},
-            create: { userId: dbUser.id, badgeId: badge.id },
+      if (dbUser) {
+        const now = new Date();
+        if (input.actionType === "EXPLORE_ITEM") {
+          const midnight = new Date(now);
+          midnight.setUTCHours(0, 0, 0, 0);
+          const prior = await prisma.activityLog.findFirst({
+            where: { userId, actionType: input.actionType, topicSlug: input.topicSlug,
+              itemId: resolvedItemId, createdAt: { gte: midnight } },
+            select: { id: true },
           });
-          newlyUnlockedBadges.push({
-            code: badge.code,
-            name: badge.name,
-            icon: badge.icon,
-            description: badge.description,
-          });
+          if (prior) {
+            return {
+              accepted: false, persistedToDb: false, earnedXp: 0,
+              reason: "Bu öğe bugün keşfedildi.", totalXp: dbUser.totalXp,
+              level: computeLevelProgress(dbUser.totalXp), newlyUnlockedBadges: [],
+              updatedStats: { ...stats, totalXp: dbUser.totalXp },
+            };
+          }
         }
-      }
+        let nextStreak = dbUser.streakDays;
+        let streakBonus = 0;
 
-      // Update active challenge progress
-      const activeChallenges = await prisma.challenge.findMany({
-        where: { isActive: true, endsAt: { gte: now } },
-      });
+        if (!isSameUtcDay(dbUser.lastActiveAt, now)) {
+          if (isYesterdayUtc(dbUser.lastActiveAt, now)) {
+            nextStreak += 1;
+            streakBonus = ACTION_XP_RULES.DAILY_STREAK_BONUS.xp;
+          } else {
+            nextStreak = 1;
+          }
+        }
 
-      for (const ch of activeChallenges) {
-        if (ch.topicSlug && ch.topicSlug !== input.topicSlug) continue;
-        const uc = await prisma.userChallenge.upsert({
-          where: {
-            userId_challengeId: { userId: dbUser.id, challengeId: ch.id },
-          },
-          update: {
-            progress: { increment: 1 },
-          },
-          create: {
+        const totalEarnedNow = earnedXp + streakBonus;
+
+        await prisma.activityLog.create({
+          data: {
             userId: dbUser.id,
-            challengeId: ch.id,
-            progress: 1,
+            createdAt: now,
+            id: roundId ?? undefined,
+            actionType: input.actionType,
+            topicSlug: input.topicSlug,
+            itemId: resolvedItemId,
+            region: regionName,
+            xpEarned: totalEarnedNow,
           },
         });
-        if (!uc.completedAt && uc.progress >= ch.targetCount) {
-          await prisma.userChallenge.update({
-            where: { id: uc.id },
-            data: { completedAt: now },
-          });
-          await prisma.user.update({
-            where: { id: dbUser.id },
-            data: { totalXp: { increment: ch.xpReward } },
-          });
-        }
-      }
 
-      const finalUser = await prisma.user.findUnique({
-        where: { id: dbUser.id },
-        select: { totalXp: true, streakDays: true },
-      });
-      const finalXp = finalUser?.totalXp ?? updatedUser.totalXp;
+        const updatedUser = await prisma.user.update({
+          where: { id: dbUser.id },
+          data: {
+            totalXp: { increment: totalEarnedNow },
+            streakDays: nextStreak,
+            lastActiveAt: now,
+          },
+        });
 
-      return {
-        accepted: true,
-        persistedToDb: true,
-        isCorrect,
-        explanation,
-        earnedXp: totalEarnedNow,
-        reason:
-          streakBonus > 0 ? `${reason} + Günlük Seri Bonusu!` : reason,
-        totalXp: finalXp,
-        level: computeLevelProgress(finalXp),
-        newlyUnlockedBadges,
-        updatedStats: {
-          totalXp: finalXp,
+        // Compute DB stats for automatic badge checks
+        const [totalActionsDb, blindCountDb, econQuizCountDb, regionGroups] =
+          await Promise.all([
+            prisma.activityLog.count({ where: { userId: dbUser.id } }),
+            prisma.activityLog.count({
+              where: { userId: dbUser.id, actionType: "BLIND_MAP_CORRECT" },
+            }),
+            prisma.activityLog.count({
+              where: {
+                userId: dbUser.id,
+                actionType: "QUIZ_CORRECT",
+                topicSlug: "ekonomi",
+              },
+            }),
+            prisma.activityLog.findMany({
+              where: { userId: dbUser.id, region: { not: null } },
+              distinct: ["region"],
+              select: { region: true },
+            }),
+          ]);
+
+        const existingCodes = dbUser.badges.map((ub) => ub.badge.code);
+        const qualifiedCodes = evaluateUnlockedBadgeCodes({
           totalActions: totalActionsDb,
           blindCorrectCount: blindCountDb,
           econQuizCorrectCount: econQuizCountDb,
-          discoveredRegions: regionGroups
-            .map((g) => g.region)
-            .filter((r): r is string => Boolean(r)),
-          streakDays: finalUser?.streakDays ?? updatedUser.streakDays,
-          unlockedBadgeCodes: [...new Set([...existingCodes, ...newCodes])],
-        },
-      };
-    }
+          discoveredRegionsCount: regionGroups.length,
+          streakDays: updatedUser.streakDays,
+        });
+
+        const newCodes = qualifiedCodes.filter((c) => !existingCodes.includes(c));
+        const newlyUnlockedBadges: StudyActionResult["newlyUnlockedBadges"] = [];
+
+        if (newCodes.length > 0) {
+          const dbBadges = await prisma.badge.findMany({
+            where: { code: { in: newCodes } },
+          });
+          for (const badge of dbBadges) {
+            await prisma.userBadge.upsert({
+              where: {
+                userId_badgeId: { userId: dbUser.id, badgeId: badge.id },
+              },
+              update: {},
+              create: { userId: dbUser.id, badgeId: badge.id },
+            });
+            newlyUnlockedBadges.push({
+              code: badge.code,
+              name: badge.name,
+              icon: badge.icon,
+              description: badge.description,
+            });
+          }
+        }
+
+        // Update active challenge progress
+        const activeChallenges = await prisma.challenge.findMany({
+          where: { isActive: true, endsAt: { gte: now } },
+        });
+
+        for (const ch of activeChallenges) {
+          if (ch.topicSlug && ch.topicSlug !== input.topicSlug) continue;
+          const uc = await prisma.userChallenge.upsert({
+            where: {
+              userId_challengeId: { userId: dbUser.id, challengeId: ch.id },
+            },
+            update: {
+              progress: { increment: 1 },
+            },
+            create: {
+              userId: dbUser.id,
+              challengeId: ch.id,
+              progress: 1,
+            },
+          });
+          if (!uc.completedAt && uc.progress >= ch.targetCount) {
+            await prisma.userChallenge.update({
+              where: { id: uc.id },
+              data: { completedAt: now },
+            });
+            await prisma.user.update({
+              where: { id: dbUser.id },
+              data: { totalXp: { increment: ch.xpReward } },
+            });
+          }
+        }
+
+        const finalUser = await prisma.user.findUnique({
+          where: { id: dbUser.id },
+          select: { totalXp: true, streakDays: true },
+        });
+        const finalXp = finalUser?.totalXp ?? updatedUser.totalXp;
+
+        return {
+          accepted: true,
+          persistedToDb: true,
+          isCorrect,
+          explanation,
+          earnedXp: totalEarnedNow,
+          reason:
+            streakBonus > 0 ? `${reason} + Günlük Seri Bonusu!` : reason,
+          totalXp: finalXp,
+          level: computeLevelProgress(finalXp),
+          newlyUnlockedBadges,
+          updatedStats: {
+            totalXp: finalXp,
+            totalActions: totalActionsDb,
+            blindCorrectCount: blindCountDb,
+            econQuizCorrectCount: econQuizCountDb,
+            discoveredRegions: regionGroups
+              .map((g) => g.region)
+              .filter((r): r is string => Boolean(r)),
+            streakDays: finalUser?.streakDays ?? updatedUser.streakDays,
+            unlockedBadgeCodes: [...new Set([...existingCodes, ...newCodes])],
+          },
+        };
+      }
+      throw new Error("Kullanıcı bulunamadı.");
+    }, { maxWait: 5000, timeout: 15000 });
   }
 
   // Fallback for unauthenticated preview mode
