@@ -8,7 +8,7 @@
     {
       "id": "obruk",
       "name": "Obruk Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu + Karstik Obruklu)",
       "region": "İç Anadolu",
@@ -62,7 +62,7 @@
     {
       "id": "cihanbeyli",
       "name": "Cihanbeyli Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "İç Anadolu",
@@ -116,7 +116,7 @@
     {
       "id": "haymana",
       "name": "Haymana Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "İç Anadolu (Yukarı Sakarya)",
@@ -170,7 +170,7 @@
     {
       "id": "bozok",
       "name": "Bozok Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "İç Anadolu (Orta Kızılırmak)",
@@ -224,7 +224,7 @@
     {
       "id": "uzunyayla",
       "name": "Uzunyayla Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "İç Anadolu / Doğu Anadolu Sınırı",
@@ -278,7 +278,7 @@
     {
       "id": "yazilikaya",
       "name": "Yazılıkaya (Bayat) Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu & Tüflü) Plato",
       "region": "Ege (İç Batı Anadolu) / İç Anadolu Sınırı",
@@ -331,7 +331,7 @@
     {
       "id": "gaziantep",
       "name": "Gaziantep Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu / Kalkerli) Plato",
       "region": "Güneydoğu Anadolu (Orta Fırat)",
@@ -385,7 +385,7 @@
     {
       "id": "sanliurfa",
       "name": "Şanlıurfa Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "Güneydoğu Anadolu (Orta Fırat)",
@@ -438,7 +438,7 @@
     {
       "id": "mardin_esigi",
       "name": "Mardin - Midyat Kalker Platosu (Mardin Eşiği)",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Kalkerli & Masif Çekirdekli) Plato",
       "region": "Güneydoğu Anadolu (Dicle Bölümü)",
@@ -491,7 +491,7 @@
     {
       "id": "kars_sarikamis",
       "name": "Kars - Sarıkamış Volkanik Lav Platosu",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Lav",
       "badge": "Volkanik (Bazalt / Obsidyen Lav) Platosu",
       "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
@@ -544,7 +544,7 @@
     {
       "id": "biga_gelibolu",
       "name": "Biga - Çanakkale & Gelibolu Aşınım Düzlükleri",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Aşınım",
       "badge": "Aşınım & Tabaka Düzlüğü Platosu",
       "region": "Marmara (Güney Marmara / Çanakkale)",
@@ -595,7 +595,7 @@
     {
       "id": "adiyaman_mardin",
       "name": "Adıyaman Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Tabaka Düzlüğü",
       "badge": "Tabaka Düzlüğü (Yatay Duruşlu) Plato",
       "region": "Güneydoğu Anadolu (Dicle & Orta Fırat)",
@@ -648,7 +648,7 @@
     {
       "id": "teke",
       "name": "Teke Platosu (Teke Yarımadası)",
-      "icon": null,
+      "icon": "🪨",
       "category": "Karstik",
       "badge": "Karstik Plato (Kalker Erimesi & Akarsu Yarması)",
       "region": "Akdeniz (Antalya Bölümü)",
@@ -701,7 +701,7 @@
     {
       "id": "taseli",
       "name": "Taşeli Platosu",
-      "icon": null,
+      "icon": "🪨",
       "category": "Karstik",
       "badge": "Karstik Plato (Göksu Kanyonlarıyla Yarılmış)",
       "region": "Akdeniz (Adana - Antalya Sınırı)",
@@ -754,7 +754,7 @@
     {
       "id": "erzurum_kars",
       "name": "Erzurum - Kars Platosu",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Lav",
       "badge": "Volkanik (Lav Örtüsü) Platosu",
       "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
@@ -807,7 +807,7 @@
     {
       "id": "ardahan",
       "name": "Ardahan Platosu",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Lav",
       "badge": "Volkanik (Lav Örtüsü) Platosu",
       "region": "Doğu Anadolu (Erzurum-Kars Bölümü)",
@@ -860,7 +860,7 @@
     {
       "id": "kapadokya_nevsehir",
       "name": "Nevşehir - Ürgüp (Kapadokya) Tüf Platosu",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Lav",
       "badge": "Volkanik Tüf / Ignimbirit Platosu",
       "region": "İç Anadolu (Orta Kızılırmak)",
@@ -913,7 +913,7 @@
     {
       "id": "catalca_kocaeli",
       "name": "Çatalca - Kocaeli Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Aşınım",
       "badge": "Aşınım Düzlüğü (Peneplen) Platosu",
       "region": "Marmara (Çatalca-Kocaeli Bölümü)",
@@ -966,7 +966,7 @@
     {
       "id": "persembe",
       "name": "Perşembe (Aybastı) Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Aşınım",
       "badge": "Aşınım Düzlüğü Platosu (Menderesli Yayla)",
       "region": "Karadeniz (Orta Karadeniz)",
@@ -1019,7 +1019,7 @@
     {
       "id": "safranbolu",
       "name": "Safranbolu Platosu",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Aşınım",
       "badge": "Aşınım & Kalker Kanyon Platosu",
       "region": "Karadeniz (Batı Karadeniz)",

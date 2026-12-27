@@ -6,6 +6,18 @@ interface TopicSwitcherProps {
   activeSlug: GeoTopicSlug;
 }
 
+const TOPIC_ICONS: Record<GeoTopicSlug, string> = {
+  ekonomi: "🌾",
+  daglar: "🏔️",
+  akarsular: "🌊",
+  goller: "💧",
+  ovalar: "🏞️",
+  platolar: "⛰️",
+  madenler: "⛏️",
+  enerjikayn: "⚡",
+  orman: "🌲",
+};
+
 export function TopicSwitcher({ topics, activeSlug }: TopicSwitcherProps) {
   return (
     <div className="border-b border-slate-200 bg-slate-100/80 dark:border-slate-800 dark:bg-slate-900/70">
@@ -26,7 +38,7 @@ export function TopicSwitcher({ topics, activeSlug }: TopicSwitcherProps) {
                   : "border-slate-300 bg-white text-slate-700 hover:border-emerald-400 hover:text-emerald-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:border-emerald-500 dark:hover:text-white"
               }`}
             >
-              <span>{t.title}</span>
+              <span>{TOPIC_ICONS[t.slug]} {t.title}</span>
               <span
                 className={`rounded px-1 text-[10px] ${
                   isActive

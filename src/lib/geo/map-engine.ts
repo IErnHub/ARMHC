@@ -442,9 +442,29 @@ export function renderTurkeyTopicMap(
       ctx.setLineDash([]);
 
       ctx.beginPath();
-      ctx.arc(pSec.sx, pSec.sy, 5, 0, Math.PI * 2);
+      ctx.arc(pSec.sx, pSec.sy, 5.5, 0, Math.PI * 2);
       ctx.fillStyle = "#fde047";
       ctx.fill();
+      ctx.strokeStyle = "#0f172a";
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+
+      if (sc.name) {
+        const prefix =
+          topicSlug === "madenler"
+            ? "🏭 "
+            : topicSlug === "enerjikayn"
+            ? "⚡ "
+            : "";
+        const label = `${prefix}${sc.name}`;
+        ctx.font = "700 9.5px system-ui, sans-serif";
+        const tw = ctx.measureText(label).width;
+        ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+        ctx.fillRect(pSec.sx - tw / 2 - 4, pSec.sy + 7, tw + 8, 14);
+        ctx.fillStyle = "#fde047";
+        ctx.textAlign = "center";
+        ctx.fillText(label, pSec.sx, pSec.sy + 17);
+      }
     });
   }
 
@@ -547,107 +567,346 @@ export function renderTurkeyTopicMap(
     });
   }
 
-  // 9. Konu Öğeleri (3D Sütunlar / Düğümler — seçili öğe en üstte)
+  // 9. Konu Öğeleri (Konuya Özel 3D Simgeler + Çakışmasız Etiket Yerleşimi)
   const hitNodes: HitNode[] = [];
   const orderedItems = [
     ...items.filter((it) => it.id !== selectedItem?.id),
     ...items.filter((it) => it.id === selectedItem?.id),
   ];
 
+  const pendingLabels: {
+    it: GeoItem;
+    isSelected: boolean;
+    lx: number;
+    ly: number;
+    color: string;
+  }[] = [];
+
   orderedItems.forEach((it) => {
     const isSelected = selectedItem?.id === it.id;
-    const baseElev = usePhysColor ? it.elev : it.elev * 0.65 + 160;
-    const topElev = baseElev + (isSelected ? 660 : 420);
+    const itemColor = usePhysColor && it.physColor ? it.physColor : it.color;
+    const baseElev = usePhysColor ? it.elev * 0.55 : it.elev * 0.45 + 180;
+    const peakBoost =
+      topicSlug === "daglar"
+        ? Math.max(550, it.elev * 0.48) + (isSelected ? 360 : 0)
+        : topicSlug === "platolar"
+        ? 460 + (isSelected ? 220 : 0)
+        : isSelected
+        ? 640
+        : 400;
     const pBase = projectGeo(it.lon, it.lat, baseElev, W, H, camera);
-    const pTop = projectGeo(it.lon, it.lat, topElev, W, H, camera);
-
-    ctx.beginPath();
-    ctx.ellipse(
-      pBase.sx,
-      pBase.sy,
-      8 * pBase.scale,
-      4.5 * pBase.scale,
-      0,
-      0,
-      Math.PI * 2
-    );
-    ctx.fillStyle = isSelected
-      ? "rgba(255, 255, 255, 0.45)"
-      : "rgba(15, 23, 42, 0.55)";
-    ctx.fill();
-
-    const colW = (isSelected ? 6.5 : 4.2) * pTop.scale;
-    ctx.beginPath();
-    ctx.moveTo(pBase.sx - colW, pBase.sy);
-    ctx.lineTo(pBase.sx + colW, pBase.sy);
-    ctx.lineTo(pTop.sx + colW, pTop.sy);
-    ctx.lineTo(pTop.sx - colW, pTop.sy);
-    ctx.closePath();
-    ctx.fillStyle = usePhysColor && it.physColor ? it.physColor : it.color;
-    ctx.fill();
-
+    const pTop = projectGeo(it.lon, it.lat, baseElev + peakBoost, W, H, camera);
     const r = (isSelected ? 13 : 9.5) * pTop.scale;
-    if (isSelected) {
-      const pulse = r + 5 + Math.sin(animTick * 0.15) * 2.5;
-      ctx.beginPath();
-      ctx.arc(pTop.sx, pTop.sy, pulse, 0, Math.PI * 2);
-      ctx.strokeStyle = "#ffffff";
-      ctx.lineWidth = 2.4;
-      ctx.stroke();
-    }
 
-    ctx.beginPath();
-    ctx.arc(pTop.sx, pTop.sy, r, 0, Math.PI * 2);
-    ctx.fillStyle = isSelected ? "#059669" : "#0f172a";
-    ctx.fill();
-    ctx.lineWidth = isSelected ? 2.4 : 1.6;
-    ctx.strokeStyle = isSelected
-      ? "#ffffff"
-      : usePhysColor && it.physColor
-      ? it.physColor
-      : it.color;
-    ctx.stroke();
+    if (topicSlug === "daglar") {
+      // 3D Dağ Konisi (Yüksek zirvelerde kar örtüsü, volkanlarda kızıl tepe)
+      const halfW = (isSelected ? 17 : 12.5) * pBase.scale;
+      const isVolcano = it.category.toLocaleLowerCase("tr-TR").includes("volkan");
+      const isSnowPeak = it.elev >= 2800;
 
-    if (it.icon) {
-      ctx.font = `${Math.max(10, Math.round(r * 1.1))}px system-ui, sans-serif`;
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
-      ctx.fillText(it.icon, pTop.sx, pTop.sy + 1);
-      ctx.textBaseline = "alphabetic";
-    } else {
+      // Sol gölge yüzeyi
       ctx.beginPath();
-      ctx.arc(pTop.sx, pTop.sy, Math.max(3, r * 0.42), 0, Math.PI * 2);
-      ctx.fillStyle = usePhysColor && it.physColor ? it.physColor : it.color;
+      ctx.moveTo(pTop.sx, pTop.sy);
+      ctx.lineTo(pBase.sx - halfW, pBase.sy);
+      ctx.lineTo(pBase.sx, pBase.sy + 3 * pBase.scale);
+      ctx.closePath();
+      ctx.fillStyle = isSelected ? "#f59e0b" : itemColor;
       ctx.fill();
-    }
 
-    if (showLabels && !blindQuizActive && (isSelected || items.length <= 28 || pTop.scale > 0.7)) {
-      const shortName = it.name.split(" (")[0];
-      ctx.font =
-        (isSelected ? "800 11px" : "600 9.5px") + " system-ui, sans-serif";
-      const tw = ctx.measureText(shortName).width;
-      const lx = pTop.sx;
-      const ly = pTop.sy - r - 7;
-
+      // Sağ ışık yüzeyi
+      ctx.beginPath();
+      ctx.moveTo(pTop.sx, pTop.sy);
+      ctx.lineTo(pBase.sx, pBase.sy + 3 * pBase.scale);
+      ctx.lineTo(pBase.sx + halfW, pBase.sy);
+      ctx.closePath();
       ctx.fillStyle = isSelected
-        ? "rgba(5, 150, 105, 0.96)"
-        : "rgba(15, 23, 42, 0.88)";
-      ctx.fillRect(lx - tw / 2 - 5, ly - 11, tw + 10, 15);
-      ctx.strokeStyle = isSelected ? "#ffffff" : it.color;
-      ctx.lineWidth = 1;
-      ctx.strokeRect(lx - tw / 2 - 5, ly - 11, tw + 10, 15);
+        ? "rgba(253, 224, 71, 0.92)"
+        : "rgba(15, 23, 42, 0.55)";
+      ctx.fill();
 
-      ctx.fillStyle = "#ffffff";
-      ctx.textAlign = "center";
-      ctx.fillText(shortName, lx, ly);
+      // Kontur
+      ctx.beginPath();
+      ctx.moveTo(pTop.sx, pTop.sy);
+      ctx.lineTo(pBase.sx - halfW, pBase.sy);
+      ctx.lineTo(pBase.sx + halfW, pBase.sy);
+      ctx.closePath();
+      ctx.strokeStyle = isSelected ? "#ffffff" : "rgba(255,255,255,0.45)";
+      ctx.lineWidth = isSelected ? 2 : 1;
+      ctx.stroke();
+
+      // Kar örtüsü veya volkanik krater zirvesi
+      if (isSnowPeak || isVolcano) {
+        const capRatio = 0.32;
+        const lx = pTop.sx + (pBase.sx - halfW - pTop.sx) * capRatio;
+        const ly = pTop.sy + (pBase.sy - pTop.sy) * capRatio;
+        const rx = pTop.sx + (pBase.sx + halfW - pTop.sx) * capRatio;
+        const ry = pTop.sy + (pBase.sy - pTop.sy) * capRatio;
+        ctx.beginPath();
+        ctx.moveTo(pTop.sx, pTop.sy);
+        ctx.lineTo(lx, ly);
+        ctx.lineTo(pTop.sx, (ly + ry) / 2 + 2);
+        ctx.lineTo(rx, ry);
+        ctx.closePath();
+        ctx.fillStyle = isVolcano ? "#fb7185" : "#f8fafc";
+        ctx.fill();
+      }
+
+      if (isSelected) {
+        const pulse = 11 * pTop.scale + Math.sin(animTick * 0.15) * 3;
+        ctx.beginPath();
+        ctx.arc(pTop.sx, pTop.sy, pulse, 0, Math.PI * 2);
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+    } else if (topicSlug === "goller") {
+      // 3D Parlayan Göl Çanağı
+      const rx = (isSelected ? 16 : 11.5) * pBase.scale;
+      const ry = rx * 0.6;
+      if (isSelected) {
+        const pulse = rx + 5 + Math.sin(animTick * 0.15) * 2.5;
+        ctx.beginPath();
+        ctx.ellipse(pBase.sx, pBase.sy, pulse, pulse * 0.62, 0, 0, Math.PI * 2);
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.ellipse(pBase.sx, pBase.sy, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fillStyle = itemColor;
+      ctx.fill();
+      ctx.strokeStyle = isSelected ? "#ffffff" : "#bae6fd";
+      ctx.lineWidth = isSelected ? 2.2 : 1.3;
+      ctx.stroke();
+      // Su parıltısı
+      ctx.beginPath();
+      ctx.ellipse(pBase.sx - rx * 0.25, pBase.sy - ry * 0.2, rx * 0.35, ry * 0.22, 0, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(255, 255, 255, 0.45)";
+      ctx.fill();
+    } else if (topicSlug === "platolar") {
+      // 3D Düz Tepeli Masa / Plato Bloğu
+      const rx = (isSelected ? 17 : 12.5) * pTop.scale;
+      const ry = rx * 0.52;
+      ctx.beginPath();
+      ctx.moveTo(pBase.sx - rx, pBase.sy);
+      ctx.lineTo(pTop.sx - rx, pTop.sy);
+      ctx.lineTo(pTop.sx + rx, pTop.sy);
+      ctx.lineTo(pBase.sx + rx, pBase.sy);
+      ctx.closePath();
+      ctx.fillStyle = "rgba(15, 23, 42, 0.85)";
+      ctx.fill();
+      ctx.strokeStyle = itemColor;
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.ellipse(pTop.sx, pTop.sy, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fillStyle = itemColor;
+      ctx.fill();
+      ctx.strokeStyle = isSelected ? "#ffffff" : "#0f172a";
+      ctx.lineWidth = isSelected ? 2.4 : 1.3;
+      ctx.stroke();
+    } else if (topicSlug === "ovalar") {
+      // 3D Verimli Ova Diski
+      const rx = (isSelected ? 15 : 10.5) * pBase.scale;
+      const ry = rx * 0.6;
+      if (isSelected) {
+        const pulse = rx + 5 + Math.sin(animTick * 0.15) * 2.5;
+        ctx.beginPath();
+        ctx.ellipse(pBase.sx, pBase.sy, pulse, pulse * 0.62, 0, 0, Math.PI * 2);
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+      }
+      ctx.beginPath();
+      ctx.ellipse(pBase.sx, pBase.sy, rx, ry, 0, 0, Math.PI * 2);
+      ctx.fillStyle = itemColor;
+      ctx.fill();
+      ctx.strokeStyle = isSelected ? "#ffffff" : "#0f172a";
+      ctx.lineWidth = isSelected ? 2.4 : 1.3;
+      ctx.stroke();
+    } else if (topicSlug === "orman") {
+      // 3D Orman Ağaç Kümesi (Çam üçgeni veya Geniş yapraklı taç)
+      const isConifer = it.icon === "🌲";
+      ctx.beginPath();
+      ctx.ellipse(pBase.sx, pBase.sy, 9 * pBase.scale, 5 * pBase.scale, 0, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(15, 23, 42, 0.55)";
+      ctx.fill();
+
+      ctx.fillStyle = itemColor;
+      ctx.strokeStyle = isSelected ? "#ffffff" : "#0f172a";
+      ctx.lineWidth = isSelected ? 2.2 : 1.2;
+      if (isConifer) {
+        const w = (isSelected ? 11 : 8) * pTop.scale;
+        ctx.beginPath();
+        ctx.moveTo(pTop.sx, pTop.sy - 10 * pTop.scale);
+        ctx.lineTo(pBase.sx - w, pBase.sy);
+        ctx.lineTo(pBase.sx + w, pBase.sy);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      } else {
+        ctx.beginPath();
+        ctx.moveTo(pBase.sx, pBase.sy);
+        ctx.lineTo(pTop.sx, pTop.sy);
+        ctx.strokeStyle = "#78350f";
+        ctx.lineWidth = 3 * pTop.scale;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(pTop.sx, pTop.sy - 2, (isSelected ? 11 : 8) * pTop.scale, 0, Math.PI * 2);
+        ctx.fillStyle = itemColor;
+        ctx.fill();
+        ctx.strokeStyle = isSelected ? "#ffffff" : "#0f172a";
+        ctx.lineWidth = isSelected ? 2.2 : 1.2;
+        ctx.stroke();
+      }
+    } else if (topicSlug === "madenler" || topicSlug === "enerjikayn") {
+      // 3D Kristal / Enerji Prizması
+      const dSize = (isSelected ? 13 : 9.5) * pTop.scale;
+      ctx.beginPath();
+      ctx.moveTo(pBase.sx, pBase.sy);
+      ctx.lineTo(pTop.sx, pTop.sy);
+      ctx.strokeStyle = "rgba(148, 163, 184, 0.5)";
+      ctx.lineWidth = 1.6;
+      ctx.stroke();
+
+      if (isSelected) {
+        const pulse = dSize + 5 + Math.sin(animTick * 0.15) * 2.5;
+        ctx.beginPath();
+        ctx.arc(pTop.sx, pTop.sy, pulse, 0, Math.PI * 2);
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.moveTo(pTop.sx, pTop.sy - dSize * 1.25);
+      ctx.lineTo(pTop.sx + dSize * 0.9, pTop.sy);
+      ctx.lineTo(pTop.sx, pTop.sy + dSize * 0.95);
+      ctx.lineTo(pTop.sx - dSize * 0.9, pTop.sy);
+      ctx.closePath();
+      ctx.fillStyle = itemColor;
+      ctx.fill();
+      ctx.strokeStyle = isSelected ? "#ffffff" : "#0f172a";
+      ctx.lineWidth = isSelected ? 2.2 : 1.2;
+      ctx.stroke();
+    } else {
+      // Ekonomi & Akarsular: 3D Sütun + İkon Madalyonu
+      ctx.beginPath();
+      ctx.ellipse(
+        pBase.sx,
+        pBase.sy,
+        8 * pBase.scale,
+        4.5 * pBase.scale,
+        0,
+        0,
+        Math.PI * 2
+      );
+      ctx.fillStyle = isSelected
+        ? "rgba(255, 255, 255, 0.45)"
+        : "rgba(15, 23, 42, 0.55)";
+      ctx.fill();
+
+      const colW = (isSelected ? 6.5 : 4.2) * pTop.scale;
+      ctx.beginPath();
+      ctx.moveTo(pBase.sx - colW, pBase.sy);
+      ctx.lineTo(pBase.sx + colW, pBase.sy);
+      ctx.lineTo(pTop.sx + colW, pTop.sy);
+      ctx.lineTo(pTop.sx - colW, pTop.sy);
+      ctx.closePath();
+      ctx.fillStyle = itemColor;
+      ctx.fill();
+
+      if (isSelected) {
+        const pulse = r + 5 + Math.sin(animTick * 0.15) * 2.5;
+        ctx.beginPath();
+        ctx.arc(pTop.sx, pTop.sy, pulse, 0, Math.PI * 2);
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 2.4;
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      ctx.arc(pTop.sx, pTop.sy, r, 0, Math.PI * 2);
+      ctx.fillStyle = isSelected ? "#059669" : "#0f172a";
+      ctx.fill();
+      ctx.lineWidth = isSelected ? 2.4 : 1.6;
+      ctx.strokeStyle = isSelected ? "#ffffff" : itemColor;
+      ctx.stroke();
+
+      if (it.icon) {
+        ctx.font = `${Math.max(10, Math.round(r * 1.1))}px system-ui, sans-serif`;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+        ctx.fillText(it.icon, pTop.sx, pTop.sy + 1);
+        ctx.textBaseline = "alphabetic";
+      }
     }
 
+    const hitAnchor =
+      topicSlug === "goller" || topicSlug === "ovalar" ? pBase : pTop;
     hitNodes.push({
       item: it,
-      sx: pTop.sx,
-      sy: pTop.sy,
-      hitR: Math.max(16, r * 1.45),
+      sx: hitAnchor.sx,
+      sy: hitAnchor.sy,
+      hitR: Math.max(17, r * 1.45),
     });
+
+    if (showLabels && !blindQuizActive) {
+      pendingLabels.push({
+        it,
+        isSelected,
+        lx: hitAnchor.sx,
+        ly: hitAnchor.sy - (isSelected ? 18 : 14),
+        color: itemColor,
+      });
+    }
+  });
+
+  // Çakışma Önleyici Etiket Çizimi (Seçili öğe her zaman öncelikli)
+  const placedBoxes: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  const labelOrder = [
+    ...pendingLabels.filter((l) => l.isSelected),
+    ...pendingLabels.filter((l) => !l.isSelected),
+  ];
+
+  labelOrder.forEach(({ it, isSelected, lx, ly, color }) => {
+    const shortName = it.name.split(" (")[0];
+    ctx.font =
+      (isSelected ? "800 11px" : "600 9.5px") + " system-ui, sans-serif";
+    const tw = ctx.measureText(shortName).width;
+    const box = {
+      x1: lx - tw / 2 - 5,
+      y1: ly - 12,
+      x2: lx + tw / 2 + 5,
+      y2: ly + 4,
+    };
+
+    if (!isSelected) {
+      const collides = placedBoxes.some(
+        (b) =>
+          box.x1 < b.x2 + 4 &&
+          box.x2 > b.x1 - 4 &&
+          box.y1 < b.y2 + 3 &&
+          box.y2 > b.y1 - 3
+      );
+      if (collides) return;
+    }
+
+    placedBoxes.push(box);
+
+    ctx.fillStyle = isSelected
+      ? "rgba(5, 150, 105, 0.96)"
+      : "rgba(15, 23, 42, 0.88)";
+    ctx.fillRect(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1);
+    ctx.strokeStyle = isSelected ? "#ffffff" : color;
+    ctx.lineWidth = isSelected ? 1.5 : 1;
+    ctx.strokeRect(box.x1, box.y1, box.x2 - box.x1, box.y2 - box.y1);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.textAlign = "center";
+    ctx.fillText(shortName, lx, ly);
   });
 
   return hitNodes;

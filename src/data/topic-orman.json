@@ -8,7 +8,7 @@
     {
       "id": "mese_dogu_tunceli",
       "name": "Meşe Ormanları (Doğu ve Güneydoğu Toroslar — Türkiye #1 Ağaç!)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Meşe",
       "badge": "Geniş Yapraklı • MEŞE (%29,42 ile Türkiye 1.'si!)",
       "region": "Doğu Anadolu",
@@ -57,7 +57,7 @@
     {
       "id": "mese_trakya_icbati",
       "name": "Meşe Ormanları (Trakya, Güney Marmara & İç Batı Anadolu)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Meşe",
       "badge": "Geniş Yapraklı • Meşe (Palamut ve Saçlı Meşe)",
       "region": "Marmara & Ege",
@@ -106,7 +106,7 @@
     {
       "id": "kizilcam_antalya_mersin",
       "name": "Kızılçam Ormanları (Akdeniz Kıyı & Toros Etekleri — İbreli #1!)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Kızılçam",
       "badge": "İğne Yapraklı #1 • KIZILÇAM (%22,74 — Yangına En Hassas!)",
       "region": "Akdeniz (%19,6 Orman Payı ile 2. Bölge)",
@@ -155,7 +155,7 @@
     {
       "id": "kizilcam_mugla_ege",
       "name": "Kızılçam Ormanları (Muğla Menteşe & Kıyı Ege — Muğla %68 Orman!)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Kızılçam",
       "badge": "İğne Yapraklı #1 • Kızılçam (Muğla %68 Orman Oranı!)",
       "region": "Ege (%15,9 Orman Payı ile 3. Bölge)",
@@ -204,7 +204,7 @@
     {
       "id": "karacam_icbati_kutahya",
       "name": "Karaçam Ormanları (İç Batı Anadolu: Kütahya - Eskişehir - Afyon)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Karaçam",
       "badge": "İğne Yapraklı #2 (Genel #3) • KARAÇAM (%18,31)",
       "region": "Ege / İç Anadolu Eşiği",
@@ -253,7 +253,7 @@
     {
       "id": "karacam_bolu_ankara",
       "name": "Karaçam Ormanları (Bolu - Kastamonu - Ankara Kızılcahamam/Beynam)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Karaçam",
       "badge": "İğne Yapraklı • Karaçam (Karasal Geçiş Kuşağı)",
       "region": "Karadeniz / İç Anadolu Kuzeyi",
@@ -302,7 +302,7 @@
     {
       "id": "kayin_bati_karadeniz",
       "name": "Doğu Kayını Ormanları (Batı Karadeniz: Karabük Yenice - Bolu - Kastamonu)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Kayın",
       "badge": "Geniş Yapraklı #2 (Genel #4) • DOĞU KAYINI (%8,19)",
       "region": "Karadeniz (#1 Orman Bölgesi: %24,4)",
@@ -351,7 +351,7 @@
     {
       "id": "kayin_dogu_orta_karadeniz",
       "name": "Doğu Kayını Ormanları (Orta ve Doğu Karadeniz Kıyı Yamaçları)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Kayın",
       "badge": "Geniş Yapraklı • Doğu Kayını (Karadeniz Kıyı Kuşağı)",
       "region": "Karadeniz",
@@ -400,7 +400,7 @@
     {
       "id": "ardic_toros_ic",
       "name": "Ardıç Ormanları (Toroslar, Göller Yöresi ve İç/Doğu Anadolu — #5 Ağaç!)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Ardıç",
       "badge": "İğne Yapraklı • ARDIÇ (%6,42 ile Türkiye 5.'si!)",
       "region": "Akdeniz & İç Anadolu",
@@ -449,7 +449,7 @@
     {
       "id": "saricam_sarikamis",
       "name": "Sarıçam Ormanları (Kars Sarıkamış - Ardahan - Erzurum Oltu)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Sarıçam",
       "badge": "İğne Yapraklı • SARIÇAM (2.700-2.800m En Yüksek Üst Sınır!)",
       "region": "Doğu Anadolu",
@@ -498,7 +498,7 @@
     {
       "id": "saricam_karadeniz_yuksek",
       "name": "Sarıçam Ormanları (Kuzey Anadolu Yüksekleri: Bolu - Gümüşhane - Sivas)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Sarıçam",
       "badge": "İğne Yapraklı • Sarıçam (Yüksek Dağ İbrelisi)",
       "region": "Karadeniz (Yüksek Dağ Kuşağı)",
@@ -547,7 +547,7 @@
     {
       "id": "dogu_ladini_rize_artvin",
       "name": "Doğu Ladini Ormanları (Ordu - Giresun - Trabzon - Rize - Artvin)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Doğu Ladini",
       "badge": "İğne Yapraklı • DOĞU LADİNİ (Sadece Doğu Karadeniz!)",
       "region": "Karadeniz (YALNIZCA Doğu Karadeniz Bölümü!)",
@@ -596,7 +596,7 @@
     {
       "id": "toros_sediri_akdeniz",
       "name": "Toros Sediri / Katran Ağacı Ormanları (Batı ve Orta Toroslar)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Toros Sediri",
       "badge": "İğne Yapraklı • TOROS SEDİRİ (1.200-2.100m Yüksek Toroslar)",
       "region": "Akdeniz (Toros Dağları Yüksek Kuşağı)",
@@ -645,7 +645,7 @@
     {
       "id": "goknar_bati_karadeniz_uludag",
       "name": "Göknar (Köknar) Ormanları (Uludağ & Batı Karadeniz Endemik Göknarı)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Göknar",
       "badge": "İğne Yapraklı • GÖKNAR / KÖKNAR (Uludağ Göknarı Endemik!)",
       "region": "Marmara & Batı Karadeniz",
@@ -694,7 +694,7 @@
     {
       "id": "goknar_kazdagi",
       "name": "Kazdağı Göknarı Ormanı (Balıkesir - Çanakkale Kazdağları Endemiği)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Göknar",
       "badge": "ENDEMİK İĞNE YAPRAKLI • Kazdağı Göknarı (Abies equi-trojani)",
       "region": "Marmara (Kazdağları Milli Parkı)",
@@ -743,7 +743,7 @@
     {
       "id": "goknar_toros",
       "name": "Toros Göknarı Ormanları (Orta Toroslar: Mersin - Adana - Konya)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Göknar",
       "badge": "İğne Yapraklı • Toros Göknarı (Abies cilicica)",
       "region": "Akdeniz",
@@ -792,7 +792,7 @@
     {
       "id": "fistik_cami_kozak",
       "name": "Fıstık Çamı Ormanları (İzmir Bergama Kozak Yaylası & Aydın Koçarlı)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Fıstık Çamı",
       "badge": "İğne Yapraklı • FISTIK ÇAMI (Kozak Yaylası — Çam Fıstığı #1!)",
       "region": "Ege & Güney Marmara",
@@ -841,7 +841,7 @@
     {
       "id": "kestane_ihlamur_karadeniz",
       "name": "Kestane, Gürgen, Ihlamur & Kızılağaç Ormanları (Karadeniz & Marmara)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Kestane & Ihlamur",
       "badge": "Geniş Yapraklı • Kestane, Gürgen, Ihlamur & Kızılağaç",
       "region": "Karadeniz & Marmara Kıyı Kuşağı",
@@ -890,7 +890,7 @@
     {
       "id": "longoz_igneada_acarlar",
       "name": "Longoz (Subasar) Ormanları (Kırklareli İğneada, Sakarya Acarlar & Sinop)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Longoz",
       "badge": "Geniş Yapraklı • LONGOZ / SUBASAR ORMANI (Tabanı Su Altında!)",
       "region": "Marmara & Karadeniz Kıyıları",
@@ -939,7 +939,7 @@
     {
       "id": "sigla_mugla_koycegiz",
       "name": "Sığla (Günlük) Ağacı Ormanları (Muğla Köyceğiz - Fethiye - Marmaris)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Sığla Ağacı",
       "badge": "ENDEMİK & RELİKT AĞAÇ • Anadolu Sığla (Günlük) Ağacı!",
       "region": "Ege / Akdeniz Sınırı",
@@ -988,7 +988,7 @@
     {
       "id": "kasnak_mesesi_isparta",
       "name": "Kasnak Meşesi Ormanı (Isparta Eğirdir - Göller Yöresi Endemiği)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Kasnak & İspir Meşesi",
       "badge": "ENDEMİK AĞAÇ • Kasnak Meşesi (Isparta Eğirdir!)",
       "region": "Akdeniz (Göller Yöresi)",
@@ -1037,7 +1037,7 @@
     {
       "id": "ispir_mesesi_yozgat_kastamonu",
       "name": "İspir Meşesi & Yozgat Çamlığı (Kastamonu - Yozgat - Çoruh Endemiği)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Kasnak & İspir Meşesi",
       "badge": "ENDEMİK & RELİKT • İspir Meşesi & Yozgat Çamlığı (#1 Milli Park)",
       "region": "İç Anadolu / Karadeniz / Doğu Anadolu",
@@ -1086,7 +1086,7 @@
     {
       "id": "datca_hurmasi_mugla",
       "name": "Datça Hurması (Muğla Datça & Antalya Teke Yarımadası Endemiği)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Datça Hurması",
       "badge": "ENDEMİK & RELİKT • Datça Hurması (Phoenix theophrasti)",
       "region": "Ege / Akdeniz",
@@ -1135,7 +1135,7 @@
     {
       "id": "relikt_coruh_kelkit",
       "name": "Çoruh ve Kelkit Vadileri Relikt (Kalıntı) Akdeniz Bitkileri",
-      "icon": null,
+      "icon": "🌳",
       "category": "Relikt Alanlar",
       "badge": "RELİKT (KALINTI) BİTKİ • Karadeniz Vadilerinde Akdeniz Türleri!",
       "region": "Karadeniz (İç Vadi Olukları)",
@@ -1184,7 +1184,7 @@
     {
       "id": "relikt_amanos_kayin",
       "name": "Amanos (Nur) Dağları & Toroslar Relikt Karadeniz Bitkileri",
-      "icon": null,
+      "icon": "🌳",
       "category": "Relikt Alanlar",
       "badge": "RELİKT (KALINTI) BİTKİ • Akdeniz Dağlarında Kayın & Göknar!",
       "region": "Akdeniz (Adana Bölümü)",
@@ -1233,7 +1233,7 @@
     {
       "id": "maki_garig_akdeniz_ege",
       "name": "Maki ve Garig (Frigana) Kuşağı (Kızılçam Tahribi — Akdeniz/Ege/Marmara)",
-      "icon": null,
+      "icon": "🌲",
       "category": "Maki & Psödomaki",
       "badge": "ÇALI FORMASYONU • Maki (Kızılçam Tahribi) & Garig (Maki Tahribi)",
       "region": "Akdeniz, Ege ve Güney Marmara Kıyıları",
@@ -1282,7 +1282,7 @@
     {
       "id": "psodomaki_karadeniz",
       "name": "Psödomaki - Yalancı Maki Kuşağı (Karadeniz Kıyı Orman Tahribi)",
-      "icon": null,
+      "icon": "🌳",
       "category": "Maki & Psödomaki",
       "badge": "ÇALI FORMASYONU • Psödomaki / Yalancı Maki (Karadeniz Kıyısı)",
       "region": "Karadeniz Kıyı Şeridi",

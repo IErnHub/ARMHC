@@ -8,7 +8,7 @@
     {
       "id": "agri",
       "name": "Büyük & Küçük Ağrı Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Stratovolkan)",
       "region": "Doğu Anadolu",
@@ -57,7 +57,7 @@
     {
       "id": "cilo",
       "name": "Cilo (Buzul) & Sat Dağları (Uludoruk)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Güneydoğu Toroslar)",
       "region": "Doğu Anadolu (Hakkari Bölümü)",
@@ -106,7 +106,7 @@
     {
       "id": "suphan",
       "name": "Süphan Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Stratovolkan)",
       "region": "Doğu Anadolu",
@@ -155,7 +155,7 @@
     {
       "id": "kackar",
       "name": "Kaçkar (Rize) Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Kuzey Anadolu)",
       "region": "Karadeniz (Doğu Karadeniz)",
@@ -204,7 +204,7 @@
     {
       "id": "erciyes",
       "name": "Erciyes Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Stratovolkan)",
       "region": "İç Anadolu",
@@ -254,7 +254,7 @@
     {
       "id": "aladaglar",
       "name": "Aladağlar (Demirkazık Zirvesi)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Orta Toroslar)",
       "region": "Akdeniz / İç Anadolu (Orta Toroslar)",
@@ -303,7 +303,7 @@
     {
       "id": "bolkar",
       "name": "Bolkar Dağları (Medetsiz Tepe)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Orta Toroslar)",
       "region": "Akdeniz / İç Anadolu (Orta Toroslar)",
@@ -352,7 +352,7 @@
     {
       "id": "tendurek",
       "name": "Tendürek Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Kalkan / Tabakalı)",
       "region": "Doğu Anadolu",
@@ -399,7 +399,7 @@
     {
       "id": "nemrut_volkan",
       "name": "Nemrut Volkanı (Bitlis)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Kaldera Volkanı)",
       "region": "Doğu Anadolu",
@@ -446,7 +446,7 @@
     {
       "id": "hasan_melendiz",
       "name": "Hasan Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Stratovolkan)",
       "region": "İç Anadolu (Orta Kızılırmak)",
@@ -493,7 +493,7 @@
     {
       "id": "karadag_karacadag_konya",
       "name": "Karadağ & Karacadağ (Konya)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Sönmüş Koni & Maar)",
       "region": "İç Anadolu (Konya Bölümü)",
@@ -542,7 +542,7 @@
     {
       "id": "karacadag_urfadiyarbakir",
       "name": "Karacadağ (Güneydoğu Anadolu)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Kalkan Volkan",
       "badge": "Volkanik — Kalkan (Yayvan) Volkan",
       "region": "Güneydoğu Anadolu",
@@ -591,7 +591,7 @@
     {
       "id": "kula",
       "name": "Kula Volkanik Tepeleri (Yanık Ülke)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik — Genç Koniler (Jeopark)",
       "region": "Ege",
@@ -640,7 +640,7 @@
     {
       "id": "uludag",
       "name": "Uludağ (Keşiş Dağı)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "İç Püskürük",
       "badge": "İç Püskürük (Batolit / Derinlik Volkanizması)",
       "region": "Marmara (Güney Marmara)",
@@ -691,7 +691,7 @@
     {
       "id": "kaz",
       "name": "Kazdağları (İda Dağı)",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık (Horst) Dağı",
       "region": "Marmara / Ege Sınırı",
@@ -741,7 +741,7 @@
     {
       "id": "yunt",
       "name": "Yunt Dağı",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık (Horst) Dağı",
       "region": "Ege",
@@ -791,7 +791,7 @@
     {
       "id": "melendiz",
       "name": "Melendiz Dağı",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik Dağ (Stratovolkan)",
       "region": "İç Anadolu",
@@ -838,7 +838,7 @@
     {
       "id": "ilgaz",
       "name": "Ilgaz Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı",
       "region": "Karadeniz (Batı Karadeniz)",
@@ -887,7 +887,7 @@
     {
       "id": "palandoken",
       "name": "Palandöken Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı",
       "region": "Doğu Anadolu",
@@ -937,7 +937,7 @@
     {
       "id": "sultan_daglari",
       "name": "Sultan Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Masif Çekirdekli Kıvrım Dağı",
       "region": "Akdeniz / İç Anadolu Sınırı",
@@ -987,7 +987,7 @@
     {
       "id": "nemrut_adiyaman",
       "name": "Nemrut Dağı (Adıyaman - Kommagene)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Kommagene Anıtı)",
       "region": "Güneydoğu Anadolu (GD Toroslar)",
@@ -1036,7 +1036,7 @@
     {
       "id": "madra_yunt",
       "name": "Madra Dağı",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık (Horst) Dağları",
       "region": "Ege",
@@ -1086,7 +1086,7 @@
     {
       "id": "bozdaglar",
       "name": "Bozdağlar",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık (Horst) Dağı",
       "region": "Ege",
@@ -1137,7 +1137,7 @@
     {
       "id": "aydin_daglari",
       "name": "Aydın Dağları",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık (Horst) Dağı",
       "region": "Ege",
@@ -1187,7 +1187,7 @@
     {
       "id": "mentese",
       "name": "Menteşe Dağları & Honaz Dağı",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Kırık Dağ (Kıyıya PARALEL!)",
       "region": "Ege (Menteşe Yöresi)",
@@ -1236,7 +1236,7 @@
     {
       "id": "nur_amanos",
       "name": "Nur (Amanos / Gavur) Dağları",
-      "icon": null,
+      "icon": "⛰️",
       "category": "Kırık",
       "badge": "Orojenez — Akdeniz'deki TEK Kırık (Horst) Dağ!",
       "region": "Akdeniz (Adana Bölümü)",
@@ -1285,7 +1285,7 @@
     {
       "id": "yildiz",
       "name": "Yıldız (Istranca) Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": " I. Zaman Masif & Kıvrım Dağı",
       "region": "Marmara (Yıldız Dağları Bölümü)",
@@ -1335,7 +1335,7 @@
     {
       "id": "kure_ilgaz",
       "name": "Küre (İsfendiyar) Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Batı Karadeniz)",
       "region": "Karadeniz (Batı Karadeniz)",
@@ -1384,7 +1384,7 @@
     {
       "id": "bolu_koroglu",
       "name": "Bolu & Köroğlu Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım & Volkanik Katkılı",
       "region": "Karadeniz (Batı Karadeniz)",
@@ -1433,7 +1433,7 @@
     {
       "id": "canik",
       "name": "Canik Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Orta Karadeniz)",
       "region": "Karadeniz (Orta Karadeniz)",
@@ -1482,7 +1482,7 @@
     {
       "id": "giresun_zigana",
       "name": "Giresun, Zigana (Kalkanlı) & Trabzon Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı",
       "region": "Karadeniz (Doğu Karadeniz)",
@@ -1531,7 +1531,7 @@
     {
       "id": "kop_mescit_palandoken",
       "name": "Kop & Mescit Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (İç Sıra)",
       "region": "Doğu Anadolu / Karadeniz Sınırı",
@@ -1581,7 +1581,7 @@
     {
       "id": "yalnizcam_allahuekber",
       "name": "Yalnızçam & Allahuekber Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım & Volkanik Plato",
       "region": "Doğu Anadolu (Erzurum-Kars) / Karadeniz",
@@ -1631,7 +1631,7 @@
     {
       "id": "beydaglari",
       "name": "Beydağları & Akdağlar (Batı Toroslar)",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Batı Toroslar)",
       "region": "Akdeniz (Antalya Bölümü)",
@@ -1681,7 +1681,7 @@
     {
       "id": "geyik_dedegol",
       "name": "Geyik, Dedegöl & Sultan Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Batı & Orta Toroslar)",
       "region": "Akdeniz / İç Anadolu",
@@ -1732,7 +1732,7 @@
     {
       "id": "tahtali_binboga",
       "name": "Tahtalı, Binboğa & Engizek Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrım Dağı (Orta & GD Toroslar)",
       "region": "Akdeniz / Doğu Anadolu Sınırı",
@@ -1781,7 +1781,7 @@
     {
       "id": "munzur_mercan",
       "name": "Mercan (Munzur) & Bingöl Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — İç Doğu Anadolu Kıvrım Kuşağı",
       "region": "Doğu Anadolu (Yukarı Fırat)",
@@ -1830,7 +1830,7 @@
     {
       "id": "murat_egrioz",
       "name": "Murat, Eğrigöz, Simav & Sündiken Dağları",
-      "icon": null,
+      "icon": "🏔️",
       "category": "Kıvrım",
       "badge": "Orojenez — Kıvrımlı / Kırıklı Eşik Dağları",
       "region": "Ege (İç Batı Anadolu) & İç Anadolu",

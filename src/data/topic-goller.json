@@ -8,7 +8,7 @@
     {
       "id": "van",
       "name": "Van Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karma",
       "badge": "Karma (Tektonik + Volkanik Set)",
       "region": "Doğu Anadolu",
@@ -63,7 +63,7 @@
     {
       "id": "tuz",
       "name": "Tuz Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "İç Anadolu",
@@ -116,7 +116,7 @@
     {
       "id": "beysehir",
       "name": "Beyşehir Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karma",
       "badge": "Karma (Tektonik + Karstik)",
       "region": "Akdeniz / İç Anadolu",
@@ -171,7 +171,7 @@
     {
       "id": "egirdir",
       "name": "Eğirdir Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karma",
       "badge": "Karma (Tektonik + Karstik)",
       "region": "Akdeniz (Göller Yöresi)",
@@ -226,7 +226,7 @@
     {
       "id": "kovada",
       "name": "Kovada Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karma",
       "badge": "Karma (Tektonik + Karstik)",
       "region": "Akdeniz (Göller Yöresi)",
@@ -281,7 +281,7 @@
     {
       "id": "iznik",
       "name": "İznik Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Marmara (Güney Marmara)",
@@ -334,7 +334,7 @@
     {
       "id": "sapanca",
       "name": "Sapanca Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Marmara",
@@ -387,7 +387,7 @@
     {
       "id": "manyas",
       "name": "Manyas (Kuş) Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Marmara (Güney Marmara)",
@@ -440,7 +440,7 @@
     {
       "id": "uluabat",
       "name": "Uluabat (Apolyont) Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Marmara (Güney Marmara)",
@@ -493,7 +493,7 @@
     {
       "id": "burdur",
       "name": "Burdur Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Akdeniz (Göller Yöresi)",
@@ -546,7 +546,7 @@
     {
       "id": "acigol_afyon",
       "name": "Acıgöl (Çardak)",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Ege / Akdeniz Sınırı",
@@ -599,7 +599,7 @@
     {
       "id": "aksehir",
       "name": "Akşehir Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "İç Anadolu",
@@ -652,7 +652,7 @@
     {
       "id": "eber",
       "name": "Eber Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "Ege / İç Anadolu",
@@ -705,7 +705,7 @@
     {
       "id": "seyfe",
       "name": "Seyfe Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl",
       "region": "İç Anadolu",
@@ -758,7 +758,7 @@
     {
       "id": "hazar",
       "name": "Hazar Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Tektonik",
       "badge": "Tektonik Göl (DAF Hattı)",
       "region": "Doğu Anadolu",
@@ -811,7 +811,7 @@
     {
       "id": "salda",
       "name": "Salda Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karstik",
       "badge": "Karstik Göl",
       "region": "Akdeniz (Göller Yöresi)",
@@ -864,7 +864,7 @@
     {
       "id": "kestel",
       "name": "Kestel & Avlan Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Karstik",
       "badge": "Karstik (Polye) Gölü",
       "region": "Akdeniz",
@@ -917,7 +917,7 @@
     {
       "id": "kizoren",
       "name": "Kızören & Timraş Obruk Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Karstik",
       "badge": "Karstik (Obruk) Gölü",
       "region": "İç Anadolu",
@@ -970,7 +970,7 @@
     {
       "id": "hafik",
       "name": "Hafik & Tödürge Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Karstik",
       "badge": "Karstik (Jips / Alçıtaşı) Gölü",
       "region": "İç Anadolu (Yukarı Kızılırmak)",
@@ -1023,7 +1023,7 @@
     {
       "id": "nemrut",
       "name": "Nemrut Krater (Kaldera) Gölü",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik (Kaldera) Gölü",
       "region": "Doğu Anadolu",
@@ -1076,7 +1076,7 @@
     {
       "id": "meke",
       "name": "Meke Krater Gölü (Meke Tuzlası)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik (Maar) Gölü",
       "region": "İç Anadolu",
@@ -1129,7 +1129,7 @@
     {
       "id": "golcuk_isparta",
       "name": "Gölcük Gölü (Isparta)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik",
       "badge": "Volkanik (Maar/Kaldera) Gölü",
       "region": "Akdeniz (Göller Yöresi)",
@@ -1182,7 +1182,7 @@
     {
       "id": "kackar_sirk",
       "name": "Kaçkar & Cilo Buzul (Sirk) Gölleri",
-      "icon": null,
+      "icon": "❄️",
       "category": "Buzul",
       "badge": "Buzul (Sirk) Gölü",
       "region": "Karadeniz & Doğu Anadolu",
@@ -1235,7 +1235,7 @@
     {
       "id": "tortum",
       "name": "Tortum Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Heyelan Set",
       "badge": "Heyelan Set Gölü",
       "region": "Doğu Anadolu / Karadeniz Sınırı",
@@ -1288,7 +1288,7 @@
     {
       "id": "sera",
       "name": "Sera Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Heyelan Set",
       "badge": "Heyelan Set Gölü",
       "region": "Karadeniz",
@@ -1341,7 +1341,7 @@
     {
       "id": "abant",
       "name": "Abant & Yedigöller",
-      "icon": null,
+      "icon": "💧",
       "category": "Heyelan Set",
       "badge": "Heyelan Set Gölü",
       "region": "Karadeniz (Batı Karadeniz)",
@@ -1394,7 +1394,7 @@
     {
       "id": "cildir",
       "name": "Çıldır Gölü",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Set",
       "badge": "Volkanik (Lav) Set Gölü",
       "region": "Doğu Anadolu",
@@ -1448,7 +1448,7 @@
     {
       "id": "ercek",
       "name": "Erçek Gölü",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Set",
       "badge": "Volkanik (Lav) Set Gölü",
       "region": "Doğu Anadolu",
@@ -1501,7 +1501,7 @@
     {
       "id": "nazik",
       "name": "Nazik Gölü",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Set",
       "badge": "Volkanik (Lav) Set Gölü",
       "region": "Doğu Anadolu",
@@ -1554,7 +1554,7 @@
     {
       "id": "hacli",
       "name": "Haçlı (Bulanık) Gölü",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Set",
       "badge": "Volkanik (Lav) Set Gölü",
       "region": "Doğu Anadolu",
@@ -1607,7 +1607,7 @@
     {
       "id": "balik",
       "name": "Balık Gölü (Ağrı)",
-      "icon": null,
+      "icon": "🌋",
       "category": "Volkanik Set",
       "badge": "Volkanik (Lav) Set Gölü",
       "region": "Doğu Anadolu",
@@ -1660,7 +1660,7 @@
     {
       "id": "borabay",
       "name": "Borabay & Zinav Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Heyelan Set",
       "badge": "Heyelan Set Gölü",
       "region": "Karadeniz (Orta Karadeniz)",
@@ -1713,7 +1713,7 @@
     {
       "id": "terkos",
       "name": "Terkos (Durusu) Gölü",
-      "icon": null,
+      "icon": "🌊",
       "category": "Kıyı Set",
       "badge": "Kıyı Set (Lagün) Gölü",
       "region": "Marmara",
@@ -1766,7 +1766,7 @@
     {
       "id": "akyatan",
       "name": "Akyatan & Akyayan Lagünleri",
-      "icon": null,
+      "icon": "🌊",
       "category": "Kıyı Set",
       "badge": "Kıyı Set (Lagün) Gölü",
       "region": "Akdeniz (Çukurova Deltası)",
@@ -1819,7 +1819,7 @@
     {
       "id": "sugla",
       "name": "Suğla Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Karstik",
       "badge": "Karstik (Polye) Gölü",
       "region": "İç Anadolu / Akdeniz Sınırı",
@@ -1873,7 +1873,7 @@
     {
       "id": "bafa",
       "name": "Bafa (Çamiçi) Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Alüvyal Set",
       "badge": "Alüvyal Set Gölü",
       "region": "Ege",
@@ -1926,7 +1926,7 @@
     {
       "id": "koycegiz",
       "name": "Köyceğiz Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Alüvyal Set",
       "badge": "Alüvyal Set Gölü",
       "region": "Ege / Akdeniz Sınırı",
@@ -1979,7 +1979,7 @@
     {
       "id": "mogan_eymir",
       "name": "Mogan & Eymir Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Alüvyal Set",
       "badge": "Alüvyal Set Gölleri",
       "region": "İç Anadolu",
@@ -2032,7 +2032,7 @@
     {
       "id": "uzungol",
       "name": "Uzungöl",
-      "icon": null,
+      "icon": "💧",
       "category": "Alüvyal Set",
       "badge": "Alüvyal / Heyelan Set Gölü",
       "region": "Karadeniz",
@@ -2086,7 +2086,7 @@
     {
       "id": "buyukcekmece",
       "name": "Büyükçekmece, Küçükçekmece & Terkos (Durusu)",
-      "icon": null,
+      "icon": "🌊",
       "category": "Kıyı Set",
       "badge": "Kıyı Set (Lagün / Deniz Kulağı)",
       "region": "Marmara (Çatalca Yarımadası)",
@@ -2139,7 +2139,7 @@
     {
       "id": "otlukbeli",
       "name": "Otlukbeli Gölü",
-      "icon": null,
+      "icon": "💧",
       "category": "Traverten Set",
       "badge": "Traverten Set Gölü (TEK ÖRNEK!)",
       "region": "Doğu Anadolu",
@@ -2192,7 +2192,7 @@
     {
       "id": "ataturk_baraji",
       "name": "Atatürk, Keban & Karakaya Baraj Gölleri",
-      "icon": null,
+      "icon": "💧",
       "category": "Baraj",
       "badge": "Yapay (Baraj) Gölü",
       "region": "Güneydoğu & Doğu Anadolu",
