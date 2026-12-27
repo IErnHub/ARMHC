@@ -6,20 +6,7 @@ import {
 } from "./gamification";
 import { prisma } from "./prisma";
 
-function isSameUtcDay(a: Date, b: Date): boolean {
-  return (
-    a.getUTCFullYear() === b.getUTCFullYear() &&
-    a.getUTCMonth() === b.getUTCMonth() &&
-    a.getUTCDate() === b.getUTCDate()
-  );
-}
-
-function isYesterdayUtc(prev: Date, now: Date): boolean {
-  const yesterday = new Date(
-    Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - 1),
-  );
-  return isSameUtcDay(prev, yesterday);
-}
+import { activeWindow, nextStudyDay } from "./study-calendar";
 
 // Only called after the server has verified the player's answer.
 export async function persistStudy(
@@ -39,6 +26,11 @@ export async function persistStudy(
       const dbUser = await prisma.user.findUnique({
         where: { id: userId },
         include: {
+          activities: {
+            orderBy: { createdAt: "desc" },
+            take: 1,
+            select: { createdAt: true },
+          },
           badges: { include: { badge: true } },
         },
       });
@@ -77,24 +69,16 @@ export async function persistStudy(
           };
         }
       }
-      let nextStreak = dbUser.streakDays;
-      let streakBonus = 0;
-
-      if (!isSameUtcDay(dbUser.lastActiveAt, now)) {
-        if (isYesterdayUtc(dbUser.lastActiveAt, now)) {
-          nextStreak += 1;
-          streakBonus = ACTION_XP_RULES.DAILY_STREAK_BONUS.xp;
-        } else {
-          nextStreak = 1;
-        }
-      }
-
+      const { days: nextStreak, continues } = nextStudyDay(
+        dbUser.activities[0]?.createdAt,
+        dbUser.streakDays,
+        now,
+      );
+      const streakBonus = continues ? ACTION_XP_RULES.DAILY_STREAK_BONUS.xp : 0;
       let challengeBonus = 0;
       const activeChallenges = await prisma.challenge.findMany({
         where: {
-          isActive: true,
-          startsAt: { lte: now },
-          endsAt: { gt: now },
+          ...activeWindow(now),
           progresses: { none: { userId, completedAt: { not: null } } },
         },
       });

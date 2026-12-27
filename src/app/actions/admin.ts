@@ -1,4 +1,5 @@
-"use server";
+import { isValidTopicSlug } from "@/lib/geo/topics-loader";
+("use server");
 
 import { revalidatePath } from "next/cache";
 import { badgeMetrics } from "@/lib/gamification";
@@ -96,7 +97,7 @@ export async function updateBadgeAction(formData: FormData) {
 const challengeSchema = z.object({
   title: z.string().trim().min(3).max(100),
   description: z.string().trim().min(5).max(250),
-  topicSlug: z.string().trim().optional(),
+  topicSlug: z.string().trim().refine(isValidTopicSlug).optional(),
   targetCount: z.coerce.number().int().min(1).max(500),
   xpReward: z.coerce.number().int().min(5).max(1000),
   daysValid: z.coerce.number().int().min(1).max(365).default(14),

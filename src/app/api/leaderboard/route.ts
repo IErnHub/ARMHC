@@ -1,3 +1,4 @@
+import { visibleStreak } from "@/lib/study-calendar";
 import { NextResponse } from "next/server";
 import { computeLevelProgress } from "@/lib/gamification";
 import { prisma } from "@/lib/prisma";
@@ -32,6 +33,11 @@ export async function GET(req: Request) {
         name: true,
         totalXp: true,
         streakDays: true,
+        activities: {
+          orderBy: { createdAt: "desc" },
+          take: 1,
+          select: { createdAt: true },
+        },
         _count: { select: { badges: true } },
       },
     });
@@ -43,7 +49,7 @@ export async function GET(req: Request) {
         rank: idx + 1,
         name: u.name,
         xp: u.totalXp,
-        streakDays: u.streakDays,
+        streakDays: visibleStreak(u.activities[0]?.createdAt, u.streakDays),
         badgesCount: u._count.badges,
         level: computeLevelProgress(u.totalXp),
       })),
@@ -67,6 +73,11 @@ export async function GET(req: Request) {
       name: true,
       totalXp: true,
       streakDays: true,
+      activities: {
+        orderBy: { createdAt: "desc" },
+        take: 1,
+        select: { createdAt: true },
+      },
       _count: { select: { badges: true } },
     },
   });
@@ -82,7 +93,10 @@ export async function GET(req: Request) {
         rank: idx + 1,
         name: u?.name ?? "Oyuncu",
         xp: weeklyXp,
-        streakDays: u?.streakDays ?? 1,
+        streakDays: visibleStreak(
+          u?.activities[0]?.createdAt,
+          u?.streakDays ?? 0,
+        ),
         badgesCount: u?._count.badges ?? 0,
         level: computeLevelProgress(u?.totalXp ?? weeklyXp),
       };

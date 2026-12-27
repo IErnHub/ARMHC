@@ -1,3 +1,4 @@
+import { activeWindow, visibleStreak } from "@/lib/study-calendar";
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { computeLevelProgress } from "@/lib/gamification";
@@ -38,7 +39,7 @@ export async function GET() {
   });
 
   const challenges = await prisma.challenge.findMany({
-    where: { isActive: true },
+    where: activeWindow(new Date()),
     include: {
       progresses: {
         where: { userId: user.id },
@@ -53,7 +54,7 @@ export async function GET() {
       email: user.email,
       role: user.role,
       totalXp: user.totalXp,
-      streakDays: user.streakDays,
+      streakDays: visibleStreak(user.activities[0]?.createdAt, user.streakDays),
       level: computeLevelProgress(user.totalXp),
     },
     unlockedBadgeCodes: user.badges.map((ub) => ub.badge.code),

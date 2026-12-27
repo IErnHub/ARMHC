@@ -1,3 +1,4 @@
+import { TOPICS_INDEX } from "@/lib/geo/topics-loader";
 import Link from "next/link";
 import { Suspense } from "react";
 import { auth } from "@/auth";
@@ -234,11 +235,18 @@ async function AdminContent() {
               className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 dark:border-slate-700 dark:bg-slate-950"
             />
             <div className="grid grid-cols-3 gap-2">
-              <input
+              <select
                 name="topicSlug"
-                placeholder="Konu (opsiyonel)"
-                className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 dark:border-slate-700 dark:bg-slate-950"
-              />
+                aria-label="Görev konusu"
+                className="rounded-lg border p-2 dark:bg-slate-900"
+              >
+                <option value="">Tüm konular</option>
+                {TOPICS_INDEX.map((t) => (
+                  <option key={t.slug} value={t.slug}>
+                    {t.title}
+                  </option>
+                ))}
+              </select>
               <input
                 name="targetCount"
                 type="number"
