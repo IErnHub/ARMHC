@@ -138,6 +138,9 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
         });
 
         if (res.accepted) saveSessionStats(res.updatedStats);
+        if (!res.accepted && res.isCorrect && actionType === "QUIZ_CORRECT") {
+          showToast("Doğru cevap", res.reason);
+        }
 
         if (res.newlyUnlockedBadges.length > 0) {
           const b = res.newlyUnlockedBadges[0];

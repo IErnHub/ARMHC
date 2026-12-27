@@ -1,5 +1,7 @@
+"use server";
+
 import { isValidTopicSlug } from "@/lib/geo/topics-loader";
-("use server");
+
 
 import { revalidatePath } from "next/cache";
 import { badgeMetrics } from "@/lib/gamification";
@@ -141,6 +143,7 @@ export async function toggleChallengeAction(formData: FormData) {
     data: { isActive: !current.isActive },
   });
   revalidatePath("/yonetici");
+  revalidatePath("/profil");
 }
 
 export async function deleteChallengeAction(formData: FormData) {
@@ -148,6 +151,7 @@ export async function deleteChallengeAction(formData: FormData) {
   const id = z.string().min(1).parse(formData.get("id"));
   await prisma.challenge.delete({ where: { id } });
   revalidatePath("/yonetici");
+  revalidatePath("/profil");
 }
 
 const updateChallengeSchema = z.object({

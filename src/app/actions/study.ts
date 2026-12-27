@@ -122,7 +122,7 @@ export async function recordStudyAction(
     }
     isCorrect = input.chosenOptionIndex === question.answer;
     explanation = question.explanation;
-    resolvedItemId = question.itemId;
+    resolvedItemId = question.id;
     if (!isCorrect) {
       return {
         accepted: false,

@@ -43,7 +43,7 @@ export async function persistStudy(
         throw new Error("Bu tur daha önce kaydedildi.");
       }
       const now = new Date();
-      if (input.actionType === "EXPLORE_ITEM") {
+      if (input.actionType !== "BLIND_MAP_CORRECT") {
         const midnight = new Date(now);
         midnight.setUTCHours(0, 0, 0, 0);
         const prior = await prisma.activityLog.findFirst({
@@ -61,7 +61,9 @@ export async function persistStudy(
             accepted: false,
             persistedToDb: false,
             earnedXp: 0,
-            reason: "Bu öğe bugün keşfedildi.",
+            isCorrect: true,
+            explanation,
+            reason: input.actionType === "QUIZ_CORRECT" ? "Bu sorunun puanını bugün aldın." : "Bu öğe bugün keşfedildi.",
             totalXp: dbUser.totalXp,
             level: computeLevelProgress(dbUser.totalXp),
             newlyUnlockedBadges: [],
