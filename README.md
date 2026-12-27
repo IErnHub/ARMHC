@@ -197,7 +197,16 @@ erDiagram
 
 ---
 
-## 8. Proje Takvimi
+## 8. Ekip Üyeleri ve Görev Dağılımı
+
+| Ekip Üyesi | GitHub Hesabı | Geliştirilen Bölümler |
+| --- | --- | --- |
+| **İbrahim Eren Aydın** | [@IErnHub](https://github.com/IErnHub) | Next.js App Router mimarisi, 7 Coğrafi Bölgeli 3D Türkiye harita motoru, 9 KPSS konu veri seti, PostgreSQL + Prisma şeması ve Vercel canlı dağıtımı |
+| **Faruk Küçükaslan** | [@FarukKucukaslanDOT](https://github.com/FarukKucukaslanDOT) | Oyunlaştırma arayüzü geliştirmeleri, konu testleri / dilsiz harita kontrolleri, kullanıcı profili & liderlik ekranı iyileştirmeleri ve test/dokümantasyon katkıları |
+
+---
+
+## 9. Proje Takvimi
 
 - **Hafta 10:** Next.js + TypeScript + Tailwind kurulumu, konu ve oyunlaştırma tasarımı (`README.md`)
 - **Hafta 11:** PostgreSQL + Prisma şeması (en az 5 ilişkili tablo), ilk migration, `seed.ts` ve ER diyagramı
