@@ -1,6 +1,6 @@
 # ARMHC ortak proje notları
 
-5.1 incelemesi [ekran ölçümleri ve tasarım önerileri](docs/UI_REVIEW.md) ile tamamlandı. 5.2 için öneri haritayı ilk ekrana almak. Arayüz uygulamasına henüz başlanmadı.
+[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. Marka ve düzen henüz öneri aşamasında. Uygulama kodu değişmedi.
 
 KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
