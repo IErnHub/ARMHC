@@ -122,14 +122,38 @@ export interface BadgeEvaluationInput {
   streakDays: number;
 }
 
+export const badgeMetrics = {
+  TOTAL_ACTIONS: "totalActions",
+  BLIND_CORRECT: "blindCorrectCount",
+  ECON_QUIZ_CORRECT: "econQuizCorrectCount",
+  DISCOVERED_REGIONS: "discoveredRegionsCount",
+  STREAK_DAYS: "streakDays",
+} as const;
+
+export const metricLabels: Record<keyof typeof badgeMetrics, string> = {
+  TOTAL_ACTIONS: "Toplam etkinlik",
+  BLIND_CORRECT: "Dilsiz haritada doğru yanıt",
+  ECON_QUIZ_CORRECT: "Ekonomi testinde doğru yanıt",
+  DISCOVERED_REGIONS: "Farklı bölge",
+  STREAK_DAYS: "Art arda çalışma günü",
+};
+
 export function evaluateUnlockedBadgeCodes(
-  stats: BadgeEvaluationInput
+  stats: BadgeEvaluationInput,
+  rules: { code: string; ruleType: string; threshold: number }[] = [
+    { code: "FIRST_STEP", ruleType: "TOTAL_ACTIONS", threshold: 1 },
+    { code: "BLIND_HUNTER", ruleType: "BLIND_CORRECT", threshold: 5 },
+    { code: "ECON_MASTER", ruleType: "ECON_QUIZ_CORRECT", threshold: 5 },
+    { code: "SEVEN_REGIONS", ruleType: "DISCOVERED_REGIONS", threshold: 7 },
+    { code: "STREAK_7", ruleType: "STREAK_DAYS", threshold: 7 },
+  ],
 ): string[] {
-  const unlocked: string[] = [];
-  if (stats.totalActions >= 1) unlocked.push("FIRST_STEP");
-  if (stats.blindCorrectCount >= 5) unlocked.push("BLIND_HUNTER");
-  if (stats.econQuizCorrectCount >= 5) unlocked.push("ECON_MASTER");
-  if (stats.discoveredRegionsCount >= 7) unlocked.push("SEVEN_REGIONS");
-  if (stats.streakDays >= 7) unlocked.push("STREAK_7");
-  return unlocked;
+  return rules
+    .filter(
+      ({ ruleType, threshold }) =>
+        Object.prototype.hasOwnProperty.call(badgeMetrics, ruleType) &&
+        threshold > 0 &&
+        stats[badgeMetrics[ruleType as keyof typeof badgeMetrics]] >= threshold,
+    )
+    .map((rule) => rule.code);
 }

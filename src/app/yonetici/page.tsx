@@ -12,6 +12,50 @@ import {
 } from "@/app/actions/admin";
 import { prisma } from "@/lib/prisma";
 
+import { metricLabels } from "@/lib/gamification";
+
+function BadgeFields({
+  badge,
+}: {
+  badge?: { ruleType: string; threshold: number };
+}) {
+  const known = badge && Object.hasOwn(metricLabels, badge.ruleType);
+  return (
+    <div className="grid gap-2 sm:grid-cols-2">
+      <label>
+        Kazanma koşulu
+        <select
+          required
+          className="block w-full rounded border p-2 dark:bg-slate-900"
+          name="ruleType"
+          defaultValue={known ? badge.ruleType : badge ? "" : "TOTAL_ACTIONS"}
+        >
+          <option disabled value="">
+            Koşul seçin
+          </option>
+          {Object.entries(metricLabels).map(([key, label]) => (
+            <option key={key} value={key}>
+              {label}
+            </option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Gerekli sayı
+        <input
+          required
+          name="threshold"
+          type="number"
+          min={1}
+          max={10000}
+          defaultValue={badge?.threshold ?? 1}
+          className="block w-full rounded border p-2 dark:bg-slate-900"
+        />
+      </label>
+    </div>
+  );
+}
+
 async function AdminContent() {
   const session = await auth();
   const role = (session?.user as { role?: string } | undefined)?.role;
@@ -22,7 +66,8 @@ async function AdminContent() {
         <div className="rounded-2xl border border-rose-500/40 bg-rose-500/10 p-6 text-center text-sm text-rose-900 dark:text-rose-200">
           <h1 className="text-lg font-extrabold">⛔ Yetkisiz Erişim</h1>
           <p className="mt-2 text-xs">
-            Yönetici paneline yalnızca <strong>ADMIN</strong> rolüne sahip hesaplar erişebilir.
+            Yönetici paneline yalnızca <strong>ADMIN</strong> rolüne sahip
+            hesaplar erişebilir.
           </p>
           <Link
             href="/giris"
@@ -55,7 +100,8 @@ async function AdminContent() {
           ⚙️ Yönetici Paneli — Rozet &amp; Görev Yönetimi
         </h1>
         <p className="text-xs text-slate-600 dark:text-slate-400">
-          Yeni rozet ve süreli görev tanımlayabilir, mevcutları yönetebilirsiniz.
+          Yeni rozet ve süreli görev tanımlayabilir, mevcutları
+          yönetebilirsiniz.
         </p>
       </div>
 
@@ -91,6 +137,7 @@ async function AdminContent() {
               placeholder="Kazanma koşulu açıklaması"
               className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 dark:border-slate-700 dark:bg-slate-950"
             />
+            <BadgeFields />
             <button
               type="submit"
               className="w-full rounded-lg bg-emerald-600 px-3 py-2 font-bold text-white hover:bg-emerald-500"
@@ -154,6 +201,7 @@ async function AdminContent() {
                       required
                       className="w-full rounded border border-slate-300 bg-white px-2 py-1 dark:border-slate-700 dark:bg-slate-900"
                     />
+                    <BadgeFields badge={b} />
                     <button
                       type="submit"
                       className="rounded bg-emerald-600 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-emerald-500"

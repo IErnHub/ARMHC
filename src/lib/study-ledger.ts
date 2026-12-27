@@ -169,21 +169,23 @@ export async function persistStudy(
         ]);
 
       const existingCodes = dbUser.badges.map((ub) => ub.badge.code);
-      const qualifiedCodes = evaluateUnlockedBadgeCodes({
-        totalActions: totalActionsDb,
-        blindCorrectCount: blindCountDb,
-        econQuizCorrectCount: econQuizCountDb,
-        discoveredRegionsCount: regionGroups.length,
-        streakDays: updatedUser.streakDays,
-      });
+      const rules = await prisma.badge.findMany();
+      const qualifiedCodes = evaluateUnlockedBadgeCodes(
+        {
+          totalActions: totalActionsDb,
+          blindCorrectCount: blindCountDb,
+          econQuizCorrectCount: econQuizCountDb,
+          discoveredRegionsCount: regionGroups.length,
+          streakDays: updatedUser.streakDays,
+        },
+        rules,
+      );
 
       const newCodes = qualifiedCodes.filter((c) => !existingCodes.includes(c));
       const newlyUnlockedBadges: StudyActionResult["newlyUnlockedBadges"] = [];
 
       if (newCodes.length > 0) {
-        const dbBadges = await prisma.badge.findMany({
-          where: { code: { in: newCodes } },
-        });
+        const dbBadges = rules.filter((badge) => newCodes.includes(badge.code));
         for (const badge of dbBadges) {
           await prisma.userBadge.upsert({
             where: {

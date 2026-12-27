@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { badgeMetrics } from "@/lib/gamification";
 import { z } from "zod";
 import { auth } from "@/auth";
 import { prisma } from "@/lib/prisma";
@@ -26,8 +27,12 @@ const badgeSchema = z.object({
   name: z.string().trim().min(2).max(60),
   description: z.string().trim().min(4).max(200),
   icon: z.string().trim().min(1).max(8),
-  ruleType: z.string().trim().min(2).max(40).default("MANUAL"),
-  threshold: z.coerce.number().int().min(1).max(10000).default(1),
+  ruleType: z
+    .string()
+    .refine((value) =>
+      Object.prototype.hasOwnProperty.call(badgeMetrics, value),
+    ),
+  threshold: z.coerce.number().int().min(1).max(10000),
 });
 
 export async function createBadgeAction(formData: FormData) {
@@ -37,8 +42,8 @@ export async function createBadgeAction(formData: FormData) {
     name: formData.get("name"),
     description: formData.get("description"),
     icon: formData.get("icon") || "🏅",
-    ruleType: formData.get("ruleType") || "MANUAL",
-    threshold: formData.get("threshold") || 1,
+    ruleType: formData.get("ruleType"),
+    threshold: formData.get("threshold"),
   });
 
   await prisma.badge.create({ data: parsed });
@@ -55,6 +60,8 @@ export async function deleteBadgeAction(formData: FormData) {
 }
 
 const updateBadgeSchema = z.object({
+  ruleType: badgeSchema.shape.ruleType,
+  threshold: badgeSchema.shape.threshold,
   id: z.string().min(1),
   name: z.string().trim().min(2).max(60),
   description: z.string().trim().min(4).max(200),
@@ -64,6 +71,8 @@ const updateBadgeSchema = z.object({
 export async function updateBadgeAction(formData: FormData) {
   await requireAdmin();
   const parsed = updateBadgeSchema.parse({
+    ruleType: formData.get("ruleType"),
+    threshold: formData.get("threshold"),
     id: formData.get("id"),
     name: formData.get("name"),
     description: formData.get("description"),
@@ -73,6 +82,8 @@ export async function updateBadgeAction(formData: FormData) {
   await prisma.badge.update({
     where: { id: parsed.id },
     data: {
+      ruleType: parsed.ruleType,
+      threshold: parsed.threshold,
       name: parsed.name,
       description: parsed.description,
       icon: parsed.icon,
@@ -102,9 +113,7 @@ export async function createChallengeAction(formData: FormData) {
     daysValid: formData.get("daysValid") || 14,
   });
 
-  const endsAt = new Date(
-    Date.now() + parsed.daysValid * 24 * 60 * 60 * 1000
-  );
+  const endsAt = new Date(Date.now() + parsed.daysValid * 24 * 60 * 60 * 1000);
 
   await prisma.challenge.create({
     data: {
