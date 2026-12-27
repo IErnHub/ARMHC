@@ -184,6 +184,7 @@ export function renderTurkeyTopicMap(
     { text: "Marmara Denizi", lon: 27.95, lat: 40.68 },
   ];
   seaLabels.forEach((sl) => {
+    if (camera.zoom < 0.62) return;
     const p = projectGeo(sl.lon, sl.lat, 0, W, H, camera);
     ctx.font = sl.text.includes("Marmara")
       ? "600 10px system-ui, sans-serif"
@@ -273,7 +274,7 @@ export function renderTurkeyTopicMap(
         ctx.lineWidth = 1;
         ctx.stroke();
 
-        if (!blindQuizActive) {
+        if (!blindQuizActive && camera.zoom >= 0.62) {
           const c = pts[0];
           ctx.font = "700 9.5px system-ui, sans-serif";
           ctx.fillStyle = isDark ? "#bae6fd" : "#0369a1";
@@ -872,10 +873,15 @@ export function renderTurkeyTopicMap(
   ];
 
   labelOrder.forEach(({ it, isSelected, lx, ly, color }) => {
+    if (!isSelected && placedBoxes.length >= Math.max(1, Math.floor(W * camera.zoom / 85))) return;
     const shortName = it.name.split(" (")[0];
     ctx.font =
       (isSelected ? "800 11px" : "600 9.5px") + " system-ui, sans-serif";
     const tw = ctx.measureText(shortName).width;
+    if (isSelected && lx >= 0 && lx <= W) {
+      const margin = tw / 2 + 8;
+      lx = Math.max(margin, Math.min(W - margin, lx));
+    }
     const box = {
       x1: lx - tw / 2 - 5,
       y1: ly - 12,
@@ -883,6 +889,7 @@ export function renderTurkeyTopicMap(
       y2: ly + 4,
     };
 
+    if (box.x1 < 0 || box.x2 > W || box.y1 < 0 || box.y2 > H) return;
     if (!isSelected) {
       const collides = placedBoxes.some(
         (b) =>

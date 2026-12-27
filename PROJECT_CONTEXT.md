@@ -1,6 +1,6 @@
 # ARMHC ortak proje notları
 
-[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. Marka ve düzen henüz öneri aşamasında. Uygulama kodu değişmedi.
+[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. Sırada 5.4 harita geometrisi ve arazi görselleştirme var.
 
 KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
@@ -29,3 +29,5 @@ MapWorkbench → src/app/actions/study.ts → src/lib/gamification.ts ve Prisma.
 - 27.12.2026 · Codex ve Gemini · İlk ortak inceleme tamamlandı. Rapor ve görevler güncellendi. Sırada 01 numaralı sunucu doğrulaması var. Uygulama değişikliklerine başlanmadı.
 
 - 27.12.2026 · 4.1–4.7 tamamlandı. Kalıcı puanlar src/lib/study-ledger.ts üzerinden yazılıyor. Gemini incelemesi sonrası soru tekrarı ve yönetici direktifi düzeltildi. Yerel PostgreSQL testleri geçti. Sonraki çalışma görsel tasarım ve tarayıcı kontrolleri.
+
+- 28.12.2026 · 5.3 · Atlas ana ekranı, konu seçici, katman paneli, detay kartı, mobil çıkış ve uyarlanabilir kamera. Gemini ikinci dokunuşun kamera konumunu bozabileceğini belirtti. İki parmakla yakınlaştırma eklendi. Test ortamında sunucu başlatılamadığı için derlenmiş HTML, CSS ve JavaScript Edge üzerinde çevrimdışı kontrol edildi. 390 px ekranda harita başlangıcı 244 px, 1024 px ekranda harita genişliği 981 px. Gerçek cihazda dokunma, hesap ve puan akışlarını ayrıca doğrula.

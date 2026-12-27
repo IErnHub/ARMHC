@@ -1,6 +1,5 @@
 import { notFound } from "next/navigation";
 import { MapWorkbench } from "@/components/MapWorkbench";
-import { TopicSwitcher } from "@/components/TopicSwitcher";
 import {
   getTopicData,
   isValidTopicSlug,
@@ -27,8 +26,7 @@ export default async function TopicMapPage({
 
   return (
     <div>
-      <TopicSwitcher topics={TOPICS_INDEX} activeSlug={slug} />
-      <MapWorkbench topic={topic} turkeyGeo={TURKEY_GEO} />
+      <MapWorkbench key={topic.slug} topics={TOPICS_INDEX} topic={topic} turkeyGeo={TURKEY_GEO} />
     </div>
   );
 }

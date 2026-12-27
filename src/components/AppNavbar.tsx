@@ -7,9 +7,9 @@ import { useState } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_LINKS = [
-  { href: "/", label: "Harita Çalış" },
+  { href: "/", label: "Harita" },
   { href: "/liderlik", label: "Liderlik" },
-  { href: "/profil", label: "Profil & Rozetler" },
+  { href: "/profil", label: "Profil" },
   { href: "/yonetici", label: "Yönetici" },
 ];
 
@@ -26,17 +26,12 @@ export function AppNavbar() {
     <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95">
       <div className="mx-auto flex max-w-[1600px] items-center justify-between gap-3 px-4 py-2.5">
         <Link href="/" className="flex items-center gap-2.5">
-          <span className="rounded-lg bg-gradient-to-br from-emerald-600 to-teal-500 px-2.5 py-1 text-xs font-extrabold tracking-wide text-white shadow">
-            KPSS HARİTA
-          </span>
-          <div>
-            <div className="text-sm font-bold text-slate-900 dark:text-white">
-              Türkiye Coğrafya Atlası
-            </div>
-            <div className="hidden text-[11px] text-slate-500 sm:block dark:text-slate-400">
-              7 Bölgeli 3D Harita • Oyunlaştırma Platformu
-            </div>
-          </div>
+          <svg aria-hidden="true" width="42" height="36" viewBox="0 0 48 36">
+            <path fill="#00976a" d="M1 33 12 8 23 15 34 2 47 32 34 24 22 33 12 27Z"/>
+            <path fill="#10ce96" d="M12 8 23 15 22 33 12 27ZM34 2 47 32 34 24Z"/>
+            <path fill="#006044" d="M1 33 12 20 12 27ZM22 33 34 2 34 24Z"/>
+          </svg>
+          <span className="text-2xl font-extrabold tracking-tight">Atlas</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex">
@@ -52,7 +47,7 @@ export function AppNavbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+                className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
                   active
                     ? "bg-emerald-600 text-white shadow-sm"
                     : "text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
@@ -74,7 +69,7 @@ export function AppNavbar() {
               <button
                 type="button"
                 onClick={() => signOut({ callbackUrl: "/" })}
-                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
               >
                 Çıkış
               </button>
@@ -83,13 +78,13 @@ export function AppNavbar() {
             <div className="hidden items-center gap-1.5 sm:flex">
               <Link
                 href="/giris"
-                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                className="rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
               >
                 Giriş
               </Link>
               <Link
                 href="/kayit"
-                className="rounded-lg bg-emerald-600 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-emerald-500"
+                className="rounded-lg bg-emerald-600 px-2.5 py-1.5 text-sm font-semibold text-white hover:bg-emerald-500"
               >
                 Kayıt Ol
               </Link>
@@ -100,8 +95,8 @@ export function AppNavbar() {
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
-            className="inline-flex items-center rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold text-slate-700 md:hidden dark:border-slate-700 dark:text-slate-200"
-            aria-label="Menüyü aç"
+            className="inline-flex items-center rounded-lg border border-slate-300 px-2.5 py-1.5 text-sm font-semibold text-slate-700 md:hidden dark:border-slate-700 dark:text-slate-200"
+            aria-expanded={mobileOpen} aria-label={mobileOpen ? "Menüyü kapat" : "Menüyü aç"}
           >
             {mobileOpen ? "✕" : "☰"}
           </button>
@@ -123,7 +118,7 @@ export function AppNavbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`rounded-lg px-3 py-1.5 text-xs font-semibold ${
+                className={`rounded-lg px-3 py-1.5 text-sm font-semibold ${
                   active
                     ? "bg-emerald-600 text-white"
                     : "bg-white text-slate-700 dark:bg-slate-800 dark:text-slate-200"
@@ -133,19 +128,20 @@ export function AppNavbar() {
               </Link>
             );
           })}
+          {user && <button type="button" onClick={() => signOut({ callbackUrl: "/" })}>Çıkış</button>}
           {!user && (
             <>
               <Link
                 href="/giris"
                 onClick={() => setMobileOpen(false)}
-                className="rounded-lg bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                className="rounded-lg bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-200"
               >
                 Giriş
               </Link>
               <Link
                 href="/kayit"
                 onClick={() => setMobileOpen(false)}
-                className="rounded-lg bg-emerald-600 px-3 py-1.5 text-xs font-semibold text-white"
+                className="rounded-lg bg-emerald-600 px-3 py-1.5 text-sm font-semibold text-white"
               >
                 Kayıt Ol
               </Link>

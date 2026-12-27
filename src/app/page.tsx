@@ -1,5 +1,4 @@
 import { MapWorkbench } from "@/components/MapWorkbench";
-import { TopicSwitcher } from "@/components/TopicSwitcher";
 import { getTopicData, TOPICS_INDEX, TURKEY_GEO } from "@/lib/geo/topics-loader";
 
 export default function HomePage() {
@@ -7,8 +6,7 @@ export default function HomePage() {
 
   return (
     <div>
-      <TopicSwitcher topics={TOPICS_INDEX} activeSlug="ekonomi" />
-      <MapWorkbench topic={topic} turkeyGeo={TURKEY_GEO} />
+      <MapWorkbench key={topic.slug} topics={TOPICS_INDEX} topic={topic} turkeyGeo={TURKEY_GEO} />
     </div>
   );
 }

@@ -8,7 +8,7 @@ import {
   useSessionStats,
 } from "@/lib/client-storage";
 import {
-  BADGE_RULES,
+
   computeLevelProgress,
 } from "@/lib/gamification";
 import {
@@ -19,7 +19,10 @@ import {
 } from "@/lib/geo/map-engine";
 import type { GeoItem, GeoTopicData, TurkeyGeoData } from "@/lib/geo/types";
 
+import { TopicSwitcher } from "./TopicSwitcher";
+
 interface MapWorkbenchProps {
+  topics: React.ComponentProps<typeof TopicSwitcher>["topics"];
   topic: GeoTopicData;
   turkeyGeo: TurkeyGeoData;
 }
@@ -37,7 +40,8 @@ const TURKEY_REGIONS = [
   "Güneydoğu Anadolu",
 ];
 
-export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
+export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
+  const filters = useRef<HTMLDialogElement>(null);
   const [viewMode, setViewMode] = useState<ViewMode>("map3d");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeCategory, setActiveCategory] = useState("ALL");
@@ -45,11 +49,11 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
   const [selectedItem, setSelectedItem] = useState<GeoItem>(topic.items[0]);
 
   // Map Layer Toggles
-  const [showRegions, setShowRegions] = useState(true);
-  const [usePhysColor, setUsePhysColor] = useState(false);
+  const [showRegions, setShowRegions] = useState(false);
+  const [usePhysColor, setUsePhysColor] = useState(true);
   const [showHydroContext, setShowHydroContext] = useState(true);
-  const [showHatching, setShowHatching] = useState(topic.slug === "ekonomi");
-  const [showArcs, setShowArcs] = useState(true);
+  const [showHatching, setShowHatching] = useState(false);
+  const [showArcs, setShowArcs] = useState(false);
   const [showLabels, setShowLabels] = useState(true);
 
   // Blind Map Quiz
@@ -247,6 +251,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
   const setCameraPreset = (preset: string) => {
     const cam = cameraRef.current;
+    const fit = Math.min((canvasRef.current?.width ?? 1220)/1220,(canvasRef.current?.height ?? 510)/510);
     if (preset === "default") {
       cam.yaw = 0.0;
       cam.pitch = 0.82;
@@ -284,6 +289,8 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
       cam.panX = -380;
       cam.panY = 20;
     }
+    cam.panX *= fit;
+    cam.panY *= fit;
   };
 
   // Animation loop for 3D Turkey Map Canvas
@@ -297,8 +304,8 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
       const canvas = canvasRef.current;
       if (canvas && canvas.parentElement) {
         const rect = canvas.parentElement.getBoundingClientRect();
-        const w = Math.max(300, Math.floor(rect.width));
-        const h = Math.max(320, Math.floor(rect.height));
+        const w = Math.max(1, Math.floor(rect.width));
+        const h = Math.max(1, Math.floor(rect.height));
         if (canvas.width !== w || canvas.height !== h) {
           canvas.width = w;
           canvas.height = h;
@@ -309,7 +316,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
             topicSlug: topic.slug,
             items: filteredItems,
             selectedItem,
-            camera: cameraRef.current,
+            camera: { ...cameraRef.current, zoom: cameraRef.current.zoom * Math.min(w / 1220, h / 510) },
             animTick: tick,
             showRegions,
             usePhysColor,
@@ -345,7 +352,19 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
     isDark,
   ]);
 
+  const touches = useRef(new Map<number, {x:number;y:number}>());
+  const pinchDistance = () => {
+    const [a,b] = touches.current.values();
+    return a && b ? Math.hypot(a.x-b.x,a.y-b.y) : 0;
+  };
+
   const handleCanvasPointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    e.currentTarget.setPointerCapture(e.pointerId);
+    touches.current.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if (touches.current.size > 1) {
+      dragStateRef.current.dragging = false;
+      return;
+    }
     dragStateRef.current = {
       dragging: true,
       button: e.button,
@@ -357,6 +376,14 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
   const handleCanvasPointerMove = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const st = dragStateRef.current;
+    if (!touches.current.has(e.pointerId)) return;
+    const before = pinchDistance();
+    touches.current.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if (before > 0) {
+      const cam = cameraRef.current;
+      cam.zoom = Math.max(0.55, Math.min(3.2, cam.zoom * pinchDistance()/before));
+      return;
+    }
     if (!st.dragging) return;
     const dx = e.clientX - st.lastX;
     const dy = e.clientY - st.lastY;
@@ -383,6 +410,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
   const handleCanvasPointerUp = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const st = dragStateRef.current;
+    touches.current.delete(e.pointerId);
     const wasClick = st.dragging && !st.moved;
     st.dragging = false;
 
@@ -463,93 +491,22 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
   };
 
   return (
-    <div className="mx-auto flex max-w-[1600px] flex-col gap-3 px-3 py-3 sm:px-4">
-      {/* Gamification Status Bar */}
-      <section className="grid grid-cols-1 gap-2 rounded-xl border border-slate-200 bg-white p-3 shadow-sm sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_auto] dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-sm font-black text-white shadow">
-            S{levelInfo.level}
-          </div>
-          <div className="min-w-0 flex-1">
-            <div className="flex items-center justify-between text-xs font-bold">
-              <span className="truncate text-slate-900 dark:text-white">
-                {topic.title} • {levelInfo.title}
-              </span>
-              <span className="text-emerald-600 dark:text-emerald-400">
-                {stats.totalXp} XP
-              </span>
-            </div>
-            <div className="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-              <div
-                className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-400 transition-all duration-300"
-                style={{ width: `${levelInfo.progressPercent}%` }}
-              />
-            </div>
-            <div className="mt-1 flex justify-between text-[11px] text-slate-500 dark:text-slate-400">
-              <span>
-                {levelInfo.nextLevelXp
-                  ? `Sonraki seviyeye ${levelInfo.remainingToNext} XP`
-                  : "Maksimum Seviye!"}
-              </span>
-              <span>🔥 {stats.streakDays} Gün Seri</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="flex flex-wrap items-center gap-1.5">
-          {BADGE_RULES.map((b) => {
-            const unlocked = stats.unlockedBadgeCodes.includes(b.code);
-            return (
-              <span
-                key={b.code}
-                title={`${b.name}: ${b.description}`}
-                className={`inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-semibold ${
-                  unlocked
-                    ? "border-amber-400/70 bg-amber-500/15 text-amber-700 dark:text-amber-300"
-                    : "border-slate-200 bg-slate-100 text-slate-400 opacity-60 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-500"
-                }`}
-              >
-                <span>{b.icon}</span>
-                <span className="hidden xl:inline">{b.name}</span>
-              </span>
-            );
+    <div className="atlas-shell">
+      <section className="atlas-tools" aria-label="Çalışma seçenekleri">
+        <TopicSwitcher topics={topics} activeSlug={topic.slug} />
+        <a className="atlas-score" href="/profil" title={levelInfo.title}>
+          <span>Seviye {levelInfo.level}</span> {stats.totalXp} XP
+        </a>
+        <div className="atlas-tabs">
+          {(["Harita","Dilsiz","Test","Tablo"] as const).map(label => {
+            const mode = label === "Test" ? "quiz" : label === "Tablo" ? "table" : "map3d";
+            const blind = label === "Dilsiz";
+            return <button key={label} aria-pressed={mode === viewMode && blind === blindQuizActive}
+              onClick={() => {
+                setViewMode(mode);
+                if (blind !== blindQuizActive) toggleBlindQuiz();
+              }}>{label}</button>
           })}
-        </div>
-
-        <div className="flex items-center gap-1 rounded-lg bg-slate-100 p-1 dark:bg-slate-800">
-          <button
-            type="button"
-            onClick={() => setViewMode("map3d")}
-            className={`rounded-md px-3 py-1.5 text-xs font-semibold transition ${
-              viewMode === "map3d"
-                ? "bg-emerald-600 text-white shadow"
-                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-            }`}
-          >
-            🗺️ 3D Harita
-          </button>
-          <button
-            type="button"
-            onClick={() => setViewMode("quiz")}
-            className={`rounded-md px-3 py-1.5 text-xs font-semibold transition ${
-              viewMode === "quiz"
-                ? "bg-emerald-600 text-white shadow"
-                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-            }`}
-          >
-            📝 Test ({topic.quizzes.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setViewMode("table")}
-            className={`rounded-md px-3 py-1.5 text-xs font-semibold transition ${
-              viewMode === "table"
-                ? "bg-emerald-600 text-white shadow"
-                : "text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white"
-            }`}
-          >
-            📋 Tablo
-          </button>
         </div>
       </section>
 
@@ -571,14 +528,17 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
 
       {/* VIEW 1: 3D MAP WORKSPACE */}
       {viewMode === "map3d" && (
-        <div className="grid grid-cols-1 gap-3 lg:grid-cols-[300px_1fr_340px]">
-          {/* Left Controls */}
-          <aside className="flex max-h-[680px] flex-col gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-3 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="atlas-work">
+          <dialog ref={filters} aria-label="Harita filtreleri" className="atlas-dialog">
+            <div className="flex justify-between items-center"><strong>Harita filtreleri</strong>
+              <button onClick={() => filters.current?.close()}>Kapat</button>
+            </div>
             <div>
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
+                aria-label="Haritada ara"
                 placeholder="İl, ürün, dağ, akarsu ara..."
                 className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-xs text-slate-900 outline-none focus:border-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
@@ -693,20 +653,13 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
                   onChange={(e) => setShowLabels(e.target.checked)}
                 />
               </label>
-              <label className="flex cursor-pointer items-center justify-between gap-2 font-semibold text-amber-600 dark:text-amber-400">
-                <span>🎯 Dilsiz Harita Testi (+20 XP)</span>
-                <input
-                  type="checkbox"
-                  checked={blindQuizActive}
-                  onChange={toggleBlindQuiz}
-                />
-              </label>
               <div className="pt-1">
                 <div className="flex justify-between text-[11px] text-slate-500 dark:text-slate-400">
                   <span>3D Yükselti Abartısı</span>
                   <span>{elevSlider.toFixed(1)}x</span>
                 </div>
                 <input
+                  aria-label="Yükselti abartısı"
                   type="range"
                   min={0.3}
                   max={3.0}
@@ -729,7 +682,7 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
                   <button
                     key={it.id}
                     type="button"
-                    onClick={() => selectItem(it, true)}
+                    onClick={() => { selectItem(it, true); filters.current?.close(); }}
                     className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs transition ${
                       active
                         ? "border-emerald-500 bg-emerald-600/15 font-bold text-emerald-700 dark:text-emerald-300"
@@ -753,82 +706,23 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
                 );
               })}
             </div>
-          </aside>
-
-          {/* Center 3D Map Canvas */}
-          <section className="relative flex min-h-[450px] flex-col overflow-hidden rounded-xl border border-slate-200 bg-slate-900 shadow-sm lg:min-h-[650px] dark:border-slate-800 dark:bg-[#060c14]">
-            {/* Top HUD */}
-            <div className="flex flex-wrap items-center justify-between gap-1.5 border-b border-slate-800 bg-slate-950/85 px-3 py-2 text-[11px] text-slate-200">
-              <div className="flex items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => setDragMode("pan")}
-                  className={`rounded px-2 py-1 font-semibold ${
-                    dragMode === "pan"
-                      ? "bg-emerald-600 text-white"
-                      : "bg-slate-800 text-slate-300"
-                  }`}
-                >
-                  ✋ Kaydır
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setDragMode("rotate")}
-                  className={`rounded px-2 py-1 font-semibold ${
-                    dragMode === "rotate"
-                      ? "bg-emerald-600 text-white"
-                      : "bg-slate-800 text-slate-300"
-                  }`}
-                >
-                  🔄 3D Döndür
-                </button>
-              </div>
-              <div className="flex flex-wrap items-center gap-1">
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("default")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  🎯 Türkiye 3D
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("top")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  📐 Kuşbakışı
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("marmaraEge")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  Marmara/Ege
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("akdenizIc")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  Akdeniz/İç
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("karadeniz")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  Karadeniz
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("gapDogu")}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                >
-                  GAP/Doğu
-                </button>
-              </div>
+          </dialog>
+          <section className="atlas-stage">
+            <div className="atlas-hud">
+              <button onClick={() => filters.current?.showModal()} aria-haspopup="dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+                Filtreler
+              </button>
+              <button aria-pressed={dragMode === "rotate"} onClick={() => setDragMode(dragMode === "pan" ? "rotate" : "pan")}>
+                3B döndür
+              </button>
+              <select aria-label="Kamera açısı" value="" onChange={e => setCameraPreset(e.target.value)}>
+                <option disabled value="">Kamera</option>
+                <option value="default">Türkiye</option><option value="top">Kuşbakışı</option>
+                <option value="marmaraEge">Marmara ve Ege</option><option value="akdenizIc">Akdeniz</option>
+                <option value="karadeniz">Karadeniz</option><option value="gapDogu">Doğu</option>
+              </select>
             </div>
-
             {/* Blind Quiz Banner */}
             {blindQuizActive && blindTarget && (
               <div className="flex items-center justify-between gap-2 bg-amber-600 px-3 py-2 text-xs font-bold text-white">
@@ -846,138 +740,35 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
               </div>
             )}
 
-            <div className="relative flex-1">
+            <div className="atlas-viewport">
               <canvas
                 ref={canvasRef}
                 onPointerDown={handleCanvasPointerDown}
                 onPointerMove={handleCanvasPointerMove}
                 onPointerUp={handleCanvasPointerUp}
+                onPointerCancel={e => {touches.current.delete(e.pointerId);dragStateRef.current.dragging = false;}}
+                aria-label="Türkiye haritası"
                 onWheel={handleCanvasWheel}
                 onContextMenu={(e) => e.preventDefault()}
                 className="h-full w-full cursor-grab active:cursor-grabbing"
               />
 
-              {/* Compact On-Screen D-Pad */}
-              <div className="absolute bottom-3 left-3 grid grid-cols-3 gap-1 rounded-xl border border-slate-700/80 bg-slate-950/85 p-1.5 text-xs text-white backdrop-blur">
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.yaw -= 0.12;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Sola Döndür"
-                >
-                  ↺
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.panY += 65;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Yukarı"
-                >
-                  ▲
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.yaw += 0.12;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Sağa Döndür"
-                >
-                  ↻
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.panX += 75;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Sola"
-                >
-                  ◀
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setCameraPreset("default")}
-                  className="rounded bg-emerald-700 px-2 py-1 hover:bg-emerald-600"
-                  title="Sıfırla"
-                >
-                  🎯
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.panX -= 75;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Sağa"
-                >
-                  ▶
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.zoom = Math.min(
-                      3.2,
-                      cameraRef.current.zoom * 1.15
-                    );
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Yakınlaştır"
-                >
-                  +
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.panY -= 65;
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Aşağı"
-                >
-                  ▼
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    cameraRef.current.zoom = Math.max(
-                      0.55,
-                      cameraRef.current.zoom * 0.85
-                    );
-                  }}
-                  className="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700"
-                  title="Uzaklaştır"
-                >
-                  −
-                </button>
-              </div>
             </div>
+              <div className="atlas-zoom">
+                <button aria-label="Yakınlaştır" onClick={() => cameraRef.current.zoom = Math.min(3.2,cameraRef.current.zoom * 1.3)}>+</button>
+                <button aria-label="Haritayı sıfırla" onClick={() => setCameraPreset("default")}>⌖</button>
+                <button aria-label="Uzaklaştır" onClick={() => cameraRef.current.zoom = Math.max(0.65,cameraRef.current.zoom / 1.3)}>−</button>
+              </div>
           </section>
-
-          {/* Right Detail Panel */}
-          <aside className="flex max-h-[680px] flex-col gap-3 overflow-y-auto rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-800 dark:bg-slate-900">
-            {selectedItem && (
-              <>
-                <div>
-                  <span
-                    className="inline-block rounded-full px-2.5 py-0.5 text-[11px] font-bold text-white"
-                    style={{ backgroundColor: selectedItem.color }}
-                  >
-                    {selectedItem.badge}
-                  </span>
-                  <h2 className="mt-2 text-lg font-extrabold text-slate-900 dark:text-white">
-                    {selectedItem.icon ? `${selectedItem.icon} ` : ""}
-                    {selectedItem.name}
-                  </h2>
-                  <p className="text-xs text-slate-600 dark:text-slate-400">
-                    📍 {selectedItem.locationText}
-                    {selectedItem.region ? ` • ${selectedItem.region}` : ""}
-                  </p>
-                </div>
-
+          {!blindQuizActive && <details key={selectedItem.id} className="atlas-card">
+            <summary>
+              <span className="atlas-symbol" aria-hidden="true">{selectedItem.icon || "◎"}</span>
+              <span className="min-w-0 flex-1"><strong>{selectedItem.name}</strong>
+                <span className="block text-sm opacity-80">{selectedItem.locationText} · {selectedItem.region}</span>
+              </span>
+              <span className="atlas-open">İncele</span><span className="atlas-close">Kapat</span>
+            </summary>
+            <div className="grid gap-3 p-4">
                 {selectedItem.exceptionNote && (
                   <div className="rounded-lg border border-amber-400/50 bg-amber-500/10 p-3 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
                     <div className="mb-1 font-extrabold">
@@ -1032,9 +823,8 @@ export function MapWorkbench({ topic, turkeyGeo }: MapWorkbenchProps) {
                     </div>
                   </div>
                 )}
-              </>
-            )}
-          </aside>
+            </div>
+          </details>}
         </div>
       )}
 
