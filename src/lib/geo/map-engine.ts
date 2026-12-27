@@ -448,21 +448,84 @@ export function renderTurkeyTopicMap(
     });
   }
 
-  // 8. Akarsu Rotaları (Akarsular konusunda)
+  // 8. Akarsu Rotaları (Akarsular konusunda — seçili akarsu en üstte)
   if (topicSlug === "akarsular") {
-    items.forEach((rv) => {
+    const orderedRivers = [
+      ...items.filter((rv) => rv.id !== selectedItem?.id),
+      ...items.filter((rv) => rv.id === selectedItem?.id),
+    ];
+
+    orderedRivers.forEach((rv) => {
       if (!rv.path || rv.path.length < 2) return;
       const isSelected = selectedItem?.id === rv.id;
-      ctx.beginPath();
-      rv.path.forEach(([lon, lat, elev], idx) => {
-        const e = (typeof elev === "number" ? elev : 500) * 0.65 + 220;
-        const p = projectGeo(lon, lat, e, W, H, camera);
-        if (idx === 0) ctx.moveTo(p.sx, p.sy);
-        else ctx.lineTo(p.sx, p.sy);
+      const projPath = rv.path.map(([lon, lat, elev]) => {
+        const e = (typeof elev === "number" ? elev : 500) * 0.65 + 240;
+        return projectGeo(lon, lat, e, W, H, camera);
       });
+
+      if (isSelected) {
+        ctx.beginPath();
+        projPath.forEach((p, idx) =>
+          idx === 0 ? ctx.moveTo(p.sx, p.sy) : ctx.lineTo(p.sx, p.sy)
+        );
+        ctx.strokeStyle = "rgba(56, 189, 248, 0.45)";
+        ctx.lineWidth = 8;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.stroke();
+      }
+
+      ctx.beginPath();
+      projPath.forEach((p, idx) =>
+        idx === 0 ? ctx.moveTo(p.sx, p.sy) : ctx.lineTo(p.sx, p.sy)
+      );
       ctx.strokeStyle = isSelected ? "#ffffff" : rv.color;
-      ctx.lineWidth = isSelected ? 4 : 2.2;
+      ctx.lineWidth = isSelected ? 3.5 : 2.2;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
       ctx.stroke();
+
+      // Animasyonlu akış damlacığı (seçili akarsuda)
+      if (isSelected && projPath.length >= 2) {
+        const segCount = projPath.length - 1;
+        const progress = ((animTick * 0.012) % 1) * segCount;
+        const segIdx = Math.min(segCount - 1, Math.floor(progress));
+        const t = progress - segIdx;
+        const a = projPath[segIdx];
+        const b = projPath[segIdx + 1];
+        const fx = a.sx + (b.sx - a.sx) * t;
+        const fy = a.sy + (b.sy - a.sy) * t;
+        ctx.beginPath();
+        ctx.arc(fx, fy, 4.5, 0, Math.PI * 2);
+        ctx.fillStyle = "#38bdf8";
+        ctx.fill();
+        ctx.strokeStyle = "#ffffff";
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+      }
+
+      // Barajlar (seçili akarsuda)
+      if (isSelected && rv.damCoords && !blindQuizActive) {
+        rv.damCoords.forEach(([dlon, dlat, damName]) => {
+          const dp = projectGeo(dlon, dlat, 620, W, H, camera);
+          ctx.beginPath();
+          ctx.arc(dp.sx, dp.sy, 4.5, 0, Math.PI * 2);
+          ctx.fillStyle = "#f59e0b";
+          ctx.fill();
+          ctx.strokeStyle = "#ffffff";
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+
+          ctx.font = "700 9.5px system-ui, sans-serif";
+          const label = `⚡ ${damName}`;
+          const tw = ctx.measureText(label).width;
+          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
+          ctx.fillRect(dp.sx - tw / 2 - 4, dp.sy + 6, tw + 8, 14);
+          ctx.fillStyle = "#fde047";
+          ctx.textAlign = "center";
+          ctx.fillText(label, dp.sx, dp.sy + 16);
+        });
+      }
 
       if (rv.deltaCoord && !blindQuizActive) {
         const dp = projectGeo(
@@ -484,10 +547,14 @@ export function renderTurkeyTopicMap(
     });
   }
 
-  // 9. Konu Öğeleri (3D Sütunlar / Düğümler)
+  // 9. Konu Öğeleri (3D Sütunlar / Düğümler — seçili öğe en üstte)
   const hitNodes: HitNode[] = [];
+  const orderedItems = [
+    ...items.filter((it) => it.id !== selectedItem?.id),
+    ...items.filter((it) => it.id === selectedItem?.id),
+  ];
 
-  items.forEach((it) => {
+  orderedItems.forEach((it) => {
     const isSelected = selectedItem?.id === it.id;
     const baseElev = usePhysColor ? it.elev : it.elev * 0.65 + 160;
     const topElev = baseElev + (isSelected ? 660 : 420);
