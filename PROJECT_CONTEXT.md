@@ -25,3 +25,5 @@ MapWorkbench → src/app/actions/study.ts → src/lib/gamification.ts ve Prisma.
 
 - 27.12.2026 · Codex · a6810ad üzerinde ilk inceleme. Görevleri tek listede, teknik kararları bu bölümde tutuyoruz. Uygulama kodu değişmedi.
 - 27.12.2026 · Codex ve Gemini · İlk ortak inceleme tamamlandı. Rapor ve görevler güncellendi. Sırada 01 numaralı sunucu doğrulaması var. Uygulama değişikliklerine başlanmadı.
+
+- 27.12.2026 · 4.1–4.7 tamamlandı. Kalıcı puanlar src/lib/study-ledger.ts üzerinden yazılıyor. Gemini incelemesi sonrası soru tekrarı ve yönetici direktifi düzeltildi. Yerel PostgreSQL testleri geçti. Sonraki çalışma görsel tasarım ve tarayıcı kontrolleri.

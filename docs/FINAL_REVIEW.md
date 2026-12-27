@@ -1,6 +1,14 @@
 # ARMHC ortak final incelemesi · 27 Aralık 2026
 
-## Karar özeti
+## 4.7 sonrası durum
+
+Aşağıdaki ilk değerlendirme a6810ad sürümüne aittir. Puan tahmini güncellenmedi. 24d3347–89388ec arasında sunucu doğrulaması, günlük sınırlar, işlemlerin birlikte geri alınması, görev XP kaydı, dinamik rozetler ve seri yönetimi uygulandı. Gemini tekrar puanını ve yönetici dosyasının sunucu yönergesini işaret etti. İkisi de düzeltildi.
+
+- Yerel PostgreSQL 17 üzerinde ilk migration kuruldu. Dört test grubu geçti. Eşzamanlı iki keşif isteği bir kez ödüllendirildi. 5 keşif + 80 görev + 15 test + 20 dilsiz harita puanı her iki liderlik API sorgusunda 120 XP verdi. Kasıtlı sayı taşması sırasında etkinlik kaydı geri alındı.
+- TypeScript, ESLint ve üretim derlemesi geçti. 21 sayfa üretildi. Tarayıcıda oturum, yönetici formu, canlı yayın ve mobil cihaz denemeleri kapsam dışındaydı.
+- Görev eşiği değişirse değerlendirme sonraki geçerli etkinlikte yapılır. Geçmiş kayıtlara toplu ödül veya düzeltme uygulanmadı.
+
+## İlk incelemenin karar özeti
 
 Önce sunucunun hangi etkinliğe puan vereceğini netleştirin. Ardından puan kaydı ve görev ödülünü birlikte düzeltin. Böylece günlük keşif, profil ve haftalık sıralama aynı kayıt üzerinden test edilebilir.
 

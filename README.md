@@ -61,6 +61,8 @@
 | Günlük seri (Streak) bonusu | `+25 XP` | Arka arkaya her gün ilk doğru etkinlikte |
 | Yönetici görevi tamamlama | `+5–1000 XP` | Yönetici belirler. Görev başına tek ödül, tamamlayan etkinliğin geçmiş ve haftalık XP toplamına dahildir. |
 
+Kalıcı puan kuralları giriş yapan oyuncular içindir. Misafir ilerlemesi önizlemedir. Günler UTC 00.00 itibarıyla başlar. Dilsiz haritada hedef 15 dakika geçerlidir ve doğru tur yalnızca bir kez puan verir. Yönetici rozetleri, tanımlanan koşul ve eşiğe göre sonraki geçerli etkinlikte değerlendirilir.
+
 ### Seviye Eşikleri
 
 | Seviye | Unvan | Gerekli Toplam XP |
@@ -100,6 +102,10 @@ npm run dev
 Tarayıcıda `http://localhost:3000` adresini açın. *(Veritabanı ve ortam değişkenleri `.env` dosyasında saklanır ve GitHub'a yüklenmez.)*
 
 ---
+
+### Puan testleri
+
+`npm test` veritabanı olmadan üç test grubu çalıştırır. Dördüncü grup için yalnızca test amacıyla ayrılmış, boş ve migration uygulanmış PostgreSQL kullanın. Adres 127.0.0.1, kullanıcı armhc olmalıdır. Test sürecinde DATABASE_URL ve ARMHC_TEST_DB aynı yerel bağlantıyı göstermelidir. Geri alma testi kasıtlı olarak 22003 hatası üretir ve etkinliğin yazılmadığını doğrular.
 
 ## 5. Veritabanı ER Diyagramı (PostgreSQL + Prisma)
 
@@ -193,7 +199,7 @@ erDiagram
 ## 7. Kullanılan Kütüphaneler ve Yapay Zekâ Desteği
 
 - **Açık Kaynak Kütüphaneler:** `next` (App Router), `react`, `tailwindcss`, `prisma` / `@prisma/client`, `next-auth` (Auth.js v5), `bcryptjs`, `zod`, `tsx`.
-- **Yapay Zekâ Araçları:** Faz-1 HTML harita prototiplerinin Next.js/TypeScript bileşenlerine dönüştürülmesi, Prisma şema tasarımı, Auth.js yapılandırması ve dokümantasyon düzenlemesinde yapay zekâ destekli kodlama asistanından yararlanılmış; tüm kodlar yerelde ve canlıda test edilerek doğrulanmıştır.
+- **Yapay Zekâ Araçları:** Faz-1 HTML harita prototiplerinin Next.js/TypeScript bileşenlerine dönüştürülmesi, Prisma şema tasarımı, Auth.js yapılandırması ve dokümantasyon düzenlemesinde yapay zekâ destekli kodlama asistanından yararlanılmış; Codex puanlama ve test kodunu geliştirmiş, Gemini kod incelemesine katılmıştır. Güncel puanlama değişiklikleri yerel PostgreSQL üzerinde sınanmıştır.
 
 ---
 
