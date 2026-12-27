@@ -55,11 +55,11 @@
 
 | Eylem | Kazanılan XP | Açıklama |
 | --- | --- | --- |
-| Konu haritasında öğe keşfi | `+5 XP` | Her benzersiz harita öğesi için günde 1 kez |
+| Konu haritasında öğe keşfi | `+5 XP` | Her oyuncu, konu ve öğe için UTC gününde 1 kez |
 | Dilsiz haritada doğru konum seçimi | `+20 XP` | Harita üzerinde hedef bölge/merkezi doğru bulma |
 | KPSS test sorusu doğru cevabı | `+15 XP` | Konu içi quiz sorusu doğru yanıtı |
 | Günlük seri (Streak) bonusu | `+25 XP` | Arka arkaya her gün ilk doğru etkinlikte |
-| Yönetici görevi tamamlama | `+50 XP` | Süreli görev şartı sağlandığında |
+| Yönetici görevi tamamlama | `+5–1000 XP` | Yönetici belirler. Görev başına tek ödül, tamamlayan etkinliğin geçmiş ve haftalık XP toplamına dahildir. |
 
 ### Seviye Eşikleri
 

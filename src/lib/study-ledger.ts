@@ -89,7 +89,41 @@ export async function persistStudy(
         }
       }
 
-      const totalEarnedNow = earnedXp + streakBonus;
+      let challengeBonus = 0;
+      const activeChallenges = await prisma.challenge.findMany({
+        where: {
+          isActive: true,
+          startsAt: { lte: now },
+          endsAt: { gt: now },
+          progresses: { none: { userId, completedAt: { not: null } } },
+        },
+      });
+
+      for (const ch of activeChallenges) {
+        if (ch.topicSlug && ch.topicSlug !== input.topicSlug) continue;
+        const uc = await prisma.userChallenge.upsert({
+          where: {
+            userId_challengeId: { userId: dbUser.id, challengeId: ch.id },
+          },
+          update: {
+            progress: { increment: 1 },
+          },
+          create: {
+            userId: dbUser.id,
+            challengeId: ch.id,
+            progress: 1,
+          },
+        });
+        if (!uc.completedAt && uc.progress >= ch.targetCount) {
+          await prisma.userChallenge.update({
+            where: { id: uc.id },
+            data: { completedAt: now },
+          });
+          challengeBonus += ch.xpReward;
+        }
+      }
+
+      const totalEarnedNow = earnedXp + streakBonus + challengeBonus;
 
       await prisma.activityLog.create({
         data: {
@@ -167,63 +201,31 @@ export async function persistStudy(
         }
       }
 
-      // Update active challenge progress
-      const activeChallenges = await prisma.challenge.findMany({
-        where: { isActive: true, endsAt: { gte: now } },
-      });
-
-      for (const ch of activeChallenges) {
-        if (ch.topicSlug && ch.topicSlug !== input.topicSlug) continue;
-        const uc = await prisma.userChallenge.upsert({
-          where: {
-            userId_challengeId: { userId: dbUser.id, challengeId: ch.id },
-          },
-          update: {
-            progress: { increment: 1 },
-          },
-          create: {
-            userId: dbUser.id,
-            challengeId: ch.id,
-            progress: 1,
-          },
-        });
-        if (!uc.completedAt && uc.progress >= ch.targetCount) {
-          await prisma.userChallenge.update({
-            where: { id: uc.id },
-            data: { completedAt: now },
-          });
-          await prisma.user.update({
-            where: { id: dbUser.id },
-            data: { totalXp: { increment: ch.xpReward } },
-          });
-        }
-      }
-
-      const finalUser = await prisma.user.findUnique({
-        where: { id: dbUser.id },
-        select: { totalXp: true, streakDays: true },
-      });
-      const finalXp = finalUser?.totalXp ?? updatedUser.totalXp;
-
       return {
         accepted: true,
         persistedToDb: true,
         isCorrect: true,
         explanation,
         earnedXp: totalEarnedNow,
-        reason: streakBonus > 0 ? `${reason} + Günlük Seri Bonusu!` : reason,
-        totalXp: finalXp,
-        level: computeLevelProgress(finalXp),
+        reason: [
+          reason,
+          streakBonus && "Günlük seri",
+          challengeBonus && `Görev +${challengeBonus} XP`,
+        ]
+          .filter(Boolean)
+          .join(" · "),
+        totalXp: updatedUser.totalXp,
+        level: computeLevelProgress(updatedUser.totalXp),
         newlyUnlockedBadges,
         updatedStats: {
-          totalXp: finalXp,
+          totalXp: updatedUser.totalXp,
           totalActions: totalActionsDb,
           blindCorrectCount: blindCountDb,
           econQuizCorrectCount: econQuizCountDb,
           discoveredRegions: regionGroups
             .map((g) => g.region)
             .filter((r): r is string => Boolean(r)),
-          streakDays: finalUser?.streakDays ?? updatedUser.streakDays,
+          streakDays: updatedUser.streakDays,
           unlockedBadgeCodes: [...new Set([...existingCodes, ...newCodes])],
         },
       };
