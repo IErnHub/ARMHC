@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 const dir = join(process.env.LOCALAPPDATA || homedir(), "ARMHC", "Gemini");
 mkdirSync(dir, { recursive: true });
 const file = join(dir, "izleme.txt");
-const [mode, prompt, model = "gemini-4-neon-low"] = process.argv.slice(2);
+const [mode, prompt, model = "gemini-4-neon-medium"] = process.argv.slice(2);
 
 function write(text) {
   const safe = stripVTControlCharacters(String(text)).replace(/[\x00-\x08\x0b-\x1f\x7f]/g, "");
