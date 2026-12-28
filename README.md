@@ -228,3 +228,9 @@ Fiziki görünümde [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain
 - Veri dosyasını yeniden üretmek için [Natural Earth 50m ülkeler GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson) dosyasını ne.json adıyla ayrı bir klasöre kaydedin. Aynı klasöre Mapzen Terrarium seviye 7, x 73–79 ve y 47–50 karolarını x-y.png adlarıyla yerleştirin. Proje kökünde sharp kurulu iken `node scripts/terrain.mjs <klasör>` çalıştırın.
 - Arazi örnekleri 0,02 derece aralıklı ve 20 metreye yuvarlanmış. Sınır dışı hücreler sıfır, karadaki her bayt için metre değeri (bayt − 1) × 20. Görsel yüzeyde yumuşatma ve dikey abartı uygulanır. Sınavda kullanılacak kesin yükseklikler konu kartlarından okunmalıdır.
 - Dar ekranda numaralı bir işareti açıp listeden yer seçin. Dilsiz harita modunda konum adlarının açığa çıkmasını önlemek için gruplama kapalıdır.
+
+## Konu modelleri
+
+Dokuz konudaki 292 öğe için [31 temsili model](docs/modeller.png) kullanılır. Aynı türdeki öğeler geometri paylaşır. Şekiller gerçek yapıların ölçülerini veya arazinin birebir görünümünü göstermez. Haritada bir öğeyi seçin, **İncele** kartını açın ve modeli sürgüyle veya ok tuşlarıyla döndürün. Dilsiz modda model yerine nötr nokta gösterilir.
+
+[Telefon görünümü](docs/model-mobil.jpg) · [Masaüstü görünümü](docs/model-masaustu.jpg)

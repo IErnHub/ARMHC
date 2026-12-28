@@ -19,6 +19,7 @@ import {
 } from "@/lib/geo/map-engine";
 import type { GeoItem, GeoTopicData, TurkeyGeoData } from "@/lib/geo/types";
 
+import { ModelPreview } from "./ModelPreview";
 import { TopicSwitcher } from "./TopicSwitcher";
 
 interface MapWorkbenchProps {
@@ -783,13 +784,14 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           </section>
           {!blindQuizActive && <details key={selectedItem.id} className="atlas-card">
             <summary>
-              <span className="atlas-symbol" aria-hidden="true">{selectedItem.icon || "◎"}</span>
+              <ModelPreview topic={topic.slug} item={selectedItem} compact />
               <span className="min-w-0 flex-1"><strong>{selectedItem.name}</strong>
                 <span className="block text-sm opacity-80">{selectedItem.locationText} · {selectedItem.region}</span>
               </span>
               <span className="atlas-open">İncele</span><span className="atlas-close">Kapat</span>
             </summary>
             <div className="grid gap-3 p-4">
+                <ModelPreview topic={topic.slug} item={selectedItem} />
                 {selectedItem.exceptionNote && (
                   <div className="rounded-lg border border-amber-400/50 bg-amber-500/10 p-3 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
                     <div className="mb-1 font-extrabold">

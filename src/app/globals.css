@@ -82,7 +82,6 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
 .atlas-card summary {cursor:pointer;list-style:none;padding:18px 24px}
 .atlas-card summary::-webkit-details-marker {display:none}
 .atlas-card strong {font-size:24px;letter-spacing:-.025em}
-.atlas-symbol {font-size:36px;text-align:center;border-radius:14px;background:var(--sea);padding:12px 22px}
 .atlas-open,.atlas-close {border-radius:10px;font-weight:650;padding:12px 22px}
 .atlas-card[open] .atlas-open,.atlas-card:not([open]) .atlas-close {display:none}
 @media(max-width:850px){
@@ -99,5 +98,4 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
   .atlas-card summary {padding:14px;gap:8px}
   .atlas-card strong {font-size:19px}
   .atlas-open,.atlas-close{padding:12px 14px;font-size:14px}
-  .atlas-symbol{display:none}
 }

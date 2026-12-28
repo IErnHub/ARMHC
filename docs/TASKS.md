@@ -18,3 +18,5 @@ Kalan işler 05 ve 06. Açık oturumda rol değişimini, yönetici formlarını,
 5.3 · Codex · Atlas ana ekranı tamamlandı. src/components, src/app ve src/lib/geo/map-engine.ts. Derlenmiş sayfalarda filtre, görünüm geçişleri ve detay kartı kontrol edildi. 5.4 için bölge geometrisini ve işaret yoğunluğunu incele.
 
 5.4 · Codex · Arazi verisi, derinlik sıralaması, dönen kamera ve mobil gruplama uygulandı. Gerçek telefonda performans testi bekliyor.
+
+5.5 · Codex · Konu modelleri, src/lib/geo ve MapWorkbench.tsx.
