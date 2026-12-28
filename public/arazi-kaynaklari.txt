@@ -1,0 +1,10 @@
+Atlas · Türkiye arazi katmanı
+
+Yükselti verisi © Mapzen, Terrain Tiles (AWS Open Data). Avrupa verileri Copernicus programı kapsamında Avrupa Birliği tarafından finanse edilen EU-DEM katmanlarını içerir. Küresel ETOPO1 verisi NOAA, GMTED2010 ve SRTM verileri US Geological Survey tarafından sağlanmıştır.
+https://registry.opendata.aws/terrain-tiles/
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Ülke sınırı Natural Earth 1:50m Admin 0 Countries, kamu malı.
+https://www.naturalearthdata.com/
+
+Eğitim amaçlı genelleştirilmiş rölyef. 0,02 derece aralıklı örnekler 20 metreye yuvarlandı. Düşey ölçek görsel amaçlı abartılmıştır. Haritadaki simgeler ve bölge sınırları şematiktir.

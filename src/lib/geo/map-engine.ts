@@ -1,3 +1,4 @@
+import {drawTerrain,elevation} from "./terrain";
 import type { GeoItem, GeoTopicSlug, RegionGeo, TurkeyGeoData } from "./types";
 
 export interface CameraState {
@@ -30,6 +31,7 @@ export interface HitNode {
   sx: number;
   sy: number;
   hitR: number;
+  members?: GeoItem[];
 }
 
 export interface MapRenderOptions {
@@ -128,6 +130,26 @@ function isItemInRegion(item: GeoItem | null, reg: RegionGeo): boolean {
   return reg.polygons.some((poly) => isPointInPolygon(item.lon, item.lat, poly));
 }
 
+// Fit the rotated silhouette before applying the user's own zoom and pan.
+function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, height:number) {
+  const base={...cam,zoom:1,panX:0,panY:0};
+  let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
+  for (const region of geo.regions) for (const polygon of region.polygons) {
+    for(const [lon,lat] of polygon) {
+      for(const z of [0,region.elev+650]) {
+        const {sx,sy}=projectGeo(lon,lat,z,0,0,base);
+        left=Math.min(sx,left);
+        right=Math.max(sx,right);
+        top=Math.min(sy,top);
+        bottom=Math.max(sy,bottom);
+      }
+    }
+  }
+  const fit=Math.min(width/(right-left),height/(bottom-top))*0.91;
+  const zoom=fit * cam.zoom / DEFAULT_CAMERA.zoom;
+  return {...cam,zoom,panX:cam.panX-(left+right)*zoom/2,panY:cam.panY-(top+bottom)*zoom/2};
+}
+
 export function renderTurkeyTopicMap(
   ctx: CanvasRenderingContext2D,
   W: number,
@@ -139,7 +161,7 @@ export function renderTurkeyTopicMap(
     topicSlug,
     items,
     selectedItem,
-    camera,
+    camera: inputCamera,
     animTick,
     showRegions,
     usePhysColor,
@@ -152,6 +174,7 @@ export function renderTurkeyTopicMap(
     isDark,
   } = opts;
 
+  const camera = fitCamera(inputCamera, geo, W, H);
   ctx.clearRect(0, 0, W, H);
 
   // 1. Coordinate Grid
@@ -197,7 +220,8 @@ export function renderTurkeyTopicMap(
   });
 
   // 3. 7 Coğrafi Bölge 3D Ekstrüde Poligonları (Ekonomi Harita Motoru)
-  geo.regions.forEach((reg) => {
+  const relief = usePhysColor && !showRegions && drawTerrain(ctx,W,H,camera,projectGeo);
+  if (!relief) geo.regions.forEach((reg) => {
     const isFocused =
       activeRegionFilter === reg.id || isItemInRegion(selectedItem, reg);
     const regElev = usePhysColor ? reg.elev : reg.elev * 0.65 + 150;
@@ -261,7 +285,7 @@ export function renderTurkeyTopicMap(
       geo.lakes.forEach((lk) => {
         const pts = lk.pts.map(([lon, lat]) => {
           const e = usePhysColor ? lk.elev : lk.elev * 0.65 + 170;
-          return projectGeo(lon, lat, e, W, H, camera);
+          return projectGeo(lon, lat, relief ? elevation(lon,lat,e) : e, W, H, camera);
         });
         ctx.beginPath();
         pts.forEach((p, idx) =>
@@ -292,7 +316,7 @@ export function renderTurkeyTopicMap(
           : "rgba(2, 132, 199, 0.65)";
         ctx.lineWidth = 1.8;
         rv.pts.forEach(([lon, lat], idx) => {
-          const p = projectGeo(lon, lat, 550, W, H, camera);
+          const p = projectGeo(lon, lat, relief ? elevation(lon,lat,550) : 550, W, H, camera);
           if (idx === 0) ctx.moveTo(p.sx, p.sy);
           else ctx.lineTo(p.sx, p.sy);
         });
@@ -481,7 +505,7 @@ export function renderTurkeyTopicMap(
       const isSelected = selectedItem?.id === rv.id;
       const projPath = rv.path.map(([lon, lat, elev]) => {
         const e = (typeof elev === "number" ? elev : 500) * 0.65 + 240;
-        return projectGeo(lon, lat, e, W, H, camera);
+        return projectGeo(lon, lat, relief ? elevation(lon,lat,e) : e, W, H, camera);
       });
 
       if (isSelected) {
@@ -583,10 +607,10 @@ export function renderTurkeyTopicMap(
     color: string;
   }[] = [];
 
-  orderedItems.forEach((it) => {
+  const markers = orderedItems.map((it) => {
     const isSelected = selectedItem?.id === it.id;
     const itemColor = usePhysColor && it.physColor ? it.physColor : it.color;
-    const baseElev = usePhysColor ? it.elev * 0.55 : it.elev * 0.45 + 180;
+    const baseElev = relief ? elevation(it.lon,it.lat,it.elev) : usePhysColor ? it.elev * 0.55 : it.elev * 0.45 + 180;
     const peakBoost =
       topicSlug === "daglar"
         ? Math.max(550, it.elev * 0.48) + (isSelected ? 360 : 0)
@@ -597,6 +621,38 @@ export function renderTurkeyTopicMap(
         : 400;
     const pBase = projectGeo(it.lon, it.lat, baseElev, W, H, camera);
     const pTop = projectGeo(it.lon, it.lat, baseElev + peakBoost, W, H, camera);
+    const anchor=topicSlug==="goller"||topicSlug==="ovalar"?pBase:pTop;
+    return {it,isSelected,itemColor,pBase,pTop,anchor,members:[it]};
+  });
+  const visible: typeof markers = [];
+  for (const marker of markers) {
+    const {sx,sy}=marker.anchor;
+    if (sx < -24 || sy < -24 || sx > W + 24 || sy > H + 24) continue;
+    const group = !blindQuizActive && W<720 && visible.find(other=>
+      Math.hypot(other.anchor.sx-sx,other.anchor.sy-sy)<32);
+    if(group)group.members.push(marker.it);
+    else visible.push(marker);
+  }
+  visible.forEach(({it,isSelected,itemColor,pBase,pTop,anchor,members})=>{
+    if(members.length>1){
+      const {sx,sy}=anchor;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(sx,sy,14,0,2*Math.PI);
+      ctx.fillStyle=members.some(item=>item.id===selectedItem?.id)?"#007856":"#102c3c";
+      ctx.fill();
+      ctx.strokeStyle="#ecfff8";
+      ctx.lineWidth=2;
+      ctx.stroke();
+      ctx.font="bold 13px system-ui";
+      ctx.textAlign="center";
+      ctx.textBaseline="middle";
+      ctx.fillStyle="white";
+      ctx.fillText(String(members.length),sx,sy);
+      ctx.restore();
+      hitNodes.push({item:it,sx,sy,hitR:22,members});
+      return;
+    }
     const r = (isSelected ? 13 : 9.5) * pTop.scale;
 
     if (topicSlug === "daglar") {
@@ -845,8 +901,7 @@ export function renderTurkeyTopicMap(
       }
     }
 
-    const hitAnchor =
-      topicSlug === "goller" || topicSlug === "ovalar" ? pBase : pTop;
+    const hitAnchor = anchor;
     hitNodes.push({
       item: it,
       sx: hitAnchor.sx,

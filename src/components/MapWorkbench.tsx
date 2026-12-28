@@ -41,6 +41,8 @@ const TURKEY_REGIONS = [
 ];
 
 export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
+  const nearby = useRef<HTMLDialogElement>(null);
+  const [nearbyItems,setNearbyItems]=useState<GeoItem[]>([]);
   const filters = useRef<HTMLDialogElement>(null);
   const [viewMode, setViewMode] = useState<ViewMode>("map3d");
   const [searchQuery, setSearchQuery] = useState("");
@@ -316,7 +318,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             topicSlug: topic.slug,
             items: filteredItems,
             selectedItem,
-            camera: { ...cameraRef.current, zoom: cameraRef.current.zoom * Math.min(w / 1220, h / 510) },
+            camera: cameraRef.current,
             animTick: tick,
             showRegions,
             usePhysColor,
@@ -430,6 +432,11 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
 
     if (!closest) return;
+    if(closest.members && !blindQuizActive){
+      setNearbyItems(closest.members);
+      nearby.current?.showModal();
+      return;
+    }
 
     if (blindQuizActive && !blindTarget) return;
     if (blindQuizActive && blindTarget) {
@@ -529,6 +536,19 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       {/* VIEW 1: 3D MAP WORKSPACE */}
       {viewMode === "map3d" && (
         <div className="atlas-work">
+          <dialog ref={nearby} aria-label="Yakın noktalar" className="atlas-dialog">
+            <div className="flex items-center justify-between">
+              <strong>Yakın noktalar</strong>
+              <button onClick={()=>nearby.current?.close()}>Kapat</button>
+            </div>
+            {nearbyItems.map(item=><button key={item.id} className="rounded-lg border border-slate-400/40 p-3 text-left" onClick={()=>{
+              nearby.current?.close();
+              selectItem(item);
+            }}>
+              <strong>{item.name}</strong>
+              <span className="block text-sm opacity-80">{item.locationText}</span>
+            </button>)}
+          </dialog>
           <dialog ref={filters} aria-label="Harita filtreleri" className="atlas-dialog">
             <div className="flex justify-between items-center"><strong>Harita filtreleri</strong>
               <button onClick={() => filters.current?.close()}>Kapat</button>
@@ -759,6 +779,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 <button aria-label="Haritayı sıfırla" onClick={() => setCameraPreset("default")}>⌖</button>
                 <button aria-label="Uzaklaştır" onClick={() => cameraRef.current.zoom = Math.max(0.65,cameraRef.current.zoom / 1.3)}>−</button>
               </div>
+            <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
           {!blindQuizActive && <details key={selectedItem.id} className="atlas-card">
             <summary>

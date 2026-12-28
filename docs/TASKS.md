@@ -16,3 +16,5 @@ Başlarken Açık yerine araç adını ve dosyaları yaz. Bitirirken yapılan te
 Kalan işler 05 ve 06. Açık oturumda rol değişimini, yönetici formlarını, ağ hatalarını ve mobil dilsiz harita deneyimini tarayıcıda kontrol et. 4.7 test kapsamı için FINAL_REVIEW.md dosyasına bak.
 
 5.3 · Codex · Atlas ana ekranı tamamlandı. src/components, src/app ve src/lib/geo/map-engine.ts. Derlenmiş sayfalarda filtre, görünüm geçişleri ve detay kartı kontrol edildi. 5.4 için bölge geometrisini ve işaret yoğunluğunu incele.
+
+5.4 · Codex · Arazi verisi, derinlik sıralaması, dönen kamera ve mobil gruplama uygulandı. Gerçek telefonda performans testi bekliyor.
