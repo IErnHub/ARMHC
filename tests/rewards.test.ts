@@ -9,7 +9,10 @@ import {
   visibleStreak,
   activeWindow,
 } from "../src/lib/study-calendar";
-import { evaluateUnlockedBadgeCodes } from "../src/lib/gamification";
+import {
+  badgeProgress,
+  evaluateUnlockedBadgeCodes,
+} from "../src/lib/gamification";
 import { persistStudy } from "../src/lib/study-ledger";
 import { prisma } from "../src/lib/prisma";
 
@@ -55,6 +58,18 @@ test("Beş varsayılan rozet ve geçersiz ölçüt", () => {
     discoveredRegionsCount: 7,
     streakDays: 7,
   };
+  assert.equal(
+    badgeProgress(stats, { ruleType: "MANUAL", threshold: 1 }),
+    null,
+  );
+  assert.equal(
+    badgeProgress(stats, { ruleType: "TOTAL_ACTIONS", threshold: 3 })?.value,
+    3,
+  );
+  assert.equal(
+    badgeProgress(stats, { ruleType: "STREAK_DAYS", threshold: 10 })?.value,
+    7,
+  );
   assert.equal(evaluateUnlockedBadgeCodes(stats).length, 5);
   assert.deepEqual(
     evaluateUnlockedBadgeCodes(stats, [
@@ -167,12 +182,11 @@ test(
         .progress,
       1,
     );
-    const { GET } = await import("../src/app/api/leaderboard/route");
-    for (const range of ["weekly", "all"]) {
-      const result = await GET(
-        new Request("http://localhost/api/leaderboard?range=" + range),
-      );
-      const { rows } = await result.json();
+    const { standings } = await import("../src/lib/leaderboard");
+    for (const range of ["weekly", "all"] as const) {
+      const { rows, mine } = await standings(range, id);
+      assert.equal(mine?.xp, 120);
+      assert.equal(mine?.me, true);
       assert.equal(
         rows.find((row: { name: string }) => row.name === id)?.xp,
         120,

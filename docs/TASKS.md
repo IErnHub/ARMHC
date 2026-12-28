@@ -22,3 +22,5 @@ Kalan işler 05 ve 06. Açık oturumda rol değişimini, yönetici formlarını,
 5.5 · Codex · Konu modelleri, src/lib/geo ve MapWorkbench.tsx.
 
 5.6 · Codex · Haftalık XP, 28 günlük takvim ve konu ilerlemesi tamamlandı. Yerel oturum ve misafir profili Edge üzerinde denendi.
+
+5.7 · Codex · Kürsü, kişisel sıra, rozet ilerlemesi ve seviye bildirimleri tamamlandı. Gerçek telefonda kontrol bekliyor.

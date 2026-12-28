@@ -1,3 +1,4 @@
+import {badgeStats} from "./badge-stats";
 import type { StudyActionInput, StudyActionResult } from "@/app/actions/study";
 import {
   ACTION_XP_RULES,
@@ -133,27 +134,7 @@ export async function persistStudy(
         },
       });
 
-      // Compute DB stats for automatic badge checks
-      const [totalActionsDb, blindCountDb, econQuizCountDb, regionGroups] =
-        await Promise.all([
-          prisma.activityLog.count({ where: { userId: dbUser.id } }),
-          prisma.activityLog.count({
-            where: { userId: dbUser.id, actionType: "BLIND_MAP_CORRECT" },
-          }),
-          prisma.activityLog.count({
-            where: {
-              userId: dbUser.id,
-              actionType: "QUIZ_CORRECT",
-              topicSlug: "ekonomi",
-            },
-          }),
-          prisma.activityLog.findMany({
-            where: { userId: dbUser.id, region: { not: null } },
-            distinct: ["region"],
-            select: { region: true },
-          }),
-        ]);
-
+      const [totalActionsDb, blindCountDb, econQuizCountDb, regionGroups] = await badgeStats(prisma,dbUser.id);
       const existingCodes = dbUser.badges.map((ub) => ub.badge.code);
       const rules = await prisma.badge.findMany();
       const qualifiedCodes = evaluateUnlockedBadgeCodes(

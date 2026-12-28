@@ -99,3 +99,12 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
   .atlas-card strong {font-size:19px}
   .atlas-open,.atlas-close{padding:12px 14px;font-size:14px}
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes award-arrive {
+    from { opacity: 0; transform: translateY(18px) scale(.94); }
+    65% { transform: translateY(-4px) scale(1.02); }
+    to { opacity: 1; transform: none; }
+  }
+  .award-toast { animation: award-arrive .45s ease-out; }
+}

@@ -240,3 +240,9 @@ Dokuz konudaki 292 öğe için [31 temsili model](docs/modeller.png) kullanılı
 Profilde son 28 günün XP ve etkinlikleri UTC günlerine göre dört haftalık dilimde gösterilir. Son 15 etkinlik listesi bu toplamı sınırlamaz. Konu yüzdeleri, her farklı harita öğesini ve doğru çözülen her farklı soruyu kayıtlı kimliklerine göre bir defa sayar. Soru kimliği bulunmayan eski etkinlikler XP geçmişinde kalır. Yanlış cevaplar kaydedilmediğinden yüzdeler konu kapsamını gösterir.
 
 Yerel test verileriyle [masaüstü](docs/profil-1440.jpg) ve [mobil](docs/profil-390.jpg) örnekleri. Test veritabanında rozet tanımları yoktu.
+
+### Liderlik ve rozetler
+
+Haftalık sıralama son 168 saatte kazanılan XP’yi, tüm zamanlar sıralaması toplam XP’yi kullanır. Yalnızca ilgili dönemde pozitif puanı olanlar listelenir. Eşitlikte önce kaydolan öne geçer. İlk 25 herkese, oturum açan öğrencinin kendi sırası ayrıca kendisine gösterilir.
+
+Profilde otomatik rozetlerin ilerlemesi ödül kurallarıyla aynı sayaçlardan hesaplanır. Kazanılan rozetler seri kesilse de korunur. Haritadaki seviye ve rozet bildirimleri cihazın hareket azaltma tercihine uyar.

@@ -1,7 +1,8 @@
+import { badgeStats } from "@/lib/badge-stats";
 import { activeWindow, visibleStreak } from "@/lib/study-calendar";
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
-import { computeLevelProgress } from "@/lib/gamification";
+import { badgeProgress, computeLevelProgress } from "@/lib/gamification";
 import { activityWindow, profileStats } from "@/lib/profile-stats";
 import { getAllTopicsData } from "@/lib/geo/topics-loader";
 import { prisma } from "@/lib/prisma";
@@ -37,7 +38,7 @@ export async function GET() {
   }
 
   const now = new Date();
-  const [allBadges, challenges, daily, entries] = await Promise.all([
+  const [allBadges, challenges, daily, entries, counts] = await Promise.all([
     prisma.badge.findMany({ orderBy: { createdAt: "asc" } }),
     prisma.challenge.findMany({
       where: activeWindow(now),
@@ -57,7 +58,22 @@ export async function GET() {
         itemId: { not: null },
       },
     }),
+    badgeStats(prisma, user.id),
   ]);
+  const streakDays = visibleStreak(
+    user.activities[0]?.createdAt,
+    user.streakDays,
+    now,
+  );
+  const [totalActions, blindCorrectCount, econQuizCorrectCount, regions] =
+    counts;
+  const metrics = {
+    totalActions,
+    blindCorrectCount,
+    econQuizCorrectCount,
+    discoveredRegionsCount: regions.length,
+    streakDays,
+  };
   const topics = getAllTopicsData();
   return NextResponse.json({
     authenticated: true,
@@ -66,11 +82,15 @@ export async function GET() {
       email: user.email,
       role: user.role,
       totalXp: user.totalXp,
-      streakDays: visibleStreak(user.activities[0]?.createdAt, user.streakDays),
+      streakDays,
       level: computeLevelProgress(user.totalXp),
     },
     unlockedBadgeCodes: user.badges.map((ub) => ub.badge.code),
-    allBadges,
+    allBadges: allBadges.map((b) => ({
+      ...b,
+      progress: badgeProgress(metrics, b),
+      unlockedAt: user.badges.find((u) => u.badgeId === b.id)?.unlockedAt,
+    })),
     stats: profileStats(now, daily, entries, topics),
     activities: user.activities.map((activity) => {
       const topic = topics.find((t) => t.slug === activity.topicSlug);

@@ -8,6 +8,8 @@ import { useSessionStats } from "@/lib/client-storage";
 import {
   ACTION_XP_RULES,
   BADGE_RULES,
+  badgeProgress,
+  defaultBadgeRules,
   computeLevelProgress,
   LEVEL_THRESHOLDS,
   type LevelProgress,
@@ -31,6 +33,8 @@ interface DbProfileResponse {
     name: string;
     description: string;
     icon: string;
+    progress: ReturnType<typeof badgeProgress>;
+    unlockedAt?: string;
   }[];
   activities?: {
     id: string;
@@ -98,7 +102,19 @@ export default function ProfilePage() {
   const unlockedCodes = isAuthed
     ? (dbProfile.unlockedBadgeCodes ?? [])
     : localStats.unlockedBadgeCodes;
-  const badgesList = isAuthed ? (dbProfile.allBadges ?? []) : BADGE_RULES;
+  const badgesList = isAuthed
+    ? (dbProfile.allBadges ?? [])
+    : BADGE_RULES.map((b) => ({
+        ...b,
+        unlockedAt: undefined,
+        progress: badgeProgress(
+          {
+            ...localStats,
+            discoveredRegionsCount: localStats.discoveredRegions.length,
+          },
+          defaultBadgeRules.find((r) => r.code === b.code),
+        ),
+      }));
 
   return (
     <div className="mx-auto max-w-6xl space-y-6 px-4 py-6 [overflow-wrap:anywhere]">
@@ -218,37 +234,54 @@ export default function ProfilePage() {
             🏅 Rozetler ({unlockedCodes.length}/{badgesList.length})
           </h2>
           <div className="space-y-2">
+            {!badgesList.length && <p>Henüz rozet tanımlanmadı.</p>}
             {badgesList.map((b) => {
-              const unlocked = unlockedCodes.includes(b.code);
+              const earned = unlockedCodes.includes(b.code),
+                progress = b.progress;
               return (
-                <div
+                <article
                   key={b.code}
-                  className={`flex items-center justify-between rounded-xl border p-3 text-xs ${
-                    unlocked
-                      ? "border-amber-400/60 bg-amber-500/10"
-                      : "border-slate-200 bg-slate-50 opacity-65 dark:border-slate-800 dark:bg-slate-950"
-                  }`}
+                  className={`flex items-start gap-3 rounded-xl border p-3 text-xs ${earned ? "bg-amber-50 border-amber-300 dark:bg-amber-950/40" : "border-slate-200 dark:border-slate-700"}`}
                 >
-                  <div className="flex items-center gap-2.5">
-                    <span className="text-xl">{b.icon}</span>
-                    <div>
-                      <div className="font-bold text-slate-900 dark:text-white">
-                        {b.name}
-                      </div>
-                      <div className="text-[11px] text-slate-600 dark:text-slate-400">
-                        {b.description}
-                      </div>
-                    </div>
-                  </div>
-                  <span className="font-bold">
-                    {unlocked ? "✅ Açık" : "🔒 Kilitli"}
+                  <span
+                    aria-hidden
+                    className={earned ? "text-2xl" : "text-2xl grayscale"}
+                  >
+                    {b.icon}
                   </span>
-                </div>
+                  <div className="min-w-0 flex-1 wrap-anywhere">
+                    <h3 className="font-bold text-sm">{b.name}</h3>
+                    <p className="my-1">{b.description}</p>
+                    {earned ? (
+                      <strong className="text-emerald-700 dark:text-emerald-300">
+                        ✓ Kazanıldı{" "}
+                        {b.unlockedAt &&
+                          new Date(b.unlockedAt).toLocaleDateString("tr-TR")}
+                      </strong>
+                    ) : progress ? (
+                      <>
+                        <div className="flex justify-between gap-2">
+                          <span>{progress.label}</span>
+                          <strong>
+                            {progress.value}/{progress.target}
+                          </strong>
+                        </div>
+                        <progress
+                          className="w-full h-2 accent-teal-600"
+                          aria-label={b.name}
+                          value={progress.value}
+                          max={progress.target}
+                        />
+                      </>
+                    ) : (
+                      "Kilitli"
+                    )}
+                  </div>
+                </article>
               );
             })}
           </div>
         </div>
-
         <div className="space-y-4">
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
             <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">

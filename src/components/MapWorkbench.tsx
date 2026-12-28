@@ -104,6 +104,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     };
   }, []);
   const [toast, setToast] = useState<{
+    id: number;
     title: string;
     subtitle: string;
     tone: "xp" | "badge" | "error";
@@ -120,9 +121,10 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const showToast = useCallback(
     (title: string, subtitle: string, tone: "xp" | "badge" | "error" = "xp") => {
-      setToast({ title, subtitle, tone });
+      const message = { title, subtitle, tone, id: performance.now() };
+      setToast(message);
       window.setTimeout(() => {
-        setToast((cur) => (cur?.title === title ? null : cur));
+        setToast((cur) => (cur === message ? null : cur));
       }, 3600);
     },
     []
@@ -149,10 +151,13 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           showToast("Doğru cevap", res.reason);
         }
 
-        if (res.newlyUnlockedBadges.length > 0) {
-          const b = res.newlyUnlockedBadges[0];
+        const level = computeLevelProgress(res.totalXp);
+        const advanced = level.level > computeLevelProgress(res.totalXp - res.earnedXp).level;
+        if (advanced || res.newlyUnlockedBadges.length) {
+          const awards = res.newlyUnlockedBadges.map(b => `${b.icon} Yeni rozet · ${b.name}`);
+          if (advanced) awards.unshift(`Seviye ${level.level} · ${level.title}`);
           showToast(
-            `${b.icon} Yeni Rozet Açıldı: ${b.name}!`,
+            awards.join(" • "),
             `+${res.earnedXp} XP • Toplam ${res.totalXp} XP`,
             "badge"
           );
@@ -521,7 +526,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       {/* Instant Gamification Toast */}
       {toast && (
         <div
-          className={`fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
+          key={toast.id} role="status"
+          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
             toast.tone === "badge"
               ? "border-amber-400 bg-amber-950/95 text-amber-100"
               : toast.tone === "error"

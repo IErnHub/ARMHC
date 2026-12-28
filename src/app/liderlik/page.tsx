@@ -1,141 +1,181 @@
 "use client";
-
 import { useEffect, useState } from "react";
-import type { LevelProgress } from "@/lib/gamification";
-
-interface LeaderboardRow {
-  rank: number;
-  name: string;
-  xp: number;
-  streakDays: number;
-  badgesCount: number;
-  level: LevelProgress;
+import Link from "next/link";
+import type { Period, Standing } from "@/lib/leaderboard";
+type Board = {
+  range: Period;
+  source: string;
+  rows: Standing[];
+  mine: Standing | null;
+  signedIn: boolean;
+};
+const medals = ["#ffd471", "#d8e5f2", "#eda879"];
+function Podium({ rows }: { rows: Standing[] }) {
+  return (
+    <section
+      aria-label="İlk üç"
+      className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#082032] via-[#0d3845] to-[#006044] px-3 pt-6 text-white shadow-lg sm:px-10"
+    >
+      <div className="text-center text-xs font-bold tracking-[.25em] text-teal-200">
+        ATLAS · KÜRSÜ
+      </div>
+      <div className="mx-auto mt-5 flex max-w-xl items-end justify-center gap-1.5 sm:gap-4">
+        {rows.slice(0, 3).map((r, i) => (
+          <article
+            key={r.rank}
+            style={{ order: rows.length === 3 ? [2, 1, 3][i] : i }}
+            className="min-w-0 flex-1 text-center"
+          >
+            <div
+              className="mx-auto grid size-12 place-items-center rounded-full border-4 bg-[#0b2936] text-xl font-black shadow-xl sm:size-16"
+              style={{ borderColor: medals[i], color: medals[i] }}
+            >
+              {r.name.trim()[0]?.toLocaleUpperCase("tr-TR")}
+            </div>
+            <h2
+              className="mt-2 truncate text-sm font-bold sm:text-base"
+              title={r.name}
+            >
+              {r.name}
+            </h2>
+            <p className="my-2 wrap-anywhere text-xs font-semibold tabular-nums text-teal-100 sm:text-base">
+              {r.xp.toLocaleString("tr-TR")} XP
+            </p>
+            <div
+              className="rounded-t-xl border-t-4 bg-gradient-to-b from-white/20 to-white/5 pt-2 text-3xl font-black"
+              style={{
+                borderColor: medals[i],
+                color: medals[i],
+                height: [98, 72, 54][i],
+              }}
+            >
+              {r.rank}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
 }
-
 export default function LeaderboardPage() {
-  const [range, setRange] = useState<"weekly" | "all">("weekly");
-  const [rows, setRows] = useState<LeaderboardRow[]>([]);
-  const [source, setSource] = useState<"database" | "preview">("preview");
-  const [loading, setLoading] = useState(true);
-
+  const [range, setRange] = useState<Period>("weekly");
+  const [data, setData] = useState<Board | null>(null);
+  const [failed, setFailed] = useState(false);
+  const [retry, setRetry] = useState(0);
   useEffect(() => {
-    let active = true;
-    fetch(`/api/leaderboard?range=${range}`)
-      .then((r) => r.json())
-      .then((data) => {
-        if (!active) return;
-        setRows(data.rows ?? []);
-        setSource(data.source === "database" ? "database" : "preview");
-        setLoading(false);
+    const controller = new AbortController();
+    fetch("/api/leaderboard?range=" + range, {
+      signal: controller.signal,
+      cache: "no-store",
+    })
+      .then((r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
+      .then((board) => {
+        if (!controller.signal.aborted) setData(board);
       })
       .catch(() => {
-        if (active) setLoading(false);
+        if (!controller.signal.aborted) setFailed(true);
       });
-    return () => {
-      active = false;
-    };
-  }, [range]);
-
+    return () => controller.abort();
+  }, [range, retry]);
   return (
-    <div className="mx-auto max-w-4xl px-4 py-6">
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h1 className="text-xl font-extrabold text-slate-900 dark:text-white">
-            🏆 KPSS Coğrafya Liderlik Tablosu
-          </h1>
-          <p className="text-xs text-slate-600 dark:text-slate-400">
-            {source === "database"
-              ? "PostgreSQL veritabanından canlı sıralama"
-              : "Önizleme verisi (Veritabanı bağlandığında canlı güncellenir)"}
-          </p>
+    <div className="mx-auto max-w-4xl space-y-4 px-3 py-6 sm:px-6">
+      <header className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-2xl font-black tracking-tight">Liderlik tablosu</h1>
+        <div className="flex rounded-xl border border-slate-400/30 p-1">
+          {(["weekly", "all"] as const).map((key) => (
+            <button
+              key={key}
+              aria-pressed={range === key}
+              onClick={() => {
+                if (key !== range) {
+                  setFailed(false);
+                  setData(null);
+                  setRange(key);
+                }
+              }}
+              className="min-h-11 cursor-pointer rounded-lg px-4 text-sm font-bold aria-pressed:bg-emerald-700 aria-pressed:text-white"
+            >
+              {key === "weekly" ? "Haftalık" : "Tüm zamanlar"}
+            </button>
+          ))}
         </div>
-
-        <div className="flex rounded-lg bg-slate-200 p-1 text-xs font-semibold dark:bg-slate-800">
+      </header>
+      {failed ? (
+        <p role="alert">
+          Sıralama yüklenemedi.{" "}
           <button
-            type="button"
+            className="underline"
             onClick={() => {
-              setLoading(true);
-              setRange("weekly");
+              setFailed(false);
+              setRetry((n) => n + 1);
             }}
-            className={`rounded-md px-3 py-1.5 ${
-              range === "weekly"
-                ? "bg-emerald-600 text-white"
-                : "text-slate-700 dark:text-slate-300"
-            }`}
           >
-            Haftalık
+            Tekrar dene
           </button>
-          <button
-            type="button"
-            onClick={() => {
-              setLoading(true);
-              setRange("all");
-            }}
-            className={`rounded-md px-3 py-1.5 ${
-              range === "all"
-                ? "bg-emerald-600 text-white"
-                : "text-slate-700 dark:text-slate-300"
-            }`}
-          >
-            Tüm Zamanlar
-          </button>
-        </div>
-      </div>
-
-      <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
-        <table className="w-full text-left text-xs">
-          <thead className="border-b border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">
-            <tr>
-              <th className="px-4 py-3">Sıra</th>
-              <th className="px-4 py-3">Öğrenci</th>
-              <th className="px-4 py-3">Seviye</th>
-              <th className="px-4 py-3">Seri</th>
-              <th className="px-4 py-3">Rozet</th>
-              <th className="px-4 py-3 text-right">
-                {range === "weekly" ? "Haftalık XP" : "Toplam XP"}
-              </th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
-            {loading ? (
-              <tr>
-                <td
-                  colSpan={6}
-                  className="px-4 py-6 text-center text-slate-500 dark:text-slate-400"
-                >
-                  Yükleniyor...
-                </td>
-              </tr>
-            ) : rows.length === 0 ? (
-              <tr>
-                <td
-                  colSpan={6}
-                  className="px-4 py-6 text-center text-slate-500 dark:text-slate-400"
-                >
-                  Henüz bu zaman aralığında kayıtlı etkinlik yok.
-                </td>
-              </tr>
+        </p>
+      ) : !data ? (
+        <p role="status">Sıralama yükleniyor…</p>
+      ) : (
+        <>
+          {data.source === "preview" && <p>Örnek veriler gösteriliyor.</p>}
+          {data.rows.length > 0 ? (
+            <Podium rows={data.rows} />
+          ) : (
+            <p>Bu dönemde henüz etkinlik yok.</p>
+          )}
+          <aside className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-teal-500/40 bg-teal-500/10 p-4 text-sm">
+            {data.mine ? (
+              <>
+                <strong>Senin sıran · {data.mine.rank}.</strong>
+                <span>{data.mine.xp.toLocaleString("tr-TR")} XP</span>
+              </>
+            ) : data.signedIn ? (
+              <Link href="/">
+                Bu dönemde sıralamaya girmek için haritada çalış →
+              </Link>
             ) : (
-              rows.map((r) => (
-                <tr key={`${r.rank}-${r.name}`}>
-                  <td className="px-4 py-3 font-extrabold">#{r.rank}</td>
-                  <td className="px-4 py-3 font-semibold text-slate-900 dark:text-white">
-                    {r.name}
-                  </td>
-                  <td className="px-4 py-3 text-slate-600 dark:text-slate-300">
-                    S{r.level.level} • {r.level.title}
-                  </td>
-                  <td className="px-4 py-3">🔥 {r.streakDays} gün</td>
-                  <td className="px-4 py-3">🏅 {r.badgesCount}</td>
-                  <td className="px-4 py-3 text-right font-extrabold text-emerald-600 dark:text-emerald-400">
-                    {r.xp} XP
-                  </td>
-                </tr>
-              ))
+              <Link href="/giris">Kendi sıranı görmek için giriş yap →</Link>
             )}
-          </tbody>
-        </table>
-      </div>
+          </aside>
+          {data.rows.length > 0 && (
+            <section>
+              <h2 className="mb-2 font-bold">
+                {range === "weekly" ? "Son 7 gün" : "Tüm zamanlar"} · İlk 25
+              </h2>
+              <ol className="divide-y divide-slate-400/20 overflow-hidden rounded-2xl border border-slate-400/25 bg-white dark:bg-[#102c3c]">
+                {data.rows.map((r) => (
+                  <li
+                    key={r.rank}
+                    className={`grid grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-2 px-3 py-3 text-sm sm:px-5 ${r.me ? "bg-teal-500/15" : ""}`}
+                  >
+                    <span className="font-bold tabular-nums">{r.rank}.</span>
+                    <div className="min-w-0">
+                      <strong className="[overflow-wrap:anywhere]">
+                        {r.name}
+                        {r.me ? " (Sen)" : ""}
+                      </strong>
+                      <div className="mt-1 text-xs opacity-80">
+                        Seviye {r.level.level} · {r.streakDays} gün seri ·{" "}
+                        {r.badgesCount} rozet
+                      </div>
+                    </div>
+                    <strong className="text-right tabular-nums text-emerald-800 dark:text-teal-300">
+                      {r.xp.toLocaleString("tr-TR")} XP
+                    </strong>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
+          <p className="text-xs opacity-75">
+            Yalnızca XP kazananlar listelenir. Eşit puanda önce kaydolan öne
+            geçer. Seviye ve rozetler toplam ilerlemeyi gösterir.
+          </p>
+        </>
+      )}
     </div>
   );
 }

@@ -138,15 +138,37 @@ export const metricLabels: Record<keyof typeof badgeMetrics, string> = {
   STREAK_DAYS: "Art arda çalışma günü",
 };
 
+export const defaultBadgeRules = [
+  { code: "FIRST_STEP", ruleType: "TOTAL_ACTIONS", threshold: 1 },
+  { code: "BLIND_HUNTER", ruleType: "BLIND_CORRECT", threshold: 5 },
+  { code: "ECON_MASTER", ruleType: "ECON_QUIZ_CORRECT", threshold: 5 },
+  { code: "SEVEN_REGIONS", ruleType: "DISCOVERED_REGIONS", threshold: 7 },
+  { code: "STREAK_7", ruleType: "STREAK_DAYS", threshold: 7 },
+];
+export function badgeProgress(
+  stats: BadgeEvaluationInput,
+  rule?: { ruleType: string; threshold: number },
+) {
+  if (
+    !rule ||
+    rule.threshold <= 0 ||
+    !Object.prototype.hasOwnProperty.call(badgeMetrics, rule.ruleType)
+  )
+    return null;
+  const key = rule.ruleType as keyof typeof badgeMetrics;
+  return {
+    value: Math.min(rule.threshold, stats[badgeMetrics[key]]),
+    target: rule.threshold,
+    label: metricLabels[key],
+  };
+}
 export function evaluateUnlockedBadgeCodes(
   stats: BadgeEvaluationInput,
-  rules: { code: string; ruleType: string; threshold: number }[] = [
-    { code: "FIRST_STEP", ruleType: "TOTAL_ACTIONS", threshold: 1 },
-    { code: "BLIND_HUNTER", ruleType: "BLIND_CORRECT", threshold: 5 },
-    { code: "ECON_MASTER", ruleType: "ECON_QUIZ_CORRECT", threshold: 5 },
-    { code: "SEVEN_REGIONS", ruleType: "DISCOVERED_REGIONS", threshold: 7 },
-    { code: "STREAK_7", ruleType: "STREAK_DAYS", threshold: 7 },
-  ],
+  rules: {
+    code: string;
+    ruleType: string;
+    threshold: number;
+  }[] = defaultBadgeRules,
 ): string[] {
   return rules
     .filter(
