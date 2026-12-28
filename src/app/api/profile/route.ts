@@ -2,6 +2,8 @@ import { activeWindow, visibleStreak } from "@/lib/study-calendar";
 import { NextResponse } from "next/server";
 import { auth } from "@/auth";
 import { computeLevelProgress } from "@/lib/gamification";
+import { activityWindow, profileStats } from "@/lib/profile-stats";
+import { getAllTopicsData } from "@/lib/geo/topics-loader";
 import { prisma } from "@/lib/prisma";
 
 export async function GET() {
@@ -34,19 +36,29 @@ export async function GET() {
     return NextResponse.json({ authenticated: false });
   }
 
-  const allBadges = await prisma.badge.findMany({
-    orderBy: { createdAt: "asc" },
-  });
-
-  const challenges = await prisma.challenge.findMany({
-    where: activeWindow(new Date()),
-    include: {
-      progresses: {
-        where: { userId: user.id },
+  const now = new Date();
+  const [allBadges, challenges, daily, entries] = await Promise.all([
+    prisma.badge.findMany({ orderBy: { createdAt: "asc" } }),
+    prisma.challenge.findMany({
+      where: activeWindow(now),
+      include: { progresses: { where: { userId: user.id } } },
+    }),
+    prisma.$queryRaw<{ day: string; xp: number; count: number }[]>`
+      SELECT to_char("createdAt", 'YYYY-MM-DD') AS day,
+        SUM("xpEarned")::integer AS xp, COUNT(*)::integer AS count
+      FROM "ActivityLog"
+      WHERE "userId" = ${user.id} AND "createdAt" >= ${activityWindow(now)} AND "createdAt" <= ${now}
+      GROUP BY 1`,
+    prisma.activityLog.groupBy({
+      by: ["topicSlug", "actionType", "itemId"],
+      where: {
+        userId: user.id,
+        actionType: { in: ["EXPLORE_ITEM", "QUIZ_CORRECT"] },
+        itemId: { not: null },
       },
-    },
-  });
-
+    }),
+  ]);
+  const topics = getAllTopicsData();
   return NextResponse.json({
     authenticated: true,
     user: {
@@ -59,7 +71,19 @@ export async function GET() {
     },
     unlockedBadgeCodes: user.badges.map((ub) => ub.badge.code),
     allBadges,
-    activities: user.activities,
+    stats: profileStats(now, daily, entries, topics),
+    activities: user.activities.map((activity) => {
+      const topic = topics.find((t) => t.slug === activity.topicSlug);
+      const name =
+        activity.actionType === "QUIZ_CORRECT"
+          ? undefined
+          : topic?.items.find((i) => i.id === activity.itemId)?.name;
+      return {
+        ...activity,
+        topicTitle: topic?.title ?? activity.topicSlug,
+        itemName: name,
+      };
+    }),
     challenges: challenges.map((ch) => ({
       id: ch.id,
       title: ch.title,

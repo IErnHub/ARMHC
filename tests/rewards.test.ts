@@ -1,3 +1,5 @@
+import { activityWindow, profileStats } from "../src/lib/profile-stats";
+import { getAllTopicsData } from "../src/lib/geo/topics-loader";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
@@ -191,3 +193,32 @@ test(
     );
   },
 );
+
+test("Profil yıl geçişinde UTC günlerini doldurur ve tekrarları tek sayar", () => {
+  const now = new Date("2027-01-01T02:30:00+03:00");
+  assert.equal(activityWindow(now).toISOString(), "2026-12-04T00:00:00.000Z");
+  const topics = getAllTopicsData();
+  const { slug, items, quizzes } = topics[0];
+  const item = {
+    topicSlug: slug,
+    itemId: items[0].id,
+    actionType: "EXPLORE_ITEM",
+  };
+  const quiz = {
+    topicSlug: slug,
+    itemId: quizzes[0].id,
+    actionType: "QUIZ_CORRECT",
+  };
+  const { days, progress } = profileStats(
+    now,
+    [{ day: "2026-12-31", xp: 20, count: 2 }],
+    [item, item, quiz, quiz, { ...quiz, itemId: null }],
+    topics,
+  );
+  assert.equal(days.length, 28);
+  assert.equal(days[26].xp, 0);
+  assert.equal(days[27].xp, 20);
+  assert.equal(progress[0].correct, 1);
+  assert.equal(progress[0].discovered, 1);
+  assert.equal(progress[1].correct, 0);
+});

@@ -1,6 +1,6 @@
 # ARMHC ortak proje notları
 
-[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. Sırada 5.6 öğrenci profili ve istatistikler var.
+[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. 5.6 öğrenci istatistikleri tamamlandı. Sırada 5.7 liderlik ve rozetler var.
 
 KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
@@ -39,3 +39,5 @@ MapWorkbench → src/app/actions/study.ts → src/lib/gamification.ts ve Prisma.
 Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs watch` son görevi gösterir ve yeni görevleri izler. İzleyici yalnızca bu projenin `node scripts/gemini.mjs review` ile başlatılan görevlerini gösterir. Görev, araç adları, yanıt ve sohbet kimliği bilgisayarda %LOCALAPPDATA%\ARMHC\Gemini\izleme.txt altında düz metin olarak saklanır. İzleyiciyi kapatmak incelemeyi durdurmaz. Gizli bilgileri incelemeye dahil etmeyin.
 
 - 28.12.2026 · 5.5 · Harita ve inceleme kartı src/lib/geo/models.ts geometrisini paylaşır. Gemini incelemesi sonrası açılar normalleştirildi, kartın çizimi ekran yenilemesine bağlandı. [Galeri](docs/modeller.png) ve [mobil örnek](docs/model-mobil.jpg). Derleme, lint ve üç birim testi geçti. Veritabanı testi atlandı.
+
+- 28.12.2026 · Gemini Neon Medium canlı incelemesiyle 5.6 tamamlandı. XP günleri UTC, takvim 28 gün, konu kapsamı tüm benzersiz geçerli kayıtlardan hesaplanır. Geçmişte yanlış yanıtlar saklanmadığı için doğruluk oranı gösterilmez. Beş test, derleme, lint ve 320/390/1440 px yerel giriş kontrolleri geçti.

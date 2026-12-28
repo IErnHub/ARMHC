@@ -234,3 +234,9 @@ Fiziki görünümde [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain
 Dokuz konudaki 292 öğe için [31 temsili model](docs/modeller.png) kullanılır. Aynı türdeki öğeler geometri paylaşır. Şekiller gerçek yapıların ölçülerini veya arazinin birebir görünümünü göstermez. Haritada bir öğeyi seçin, **İncele** kartını açın ve modeli sürgüyle veya ok tuşlarıyla döndürün. Dilsiz modda model yerine nötr nokta gösterilir.
 
 [Telefon görünümü](docs/model-mobil.jpg) · [Masaüstü görünümü](docs/model-masaustu.jpg)
+
+## Öğrenci profili
+
+Profilde son 28 günün XP ve etkinlikleri UTC günlerine göre dört haftalık dilimde gösterilir. Son 15 etkinlik listesi bu toplamı sınırlamaz. Konu yüzdeleri, her farklı harita öğesini ve doğru çözülen her farklı soruyu kayıtlı kimliklerine göre bir defa sayar. Soru kimliği bulunmayan eski etkinlikler XP geçmişinde kalır. Yanlış cevaplar kaydedilmediğinden yüzdeler konu kapsamını gösterir.
+
+Yerel test verileriyle [masaüstü](docs/profil-1440.jpg) ve [mobil](docs/profil-390.jpg) örnekleri. Test veritabanında rozet tanımları yoktu.

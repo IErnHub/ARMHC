@@ -1,5 +1,7 @@
 "use client";
 
+import { StudyOverview } from "./StudyOverview";
+import type { ProfileStats } from "@/lib/profile-stats";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useSessionStats } from "@/lib/client-storage";
@@ -13,6 +15,7 @@ import {
 
 interface DbProfileResponse {
   authenticated: boolean;
+  stats?: ProfileStats;
   user?: {
     name: string;
     email: string;
@@ -33,6 +36,8 @@ interface DbProfileResponse {
     id: string;
     actionType: string;
     topicSlug: string;
+    topicTitle: string;
+    itemName?: string;
     itemId: string | null;
     xpEarned: number;
     createdAt: string;
@@ -52,35 +57,56 @@ export default function ProfilePage() {
   const localStats = useSessionStats();
   const [dbProfile, setDbProfile] = useState<DbProfileResponse | null>(null);
 
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
-    fetch("/api/profile")
-      .then((r) => r.json())
+    const controller = new AbortController();
+    fetch("/api/profile", { signal: controller.signal, cache: "no-store" })
+      .then((r) => {
+        if (!r.ok) throw Error();
+        return r.json();
+      })
       .then((data: DbProfileResponse) => setDbProfile(data))
-      .catch(() => {});
+      .catch(() => {
+        if (!controller.signal.aborted) setFailed(true);
+      });
+    return () => controller.abort();
   }, []);
+  if (failed)
+    return (
+      <div role="alert" className="p-10 text-center">
+        Profil yüklenemedi.{" "}
+        <button onClick={() => location.reload()} className="underline">
+          Tekrar dene
+        </button>
+      </div>
+    );
+  if (!dbProfile)
+    return (
+      <p role="status" className="p-10 text-center">
+        Çalışmaların yükleniyor…
+      </p>
+    );
 
   const isAuthed = Boolean(dbProfile?.authenticated && dbProfile.user);
-  const totalXp = isAuthed
-    ? dbProfile!.user!.totalXp
-    : localStats.totalXp;
+  const totalXp = isAuthed ? dbProfile.user!.totalXp : localStats.totalXp;
   const streakDays = isAuthed
-    ? dbProfile!.user!.streakDays
+    ? dbProfile.user!.streakDays
     : localStats.streakDays;
   const level = isAuthed
-    ? dbProfile!.user!.level
+    ? dbProfile.user!.level
     : computeLevelProgress(localStats.totalXp);
   const unlockedCodes = isAuthed
-    ? dbProfile!.unlockedBadgeCodes ?? []
+    ? (dbProfile.unlockedBadgeCodes ?? [])
     : localStats.unlockedBadgeCodes;
-  const badgesList =
-    isAuthed && dbProfile?.allBadges?.length ? dbProfile.allBadges : BADGE_RULES;
+  const badgesList = isAuthed ? (dbProfile.allBadges ?? []) : BADGE_RULES;
 
   return (
-    <div className="mx-auto max-w-5xl space-y-6 px-4 py-6">
+    <div className="mx-auto max-w-6xl space-y-6 px-4 py-6 [overflow-wrap:anywhere]">
       {!isAuthed && (
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-xs text-amber-900 dark:text-amber-200">
           <span>
-            Şu an misafir oturumundaki ilerlemeyi görüyorsun. Puanlarının veritabanına kaydedilmesi için giriş yapabilirsin.
+            Şu an misafir oturumundaki ilerlemeyi görüyorsun. Puanlarının
+            veritabanına kaydedilmesi için giriş yapabilirsin.
           </span>
           <Link
             href="/giris"
@@ -98,11 +124,11 @@ export default function ProfilePage() {
               Seviye {level.level} • {level.title}
             </span>
             <h1 className="mt-2 text-2xl font-extrabold text-slate-900 dark:text-white">
-              {isAuthed ? dbProfile!.user!.name : "Oyuncu Profili & Başarımlar"}
+              {isAuthed ? dbProfile.user!.name : "Misafir profili"}
             </h1>
             <p className="text-xs text-slate-600 dark:text-slate-400">
               {isAuthed
-                ? `${dbProfile!.user!.email} • Rol: ${dbProfile!.user!.role} • `
+                ? `${dbProfile.user!.role === "ADMIN" ? "Yönetici" : "Öğrenci"} • `
                 : `Keşfedilen Bölge: ${localStats.discoveredRegions.length}/7 • `}
               Seri: 🔥 {streakDays} gün
             </p>
@@ -127,6 +153,22 @@ export default function ProfilePage() {
         </div>
       </section>
 
+      {isAuthed && dbProfile.stats && <StudyOverview stats={dbProfile.stats} />}
+      {!isAuthed && (
+        <section className="rounded-2xl bg-teal-950 p-6 text-white">
+          <h2 className="text-xl font-bold">Çalışmalarını takip et</h2>
+          <p className="my-3">
+            Haftalık XP grafiğin, çalışma takvimin ve konu ilerlemen giriş
+            yaptıktan sonra burada görünür.
+          </p>
+          <Link
+            className="inline-block rounded-xl bg-teal-300 px-4 py-3 font-bold text-teal-950"
+            href="/"
+          >
+            Haritayı aç →
+          </Link>
+        </section>
+      )}
       {isAuthed && dbProfile?.challenges && dbProfile.challenges.length > 0 && (
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
           <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">
@@ -136,7 +178,7 @@ export default function ProfilePage() {
             {dbProfile.challenges.map((ch) => {
               const pct = Math.min(
                 100,
-                Math.round((ch.progress / ch.targetCount) * 100)
+                Math.round((ch.progress / ch.targetCount) * 100),
               );
               return (
                 <div
@@ -243,7 +285,9 @@ export default function ProfilePage() {
                 >
                   <span>{rule.label}</span>
                   <span className="font-bold text-emerald-600 dark:text-emerald-400">
-                    +{rule.xp} XP
+                    {k === "CHALLENGE_COMPLETE"
+                      ? "Göreve göre"
+                      : "+" + rule.xp + " XP"}
                   </span>
                 </div>
               ))}
@@ -264,8 +308,18 @@ export default function ProfilePage() {
                 className="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2 dark:bg-slate-950"
               >
                 <span>
-                  <strong>{a.topicSlug}</strong> • {a.actionType}
-                  {a.itemId ? ` (${a.itemId})` : ""}
+                  <strong>{a.topicTitle}</strong> ·{" "}
+                  {ACTION_XP_RULES[a.actionType as keyof typeof ACTION_XP_RULES]
+                    ?.label ?? "Etkinlik"}
+                  {a.itemName && " · " + a.itemName}
+                  <time className="block opacity-75" dateTime={a.createdAt}>
+                    {new Date(a.createdAt).toLocaleString("tr-TR", {
+                      dateStyle: "medium",
+                      timeStyle: "short",
+                      timeZone: "UTC",
+                    })}{" "}
+                    UTC
+                  </time>
                 </span>
                 <span className="font-bold text-emerald-600 dark:text-emerald-400">
                   +{a.xpEarned} XP
