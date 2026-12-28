@@ -33,3 +33,7 @@ MapWorkbench → src/app/actions/study.ts → src/lib/gamification.ts ve Prisma.
 - 28.12.2026 · 5.3 · Atlas ana ekranı, konu seçici, katman paneli, detay kartı, mobil çıkış ve uyarlanabilir kamera. Gemini ikinci dokunuşun kamera konumunu bozabileceğini belirtti. İki parmakla yakınlaştırma eklendi. Test ortamında sunucu başlatılamadığı için derlenmiş HTML, CSS ve JavaScript Edge üzerinde çevrimdışı kontrol edildi. 390 px ekranda harita başlangıcı 244 px, 1024 px ekranda harita genişliği 981 px. Gerçek cihazda dokunma, hesap ve puan akışlarını ayrıca doğrula.
 
 - 28.12.2026 · 5.4 · Gemini ön incelemesinden sonra fizikî görünümde piksel başına derinlik kontrolü ve mobilde gruplama getirildi. Harita verisi public/turkiye-dem.bin içinde. Dokuz konu Edge üzerinde derleme çıktısı ile denendi. Dilsiz mod tekil işaretleri kullanır. Gerçek cihaz ve canlı oturum testleri ayrıca yapılmalı.
+
+## Gemini canlı izleme
+
+Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs watch` son görevi gösterir ve yeni görevleri izler. İzleyici yalnızca bu projenin `node scripts/gemini.mjs review` ile başlatılan görevlerini gösterir. Görev, araç adları, yanıt ve sohbet kimliği bilgisayarda %LOCALAPPDATA%\ARMHC\Gemini\izleme.txt altında düz metin olarak saklanır. İzleyiciyi kapatmak incelemeyi durdurmaz. Gizli bilgileri incelemeye dahil etmeyin.
