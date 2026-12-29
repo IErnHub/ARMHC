@@ -16,6 +16,19 @@ export const DEFAULT_CAMERA: CameraState = {
   panY: 0,
 };
 
+export function zoomAt(cam:CameraState,factor:number,x=0,y=0){
+ const zoom=Math.max(.55,Math.min(3.2,cam.zoom*factor));
+ const ratio=zoom/cam.zoom;
+ cam.panX+=(x-cam.panX)*(1-ratio);
+ cam.panY+=(y-cam.panY)*(1-ratio);
+ cam.zoom=zoom;
+}
+
+// A location shared by two activities represents both. The server still verifies the issued target.
+export function resolveTarget(hit:GeoItem,target:GeoItem){
+ return hit.lat===target.lat && hit.lon===target.lon ? target : null;
+}
+
 export interface ProjectedPoint {
   sx: number;
   sy: number;
@@ -128,6 +141,7 @@ export function renderTurkeyTopicMap(
     isDark,
   } = opts;
 
+  const hints:{sx:number;sy:number;label:string;dam:boolean}[]=[];
   const camera = fitCamera(inputCamera, geo, W, H);
   ctx.clearRect(0, 0, W, H);
 
@@ -229,10 +243,7 @@ export function renderTurkeyTopicMap(
 
         if (!blindQuizActive && camera.zoom >= 0.62) {
           const c = pts[0];
-          ctx.font = "700 9.5px system-ui, sans-serif";
-          ctx.fillStyle = isDark ? "#bae6fd" : "#0369a1";
-          ctx.textAlign = "center";
-          ctx.fillText(lk.name, c.sx + 10, c.sy + 4);
+          hints.push({...c,label:lk.name,dam:false});
         }
       });
     }
@@ -477,14 +488,7 @@ export function renderTurkeyTopicMap(
           ctx.lineWidth = 1.2;
           ctx.stroke();
 
-          ctx.font = "700 9.5px system-ui, sans-serif";
-          const label = `⚡ ${damName}`;
-          const tw = ctx.measureText(label).width;
-          ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
-          ctx.fillRect(dp.sx - tw / 2 - 4, dp.sy + 6, tw + 8, 14);
-          ctx.fillStyle = "#fde047";
-          ctx.textAlign = "center";
-          ctx.fillText(label, dp.sx, dp.sy + 16);
+          hints.unshift({...dp,label:"⚡ "+damName,dam:true});
         });
       }
 
@@ -528,14 +532,37 @@ export function renderTurkeyTopicMap(
     const anchor = projectGeo(it.lon,it.lat,W,H,camera);
     return {it,isSelected,itemColor,anchor,members:[it]};
   });
+  const anchorSize=(point:ProjectedPoint)=>Math.max(11,Math.min(24,point.scale*12));
   const visible: typeof markers = [];
   for (const marker of markers) {
     const {sx,sy}=marker.anchor;
     if (sx < -24 || sy < -24 || sx > W + 24 || sy > H + 24) continue;
-    const group = !blindQuizActive && !marker.isSelected && W<720 && visible.find(other=>
-      Math.hypot(other.anchor.sx-sx,other.anchor.sy-sy)<32);
+    const group = !blindQuizActive && !marker.isSelected && visible.find(other=>
+      Math.hypot(other.anchor.sx-sx,other.anchor.sy-sy)<Math.max(34,Math.min(52,anchorSize(marker.anchor)*2+4)));
     if(group)group.members.push(marker.it);
     else visible.push(marker);
+  }
+  // Keep the selected point at its geographic position. Move only conflicting neighbours.
+  if(!blindQuizActive){
+    const chosen=visible.find(i=>i.isSelected);
+    if(chosen){
+      const placed=[chosen];
+      for(const node of visible.filter(i=>!i.isSelected).sort((a,b)=>Math.hypot(b.anchor.sx-chosen.anchor.sx,b.anchor.sy-chosen.anchor.sy)-Math.hypot(a.anchor.sx-chosen.anchor.sx,a.anchor.sy-chosen.anchor.sy))){
+        const {sx,sy}=node.anchor;
+        const radius=(m:typeof node)=>m.members.length>1?14:anchorSize(m.anchor)+(m.isSelected?6:0);
+        const free=(x:number,y:number)=>placed.every(m=>Math.hypot(x-m.anchor.sx,y-m.anchor.sy)>=radius(m)+radius(node)+3);
+        if(!free(sx,sy)){
+          search: for(let r=12;r<=125;r+=8)for(let k=0;k<20;k++){
+            const x=sx+r*Math.cos(k*Math.PI/10),y=sy+r*Math.sin(k*Math.PI/10);
+            if(x<16||y<16||x>W-16||y>H-16||!free(x,y))continue;
+            ctx.save();ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(x,y);ctx.lineWidth=2;ctx.strokeStyle=isDark?"#fff":"#102c3c";ctx.stroke();ctx.restore();
+            node.anchor={...node.anchor,sx:x,sy:y};
+            break search;
+          }
+        }
+        placed.push(node);
+      }
+    }
   }
   visible.forEach(({it,isSelected,itemColor,anchor,members})=>{
     if(members.length>1){
@@ -558,7 +585,7 @@ export function renderTurkeyTopicMap(
       return;
     }
     const {sx,sy}=anchor;
-    const r=blindQuizActive ? 7 : Math.max(11, Math.min(24,anchor.scale*12)) + (isSelected?6:0);
+    const r=blindQuizActive ? 7 : anchorSize(anchor) + (isSelected?6:0);
     ctx.save();
     ctx.beginPath();
     ctx.arc(sx,sy,r,0,2*Math.PI);
@@ -605,34 +632,27 @@ export function renderTurkeyTopicMap(
   ];
 
   labelOrder.forEach(({ it, isSelected, lx, ly, color }) => {
-    if (!isSelected && placedBoxes.length >= Math.max(1, Math.floor(W * camera.zoom / 85))) return;
-    const shortName = it.name.split(" (")[0];
-    ctx.font =
-      (isSelected ? "800 11px" : "600 9.5px") + " system-ui, sans-serif";
+    if (!isSelected && placedBoxes.length >= Math.max(3, Math.floor(W / 85))) return;
+    let shortName = it.name.split(" (")[0];
+    ctx.font = (isSelected ? "800 12px" : "600 11px") + " system-ui, sans-serif";
+    while(shortName.length>3 && ctx.measureText(shortName).width>W-24)shortName=shortName.slice(0,-2)+"…";
     const tw = ctx.measureText(shortName).width;
-    if (isSelected && lx >= 0 && lx <= W) {
-      const margin = tw / 2 + 8;
-      lx = Math.max(margin, Math.min(W - margin, lx));
+    const originX=lx,originY=ly;
+    const node=hitNodes.find(n=>n.item.id===it.id)!;
+    const positions=[[lx,ly-3],[lx,node.sy+node.hitR+13],[lx+tw/2+node.hitR+8,node.sy+4],[lx-tw/2-node.hitR-8,node.sy+4]];
+    if(isSelected)for(let offset=18;offset<=120;offset+=18)positions.push([lx,ly-offset],[lx,node.sy+node.hitR+offset]);
+    let box:typeof placedBoxes[number]|undefined;
+    for(const [x,y] of positions){
+      lx=Math.max(tw/2+7,Math.min(W-tw/2-7,x));ly=y;
+      const b={x1:lx-tw/2-5,y1:ly-12,x2:lx+tw/2+5,y2:ly+4};
+      if(b.y1<1||b.y2>H-1||placedBoxes.some(a=>b.x1<a.x2+4&&b.x2>a.x1-4&&b.y1<a.y2+3&&b.y2>a.y1-3))continue;
+      if(hitNodes.some(n=>Math.hypot(Math.max(0,Math.abs(n.sx-lx)-tw/2-5),Math.max(0,Math.abs(n.sy-ly+4)-8))<n.hitR*.76+2))continue;
+      box=b;break;
     }
-    const box = {
-      x1: lx - tw / 2 - 5,
-      y1: ly - 12,
-      x2: lx + tw / 2 + 5,
-      y2: ly + 4,
-    };
-
-    if (box.x1 < 0 || box.x2 > W || box.y1 < 0 || box.y2 > H) return;
-    if (!isSelected) {
-      const collides = placedBoxes.some(
-        (b) =>
-          box.x1 < b.x2 + 4 &&
-          box.x2 > b.x1 - 4 &&
-          box.y1 < b.y2 + 3 &&
-          box.y2 > b.y1 - 3
-      );
-      if (collides) return;
+    if(!box)return;
+    if(Math.hypot(originX-lx,originY-ly)>12){
+      ctx.beginPath();ctx.moveTo(node.sx,node.sy);ctx.lineTo(lx,ly-4);ctx.strokeStyle=color;ctx.lineWidth=1;ctx.stroke();
     }
-
     placedBoxes.push(box);
 
     ctx.fillStyle = isSelected
@@ -648,5 +668,23 @@ export function renderTurkeyTopicMap(
     ctx.fillText(shortName, lx, ly);
   });
 
+  // Reference labels yield to study markers and their names.
+  if(showLabels) for(const {sx,sy,label,dam} of hints){
+    ctx.font="700 9.5px system-ui, sans-serif";
+    const half=ctx.measureText(label).width/2+4;
+    for(const y of [sy+17,sy-8,sy+32,sy-23]){
+      const box={x1:sx-half,x2:sx+half,y1:y-11,y2:y+4};
+      if(box.x1<0||box.x2>W||box.y1<0||box.y2>H)continue;
+      if(placedBoxes.some(a=>box.x1<a.x2+2&&box.x2>a.x1-2&&box.y1<a.y2+2&&box.y2>a.y1-2))continue;
+      if(hitNodes.some(n=>Math.hypot(Math.max(0,Math.abs(n.sx-sx)-half),Math.max(0,Math.abs(n.sy-y+4)-8))<n.hitR))continue;
+      placedBoxes.push(box);
+      ctx.fillStyle="rgba(15,23,42,.85)";
+      ctx.fillRect(box.x1,box.y1,half*2,15);
+      ctx.fillStyle=dam?"#fde047":"#bae6fd";
+      ctx.textAlign="center";
+      ctx.fillText(label,sx,y);
+      break;
+    }
+  }
   return hitNodes;
 }

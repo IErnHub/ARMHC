@@ -57,6 +57,7 @@ function load() {
       atlas.set(bytes);
       shade();
       ready = true;
+      window.dispatchEvent(new Event("atlas-terrain-ready"));
     })
     .catch(() => {
       /* Offline clients retain the seven-region model. */

@@ -128,7 +128,7 @@ export function AppNavbar() {
               </Link>
             );
           })}
-          {user && <button type="button" onClick={() => signOut({ callbackUrl: "/" })}>Çıkış</button>}
+          {user && <button className="min-h-11 rounded-lg border px-3 font-semibold" type="button" onClick={() => signOut({ callbackUrl: "/" })}>Çıkış</button>}
           {!user && (
             <>
               <Link

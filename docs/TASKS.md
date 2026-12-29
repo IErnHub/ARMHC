@@ -30,3 +30,5 @@ Kalan iş 05 ve canlı sürümde oturumlu kontrol. 06 yerel sonuçları için te
 - 29.12.2026 · Codex · Bölge kamerası, dokuz konu için ortak seçim paneli, göl suyu filtresi ve tarım simgeleri tamamlandı. Dokuz otomatik test ve üretim derlemesi geçti. Yerel Edge denemesinde 320 ve 1440 px genişlikte tüm konularda filtreleme, boş liste, sıfırlama ve seçim kontrol edildi.
 
 - 29.12.2026 · Kuşbakışı harita · Dokuz konu kuzey yukarıda olacak şekilde sabitlendi. Fare ve dokunma ile kaydırma, tekerlek, iki parmak, +/− ve sıfırlama Edge üzerinde doğrulandı. Bölgeye git menüsü yedi bölgeyi içeriyor. İnceleme kartındaki modeller korunuyor. 10 test geçti.
+
+- 29.12.2026 · 6.1 · Mobil işaret ve etiket çakışmaları, aynı konumdaki hedefler, ağ hatasında yanıt rengi, iki parmak odağı, yüksek piksel yoğunluğu, boş tablo ve yatay ekran düzenlendi. Edge simülasyonunda 9 konu × 6 boyut × 2 tema için başlangıçta çizilen daire ve etiket kutularında kesişme ölçülmedi. 11 test ve yerel demo geçti. Fiziksel cihaz kontrolü yapılmadı.

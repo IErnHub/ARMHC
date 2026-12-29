@@ -17,7 +17,7 @@ import {
 import {
   DEFAULT_CAMERA,
   renderTurkeyTopicMap,
-  regionCamera,
+  regionCamera, zoomAt, resolveTarget,
   type CameraState,
   type HitNode,
 } from "@/lib/geo/map-engine";
@@ -77,6 +77,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   // Map viewport
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const hitNodesRef = useRef<HitNode[]>([]);
+  const invalidate = useRef<() => void>(()=>{});
   const cameraRef = useRef<CameraState>({ ...DEFAULT_CAMERA });
   const dragStateRef = useRef({
     dragging: false,
@@ -200,6 +201,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       if (centerCamera) {
         if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
         cameraRef.current={...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
+        invalidate.current();
       }
 
       const exploreKey = `${new Date().toISOString().slice(0, 10)}:${topic.slug}:${item.id}`;
@@ -236,6 +238,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
   }, [filteredItems, topic, showToast]);
 
+  useEffect(()=>{
+    if(blindTarget && blindQuizActive && window.matchMedia("(max-height:500px) and (orientation:landscape)").matches){
+      canvasRef.current?.closest(".atlas-stage")?.scrollIntoView({block:"start"});
+    }
+  },[blindTarget,blindQuizActive]);
+
   const toggleBlindQuiz = () => {
     const next = !blindQuizActive;
     setBlindQuizActive(next);
@@ -250,6 +258,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const setCameraPreset = (preset: string) => {
     cameraRef.current=regionCamera(turkeyGeo,preset);
+    invalidate.current();
   };
 
   // Animation loop for Turkey Map Canvas
@@ -257,28 +266,41 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     if (viewMode !== "map") return;
     let rafId = 0;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const viewport=canvasRef.current?.parentElement;
+    if(!viewport)return;
+    const request=()=>{if(!rafId)rafId=requestAnimationFrame(loop)};
+    invalidate.current=request;
+    const observer=new ResizeObserver(request);
+    observer.observe(viewport);
+    reduced.addEventListener("change",request);
+    window.addEventListener("resize",request);
+    window.addEventListener("atlas-terrain-ready",request);
     let previous = "";
     let lastFrame = 0;
 
     const loop = (time: number) => {
-      rafId = window.requestAnimationFrame(loop);
+      rafId=0;
       const canvas = canvasRef.current;
       if (canvas && canvas.parentElement) {
         const rect = canvas.parentElement.getBoundingClientRect();
         const w = Math.max(1, Math.floor(rect.width));
         const h = Math.max(1, Math.floor(rect.height));
         const cam = cameraRef.current;
-        const moving = topic.slug === "akarsular" && !reduced.matches;
-        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.focus, terrainReady(), moving].join("/");
+        const moving = topic.slug === "akarsular" && !!selectedItem && !blindQuizActive && !reduced.matches;
+        if(moving)request();
+        const density=Math.min(2,window.devicePixelRatio||1);
+        const state = [w, h, density, cam.panX, cam.panY, cam.zoom, cam.focus, terrainReady(), moving].join("/");
         if (state === previous && (!moving || time - lastFrame < 32)) return;
         previous = state;
         lastFrame = time;
-        if (canvas.width !== w || canvas.height !== h) {
-          canvas.width = w;
-          canvas.height = h;
+        const pw=Math.round(w*density),ph=Math.round(h*density);
+        if (canvas.width !== pw || canvas.height !== ph) {
+          canvas.width = pw;
+          canvas.height = ph;
         }
         const ctx = canvas.getContext("2d");
         if (ctx) {
+          ctx.setTransform(pw/w,0,0,ph/h,0,0);
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
             items: filteredItems,
@@ -299,8 +321,15 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       }
     };
 
-    rafId = window.requestAnimationFrame(loop);
-    return () => window.cancelAnimationFrame(rafId);
+    request();
+    return () => {
+      observer.disconnect();
+      reduced.removeEventListener("change",request);
+      window.removeEventListener("resize",request);
+      window.removeEventListener("atlas-terrain-ready",request);
+      invalidate.current=()=>{};
+      window.cancelAnimationFrame(rafId);
+    };
   }, [
     viewMode,
     turkeyGeo,
@@ -343,10 +372,18 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     const st = dragStateRef.current;
     if (!touches.current.has(e.pointerId)) return;
     const before = pinchDistance();
+    const old=touches.current.get(e.pointerId)!;
     touches.current.set(e.pointerId,{x:e.clientX,y:e.clientY});
     if (before > 0) {
       const cam = cameraRef.current;
-      cam.zoom = Math.max(0.55, Math.min(3.2, cam.zoom * pinchDistance()/before));
+      const [a,b]=touches.current.values();
+      const rect=e.currentTarget.getBoundingClientRect();
+      const dx=(e.clientX-old.x)/2,dy=(e.clientY-old.y)/2;
+      const x=(a.x+b.x)/2-rect.left-rect.width/2-dx;
+      const y=(a.y+b.y)/2-rect.top-rect.height/2-dy;
+      zoomAt(cam,pinchDistance()/before,x,y);
+      cam.panX+=dx;cam.panY+=dy;
+      invalidate.current();
       return;
     }
     if (!st.dragging) return;
@@ -361,6 +398,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
     cameraRef.current.panX += dx;
     cameraRef.current.panY += dy;
+    invalidate.current();
   };
 
   const handleCanvasPointerUp = (e: React.PointerEvent<HTMLCanvasElement>) => {
@@ -400,10 +438,11 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
     if (blindQuizActive && !blindTarget) return;
     if (blindQuizActive && blindTarget) {
-      if (closest.item.id === blindTarget.id) {
-        setSelectedItem(closest.item);
+      const answer=resolveTarget(closest.item,blindTarget);
+      if (answer) {
+        setSelectedItem(answer);
         void triggerServerAction("BLIND_MAP_CORRECT", {
-          itemId: closest.item.id,
+          itemId: answer.id,
           round: round.current,
         });
         pickNextBlindTarget();
@@ -426,12 +465,9 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       if(event.ctrlKey||event.metaKey)return;
       event.preventDefault();
       const cam=cameraRef.current;
-      const zoom=Math.max(.55,Math.min(3.2,cam.zoom*(event.deltaY<0?1.1:1/1.1)));
-      const ratio=zoom/cam.zoom;
       const rect=canvas.getBoundingClientRect();
-      cam.panX+=(event.clientX-rect.left-rect.width/2-cam.panX)*(1-ratio);
-      cam.panY+=(event.clientY-rect.top-rect.height/2-cam.panY)*(1-ratio);
-      cam.zoom=zoom;
+      zoomAt(cam,event.deltaY<0?1.1:1/1.1,event.clientX-rect.left-rect.width/2,event.clientY-rect.top-rect.height/2);
+      invalidate.current();
     };
     canvas.addEventListener("wheel",wheel,{passive:false});
     return ()=>canvas.removeEventListener("wheel",wheel);
@@ -468,7 +504,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const changeFilters=(next:typeof criteria)=>{
     setCriteria(next);
-    setCameraPreset(next.region);
+    if(next.region!==criteria.region || (next.query==="" && next.category==="ALL" && next.water==="ALL"))setCameraPreset(next.region);
     if(blindQuizActive && (!blindTarget || !matchesItem(blindTarget,next.query,next.category,next.region,next.water))){
       requestNumber.current++;
       setBlindTarget(null);
@@ -562,7 +598,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       {toast && (
         <div
           key={toast.id} role="status"
-          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
+          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] atlas-notice pointer-events-none wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
             toast.tone === "badge"
               ? "border-amber-400 bg-amber-950/95 text-amber-100"
               : toast.tone === "error"
@@ -613,7 +649,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             </div>
             {/* Blind Quiz Banner */}
             {blindQuizActive && blindTarget && (
-              <div className="flex items-center justify-between gap-2 bg-amber-600 px-3 py-2 text-xs font-bold text-white">
+              <div className="atlas-target flex items-center justify-between gap-2 bg-amber-600 px-3 py-2 text-xs font-bold text-white">
                 <span>
                   🎯 DİLSİZ HARİTA HEDEFİ: <strong>{blindTarget.name}</strong>{" "}
                   ({blindTarget.locationText}) nerede? Haritada tıkla!
@@ -644,9 +680,9 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             </div>
               <p className="atlas-hint">Tek parmakla kaydır · İki parmakla yakınlaştır</p>
               <div className="atlas-zoom">
-                <button aria-label="Yakınlaştır" onClick={() => cameraRef.current.zoom = Math.min(3.2,cameraRef.current.zoom * 1.3)}>+</button>
+                <button aria-label="Yakınlaştır" onClick={() => {zoomAt(cameraRef.current,1.3);invalidate.current()}}>+</button>
                 <button aria-label="Haritayı sıfırla" onClick={() => setCameraPreset("default")}>⌖</button>
-                <button aria-label="Uzaklaştır" onClick={() => cameraRef.current.zoom = Math.max(0.55,cameraRef.current.zoom / 1.3)}>−</button>
+                <button aria-label="Uzaklaştır" onClick={() => {zoomAt(cameraRef.current,1/1.3);invalidate.current()}}>−</button>
               </div>
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
@@ -743,7 +779,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
               const isAnswer = idx === currentQuestion.answer;
               let btnClass =
                 "border-slate-200 bg-slate-50 text-slate-800 hover:border-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200";
-              if (quizSelectedOpt !== null) {
+              if (quizFeedback && quizSelectedOpt !== null) {
                 if (isAnswer) {
                   btnClass =
                     "border-emerald-500 bg-emerald-600/20 font-bold text-emerald-800 dark:text-emerald-200";
@@ -810,6 +846,10 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       {/* VIEW 3: SUMMARY TABLE */}
       {viewMode === "table" && (
         <section className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          {filteredItems.length!==topic.items.length&&<div className="flex items-center justify-between gap-2 p-3 text-sm">
+            <span>{filteredItems.length ? filteredItems.length+" sonuç" : "Sonuç bulunamadı"}</span>
+            <button className="font-semibold underline" onClick={()=>changeFilters({query:"",category:"ALL",region:"ALL",water:"ALL"})}>Filtreleri temizle</button>
+          </div>}
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
               <thead className="border-b border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-300">

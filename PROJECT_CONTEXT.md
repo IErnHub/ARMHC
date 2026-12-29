@@ -51,3 +51,5 @@ Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs wa
 - 29.12.2026 · Harita düzeltmeleri · Gemini Neon High incelemesi yapıldı. Bölge ve öğe seçimi aynı projeksiyonu kullanır. Dokuz konu MapCatalog bileşenini paylaşır. Dilsiz modda liste gizlenir, hedef filtre dışına çıkarsa tur kapanır. Su özelliği ve kategori seçenekleri veri dosyalarından gelir. Yeni kontroller tests/catalog.test.ts içinde.
 
 - 29.12.2026 · Kuşbakışı harita · Dokuz konu kuzey yukarıda olacak şekilde sabitlendi. Fare ve dokunma ile kaydırma, tekerlek, iki parmak, +/− ve sıfırlama Edge üzerinde doğrulandı. Bölgeye git menüsü yedi bölgeyi içeriyor. İnceleme kartındaki modeller korunuyor. 10 test geçti.
+
+- 29.12.2026 · 6.1 · Mobil işaret ve etiket çakışmaları, aynı konumdaki hedefler, ağ hatasında yanıt rengi, iki parmak odağı, yüksek piksel yoğunluğu, boş tablo ve yatay ekran düzenlendi. Edge simülasyonunda 9 konu × 6 boyut × 2 tema için başlangıçta çizilen daire ve etiket kutularında kesişme ölçülmedi. 11 test ve yerel demo geçti. Fiziksel cihaz kontrolü yapılmadı.

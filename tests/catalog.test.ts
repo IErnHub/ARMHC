@@ -7,7 +7,13 @@ import {
 } from "../src/lib/geo/topics-loader";
 import { matchesItem, itemSymbol, waterOf } from "../src/lib/geo/catalog";
 import { modelKind } from "../src/lib/geo/models";
-import { fitCamera, regionCamera, projectGeo } from "../src/lib/geo/map-engine";
+import {
+  resolveTarget,
+  zoomAt,
+  fitCamera,
+  regionCamera,
+  projectGeo,
+} from "../src/lib/geo/map-engine";
 
 test("Her konu ve kategoride Tümü ile tam listeye dönülür", () => {
   for (const { items } of getAllTopicsData()) {
@@ -79,4 +85,19 @@ test("Kuşbakışında kuzey yukarıda kalır, kaydırma ve zoom doğrusal çal�
   const zoomed = { ...base, zoom: base.zoom * 2 };
   const gap = point(32, 37, zoomed).sy - point(32, 41, zoomed).sy;
   assert(Math.abs(gap - 2 * (a.sy - b.sy)) < 0.01);
+});
+
+test("Aynı koordinattaki hedefler ve iki parmak odağı", () => {
+  const items = getTopicData("ekonomi").items;
+  const wheat = items.find((i) => i.id === "bugday")!,
+    cattle = items.find((i) => i.id === "sigir_manda")!;
+  assert.equal(resolveTarget(cattle, wheat), wheat);
+  assert.equal(resolveTarget(wheat, cattle), cattle);
+  assert.equal(resolveTarget(items[0], wheat), null);
+  const cam = regionCamera(TURKEY_GEO, "default");
+  cam.panX = 35;
+  cam.panY = -12;
+  zoomAt(cam, 2, -60, 15);
+  assert.equal(cam.panX + (-60 - 35) * 2, -60);
+  assert.equal(cam.panY + (15 + 12) * 2, 15);
 });

@@ -162,3 +162,19 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
 .catalog .catalog-list button[aria-pressed=true],.catalog-grid button[aria-pressed=true] {background:color-mix(in srgb,var(--accent) 14%,var(--surface));color:var(--ink);border-color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
 @media (pointer:coarse){.catalog input[type=search]{font-size:16px}}
 @media(min-width:1000px){.with-panel .atlas-viewport{height:clamp(360px,min(37vw,100svh - 304px),660px)}}
+
+@media(max-width:850px), (pointer:coarse){
+  .atlas-notice {top:6px;bottom:auto;right:8px;max-width:calc(100vw - 16px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+  body:has(.atlas-stage) header {position:static}
+  .atlas-tools {flex-wrap:nowrap;padding:4px 0}
+  .atlas-tools .atlas-tabs {width:auto}
+  .atlas-tabs button {padding-inline:8px}
+  .atlas-tools .atlas-score {display:none}
+  .atlas-hud {padding-top:0}
+  .atlas-target {padding-block:2px}
+  .atlas-hint {display:none}
+  .atlas-viewport {height:clamp(155px,calc(100svh - 180px),285px)}
+  .atlas-stage {scroll-margin-top:0}
+}
