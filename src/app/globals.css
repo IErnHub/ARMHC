@@ -178,3 +178,19 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
   .atlas-viewport {height:clamp(155px,calc(100svh - 180px),285px)}
   .atlas-stage {scroll-margin-top:0}
 }
+
+.production {
+  padding: 14px;
+  font-size: .85rem;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 14px;
+  overflow-wrap: anywhere;
+}
+.production button {
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  cursor: pointer;
+}
+.production button[aria-pressed=true] { background: #fde047; color: #132339; }
+.production .grid strong { display: block; font-size: 1rem; }

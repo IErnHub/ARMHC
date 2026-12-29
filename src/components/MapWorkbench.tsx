@@ -2,7 +2,7 @@
 
 import { terrainReady } from "@/lib/geo/terrain";
 import { MapCatalog } from "./MapCatalog";
-import { matchesItem } from "@/lib/geo/catalog";
+import { cleanSearch, matchesItem } from "@/lib/geo/catalog";
 import { useSyncExternalStore, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { recordStudyAction, startBlindRound, type StudyActionInput } from "@/app/actions/study";
 import {
@@ -190,6 +190,18 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const filteredItems=useMemo(()=>topic.items.filter(it=>matchesItem(it,criteria.query,criteria.category,criteria.region,criteria.water)),[criteria,topic.items]);
   const selectedItem=filteredItems.find(it=>it.id===chosen.id) ?? filteredItems[0];
 
+  const suggestedLeader = useCallback((item:GeoItem) => {
+    const q=cleanSearch(criteria.query);
+    return item.leaders?.find(v=>cleanSearch(v.metric).includes(q) || cleanSearch(v.city).includes(q)) ?? item.leaders?.[0];
+  },[criteria.query]);
+  const [measure,setMeasure] = useState({id:"", metric:""});
+  const leaders = blindQuizActive ? undefined : selectedItem?.leaders;
+  const leader = leaders?.find(v => measure.id===selectedItem.id && measure.metric===v.metric) ?? (leaders && suggestedLeader(selectedItem));
+  const focusLeader = useCallback((item:GeoItem, target:{lon:number;lat:number}) => {
+    cameraRef.current={...DEFAULT_CAMERA,zoom:1.25,focus:[(item.lon+target.lon)/2,(item.lat+target.lat)/2]};
+    invalidate.current();
+  },[]);
+
   const levelInfo = useMemo(
     () => computeLevelProgress(stats.totalXp),
     [stats.totalXp]
@@ -198,9 +210,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const selectItem = useCallback(
     (item: GeoItem, centerCamera = false) => {
       setSelectedItem(item);
+      setMeasure({id:item.id,metric:""});
+      const target=suggestedLeader(item);
+      if (target) focusLeader(item,target);
       if (centerCamera) {
         if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
-        cameraRef.current={...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
+        if (!item.leaders?.length) cameraRef.current={...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
         invalidate.current();
       }
 
@@ -212,7 +227,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
       }
     },
-    [topic.slug, triggerServerAction, filteredItems]
+    [topic.slug, triggerServerAction, filteredItems, focusLeader, suggestedLeader]
   );
 
   const round = useRef("");
@@ -304,6 +319,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
             items: filteredItems,
+            leader,
             selectedItem: blindQuizActive ? null : selectedItem ?? null,
             camera: cameraRef.current,
             animTick: moving ? time * 0.06 : 0,
@@ -336,6 +352,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     topic.slug,
     filteredItems,
     selectedItem,
+    leader,
     showRegions,
     usePhysColor,
     showHydroContext,
@@ -503,6 +520,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   };
 
   const changeFilters=(next:typeof criteria)=>{
+    if(next.query!==criteria.query) setMeasure({id:"",metric:""});
     setCriteria(next);
     if(next.region!==criteria.region || (next.query==="" && next.category==="ALL" && next.water==="ALL"))setCameraPreset(next.region);
     if(blindQuizActive && (!blindTarget || !matchesItem(blindTarget,next.query,next.category,next.region,next.water))){
@@ -687,6 +705,21 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
           {!filteredItems.length && <p className="p-3 text-sm">Eşleşme yok. Filtreleri değiştirerek haritayı güncelle.</p>}
+          {leader && leaders && selectedItem && <section className="production" aria-label="Üretim karşılaştırması">
+            <div className="flex flex-wrap items-center gap-2">
+              <strong>{leader.year}</strong>
+              {leaders.map(v => <button key={v.metric} aria-pressed={v===leader} onClick={()=>{
+                setMeasure({id:selectedItem.id,metric:v.metric});
+                focusLeader(selectedItem,v);
+              }}>{v.metric}</button>)}
+              <a className="ml-auto underline" href={leader.source} target="_blank" rel="noreferrer">İl kaynağı ↗</a>
+            </div>
+            <div className="mt-3 grid grid-cols-2 gap-2" aria-live="polite">
+              <div>İl birincisi<strong>{leader.city}</strong>{leader.value}</div>
+              <div>{leader.region ? <>Bölge birincisi<strong>{leader.region}</strong>{leader.regionalValue}</> : "Bölge sırası doğrulanmadı."}</div>
+            </div>
+            {leader.method && <p className="mt-2 text-xs opacity-80">{leader.method}</p>}
+          </section>}
           {!blindQuizActive && selectedItem && <details key={selectedItem.id} className="atlas-card">
             <summary>
               <ModelPreview topic={topic.slug} item={selectedItem} compact />
@@ -739,7 +772,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                     <div className="flex flex-wrap gap-1.5">
                       {selectedItem.links.map((lk) => (
                         <a
-                          key={lk.url}
+                          key={lk.title+lk.url}
                           href={lk.url}
                           target="_blank"
                           rel="noreferrer"

@@ -101,3 +101,24 @@ test("Aynı koordinattaki hedefler ve iki parmak odağı", () => {
   assert.equal(cam.panX + (-60 - 35) * 2, -60);
   assert.equal(cam.panY + (15 + 12) * 2, 15);
 });
+
+test("2025 il ve bölge liderleri ölçüte göre ayrılır", () => {
+  const items = getTopicData("ekonomi").items;
+  const rows = items.flatMap((i) => i.leaders ?? []);
+  assert.equal(items.filter((i) => i.leaders).length, 31);
+  assert.equal(rows.length, 51);
+  assert.equal(rows.filter((r) => r.region).length, 39);
+  for (const r of rows) {
+    assert.equal(r.year, 2025);
+    assert.ok(r.lon >= 26 && r.lon <= 45 && r.lat >= 36 && r.lat <= 42);
+    assert.equal(new URL(r.source).protocol, "https:");
+    assert.equal(Boolean(r.method && r.regionalValue), Boolean(r.region));
+  }
+  const find = (metric: string) => rows.find((r) => r.metric === metric);
+  assert.equal(find("Manda")?.city, "Samsun");
+  assert.equal(find("Toplam büyükbaş")?.city, "Konya");
+  assert.equal(find("Keçi toplamı")?.city, "Mersin");
+  assert.equal(find("Keçi toplamı")?.region, "Güneydoğu Anadolu");
+  assert.equal(find("Arı kolonisi")?.city, "Muğla");
+  assert.equal(find("Bal")?.city, "Ordu");
+});

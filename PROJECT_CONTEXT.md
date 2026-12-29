@@ -1,8 +1,10 @@
 # ARMHC ortak proje notları
 
+[2025 tarım ve hayvancılık verileri](docs/EKONOMI_2025.md) 31 kartta 51 ölçüt içeriyor. İl ve bölge liderleri bağımsızdır. Kesikli ok seçilen ölçütün il merkezini gösterir. Dilsiz modda bu ipuçları gizlenir.
+
 [5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. 5.6 öğrenci istatistikleri tamamlandı. 5.7 liderlik ve rozetler tamamlandı. 5.8 mobil kullanım ve animasyon düzenlemeleri tamamlandı. Yerel demo provası tamamlandı. Sırada teslim belgeleri ve final yönergesi kontrolü var.
 
-KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
+KPSS ve YKS öğrencileri dokuz coğrafya konusunu kuşbakışı harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
 ## Nereden başlamalı
 

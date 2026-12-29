@@ -39,6 +39,7 @@ export function matchesItem(
       it.badge,
       it.category,
       ...it.tags,
+      ...(it.leaders ?? []).flatMap((v) => [v.metric, v.city, v.region]),
       ...it.details.map((d) => d.value),
     ].some((v) => cleanSearch(v).includes(q))
   );

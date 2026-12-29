@@ -44,6 +44,7 @@ export interface HitNode {
 }
 
 export interface MapRenderOptions {
+  leader?: NonNullable<GeoItem["leaders"]>[number];
   topicSlug: GeoTopicSlug;
   items: GeoItem[];
   selectedItem: GeoItem | null;
@@ -626,6 +627,67 @@ export function renderTurkeyTopicMap(
 
   // Çakışma Önleyici Etiket Çizimi (Seçili öğe her zaman öncelikli)
   const placedBoxes: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  const arrowPath: {x:number;y:number}[]=[];
+  if (opts.leader && selectedItem && !blindQuizActive) {
+    const {city,lon,lat}=opts.leader;
+    const {sx:x,sy:y}=projectGeo(lon,lat,W,H,camera);
+    const origin=projectGeo(selectedItem.lon,selectedItem.lat,W,H,camera);
+    if(x>=0 && x<=W && y>=0 && y<=H){
+      ctx.save();
+      ctx.font="bold 12px Arial";
+      const label="1. "+city;
+      const half=ctx.measureText(label).width/2+10;
+      const cx=Math.max(half+2,Math.min(W-half-2,x));
+      const offsets=[-40,40,-68,68,-96,96];
+      const offset=offsets.find(d=>y+d>13 && y+d<H-13 && !hitNodes.some(n=>
+        Math.abs(n.sx-cx)<half+n.hitR && Math.abs(n.sy-y-d)<13+n.hitR
+      )) ?? (y>55?-40:40);
+      const cy=y+offset;
+      const nearby=Math.hypot(origin.sx-x,origin.sy-y)<45;
+      const ax=nearby?cx:origin.sx, ay=nearby?cy:origin.sy;
+      const angle=Math.atan2(y-ay,x-ax);
+      const length=Math.hypot(x-ax,y-ay);
+      // Keep text off the dashed guide, including its arrowhead.
+      for(let d=0;d<length;d+=6) arrowPath.push({x:x-d*Math.cos(angle),y:y-d*Math.sin(angle)});
+      ctx.save();
+      ctx.translate(x,y);
+      ctx.rotate(angle);
+      ctx.beginPath();
+      ctx.moveTo(-length+(nearby?10:15),0);
+      ctx.lineTo(-10,0);
+      ctx.strokeStyle="#0f172a";
+      ctx.lineWidth=5;
+      ctx.stroke();
+      ctx.strokeStyle="#fde047";
+      ctx.setLineDash([6,4]);
+      ctx.lineWidth=2.5;
+      ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.beginPath();
+      ctx.moveTo(-2,0);
+      ctx.lineTo(-13,6);
+      ctx.lineTo(-13,-6);
+      ctx.closePath();
+      ctx.strokeStyle="#0f172a";
+      ctx.stroke();
+      ctx.fillStyle="#fde047";
+      ctx.fill();
+      ctx.restore();
+      ctx.fillStyle="#0f172a";
+      ctx.beginPath();
+      ctx.roundRect(cx-half,cy-11,2*half,22,9);
+      ctx.fill();
+      ctx.strokeStyle="#fde047";
+      ctx.lineWidth=1.5;
+      ctx.stroke();
+      ctx.textAlign="center";
+      ctx.textBaseline="middle";
+      ctx.fillStyle="#fde047";
+      ctx.fillText(label,cx,cy);
+      ctx.restore();
+      placedBoxes.push({x1:cx-half,x2:cx+half,y1:cy-11,y2:cy+11});
+    }
+  }
   const labelOrder = [
     ...pendingLabels.filter((l) => l.isSelected),
     ...pendingLabels.filter((l) => !l.isSelected),
@@ -645,6 +707,7 @@ export function renderTurkeyTopicMap(
     for(const [x,y] of positions){
       lx=Math.max(tw/2+7,Math.min(W-tw/2-7,x));ly=y;
       const b={x1:lx-tw/2-5,y1:ly-12,x2:lx+tw/2+5,y2:ly+4};
+      if(arrowPath.some(p=>p.x>b.x1-4 && p.x<b.x2+4 && p.y>b.y1-4 && p.y<b.y2+4))continue;
       if(b.y1<1||b.y2>H-1||placedBoxes.some(a=>b.x1<a.x2+4&&b.x2>a.x1-4&&b.y1<a.y2+3&&b.y2>a.y1-3))continue;
       if(hitNodes.some(n=>Math.hypot(Math.max(0,Math.abs(n.sx-lx)-tw/2-5),Math.max(0,Math.abs(n.sy-ly+4)-8))<n.hitR*.76+2))continue;
       box=b;break;

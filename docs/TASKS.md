@@ -32,3 +32,5 @@ Kalan iş 05 ve canlı sürümde oturumlu kontrol. 06 yerel sonuçları için te
 - 29.12.2026 · Kuşbakışı harita · Dokuz konu kuzey yukarıda olacak şekilde sabitlendi. Fare ve dokunma ile kaydırma, tekerlek, iki parmak, +/− ve sıfırlama Edge üzerinde doğrulandı. Bölgeye git menüsü yedi bölgeyi içeriyor. İnceleme kartındaki modeller korunuyor. 10 test geçti.
 
 - 29.12.2026 · 6.1 · Mobil işaret ve etiket çakışmaları, aynı konumdaki hedefler, ağ hatasında yanıt rengi, iki parmak odağı, yüksek piksel yoğunluğu, boş tablo ve yatay ekran düzenlendi. Edge simülasyonunda 9 konu × 6 boyut × 2 tema için başlangıçta çizilen daire ve etiket kutularında kesişme ölçülmedi. 11 test ve yerel demo geçti. Fiziksel cihaz kontrolü yapılmadı.
+
+- 29.12.2026 · [Ekonomi haritası](EKONOMI_2025.md) · 51 ölçütte il ve 39 ölçütte bölge lideri eklendi. 12 bölge sırası için yeterli dağılım bulunamadı. 12 test, üretim derlemesi, ESLint ve yerel demo geçti. Edge üzerinde 320, 390 ve 1280 piksel genişliklerinde manda ve büyükbaş geçişi ile Dilsiz mod kontrol edildi.

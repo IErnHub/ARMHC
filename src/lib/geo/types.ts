@@ -37,7 +37,21 @@ export interface SecondaryPoint {
   lon: number;
 }
 
+export interface ProductionLeader {
+  year: number;
+  metric: string;
+  city: string;
+  lon: number;
+  lat: number;
+  value: string;
+  region: string;
+  regionalValue: string;
+  method: string;
+  source: string;
+}
+
 export interface GeoItem {
+  leaders?: ProductionLeader[];
   id: string;
   name: string;
   icon: string | null;

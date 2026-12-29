@@ -221,6 +221,26 @@ try {
   await p.getByText("Haftalık XP").filter({ visible: true }).waitFor();
   await p.getByText("Gezgin", { exact: true }).first().waitFor();
   console.log("profile recovery ok");
+  await go("/");
+  const production = p.locator(".production");
+  for (const [query, card, city] of [
+    ["keçi", "Küçükbaş", "Mersin"],
+    ["manda", "Büyükbaş", "Samsun"],
+  ]) {
+    await button("Filtreler").tap();
+    await p.getByLabel("Haritada ara").fill(query);
+    await p
+      .locator(".catalog-list button:visible")
+      .filter({ hasText: card })
+      .first()
+      .tap();
+    await production.getByText(city, { exact: true }).waitFor();
+  }
+  await button("Toplam büyükbaş").tap();
+  await production.getByText("Konya", { exact: true }).waitFor();
+  await button("Dilsiz").tap();
+  await production.waitFor({ state: "hidden" });
+  console.log("mobile production metrics ok");
   await role("ADMIN");
   await go("/yonetici");
   await button("Sil").first().click();
