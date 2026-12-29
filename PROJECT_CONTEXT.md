@@ -63,3 +63,5 @@ Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs wa
 Dokuz konuda 445 kayıt var. Haritadan veya listeden seçim yapıldığında haritada tek kayıt ve varsa o kayda ait merkezler gösterilir. Tümü aramayı, seçimi ve filtreleri temizler. Dilsiz mod, filtrelenmiş aday havuzunu kullanır. Bağımsız kayıtlar ayrılırken önceki kimlik birincil kayıtta tutuldu. Eski keşifler otomatik olarak diğerlerine dağıtılmaz.
 
 Fiziki konumlar eğitim amaçlı yaklaşık noktalardır. Akarsuların çizgileri şematiktir. Geniş alanların sınırını veya işletmelerin kesin konumunu göstermezler. Karşılaştırma için [Harita Genel Müdürlüğü Türkiye Fiziki Haritası](https://www.harita.gov.tr/uploads/files/products/turkiye-fiziki-haritasi-1721.pdf) kullanılabilir.
+
+- [Madenlerde il etiketleri ve kaynaklar](docs/MADENLER.md) · İki haritada yedi madenin il eşleşmesi doğrulandı. Krom, bor, demir, Oltu taşı ve trona örnekleri Edge mobil görünümünde kontrol edildi.

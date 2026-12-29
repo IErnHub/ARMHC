@@ -1,6 +1,7 @@
 "use client";
 
 import { terrainReady } from "@/lib/geo/terrain";
+import { mineralName, province, relatedCenters } from "@/lib/geo/centers";
 import { MapCatalog } from "./MapCatalog";
 import { cleanSearch, matchesItem } from "@/lib/geo/catalog";
 import { useSyncExternalStore, useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -195,6 +196,10 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   },[criteria,topic.items]);
   const selectedItem=blindQuizActive ? undefined : filteredItems.find(it=>it.id===chosen?.id);
 
+  const mineral = selectedItem && mineralName(topic.slug, selectedItem);
+  const otherSites = selectedItem && mineral && showArcs
+    ? relatedCenters(topic.slug,selectedItem,topic.items) : [];
+
   const suggestedLeader = useCallback((item:GeoItem) => {
     const q=cleanSearch(criteria.query);
     return item.leaders?.find(v=>cleanSearch(v.metric).includes(q) || cleanSearch(v.city).includes(q)) ?? item.leaders?.[0];
@@ -220,7 +225,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       if (target) focusLeader(item,target);
       if (centerCamera) {
         if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
-        if (!item.leaders?.length) cameraRef.current=topic.slug==="madenler" ? {...DEFAULT_CAMERA} : {...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
+        if (!item.leaders?.length) cameraRef.current=mineralName(topic.slug,item) ? {...DEFAULT_CAMERA} : {...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
         invalidate.current();
       }
 
@@ -699,8 +704,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
           {!filteredItems.length && <p className="p-3 text-sm">Eşleşme yok. Filtreleri değiştirerek haritayı güncelle.</p>}
-          {!blindQuizActive && showArcs && selectedItem && (selectedItem.category==="Demir" || selectedItem.id==="demir_bakir") &&
-            <p className="px-3 py-2 text-sm">Demir · Oklar diğer yatakları gösterir. Divriği (Sivas), Hekimhan (Malatya), Feke (Adana), Yahyalı (Kayseri), Eymir (Balıkesir), Torbalı (İzmir) ve Çamdağı (Sakarya).</p>}
+          {mineral && selectedItem && (
+            <section className="production" aria-label="Maden yatakları">
+              <strong>{mineral} · {province(selectedItem)}</strong>
+              {otherSites.length>0 && <p className="mt-1">Diğer yatak örnekleri · {otherSites.map(site=>site.name).join(", ")}</p>}
+            </section>
+          )}
           {leader && leaders && selectedItem && <section className="production" aria-label="Üretim karşılaştırması">
             <div className="flex flex-wrap items-center gap-2">
               <strong>{leader.year}</strong>

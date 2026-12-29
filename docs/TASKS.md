@@ -38,3 +38,5 @@ Kalan iş 05 ve canlı sürümde oturumlu kontrol. 06 yerel sonuçları için te
 - Harita sembolleri ayrı seçilir. Turkuaz oklar ilişkili merkezleri, sarı ok il birincisini gösterir. Tek koordinatta birleştirilmiş iller ve ürünü belirsiz listeler otomatik eşlenmez. 9 konuda 3 ekran genişliğinde sembol sayısı ve çakışma, ayrıca Sivas–Malatya seçimi Edge’de doğrulandı. 13 test, derleme, ESLint ve demo geçti.
 
 - Dokuz haritadaki birleşik kayıtlar ayrıldı. 445 kayıt, 27 ekran kontrolü ve dokuz dokunma/sıfırlama senaryosu denetlendi. Manda ve Mandalina ayrımı için tam ad önceliği eklendi. 15 test, yerel demo, ESLint ve üretim derlemesi geçti. Fiziksel cihazlarda ve her koordinat için sahada doğrulama yapılmadı.
+
+- [Madenlerde il etiketleri ve kaynaklar](MADENLER.md) · İki haritada yedi madenin il eşleşmesi doğrulandı. Krom, bor, demir, Oltu taşı ve trona örnekleri Edge mobil görünümünde kontrol edildi.

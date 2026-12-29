@@ -1,4 +1,4 @@
-import {relatedCenters} from "./centers";
+import {mineralName,province,relatedCenters} from "./centers";
 import {itemSymbol} from "./catalog";
 import {modelImage, modelKind} from "./models";
 import {drawTerrain} from "./terrain";
@@ -596,6 +596,27 @@ export function renderTurkeyTopicMap(
   // Çakışma Önleyici Etiket Çizimi (Seçili öğe her zaman öncelikli)
   const placedBoxes: { x1: number; y1: number; x2: number; y2: number }[] = [];
   const arrowPath: {x:number;y:number}[]=[];
+  const mineral=selectedItem && mineralName(topicSlug,selectedItem);
+  if (mineral && selectedItem && !blindQuizActive && showLabels) {
+    const {sx,sy}=projectGeo(selectedItem.lon,selectedItem.lat,W,H,camera);
+    const city=province(selectedItem);
+    ctx.save();
+    ctx.font="bold 12px Arial";
+    const half=ctx.measureText(city).width/2+10;
+    const x=Math.max(half+2,Math.min(W-half-2,sx));
+    const shift=[-42,42,-68,68].find(d=>sy+d>13 && sy+d<H-13 &&
+      destinations.every(t=>Math.abs(t.x-x)>half+5 || Math.abs(t.y-sy-d)>16));
+    if(shift!==undefined && sx>=0 && sx<=W && sy>=0 && sy<=H){
+      const y=sy+shift;
+      ctx.beginPath();ctx.roundRect(x-half,y-11,2*half,22,9);
+      ctx.fillStyle="#0f172a";ctx.fill();
+      ctx.strokeStyle="#fde047";ctx.lineWidth=1.5;ctx.stroke();
+      ctx.textAlign="center";ctx.textBaseline="middle";
+      ctx.fillStyle="#fde047";ctx.fillText(city,x,y);
+      placedBoxes.push({x1:x-half,x2:x+half,y1:y-11,y2:y+11});
+    }
+    ctx.restore();
+  }
   if (opts.leader && selectedItem && !blindQuizActive) {
     const {city,lon,lat}=opts.leader;
     const {sx:x,sy:y}=projectGeo(lon,lat,W,H,camera);
@@ -691,7 +712,7 @@ export function renderTurkeyTopicMap(
     if (!isSelected && placedBoxes.length >= Math.max(3, Math.floor(W / 85))) return;
     if(destinations.some(d=>d.id===it.id))return;
     let shortName = it.name.split(" (")[0];
-    if(isSelected && topicSlug==="madenler" && destinations.length)shortName=it.category+" · "+it.locationText.split(" (")[0];
+    if(isSelected && mineral)shortName=mineral;
     ctx.font = (isSelected ? "800 12px" : "600 11px") + " system-ui, sans-serif";
     while(shortName.length>3 && ctx.measureText(shortName).width>W-24)shortName=shortName.slice(0,-2)+"…";
     const tw = ctx.measureText(shortName).width;
