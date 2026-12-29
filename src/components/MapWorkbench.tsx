@@ -1,5 +1,6 @@
 "use client";
 
+import { terrainReady } from "@/lib/geo/terrain";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { recordStudyAction, startBlindRound, type StudyActionInput } from "@/app/actions/study";
 import {
@@ -305,15 +306,23 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   useEffect(() => {
     if (viewMode !== "map3d") return;
     let rafId = 0;
-    let tick = 0;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let previous = "";
+    let lastFrame = 0;
 
-    const loop = () => {
-      tick += 1;
+    const loop = (time: number) => {
+      rafId = window.requestAnimationFrame(loop);
       const canvas = canvasRef.current;
       if (canvas && canvas.parentElement) {
         const rect = canvas.parentElement.getBoundingClientRect();
         const w = Math.max(1, Math.floor(rect.width));
         const h = Math.max(1, Math.floor(rect.height));
+        const cam = cameraRef.current;
+        const moving = topic.slug === "akarsular" && !reduced.matches;
+        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.yaw, cam.pitch, cam.elevExaggeration, terrainReady(), moving].join("/");
+        if (state === previous && (!moving || time - lastFrame < 32)) return;
+        previous = state;
+        lastFrame = time;
         if (canvas.width !== w || canvas.height !== h) {
           canvas.width = w;
           canvas.height = h;
@@ -325,7 +334,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             items: filteredItems,
             selectedItem,
             camera: cameraRef.current,
-            animTick: tick,
+            animTick: moving ? time * 0.06 : 0,
             showRegions,
             usePhysColor,
             showHydroContext,
@@ -338,7 +347,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           });
         }
       }
-      rafId = window.requestAnimationFrame(loop);
     };
 
     rafId = window.requestAnimationFrame(loop);
@@ -395,7 +403,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     if (!st.dragging) return;
     const dx = e.clientX - st.lastX;
     const dy = e.clientY - st.lastY;
-    if (Math.abs(dx) > 3 || Math.abs(dy) > 3) {
+    if (!st.moved) {
+      if (Math.hypot(dx, dy) <= (e.pointerType === "touch" ? 7 : 3)) return;
       st.moved = true;
     }
     st.lastX = e.clientX;
@@ -418,8 +427,15 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const handleCanvasPointerUp = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const st = dragStateRef.current;
-    touches.current.delete(e.pointerId);
-    const wasClick = st.dragging && !st.moved;
+    if (!touches.current.delete(e.pointerId)) return;
+    if (touches.current.size === 1) {
+      // Continue a pinch with one finger without selecting a point on release.
+      const [remaining] = touches.current.values();
+      Object.assign(st, { dragging: true, moved: true, lastX: remaining.x, lastY: remaining.y });
+      return;
+    }
+    const wasClick = e.type === "pointerup" && st.dragging && !st.moved &&
+      Math.hypot(e.clientX - st.lastX, e.clientY - st.lastY) <= (e.pointerType === "touch" ? 7 : 3);
     st.dragging = false;
 
     if (!wasClick || !canvasRef.current) return;
@@ -773,7 +789,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 onPointerDown={handleCanvasPointerDown}
                 onPointerMove={handleCanvasPointerMove}
                 onPointerUp={handleCanvasPointerUp}
-                onPointerCancel={e => {touches.current.delete(e.pointerId);dragStateRef.current.dragging = false;}}
+                onPointerCancel={handleCanvasPointerUp}
+                onLostPointerCapture={handleCanvasPointerUp}
                 aria-label="Türkiye haritası"
                 onWheel={handleCanvasWheel}
                 onContextMenu={(e) => e.preventDefault()}
@@ -781,10 +798,11 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
               />
 
             </div>
+              <p className="atlas-hint">Tek parmakla {dragMode === "pan" ? "kaydır" : "döndür"} · İki parmakla yakınlaştır</p>
               <div className="atlas-zoom">
                 <button aria-label="Yakınlaştır" onClick={() => cameraRef.current.zoom = Math.min(3.2,cameraRef.current.zoom * 1.3)}>+</button>
                 <button aria-label="Haritayı sıfırla" onClick={() => setCameraPreset("default")}>⌖</button>
-                <button aria-label="Uzaklaştır" onClick={() => cameraRef.current.zoom = Math.max(0.65,cameraRef.current.zoom / 1.3)}>−</button>
+                <button aria-label="Uzaklaştır" onClick={() => cameraRef.current.zoom = Math.max(0.55,cameraRef.current.zoom / 1.3)}>−</button>
               </div>
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>

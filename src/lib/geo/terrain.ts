@@ -13,6 +13,7 @@ const width = 1024,
 const atlas = new Uint8Array(width * height);
 let ready = false,
   loading = false;
+export const terrainReady = () => ready;
 let layer: HTMLCanvasElement | undefined;
 let lastKey = "";
 const colors = new Uint8ClampedArray(width * height * 3);

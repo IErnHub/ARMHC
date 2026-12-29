@@ -24,3 +24,5 @@ Kalan işler 05 ve 06. Açık oturumda rol değişimini, yönetici formlarını,
 5.6 · Codex · Haftalık XP, 28 günlük takvim ve konu ilerlemesi tamamlandı. Yerel oturum ve misafir profili Edge üzerinde denendi.
 
 5.7 · Codex · Kürsü, kişisel sıra, rozet ilerlemesi ve seviye bildirimleri tamamlandı. Gerçek telefonda kontrol bekliyor.
+
+- 29.12.2026 · 5.8 · Codex · Gemini Medium incelemesi sonrası haritada yavaş sürükleme, yakınlaştırmadan kaydırmaya geçiş, mobil filtre paneli ve azaltılmış hareket desteği güncellendi. Edge dokunma simülasyonunda 320/390/844/1440 px sekme ve panel kontrolü, 390 px iki parmak testi ve akarsu hareket kontrolü geçti. Beş test, derleme ve lint başarılı. Gerçek telefon ve dilsiz harita puan akışı için 06 kapsamındaki kontroller sürüyor.

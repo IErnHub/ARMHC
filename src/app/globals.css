@@ -108,3 +108,31 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
   }
   .award-toast { animation: award-arrive .45s ease-out; }
 }
+
+.atlas-hint {display:none}
+.atlas-dialog {overscroll-behavior:contain;overflow-y:auto}
+.atlas-dialog > div:first-child {
+  position:sticky;top:-20px;z-index:1;background:var(--surface);
+  margin:-20px -20px 0;padding:8px 20px;border-bottom:1px solid var(--line);
+}
+.atlas-dialog > div:first-child button {min-width:56px;color:var(--accent);font-weight:700}
+.atlas-shell :focus-visible {outline:2px solid var(--accent);outline-offset:2px}
+@media (pointer:coarse) {
+  .atlas-hint {display:block;text-align:center;font-size:12px;padding:4px 8px 10px}
+  .atlas-dialog label {min-height:44px}
+  .atlas-dialog input[type=text] {font-size:16px}
+}
+@media (max-width:600px) {
+  .atlas-dialog {width:100%;max-width:none;margin:auto 0 0;border-radius:20px 20px 0 0;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes atlas-enter {
+    from {opacity:0;transform:translateY(10px)}
+    to {opacity:1;transform:none}
+  }
+  .atlas-dialog[open],.atlas-card[open] > div,.atlas-stage {animation:atlas-enter .18s ease-out}
+  .atlas-tabs button,.atlas-zoom button {transition:background-color .15s,color .15s}
+}
+@media (prefers-reduced-motion:reduce) {
+  .atlas-shell * {transition:none}
+}
