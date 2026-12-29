@@ -224,8 +224,12 @@ try {
   await go("/");
   const production = p.locator(".production");
   for (const [query, card, city] of [
-    ["keçi", "Küçükbaş", "Mersin"],
-    ["manda", "Büyükbaş", "Samsun"],
+    ["keçi", "Keçi", "Mersin"],
+    ["manda", "Manda", "Samsun"],
+    ["büyükbaş", "Toplam büyükbaş", "Konya"],
+    ["anason", "Anason", "Konya"],
+    ["aspir", "Aspir", "Kayseri"],
+    ["tütün", "Tütün", "Denizli"],
   ]) {
     await button("Filtreler").tap();
     await p.getByLabel("Haritada ara").fill(query);
@@ -235,9 +239,9 @@ try {
       .first()
       .tap();
     await production.getByText(city, { exact: true }).waitFor();
+    await p.locator(".atlas-hud").getByText("Tümü", { exact: true }).tap();
+    await production.waitFor({ state: "hidden" });
   }
-  await button("Toplam büyükbaş").tap();
-  await production.getByText("Konya", { exact: true }).waitFor();
   await button("Dilsiz").tap();
   await production.waitFor({ state: "hidden" });
   console.log("mobile production metrics ok");

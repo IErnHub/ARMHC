@@ -106,7 +106,7 @@ test("Aynı koordinattaki hedefler ve iki parmak odağı", () => {
 test("2025 il ve bölge liderleri ölçüte göre ayrılır", () => {
   const items = getTopicData("ekonomi").items;
   const rows = items.flatMap((i) => i.leaders ?? []);
-  assert.equal(items.filter((i) => i.leaders).length, 31);
+  assert.equal(items.filter((i) => i.leaders).length, 50);
   assert.equal(rows.length, 51);
   assert.equal(rows.filter((r) => r.region).length, 39);
   for (const r of rows) {
@@ -139,5 +139,23 @@ test("Demir okları diğer yatakları gösterir ve fabrikalara gitmez", () => {
     );
     if (item.id === "demir_divrigi")
       assert.ok(links.some((c) => c.name === "Malatya"));
+  }
+});
+
+test("Ekonomi kartında her ölçüt kendi ilinde ve ayrı aranabilir", () => {
+  const items = getTopicData("ekonomi").items;
+  for (const item of items)
+    for (const row of item.leaders ?? []) {
+      assert.equal(item.lon, row.lon, item.name);
+      assert.equal(item.lat, row.lat, item.name);
+    }
+  for (const [name, city] of [
+    ["Anason", "Konya"],
+    ["Aspir", "Kayseri"],
+    ["Manda", "Samsun"],
+    ["Patates", "Kayseri"],
+  ]) {
+    const result = items.find((i) => i.name === name);
+    assert.equal(result?.locationText, city);
   }
 });
