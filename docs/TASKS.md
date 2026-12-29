@@ -26,3 +26,5 @@ Kalan iş 05 ve canlı sürümde oturumlu kontrol. 06 yerel sonuçları için te
 5.7 · Codex · Kürsü, kişisel sıra, rozet ilerlemesi ve seviye bildirimleri tamamlandı. Gerçek telefonda kontrol bekliyor.
 
 - 29.12.2026 · 5.8 · Codex · Gemini Medium incelemesi sonrası haritada yavaş sürükleme, yakınlaştırmadan kaydırmaya geçiş, mobil filtre paneli ve azaltılmış hareket desteği güncellendi. Edge dokunma simülasyonunda 320/390/844/1440 px sekme ve panel kontrolü, 390 px iki parmak testi ve akarsu hareket kontrolü geçti. Beş test, derleme ve lint başarılı. Gerçek telefon ve dilsiz harita puan akışı için 06 kapsamındaki kontroller sürüyor.
+
+- 29.12.2026 · Codex · Bölge kamerası, dokuz konu için ortak seçim paneli, göl suyu filtresi ve tarım simgeleri tamamlandı. Dokuz otomatik test ve üretim derlemesi geçti. Yerel Edge denemesinde 320 ve 1440 px genişlikte tüm konularda filtreleme, boş liste, sıfırlama ve seçim kontrol edildi.

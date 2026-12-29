@@ -252,3 +252,11 @@ Profilde otomatik rozetlerin ilerlemesi ödül kurallarıyla aynı sayaçlardan 
 Oturumlar için her ortamda ayrı, rastgele bir `AUTH_SECRET` tanımlayın. Sabit bir yedek anahtar yoktur.
 
 `npm run test:demo` için Edge ve yalnızca test amaçlı, migration uygulanmış, seed çalıştırılmamış boş PostgreSQL veritabanı gerekir. Test terminalinde `ARMHC_TEST_DB` ve `DATABASE_URL` değişkenlerini aynı yerel test adresine (127.0.0.1) ayarlayın. `npm run build` ardından `npm run test:demo` çalıştırın. Test geçici bir sunucu başlatır, tarayıcı üzerinden kullanıcı, rozet ve görev oluşturur ve sonunda test kayıtlarını temizler. `npm test` aynı ortamda veritabanı testini de çalıştırır.
+
+### Haritayla çalışma
+
+Masaüstünde sol panelden, dar ekranlarda **Filtreler** düğmesinden aramayı açın. Ad, il veya bölge arayabilir, listeden bir öğeye basarak haritayı o konuma taşıyabilirsiniz. Örneğin **Dağlar → Kırık** yalnızca kırık dağları, **Göller → Tektonik → Tuzlu** her iki koşula da uyan gölleri gösterir. Akarsuları havzaya göre gruplandırabilirsiniz.
+
+**Tümü** ilgili filtreyi kaldırır. **Temizle** aramayı ve tüm filtreleri sıfırlar. Dilsiz moda geçmeden önce çalışmak istediğiniz grubu seçin. Tur sırasında hedefi dışarıda bırakan bir filtre seçerseniz tur kapanır.
+
+[Akdeniz kamerası](docs/atlas-akdenizIc.jpg) · [Karadeniz kamerası](docs/atlas-karadeniz.jpg) · [Göl filtreleri](docs/atlas-lakes.jpg) · [Akarsu seçimi](docs/atlas-river.jpg) · [Mobil panel](docs/atlas-phone.jpg)

@@ -1,3 +1,4 @@
+import {itemSymbol} from "./catalog";
 import {modelImage, modelKind} from "./models";
 import {drawTerrain,elevation} from "./terrain";
 import type { GeoItem, GeoTopicSlug, RegionGeo, TurkeyGeoData } from "./types";
@@ -9,6 +10,7 @@ export interface CameraState {
   panX: number;
   panY: number;
   elevExaggeration: number;
+  focus?: [number,number,number];
 }
 
 export const DEFAULT_CAMERA: CameraState = {
@@ -132,7 +134,13 @@ function isItemInRegion(item: GeoItem | null, reg: RegionGeo): boolean {
 }
 
 // Fit the rotated silhouette before applying the user's own zoom and pan.
-function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, height:number) {
+export function regionCamera(geo:TurkeyGeoData, preset:string, elevExaggeration:number):CameraState{
+ const names:Record<string,string>={marmaraEge:"Marmara",akdenizIc:"Akdeniz",karadeniz:"Karadeniz",gapDogu:"Doğu Anadolu"};
+ const region=geo.regions.find(r=>r.id===(names[preset]??preset));
+ return {...DEFAULT_CAMERA,elevExaggeration,pitch:preset==="top"?1.5:DEFAULT_CAMERA.pitch,
+      ...(region?{zoom:1.65,focus:[region.labelLon,region.labelLat,region.elev] as [number,number,number]}:{})};
+}
+export function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, height:number) {
   const base={...cam,zoom:1,panX:0,panY:0};
   let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
   for (const region of geo.regions) for (const polygon of region.polygons) {
@@ -148,6 +156,10 @@ function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, height:numb
   }
   const fit=Math.min(width/(right-left),height/(bottom-top))*0.91;
   const zoom=fit * cam.zoom / DEFAULT_CAMERA.zoom;
+  if (cam.focus) {
+    const target = projectGeo(...cam.focus,width,height,{...base,zoom});
+    return {...cam,zoom,panX:cam.panX+width/2-target.sx,panY:cam.panY+height/2-target.sy};
+  }
   return {...cam,zoom,panX:cam.panX-(left+right)*zoom/2,panY:cam.panY-(top+bottom)*zoom/2};
 }
 
@@ -224,7 +236,7 @@ export function renderTurkeyTopicMap(
   const relief = usePhysColor && !showRegions && drawTerrain(ctx,W,H,camera,projectGeo);
   if (!relief) geo.regions.forEach((reg) => {
     const isFocused =
-      activeRegionFilter === reg.id || isItemInRegion(selectedItem, reg);
+      activeRegionFilter === "ALL" ? isItemInRegion(selectedItem, reg) : activeRegionFilter === reg.id;
     const regElev = usePhysColor ? reg.elev : reg.elev * 0.65 + 150;
 
     reg.polygons.forEach((poly) => {
@@ -619,7 +631,7 @@ export function renderTurkeyTopicMap(
   for (const marker of markers) {
     const {sx,sy}=marker.anchor;
     if (sx < -24 || sy < -24 || sx > W + 24 || sy > H + 24) continue;
-    const group = !blindQuizActive && W<720 && visible.find(other=>
+    const group = !blindQuizActive && !marker.isSelected && W<720 && visible.find(other=>
       Math.hypot(other.anchor.sx-sx,other.anchor.sy-sy)<32);
     if(group)group.members.push(marker.it);
     else visible.push(marker);
@@ -651,10 +663,15 @@ export function renderTurkeyTopicMap(
     ctx.arc(sx,sy,r,0,2*Math.PI);
     ctx.fillStyle=blindQuizActive?"#124559":isSelected?"#ecfdf5":"#102c3c";
     ctx.fill();
-    ctx.strokeStyle=blindQuizActive?"white":isSelected?"#41ffbd":"#d9ffef";
-    ctx.lineWidth=isSelected&&!blindQuizActive?2.5:1;
+    ctx.strokeStyle=blindQuizActive?"white":isSelected?"#41ffbd":it.color;
+    ctx.lineWidth=blindQuizActive?1:isSelected?3:2;
     ctx.stroke();
-    if(!blindQuizActive){
+    if(!blindQuizActive && topicSlug==="ekonomi" && it.icon){
+      ctx.font = (r*1.34)+'px "Segoe UI Emoji", sans-serif';
+      ctx.textBaseline="middle";
+      ctx.textAlign="center";
+      ctx.fillText(itemSymbol(it),sx,sy,r*1.8);
+    } else if(!blindQuizActive){
       ctx.clip();
       const image=modelImage(modelKind(topicSlug,it),camera.yaw+.45,Math.min(1.12,camera.pitch*.72));
       ctx.drawImage(image,sx-r,sy-r,2*r,2*r);

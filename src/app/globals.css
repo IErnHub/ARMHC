@@ -136,3 +136,29 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
 @media (prefers-reduced-motion:reduce) {
   .atlas-shell * {transition:none}
 }
+
+/* Geography catalog */
+.atlas-work.with-panel {display:grid;grid-template-columns:clamp(300px,24vw,356px) minmax(0,1fr);align-items:start;gap:16px}
+.catalog-side {position:sticky;top:12px;max-height:calc(100svh - 32px);overflow:auto;scrollbar-width:thin;scrollbar-gutter:stable;border:1px solid var(--line);border-radius:18px;background:var(--surface);padding:0 12px 14px}
+.catalog {min-width:0;font-size:13px;color:var(--ink)}
+.catalog-title,.catalog-list button {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.catalog-title strong,.catalog-section legend {font-size:12px;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.065em}
+.catalog-title button:disabled {opacity:.5;cursor:default}
+.catalog input[type=search] {padding:10px 12px;border:1px solid var(--line);width:100%;border-radius:10px;background:color-mix(in srgb,var(--line) 22%,transparent)}
+.catalog-count {font-size:12px;margin:8px 0;font-variant-numeric:tabular-nums}
+.catalog-list {max-height:clamp(150px,24svh,280px);overflow:auto;scrollbar-width:thin;display:grid;gap:4px;padding:2px}
+.catalog-list button,.catalog-grid button {width:100%;text-align:left;font-size:12px;line-height:1.3;font-weight:600;padding:7px;border-radius:9px;border:1px solid transparent;overflow-wrap:anywhere}
+.catalog-list button {background:color-mix(in srgb,var(--line) 25%,transparent)}
+.catalog-list button strong {flex:1}
+.catalog-list button span {font-size:18px}
+.catalog-list button small {max-width:38%;text-align:right;font-size:11px;font-weight:500}
+.catalog-section {min-width:0;margin:14px 0}
+.catalog-section legend {margin-bottom:8px}
+.catalog-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:2px}
+.catalog-grid button {border-color:var(--line)}
+.catalog button:is(:hover,:focus-visible) {border-color:var(--accent)}
+.catalog details {border-top:1px solid var(--line)}
+.catalog summary {padding:14px 0;cursor:pointer;font-weight:700}
+.catalog .catalog-list button[aria-pressed=true],.catalog-grid button[aria-pressed=true] {background:color-mix(in srgb,var(--accent) 14%,var(--surface));color:var(--ink);border-color:var(--accent);box-shadow:inset 3px 0 var(--accent)}
+@media (pointer:coarse){.catalog input[type=search]{font-size:16px}}
+@media(min-width:1000px){.with-panel .atlas-viewport{height:clamp(360px,min(37vw,100svh - 304px),660px)}}

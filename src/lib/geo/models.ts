@@ -52,6 +52,8 @@ export function modelKind(topic: GeoTopicSlug, item: GeoItem) {
       if (c === "Hayvancılık") return "barn";
       if (item.id === "seracilik_sebze") return "greenhouse";
       if (c === "Meyve & Yemiş") return "orchard";
+      if (item.id === "tutun") return "leaf";
+      if (item.id === "hashas") return "poppy";
       if (item.id === "aycicegi") return "sunflower";
       if (item.id === "pamuk") return "cotton";
       return c === "Tahıllar" ? "grain" : "crop";
@@ -379,6 +381,50 @@ function geometry(kind: Kind) {
             [0.7, 1, 0],
             [-0.7, 1, 0],
           );
+      }
+      break;
+    case "leaf":
+      solid(0, 0, 0, 1.38, 0.06, 0.025, 0x537932, 6);
+      for (let i = 0; i < 10; i++) {
+        const a = i * 2.4,
+          h = 0.24 + i * 0.105,
+          len = 0.85 - i * 0.047;
+        const leaf = (r: number, w: number, y: number): Point => [
+          r * Math.cos(a) - w * Math.sin(a),
+          h + y,
+          r * Math.sin(a) + w * Math.cos(a),
+        ];
+        const tip = leaf(len, 0, 0.28);
+        for (const side of [-1, 1]) {
+          const edge = leaf(len * 0.54, side * len * 0.32, 0.09);
+          face(
+            side === 1 ? 0xb6d443 : 0x659937,
+            leaf(0, 0, 0),
+            edge,
+            leaf(len * 0.5, 0, 0.23),
+          );
+          face(
+            side === 1 ? 0x94ba35 : 0x447e2a,
+            tip,
+            edge,
+            leaf(len * 0.5, 0, 0.23),
+          );
+        }
+      }
+      break;
+    case "poppy":
+      for (const x of [-0.44, 0, 0.44]) {
+        const h = x === 0 ? 1.25 : 0.76;
+        solid(x, 0, 0, h, 0.035, 0.024, 0x407937, 5);
+        for (let i = 0; i < 6; i++)
+          crown(
+            x + 0.16 * Math.cos((i * tau) / 6),
+            0.16 * Math.sin((i * tau) / 6),
+            h,
+            0.16,
+            i % 2 ? 0xe63d59 : 0xff7485,
+          );
+        crown(x, 0, h + 0.1, 0.12, 0x342038);
       }
       break;
     default:

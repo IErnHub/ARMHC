@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test:demo": "node tests/demo.mjs",
-    "test": "tsx --test tests/rewards.test.ts",
+    "test": "tsx --test tests/rewards.test.ts tests/catalog.test.ts",
     "postinstall": "prisma generate"
   },
   "prisma": {

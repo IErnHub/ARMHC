@@ -1,7 +1,9 @@
 "use client";
 
 import { terrainReady } from "@/lib/geo/terrain";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { MapCatalog } from "./MapCatalog";
+import { matchesItem } from "@/lib/geo/catalog";
+import { useSyncExternalStore, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { recordStudyAction, startBlindRound, type StudyActionInput } from "@/app/actions/study";
 import {
   saveSessionStats,
@@ -15,6 +17,7 @@ import {
 import {
   DEFAULT_CAMERA,
   renderTurkeyTopicMap,
+  regionCamera,
   type CameraState,
   type HitNode,
 } from "@/lib/geo/map-engine";
@@ -42,15 +45,23 @@ const TURKEY_REGIONS = [
   "Güneydoğu Anadolu",
 ];
 
+const desktop = () => window.matchMedia("(min-width: 1000px)").matches;
+function observeWidth(callback:()=>void){
+ const media=window.matchMedia("(min-width: 1000px)");
+ media.addEventListener("change",callback);
+ return ()=>media.removeEventListener("change",callback);
+}
+
 export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const nearby = useRef<HTMLDialogElement>(null);
   const [nearbyItems,setNearbyItems]=useState<GeoItem[]>([]);
   const filters = useRef<HTMLDialogElement>(null);
   const [viewMode, setViewMode] = useState<ViewMode>("map3d");
-  const [searchQuery, setSearchQuery] = useState("");
-  const [activeCategory, setActiveCategory] = useState("ALL");
-  const [activeRegionFilter, setActiveRegionFilter] = useState("ALL");
-  const [selectedItem, setSelectedItem] = useState<GeoItem>(topic.items[0]);
+  const wide = useSyncExternalStore(observeWidth,desktop,()=>false);
+  const [collapsed,setCollapsed]=useState(false);
+  const [criteria,setCriteria]=useState({query:"",category:"ALL",region:"ALL",water:"ALL"});
+  const activeRegionFilter=criteria.region;
+  const [chosen, setSelectedItem] = useState<GeoItem>(topic.items[0]);
 
   // Map Layer Toggles
   const [showRegions, setShowRegions] = useState(false);
@@ -179,31 +190,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     [stats, topic.slug, showToast]
   );
 
-  const categories = useMemo(() => {
-    const set = new Set<string>();
-    topic.items.forEach((it) => set.add(it.category));
-    return ["ALL", ...Array.from(set)];
-  }, [topic.items]);
-
-  const filteredItems = useMemo(() => {
-    const q = searchQuery.toLocaleLowerCase("tr-TR").trim();
-    return topic.items.filter((it) => {
-      if (activeCategory !== "ALL" && it.category !== activeCategory)
-        return false;
-      if (
-        activeRegionFilter !== "ALL" &&
-        !it.region.includes(activeRegionFilter)
-      )
-        return false;
-      if (q) {
-        const hay = `${it.name} ${it.locationText} ${it.region} ${it.badge} ${it.kpssNote}`.toLocaleLowerCase(
-          "tr-TR"
-        );
-        if (!hay.includes(q)) return false;
-      }
-      return true;
-    });
-  }, [topic.items, activeCategory, activeRegionFilter, searchQuery]);
+  const filteredItems=useMemo(()=>topic.items.filter(it=>matchesItem(it,criteria.query,criteria.category,criteria.region,criteria.water)),[criteria,topic.items]);
+  const selectedItem=filteredItems.find(it=>it.id===chosen.id) ?? filteredItems[0];
 
   const levelInfo = useMemo(
     () => computeLevelProgress(stats.totalXp),
@@ -214,8 +202,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     (item: GeoItem, centerCamera = false) => {
       setSelectedItem(item);
       if (centerCamera) {
-        cameraRef.current.panX = -(item.lon - 35.3) * 16;
-        cameraRef.current.panY = (item.lat - 39.0) * 16;
+        if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
+        cameraRef.current={...DEFAULT_CAMERA,elevExaggeration:elevSlider,zoom:1.55,focus:[item.lon,item.lat,item.elev]};
       }
 
       const exploreKey = `${new Date().toISOString().slice(0, 10)}:${topic.slug}:${item.id}`;
@@ -226,7 +214,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
       }
     },
-    [topic.slug, triggerServerAction]
+    [topic.slug, triggerServerAction, elevSlider, filteredItems]
   );
 
   const round = useRef("");
@@ -234,7 +222,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const pickNextBlindTarget = useCallback(async () => {
     const request = ++requestNumber.current;
     setBlindTarget(null);
-    const pool = filteredItems.length > 0 ? filteredItems : topic.items;
+    const pool = filteredItems;
+    if(!pool.length){
+      setBlindQuizActive(false);
+      showToast("Hedef bulunamadı","Filtreleri temizleyip tekrar dene.","error");
+      return;
+    }
     try {
       const result = await startBlindRound(topic.slug, pool.map(item => item.id));
       if (request !== requestNumber.current) return;
@@ -251,6 +244,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     const next = !blindQuizActive;
     setBlindQuizActive(next);
     if (next) {
+      cameraRef.current={...DEFAULT_CAMERA,elevExaggeration:elevSlider};
       pickNextBlindTarget();
     } else {
       requestNumber.current++;
@@ -259,47 +253,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   };
 
   const setCameraPreset = (preset: string) => {
-    const cam = cameraRef.current;
-    const fit = Math.min((canvasRef.current?.width ?? 1220)/1220,(canvasRef.current?.height ?? 510)/510);
-    if (preset === "default") {
-      cam.yaw = 0.0;
-      cam.pitch = 0.82;
-      cam.zoom = 1.08;
-      cam.panX = 0;
-      cam.panY = 0;
-    } else if (preset === "top") {
-      cam.yaw = 0.0;
-      cam.pitch = 1.5;
-      cam.zoom = 1.08;
-      cam.panX = 0;
-      cam.panY = 0;
-    } else if (preset === "marmaraEge") {
-      cam.yaw = 0.0;
-      cam.pitch = 1.08;
-      cam.zoom = 1.65;
-      cam.panX = 360;
-      cam.panY = -10;
-    } else if (preset === "akdenizIc") {
-      cam.yaw = 0.0;
-      cam.pitch = 1.05;
-      cam.zoom = 1.55;
-      cam.panX = 65;
-      cam.panY = 85;
-    } else if (preset === "karadeniz") {
-      cam.yaw = 0.0;
-      cam.pitch = 1.02;
-      cam.zoom = 1.6;
-      cam.panX = -45;
-      cam.panY = -170;
-    } else if (preset === "gapDogu") {
-      cam.yaw = 0.0;
-      cam.pitch = 0.98;
-      cam.zoom = 1.55;
-      cam.panX = -380;
-      cam.panY = 20;
-    }
-    cam.panX *= fit;
-    cam.panY *= fit;
+    cameraRef.current=regionCamera(turkeyGeo,preset,elevSlider);
   };
 
   // Animation loop for 3D Turkey Map Canvas
@@ -319,7 +273,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         const h = Math.max(1, Math.floor(rect.height));
         const cam = cameraRef.current;
         const moving = topic.slug === "akarsular" && !reduced.matches;
-        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.yaw, cam.pitch, cam.elevExaggeration, terrainReady(), moving].join("/");
+        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.yaw, cam.pitch, cam.focus, cam.elevExaggeration, terrainReady(), moving].join("/");
         if (state === previous && (!moving || time - lastFrame < 32)) return;
         previous = state;
         lastFrame = time;
@@ -332,7 +286,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
             items: filteredItems,
-            selectedItem,
+            selectedItem: blindQuizActive ? null : selectedItem ?? null,
             camera: cameraRef.current,
             animTick: moving ? time * 0.06 : 0,
             showRegions,
@@ -447,7 +401,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     let bestDist = Infinity;
     for (const node of hitNodesRef.current) {
       const dist = Math.hypot(node.sx - cx, node.sy - cy);
-      if (dist <= node.hitR && dist < bestDist) {
+      if (dist <= node.hitR && dist <= bestDist) {
         bestDist = dist;
         closest = node;
       }
@@ -519,129 +473,20 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     setQuizIdx((i) => (i + 1) % topic.quizzes.length);
   };
 
-  return (
-    <div className="atlas-shell">
-      <section className="atlas-tools" aria-label="Çalışma seçenekleri">
-        <TopicSwitcher topics={topics} activeSlug={topic.slug} />
-        <a className="atlas-score" href="/profil" title={levelInfo.title}>
-          <span>Seviye {levelInfo.level}</span> {stats.totalXp} XP
-        </a>
-        <div className="atlas-tabs">
-          {(["Harita","Dilsiz","Test","Tablo"] as const).map(label => {
-            const mode = label === "Test" ? "quiz" : label === "Tablo" ? "table" : "map3d";
-            const blind = label === "Dilsiz";
-            return <button key={label} aria-pressed={mode === viewMode && blind === blindQuizActive}
-              onClick={() => {
-                setViewMode(mode);
-                if (blind !== blindQuizActive) toggleBlindQuiz();
-              }}>{label}</button>
-          })}
-        </div>
-      </section>
-
-      {/* Instant Gamification Toast */}
-      {toast && (
-        <div
-          key={toast.id} role="status"
-          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
-            toast.tone === "badge"
-              ? "border-amber-400 bg-amber-950/95 text-amber-100"
-              : toast.tone === "error"
-              ? "border-rose-500 bg-rose-950/95 text-rose-100"
-              : "border-emerald-500 bg-emerald-950/95 text-emerald-100"
-          }`}
-        >
-          <div className="text-xs font-extrabold">{toast.title}</div>
-          <div className="text-[11px] opacity-90">{toast.subtitle}</div>
-        </div>
-      )}
-
-      {/* VIEW 1: 3D MAP WORKSPACE */}
-      {viewMode === "map3d" && (
-        <div className="atlas-work">
-          <dialog ref={nearby} aria-label="Yakın noktalar" className="atlas-dialog">
-            <div className="flex items-center justify-between">
-              <strong>Yakın noktalar</strong>
-              <button onClick={()=>nearby.current?.close()}>Kapat</button>
-            </div>
-            {nearbyItems.map(item=><button key={item.id} className="rounded-lg border border-slate-400/40 p-3 text-left" onClick={()=>{
-              nearby.current?.close();
-              selectItem(item);
-            }}>
-              <strong>{item.name}</strong>
-              <span className="block text-sm opacity-80">{item.locationText}</span>
-            </button>)}
-          </dialog>
-          <dialog ref={filters} aria-label="Harita filtreleri" className="atlas-dialog">
-            <div className="flex justify-between items-center"><strong>Harita filtreleri</strong>
-              <button onClick={() => filters.current?.close()}>Kapat</button>
-            </div>
-            <div>
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                aria-label="Haritada ara"
-                placeholder="İl, ürün, dağ, akarsu ara..."
-                className="w-full rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-xs text-slate-900 outline-none focus:border-emerald-500 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
-              />
-            </div>
-
-            <div>
-              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                Kategori ({filteredItems.length})
-              </div>
-              <div className="flex flex-wrap gap-1">
-                {categories.map((cat) => (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setActiveCategory(cat)}
-                    className={`rounded-md border px-2 py-1 text-[11px] font-medium transition ${
-                      activeCategory === cat
-                        ? "border-emerald-500 bg-emerald-600 text-white"
-                        : "border-slate-200 bg-slate-100 text-slate-700 hover:bg-slate-200 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                    }`}
-                  >
-                    {cat === "ALL" ? "Tümü" : cat}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <div className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                7 Coğrafi Bölge Filtresi
-              </div>
-              <div className="flex flex-wrap gap-1">
-                <button
-                  type="button"
-                  onClick={() => setActiveRegionFilter("ALL")}
-                  className={`rounded-md border px-2 py-1 text-[11px] font-medium ${
-                    activeRegionFilter === "ALL"
-                      ? "border-emerald-500 bg-emerald-600 text-white"
-                      : "border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                  }`}
-                >
-                  Tümü
-                </button>
-                {TURKEY_REGIONS.map((reg) => (
-                  <button
-                    key={reg}
-                    type="button"
-                    onClick={() => setActiveRegionFilter(reg)}
-                    className={`rounded-md border px-2 py-1 text-[11px] font-medium ${
-                      activeRegionFilter === reg
-                        ? "border-emerald-500 bg-emerald-600 text-white"
-                        : "border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
-                    }`}
-                  >
-                    {reg}
-                  </button>
-                ))}
-              </div>
-            </div>
-
+  const changeFilters=(next:typeof criteria)=>{
+    setCriteria(next);
+    setCameraPreset(next.region);
+    if(blindQuizActive && (!blindTarget || !matchesItem(blindTarget,next.query,next.category,next.region,next.water))){
+      requestNumber.current++;
+      setBlindTarget(null);
+      setBlindQuizActive(false);
+      showToast("Hedef filtre dışında","Yeni seçimle Dilsiz modunu tekrar açabilirsin.");
+    }
+  };
+  const panel=<MapCatalog topic={topic} items={filteredItems} selected={selectedItem?.id} blind={blindQuizActive} regions={TURKEY_REGIONS}
+    {...criteria} change={(key,value)=>changeFilters({...criteria,[key]:value})}
+    reset={()=>changeFilters({query:"",category:"ALL",region:"ALL",water:"ALL"})}
+    choose={it=>{selectItem(it,true);filters.current?.close()}}>
             <div className="space-y-1.5 rounded-lg border border-slate-200 bg-slate-50 p-2.5 text-xs dark:border-slate-800 dark:bg-slate-950/60">
               <div className="text-[11px] font-bold uppercase text-slate-500 dark:text-slate-400">
                 Harita Katmanları
@@ -718,43 +563,74 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
               </div>
             </div>
 
-            <div className="flex-1 space-y-1 overflow-y-auto pr-1">
-              {filteredItems.map((it) => {
-                const active = selectedItem?.id === it.id;
-                return (
-                  <button
-                    key={it.id}
-                    type="button"
-                    onClick={() => { selectItem(it, true); filters.current?.close(); }}
-                    className={`flex w-full items-center justify-between rounded-lg border px-2.5 py-1.5 text-left text-xs transition ${
-                      active
-                        ? "border-emerald-500 bg-emerald-600/15 font-bold text-emerald-700 dark:text-emerald-300"
-                        : "border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-200 dark:hover:bg-slate-800"
-                    }`}
-                  >
-                    <span className="flex items-center gap-1.5 truncate">
-                      <span
-                        className="inline-block h-2.5 w-2.5 shrink-0 rounded-full"
-                        style={{ backgroundColor: it.color }}
-                      />
-                      <span className="truncate">
-                        {it.icon ? `${it.icon} ` : ""}
-                        {it.name}
-                      </span>
-                    </span>
-                    <span className="ml-2 shrink-0 text-[10px] text-slate-500 dark:text-slate-400">
-                      {it.locationText.split(" ")[0]}
-                    </span>
-                  </button>
-                );
-              })}
+  </MapCatalog>;
+
+  return (
+    <div className="atlas-shell">
+      <section className="atlas-tools" aria-label="Çalışma seçenekleri">
+        <TopicSwitcher topics={topics} activeSlug={topic.slug} />
+        <a className="atlas-score" href="/profil" title={levelInfo.title}>
+          <span>Seviye {levelInfo.level}</span> {stats.totalXp} XP
+        </a>
+        <div className="atlas-tabs">
+          {(["Harita","Dilsiz","Test","Tablo"] as const).map(label => {
+            const mode = label === "Test" ? "quiz" : label === "Tablo" ? "table" : "map3d";
+            const blind = label === "Dilsiz";
+            return <button key={label} aria-pressed={mode === viewMode && blind === blindQuizActive}
+              onClick={() => {
+                setViewMode(mode);
+                if (blind !== blindQuizActive) toggleBlindQuiz();
+              }}>{label}</button>
+          })}
+        </div>
+      </section>
+
+      {/* Instant Gamification Toast */}
+      {toast && (
+        <div
+          key={toast.id} role="status"
+          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
+            toast.tone === "badge"
+              ? "border-amber-400 bg-amber-950/95 text-amber-100"
+              : toast.tone === "error"
+              ? "border-rose-500 bg-rose-950/95 text-rose-100"
+              : "border-emerald-500 bg-emerald-950/95 text-emerald-100"
+          }`}
+        >
+          <div className="text-xs font-extrabold">{toast.title}</div>
+          <div className="text-[11px] opacity-90">{toast.subtitle}</div>
+        </div>
+      )}
+
+      {/* VIEW 1: 3D MAP WORKSPACE */}
+      {viewMode === "map3d" && (
+        <div className={wide && !collapsed ? "atlas-work with-panel" : "atlas-work"}>
+          <dialog ref={nearby} aria-label="Yakın noktalar" className="atlas-dialog">
+            <div className="flex items-center justify-between">
+              <strong>Yakın noktalar</strong>
+              <button onClick={()=>nearby.current?.close()}>Kapat</button>
             </div>
+            {nearbyItems.map(item=><button key={item.id} className="rounded-lg border border-slate-400/40 p-3 text-left" onClick={()=>{
+              nearby.current?.close();
+              selectItem(item);
+            }}>
+              <strong>{item.name}</strong>
+              <span className="block text-sm opacity-80">{item.locationText}</span>
+            </button>)}
           </dialog>
+          {wide ? (!collapsed && <aside className="catalog-side" aria-label="Harita filtreleri">{panel}</aside>) :
+          <dialog ref={filters} aria-label="Harita filtreleri" className="atlas-dialog">
+            <div className="flex justify-between items-center"><strong>Harita filtreleri</strong>
+              <button onClick={() => filters.current?.close()}>Kapat</button>
+            </div>
+            {panel}
+          </dialog>}
+          <div className="min-w-0">
           <section className="atlas-stage">
             <div className="atlas-hud">
-              <button onClick={() => filters.current?.showModal()} aria-haspopup="dialog">
+              <button onClick={() => wide ? setCollapsed(!collapsed) : filters.current?.showModal()} aria-expanded={wide?!collapsed:undefined} aria-haspopup={wide?undefined:"dialog"}>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
-                Filtreler
+                {wide && !collapsed ? "Paneli kapat" : "Filtreler"}
               </button>
               <button aria-pressed={dragMode === "rotate"} onClick={() => setDragMode(dragMode === "pan" ? "rotate" : "pan")}>
                 3B döndür
@@ -806,7 +682,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
               </div>
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
-          {!blindQuizActive && <details key={selectedItem.id} className="atlas-card">
+          {!filteredItems.length && <p className="p-3 text-sm">Eşleşme yok. Filtreleri değiştirerek haritayı güncelle.</p>}
+          {!blindQuizActive && selectedItem && <details key={selectedItem.id} className="atlas-card">
             <summary>
               <ModelPreview topic={topic.slug} item={selectedItem} compact />
               <span className="min-w-0 flex-1"><strong>{selectedItem.name}</strong>
@@ -872,6 +749,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 )}
             </div>
           </details>}
+          </div>
         </div>
       )}
 
