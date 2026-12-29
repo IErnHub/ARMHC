@@ -40,7 +40,6 @@ export interface HitNode {
   sx: number;
   sy: number;
   hitR: number;
-  members?: GeoItem[];
 }
 
 export interface MapRenderOptions {
@@ -531,31 +530,26 @@ export function renderTurkeyTopicMap(
     const isSelected = selectedItem?.id === it.id;
     const itemColor = usePhysColor && it.physColor ? it.physColor : it.color;
     const anchor = projectGeo(it.lon,it.lat,W,H,camera);
-    return {it,isSelected,itemColor,anchor,members:[it]};
+    return {it,isSelected,itemColor,anchor};
   });
   const anchorSize=(point:ProjectedPoint)=>Math.max(11,Math.min(24,point.scale*12));
-  const visible: typeof markers = [];
-  for (const marker of markers) {
-    const {sx,sy}=marker.anchor;
-    if (sx < -24 || sy < -24 || sx > W + 24 || sy > H + 24) continue;
-    const group = !blindQuizActive && !marker.isSelected && visible.find(other=>
-      Math.hypot(other.anchor.sx-sx,other.anchor.sy-sy)<Math.max(34,Math.min(52,anchorSize(marker.anchor)*2+4)));
-    if(group)group.members.push(marker.it);
-    else visible.push(marker);
-  }
+  const visible=markers.filter(({anchor:{sx,sy}})=>sx>=-24 && sy>=-24 && sx<=W+24 && sy<=H+24);
   // Keep the selected point at its geographic position. Move only conflicting neighbours.
   if(!blindQuizActive){
-    const chosen=visible.find(i=>i.isSelected);
+    const chosen=visible.find(i=>i.isSelected) ?? visible[0];
     if(chosen){
       const placed=[chosen];
-      for(const node of visible.filter(i=>!i.isSelected).sort((a,b)=>Math.hypot(b.anchor.sx-chosen.anchor.sx,b.anchor.sy-chosen.anchor.sy)-Math.hypot(a.anchor.sx-chosen.anchor.sx,a.anchor.sy-chosen.anchor.sy))){
+      for(const node of visible.filter(i=>i!==chosen)){
         const {sx,sy}=node.anchor;
-        const radius=(m:typeof node)=>m.members.length>1?14:anchorSize(m.anchor)+(m.isSelected?6:0);
+        const radius=(m:typeof node)=>anchorSize(m.anchor)+(m.isSelected?6:0);
         const free=(x:number,y:number)=>placed.every(m=>Math.hypot(x-m.anchor.sx,y-m.anchor.sy)>=radius(m)+radius(node)+3);
         if(!free(sx,sy)){
-          search: for(let r=12;r<=125;r+=8)for(let k=0;k<20;k++){
-            const x=sx+r*Math.cos(k*Math.PI/10),y=sy+r*Math.sin(k*Math.PI/10);
-            if(x<16||y<16||x>W-16||y>H-16||!free(x,y))continue;
+          // Try both horizontal neighbours first at every distance.
+          search: for(let r=2*radius(node)+4;r<=Math.max(W,H);r+=6)for(let k=0;k<24;k++){
+            const angle=(Math.floor(k/2)/12+k%2)*Math.PI;
+            const x=sx+r*Math.cos(angle),y=sy+r*Math.sin(angle);
+            const pad=radius(node)+2;
+            if(x<pad||y<pad||x>W-pad||y>H-pad||!free(x,y))continue;
             ctx.save();ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(x,y);ctx.lineWidth=2;ctx.strokeStyle=isDark?"#fff":"#102c3c";ctx.stroke();ctx.restore();
             node.anchor={...node.anchor,sx:x,sy:y};
             break search;
@@ -565,26 +559,7 @@ export function renderTurkeyTopicMap(
       }
     }
   }
-  visible.forEach(({it,isSelected,itemColor,anchor,members})=>{
-    if(members.length>1){
-      const {sx,sy}=anchor;
-      ctx.save();
-      ctx.beginPath();
-      ctx.arc(sx,sy,14,0,2*Math.PI);
-      ctx.fillStyle=members.some(item=>item.id===selectedItem?.id)?"#007856":"#102c3c";
-      ctx.fill();
-      ctx.strokeStyle="#ecfff8";
-      ctx.lineWidth=2;
-      ctx.stroke();
-      ctx.font="bold 13px system-ui";
-      ctx.textAlign="center";
-      ctx.textBaseline="middle";
-      ctx.fillStyle="white";
-      ctx.fillText(String(members.length),sx,sy);
-      ctx.restore();
-      hitNodes.push({item:it,sx,sy,hitR:22,members});
-      return;
-    }
+  visible.forEach(({it,isSelected,itemColor,anchor})=>{
     const {sx,sy}=anchor;
     const r=blindQuizActive ? 7 : anchorSize(anchor) + (isSelected?6:0);
     ctx.save();

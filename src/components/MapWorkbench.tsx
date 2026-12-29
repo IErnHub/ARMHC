@@ -52,8 +52,7 @@ function observeWidth(callback:()=>void){
 }
 
 export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
-  const nearby = useRef<HTMLDialogElement>(null);
-  const [nearbyItems,setNearbyItems]=useState<GeoItem[]>([]);
+
   const filters = useRef<HTMLDialogElement>(null);
   const [viewMode, setViewMode] = useState<ViewMode>("map");
   const wide = useSyncExternalStore(observeWidth,desktop,()=>false);
@@ -447,12 +446,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
 
     if (!closest) return;
-    if(closest.members && !blindQuizActive){
-      setNearbyItems(closest.members);
-      nearby.current?.showModal();
-      return;
-    }
-
     if (blindQuizActive && !blindTarget) return;
     if (blindQuizActive && blindTarget) {
       const answer=resolveTarget(closest.item,blindTarget);
@@ -632,19 +625,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       {/* VIEW 1: MAP WORKSPACE */}
       {viewMode === "map" && (
         <div className={wide && !collapsed ? "atlas-work with-panel" : "atlas-work"}>
-          <dialog ref={nearby} aria-label="Yakın noktalar" className="atlas-dialog">
-            <div className="flex items-center justify-between">
-              <strong>Yakın noktalar</strong>
-              <button onClick={()=>nearby.current?.close()}>Kapat</button>
-            </div>
-            {nearbyItems.map(item=><button key={item.id} className="rounded-lg border border-slate-400/40 p-3 text-left" onClick={()=>{
-              nearby.current?.close();
-              selectItem(item);
-            }}>
-              <strong>{item.name}</strong>
-              <span className="block text-sm opacity-80">{item.locationText}</span>
-            </button>)}
-          </dialog>
           {wide ? (!collapsed && <aside className="catalog-side" aria-label="Harita filtreleri">{panel}</aside>) :
           <dialog ref={filters} aria-label="Harita filtreleri" className="atlas-dialog">
             <div className="flex justify-between items-center"><strong>Harita filtreleri</strong>
