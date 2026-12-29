@@ -7,19 +7,21 @@
   "items": [
     {
       "id": "agri",
-      "name": "Büyük & Küçük Ağrı Dağı",
+      "name": "Büyük Ağrı Dağı",
       "icon": "🌋",
       "category": "Volkanik",
-      "badge": "Volkanik Dağ (Stratovolkan)",
+      "badge": "Volkanik",
       "region": "Doğu Anadolu",
-      "locationText": "Ağrı - Iğdır",
+      "locationText": "Ağrı",
       "lat": 39.7,
       "lon": 44.3,
       "elev": 5137,
       "physColor": null,
       "color": "#f43f5e",
       "tags": [
-        "Buzul Var"
+        "Büyük Ağrı Dağı",
+        "Ağrı",
+        "Volkanik"
       ],
       "exceptionNote": null,
       "kpssNote": "5.137 m ile Türkiye'nin EN YÜKSEK DAĞIDIR (Atatürk Zirvesi). III. Zaman sonu - IV. Zaman başında oluşmuş sönmüş bir tabakalı (stratovolkan) yanardağdır. Zirvesinde Türkiye'nin en büyük güncel TAKKE BUZULU (10 km²) yer alır.",
@@ -55,20 +57,60 @@
       "secondaryPoint": null
     },
     {
+      "id": "agri_2",
+      "name": "Küçük Ağrı Dağı",
+      "icon": "🌋",
+      "category": "Volkanik",
+      "badge": "Volkanik",
+      "region": "Doğu Anadolu",
+      "locationText": "Ağrı",
+      "lat": 39.65,
+      "lon": 44.4,
+      "elev": 5137,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Küçük Ağrı Dağı",
+        "Ağrı",
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Ağrı"
+        },
+        {
+          "label": "Grup",
+          "value": "Volkanik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
       "id": "cilo",
-      "name": "Cilo (Buzul) & Sat Dağları (Uludoruk)",
+      "name": "Cilo Dağları (Uludoruk)",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı (Güneydoğu Toroslar)",
-      "region": "Doğu Anadolu (Hakkari Bölümü)",
-      "locationText": "Hakkari",
-      "lat": 37.48,
-      "lon": 44,
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Hakkâri",
+      "lat": 37.49,
+      "lon": 44.0,
       "elev": 4135,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var"
+        "Cilo Dağları (Uludoruk)",
+        "Hakkâri",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BANKO TUZAĞI: Türkiye'nin en yüksek (Ağrı) ve 3. en yüksek (Süphan) dağı volkanik iken, 2. EN YÜKSEK DAĞI olan Cilo (Buzul) Dağı (Uludoruk/Reşko Tepe - 4.135 m) VOLKANİK DEĞİL, Güneydoğu Toroslar kuşağında bir KIVRIM DAĞIDIR! Türkiye'nin en uzun vadi buzulu (Uludoruk Buzulu) buradadır.",
@@ -96,6 +138,44 @@
           "url": "https://kpsscografya.com.tr/konu/daglar/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "cilo_2",
+      "name": "Sat Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Hakkâri",
+      "lat": 37.33,
+      "lon": 44.27,
+      "elev": 4135,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Sat Dağları",
+        "Hakkâri",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Hakkâri"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -492,30 +572,32 @@
     },
     {
       "id": "karadag_karacadag_konya",
-      "name": "Karadağ & Karacadağ (Konya)",
+      "name": "Karadağ",
       "icon": "🌋",
       "category": "Volkanik",
-      "badge": "Volkanik Dağ (Sönmüş Koni & Maar)",
-      "region": "İç Anadolu (Konya Bölümü)",
-      "locationText": "Karaman - Konya (Karapınar)",
+      "badge": "Volkanik",
+      "region": "İç Anadolu",
+      "locationText": "Karaman",
       "lat": 37.4,
-      "lon": 33.15,
+      "lon": 33.14,
       "elev": 2271,
       "physColor": null,
       "color": "#f43f5e",
       "tags": [
-        "Buzul Yok"
+        "Karadağ",
+        "Karaman",
+        "Volkanik"
       ],
       "exceptionNote": null,
       "kpssNote": "İç Anadolu volkanik dizisinin en güneybatı ucunda (Konya-Karaman) yer alırlar. Karapınar çevresindeki Meke Tuzlası ve Acıgöl maarları bu volkanik sahadadır. (Güneydoğu Anadolu'daki Şanlıurfa-Diyarbakır Karacadağ ile isim benzerliğine dikkat!).",
       "details": [
         {
           "label": "Yükselti",
-          "value": "2.271 m (Karadağ) / 2.025 m (Karacadağ)"
+          "value": "2.271 m"
         },
         {
           "label": "Geçit / Tünel",
-          "value": "Karapınar Volkanik Sahası (Meke & Acıgöl)"
+          "value": "Karaman"
         },
         {
           "label": "Buzul Durumu",
@@ -532,6 +614,48 @@
           "url": "https://kpsscografya.com.tr/konu/daglar/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "karadag_karacadag_konya_2",
+      "name": "Karacadağ (Konya)",
+      "icon": "🌋",
+      "category": "Volkanik",
+      "badge": "Volkanik",
+      "region": "İç Anadolu",
+      "locationText": "Karapınar",
+      "lat": 37.78,
+      "lon": 33.83,
+      "elev": 2271,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Karacadağ (Konya)",
+        "Karapınar",
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Karapınar"
+        },
+        {
+          "label": "Grup",
+          "value": "Volkanik"
+        },
+        {
+          "label": "Yükseklik",
+          "value": "2.025 m"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1186,26 +1310,28 @@
     },
     {
       "id": "mentese",
-      "name": "Menteşe Dağları & Honaz Dağı",
+      "name": "Menteşe Dağları",
       "icon": "⛰️",
       "category": "Kırık",
-      "badge": "Orojenez — Kırık Dağ (Kıyıya PARALEL!)",
-      "region": "Ege (Menteşe Yöresi)",
-      "locationText": "Muğla - Denizli",
-      "lat": 37.25,
-      "lon": 28.55,
+      "badge": "Kırık",
+      "region": "Ege",
+      "locationText": "Muğla",
+      "lat": 37.24,
+      "lon": 28.4,
       "elev": 2528,
       "physColor": null,
       "color": "#38bdf8",
       "tags": [
-        "Masif"
+        "Menteşe Dağları",
+        "Muğla",
+        "Kırık"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM EN ÇOK SORULAN EGE İSTİSNASI: Ege Bölgesi'ndeki diğer horst dağları (Kaz, Madra, Yunt, Boz, Aydın) denize DİK uzanırken, Muğla'daki MENTEŞE DAĞLARI kıyıya PARALEL uzanır! Bu nedenle Menteşe Yöresi Ege'nin en çok yamaç yağışı alan (1000 mm+) yeridir ve iç kesimlerle ulaşımı zordur. Denizli'deki Honaz Dağı (2.528 m) ise Ege Bölgesi'nin en yüksek noktasıdır.",
       "details": [
         {
           "label": "Yükselti",
-          "value": "1.966 m (Menteşe) / 2.528 m (Honaz - Ege 1.)"
+          "value": "1.966 m"
         },
         {
           "label": "Geçit / Tünel",
@@ -1213,7 +1339,7 @@
         },
         {
           "label": "Buzul Durumu",
-          "value": "Honaz'da Zayıf Sirk İzleri"
+          "value": "—"
         }
       ],
       "links": [
@@ -1226,6 +1352,48 @@
           "url": "https://kpsscografya.com.tr/konu/daglar/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mentese_2",
+      "name": "Honaz Dağı",
+      "icon": "⛰️",
+      "category": "Kırık",
+      "badge": "Kırık",
+      "region": "Ege",
+      "locationText": "Denizli",
+      "lat": 37.68,
+      "lon": 29.29,
+      "elev": 2528,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Honaz Dağı",
+        "Denizli",
+        "Kırık"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Denizli"
+        },
+        {
+          "label": "Grup",
+          "value": "Kırık"
+        },
+        {
+          "label": "Yükseklik",
+          "value": "2.528 m"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1383,19 +1551,21 @@
     },
     {
       "id": "bolu_koroglu",
-      "name": "Bolu & Köroğlu Dağları",
+      "name": "Bolu Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım & Volkanik Katkılı",
-      "region": "Karadeniz (Batı Karadeniz)",
-      "locationText": "Bolu - Düzce - Ankara",
-      "lat": 40.58,
-      "lon": 31.85,
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Bolu",
+      "lat": 40.78,
+      "lon": 31.4,
       "elev": 2400,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Kayak"
+        "Bolu Dağları",
+        "Bolu",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Batı Karadeniz'in en iç sırasını oluşturur. Üzerinde Türkiye'nin en önemli kış turizmi merkezlerinden KARTALKAYA KAYAK MERKEZİ ve İstanbul'u Ankara'ya bağlayan stratejik BOLU DAĞI TÜNELİ yer alır.",
@@ -1423,6 +1593,44 @@
           "url": "https://kpsscografya.com.tr/konu/daglar/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bolu_koroglu_2",
+      "name": "Köroğlu Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Bolu",
+      "lat": 40.46,
+      "lon": 31.85,
+      "elev": 2400,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Köroğlu Dağları",
+        "Bolu",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bolu"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1481,19 +1689,21 @@
     },
     {
       "id": "giresun_zigana",
-      "name": "Giresun, Zigana (Kalkanlı) & Trabzon Dağları",
+      "name": "Giresun Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı",
-      "region": "Karadeniz (Doğu Karadeniz)",
-      "locationText": "Giresun - Trabzon - Gümüşhane",
-      "lat": 40.62,
-      "lon": 39.4,
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Giresun",
+      "lat": 40.52,
+      "lon": 38.4,
       "elev": 3107,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var"
+        "Giresun Dağları",
+        "Giresun",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Karadeniz kıyı sıradağlarıdır. Trabzon Limanı'nı Gümüşhane ve Erzurum üzerinden İran'a (Gürbulak) bağlayan tarihi İpek Yolu üzerindeki ZİGANA (KALKANLI) GEÇİDİ ve Türkiye'nin en uzun çift tüplü karayolu tüneli olan Yeni Zigana Tüneli (14.5 km) buradadır.",
@@ -1529,21 +1739,98 @@
       "secondaryPoint": null
     },
     {
-      "id": "kop_mescit_palandoken",
-      "name": "Kop & Mescit Dağları",
+      "id": "giresun_zigana_2",
+      "name": "Zigana Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı (İç Sıra)",
-      "region": "Doğu Anadolu / Karadeniz Sınırı",
-      "locationText": "Bayburt - Erzurum",
-      "lat": 40.32,
-      "lon": 40.85,
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Gümüşhane",
+      "lat": 40.65,
+      "lon": 39.4,
+      "elev": 3107,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Zigana Dağları",
+        "Gümüşhane",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Gümüşhane"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "giresun_zigana_3",
+      "name": "Trabzon Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Trabzon",
+      "lat": 40.73,
+      "lon": 39.8,
+      "elev": 3107,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Trabzon Dağları",
+        "Trabzon",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Trabzon"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kop_mescit_palandoken",
+      "name": "Kop Dağı",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Karadeniz",
+      "locationText": "Bayburt",
+      "lat": 40.03,
+      "lon": 40.51,
       "elev": 3255,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var",
-        "Kayak"
+        "Kop Dağı",
+        "Bayburt",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Karadeniz ile Erzurum-Kars bölümünü ayıran sıradağlardır. Bayburt ile Erzurum arasında KOP GEÇİDİ yer alır. Erzurum güneyindeki PALANDÖKEN DAĞLARI ise Türkiye'nin kar kalitesi en yüksek kış turizmi/kayak merkezlerindendir.",
@@ -1579,21 +1866,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "yalnizcam_allahuekber",
-      "name": "Yalnızçam & Allahuekber Dağları",
+      "id": "kop_mescit_palandoken_2",
+      "name": "Mescit Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım & Volkanik Plato",
-      "region": "Doğu Anadolu (Erzurum-Kars) / Karadeniz",
-      "locationText": "Artvin - Ardahan - Kars (Sarıkamış)",
-      "lat": 40.65,
-      "lon": 42.52,
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzurum",
+      "lat": 40.45,
+      "lon": 41.16,
+      "elev": 3255,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Mescit Dağları",
+        "Erzurum",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Erzurum"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "yalnizcam_allahuekber",
+      "name": "Yalnızçam Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Ardahan",
+      "lat": 41.14,
+      "lon": 42.43,
       "elev": 3167,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var",
-        "Kayak"
+        "Yalnızçam Dağları",
+        "Ardahan",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Karadeniz'in nemli iklimini Ardahan-Kars sert karasal ikliminden ayırır. Kars Sarıkamış ve Allahuekber Dağları sarıçam ormanları ve kristal kar (kayak merkezi) özelliğiyle ünlüdür.",
@@ -1629,21 +1955,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "beydaglari",
-      "name": "Beydağları & Akdağlar (Batı Toroslar)",
+      "id": "yalnizcam_allahuekber_2",
+      "name": "Allahuekber Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı (Batı Toroslar)",
-      "region": "Akdeniz (Antalya Bölümü)",
-      "locationText": "Antalya - Muğla",
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Kars",
+      "lat": 40.53,
+      "lon": 42.54,
+      "elev": 3167,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Allahuekber Dağları",
+        "Kars",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kars"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "beydaglari",
+      "name": "Beydağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
       "lat": 36.6,
-      "lon": 30.12,
+      "lon": 30.1,
       "elev": 3086,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var",
-        "Kayak"
+        "Beydağları",
+        "Antalya",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Antalya Körfezi'nin batısında uzanan Batı Toroslar'ın en yüksek kütlesidir. Antalya'yı Göller Yöresi'ne (Isparta-Burdur) ve İç Anadolu'ya bağlayan ÇUBUK GEÇİDİ Batı Toroslar üzerindedir.",
@@ -1679,22 +2044,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "geyik_dedegol",
-      "name": "Geyik, Dedegöl & Sultan Dağları",
+      "id": "beydaglari_2",
+      "name": "Akdağlar (Batı Toroslar)",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı (Batı & Orta Toroslar)",
-      "region": "Akdeniz / İç Anadolu",
-      "locationText": "Antalya - Konya - Isparta - Karaman",
-      "lat": 37.05,
-      "lon": 32.15,
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
+      "lat": 36.54,
+      "lon": 29.57,
+      "elev": 3086,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Akdağlar (Batı Toroslar)",
+        "Antalya",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Antalya"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "geyik_dedegol",
+      "name": "Geyik Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
+      "lat": 36.87,
+      "lon": 32.16,
       "elev": 2992,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var",
-        "Kayak",
-        "Masif"
+        "Geyik Dağları",
+        "Antalya",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Batı Torosların doğu kanadını ve Orta Toroslara geçişi oluştururlar. Silifke'yi (Mersin) Karaman'a bağlayan SERTAVUL GEÇİDİ bu kuşaktadır. Isparta'daki Davraz Dağı önemli bir kış turizmi merkezidir; Sultan Dağları ise yaşlı (masif) çekirdekli kıvrım dağıdır.",
@@ -1730,20 +2133,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "tahtali_binboga",
-      "name": "Tahtalı, Binboğa & Engizek Dağları",
+      "id": "geyik_dedegol_2",
+      "name": "Dedegöl Dağı",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrım Dağı (Orta & GD Toroslar)",
-      "region": "Akdeniz / Doğu Anadolu Sınırı",
-      "locationText": "Kayseri - Adana - Kahramanmaraş - Adıyaman",
-      "lat": 38.15,
-      "lon": 36.5,
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Isparta",
+      "lat": 37.67,
+      "lon": 31.32,
+      "elev": 2992,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Dedegöl Dağı",
+        "Isparta",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Isparta"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tahtali_binboga",
+      "name": "Tahtalı Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Kayseri",
+      "lat": 38.3,
+      "lon": 36.2,
       "elev": 2957,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var"
+        "Tahtalı Dağları",
+        "Kayseri",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Orta Torosların kuzeydoğuya doğru uzanan kolları ile Güneydoğu Torosların başlangıcını oluştururlar. Seyhan ve Ceyhan nehirlerinin kaynak kolları bu dağlardan doğar.",
@@ -1779,20 +2222,98 @@
       "secondaryPoint": null
     },
     {
-      "id": "munzur_mercan",
-      "name": "Mercan (Munzur) & Bingöl Dağları",
+      "id": "tahtali_binboga_2",
+      "name": "Binboğa Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — İç Doğu Anadolu Kıvrım Kuşağı",
-      "region": "Doğu Anadolu (Yukarı Fırat)",
-      "locationText": "Erzincan - Tunceli - Bingöl",
-      "lat": 39.35,
-      "lon": 39.5,
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Kahramanmaraş",
+      "lat": 38.28,
+      "lon": 36.59,
+      "elev": 2957,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Binboğa Dağları",
+        "Kahramanmaraş",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kahramanmaraş"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "tahtali_binboga_3",
+      "name": "Engizek Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Akdeniz",
+      "locationText": "Kahramanmaraş",
+      "lat": 37.91,
+      "lon": 37.23,
+      "elev": 2957,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Engizek Dağları",
+        "Kahramanmaraş",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kahramanmaraş"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "munzur_mercan",
+      "name": "Munzur (Mercan) Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Tunceli",
+      "lat": 39.49,
+      "lon": 39.3,
       "elev": 3462,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Var"
+        "Munzur (Mercan) Dağları",
+        "Tunceli",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Anadolu'nun orta kuşağındaki yüksek kıvrım dağlarıdır. Munzur Vadisi Milli Parkı, buzul (sirk) gölleri ve zengin endemik florasıyla ünlüdür.",
@@ -1828,20 +2349,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "murat_egrioz",
-      "name": "Murat, Eğrigöz, Simav & Sündiken Dağları",
+      "id": "munzur_mercan_2",
+      "name": "Bingöl Dağları",
       "icon": "🏔️",
       "category": "Kıvrım",
-      "badge": "Orojenez — Kıvrımlı / Kırıklı Eşik Dağları",
-      "region": "Ege (İç Batı Anadolu) & İç Anadolu",
-      "locationText": "Kütahya - Uşak - Eskişehir",
-      "lat": 38.95,
-      "lon": 29.62,
+      "badge": "Kıvrım",
+      "region": "Doğu Anadolu",
+      "locationText": "Bingöl",
+      "lat": 39.38,
+      "lon": 41.22,
+      "elev": 3462,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Bingöl Dağları",
+        "Bingöl",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bingöl"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "murat_egrioz",
+      "name": "Murat Dağı",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Ege",
+      "locationText": "Kütahya",
+      "lat": 38.96,
+      "lon": 29.61,
       "elev": 2309,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Buzul Yok"
+        "Murat Dağı",
+        "Kütahya",
+        "Kıvrım"
       ],
       "exceptionNote": null,
       "kpssNote": "İç Batı Anadolu eşiğinde yer alan Murat Dağı (Kütahya-Uşak), Gediz, Susurluk, Sakarya (Porsuk) ve Büyük Menderes (Banaz) havzalarını birbirinden ayıran önemli bir su bölümü (kaynak) dağıdır.",
@@ -1869,6 +2430,120 @@
           "url": "https://kpsscografya.com.tr/konu/daglar/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "murat_egrioz_2",
+      "name": "Eğrigöz Dağı",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Ege",
+      "locationText": "Kütahya",
+      "lat": 39.36,
+      "lon": 29.04,
+      "elev": 2309,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Eğrigöz Dağı",
+        "Kütahya",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kütahya"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "murat_egrioz_3",
+      "name": "Simav Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "Ege",
+      "locationText": "Kütahya",
+      "lat": 39.03,
+      "lon": 28.95,
+      "elev": 2309,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Simav Dağları",
+        "Kütahya",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kütahya"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "murat_egrioz_4",
+      "name": "Sündiken Dağları",
+      "icon": "🏔️",
+      "category": "Kıvrım",
+      "badge": "Kıvrım",
+      "region": "İç Anadolu",
+      "locationText": "Eskişehir",
+      "lat": 40.01,
+      "lon": 31.32,
+      "elev": 2309,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Sündiken Dağları",
+        "Eskişehir",
+        "Kıvrım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Eskişehir"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıvrım"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,

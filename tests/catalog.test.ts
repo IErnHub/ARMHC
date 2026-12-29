@@ -159,3 +159,22 @@ test("Ekonomi kartında her ölçüt kendi ilinde ve ayrı aranabilir", () => {
     assert.equal(result?.locationText, city);
   }
 });
+
+test("Dokuz haritada kimlikler benzersiz, soru hedefleri geçerli ve tekil yerler bağımsız", () => {
+  for (const t of getAllTopicsData()) {
+    const ids = new Set(t.items.map((i) => i.id));
+    assert.equal(ids.size, t.items.length);
+    for (const q of t.quizzes) assert.ok(ids.has(q.itemId), q.itemId);
+  }
+  for (const [slug, a, b] of [
+    ["daglar", "Karadağ", "Karacadağ (Konya)"],
+    ["goller", "Mogan Gölü", "Eymir Gölü"],
+    ["akarsular", "Dalaman Çayı", "Eşen Çayı"],
+    ["ovalar", "Harran (Altınbaşak) Ovası", "Suruç Ovası"],
+  ] as const) {
+    const items = getTopicData(slug).items;
+    const pair = items.filter((i) => i.name === a || i.name === b);
+    assert.equal(pair.length, 2);
+    assert.notEqual(pair[0].lon, pair[1].lon);
+  }
+});

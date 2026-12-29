@@ -113,19 +113,21 @@
     },
     {
       "id": "bakir_maden_ergani",
-      "name": "Maden (Elazığ) & Ergani (Diyarbakır) Bakır Yatağı",
+      "name": "Maden bakır yatağı",
       "icon": "⛏️",
       "category": "Bakır",
-      "badge": "Metalik Madenler",
+      "badge": "Bakır",
       "region": "Doğu Anadolu",
-      "locationText": "Elazığ (Maden) & Diyarbakır (Ergani)",
+      "locationText": "Elazığ",
       "lat": 38.39,
       "lon": 39.67,
       "elev": 1050,
       "physColor": null,
       "color": "#f97316",
       "tags": [
-        "Metalik Madenler"
+        "Maden bakır yatağı",
+        "Elazığ",
+        "Bakır"
       ],
       "exceptionNote": null,
       "kpssNote": "Anadolu'da tarih öncesi çağlardan beri işletilen en eski bakır havzalarından biridir. Elazığ (Maden) ve Diyarbakır (Ergani) bakır yatakları KADER şifresinin 'D' ve 'E' harflerini oluşturur.",
@@ -154,11 +156,45 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Elazığ Maden Bakır İşletmesi",
-        "lat": 38.39,
-        "lon": 39.67
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "bakir_maden_ergani_2",
+      "name": "Ergani bakır sahası",
+      "icon": "⛏️",
+      "category": "Bakır",
+      "badge": "Bakır",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Diyarbakır",
+      "lat": 38.27,
+      "lon": 39.76,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Ergani bakır sahası",
+        "Diyarbakır",
+        "Bakır"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Diyarbakır"
+        },
+        {
+          "label": "Grup",
+          "value": "Bakır"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "bakir_cayeli",
@@ -313,19 +349,21 @@
     },
     {
       "id": "demir_adana_feke",
-      "name": "Feke - Saimbeyli - Mansurlu Demir Yatağı (Adana)",
+      "name": "Feke demir yatağı",
       "icon": "⛏️",
       "category": "Demir",
-      "badge": "Metalik Madenler",
+      "badge": "Demir",
       "region": "Akdeniz",
-      "locationText": "Adana (Feke - Saimbeyli) & Kayseri (Yahyalı)",
+      "locationText": "Adana",
       "lat": 37.82,
       "lon": 35.91,
       "elev": 980,
       "physColor": null,
       "color": "#ef4444",
       "tags": [
-        "Metalik Madenler"
+        "Feke demir yatağı",
+        "Adana",
+        "Demir"
       ],
       "exceptionNote": null,
       "kpssNote": "Orta Toroslar kuşağında Adana (Feke, Saimbeyli) ve Kayseri (Yahyalı) çevresinde çıkarılan demir cevheri İskenderun Demir-Çelik fabrikasında işlenir.",
@@ -354,27 +392,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "İskenderun Demir-Çelik Fabrikası (İSDEMİR)",
-        "lat": 36.72,
-        "lon": 36.18
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "demir_adana_feke_2",
+      "name": "Yahyalı demir yatağı",
+      "icon": "⛏️",
+      "category": "Demir",
+      "badge": "Demir",
+      "region": "İç Anadolu",
+      "locationText": "Kayseri",
+      "lat": 38.1,
+      "lon": 35.36,
+      "elev": 980,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Yahyalı demir yatağı",
+        "Kayseri",
+        "Demir"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kayseri"
+        },
+        {
+          "label": "Grup",
+          "value": "Demir"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "demir_eymir_camdagi",
-      "name": "Eymir (Balıkesir), Torbalı (İzmir) & Çamdağı (Sakarya) Demir",
+      "name": "Eymir demir yatağı",
       "icon": "⛏️",
       "category": "Demir",
-      "badge": "Metalik Madenler",
+      "badge": "Demir",
       "region": "Marmara",
-      "locationText": "Balıkesir (Edremit-Eymir), İzmir (Torbalı), Sakarya (Çamdağı)",
+      "locationText": "Balıkesir",
       "lat": 39.58,
       "lon": 27.12,
       "elev": 450,
       "physColor": null,
       "color": "#ef4444",
       "tags": [
-        "Metalik Madenler"
+        "Eymir demir yatağı",
+        "Balıkesir",
+        "Demir"
       ],
       "exceptionNote": null,
       "kpssNote": "Batı Anadolu'daki başlıca demir yatakları Balıkesir (Eymir), İzmir (Torbalı), Kütahya (Simav) ve Sakarya (Çamdağı)'dır.",
@@ -403,11 +477,83 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Ereğli (ERDEMİR) & İzmir Aliağa Çelik",
-        "lat": 41.28,
-        "lon": 31.42
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "demir_eymir_camdagi_2",
+      "name": "Torbalı demir yatağı",
+      "icon": "⛏️",
+      "category": "Demir",
+      "badge": "Demir",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.16,
+      "lon": 27.36,
+      "elev": 450,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Torbalı demir yatağı",
+        "İzmir",
+        "Demir"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Demir"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "demir_eymir_camdagi_3",
+      "name": "Çamdağı demir yatağı",
+      "icon": "⛏️",
+      "category": "Demir",
+      "badge": "Demir",
+      "region": "Marmara",
+      "locationText": "Sakarya",
+      "lat": 41.0,
+      "lon": 30.75,
+      "elev": 450,
+      "physColor": null,
+      "color": "#ef4444",
+      "tags": [
+        "Çamdağı demir yatağı",
+        "Sakarya",
+        "Demir"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Sakarya"
+        },
+        {
+          "label": "Grup",
+          "value": "Demir"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "krom_guleman",
@@ -513,19 +659,21 @@
     },
     {
       "id": "krom_kop_bursa",
-      "name": "Kop Dağı (Bayburt-Erzincan), Aladağ (Adana) & Orhaneli (Bursa) Krom",
+      "name": "Kop Dağı krom yatağı",
       "icon": "⛏️",
       "category": "Krom",
-      "badge": "Metalik Madenler",
-      "region": "Doğu Anadolu",
-      "locationText": "Bayburt - Erzincan (Kop Dağı), Adana (Aladağ/Karsantı), Bursa (Orhaneli)",
-      "lat": 40.02,
-      "lon": 40.52,
+      "badge": "Krom",
+      "region": "Karadeniz",
+      "locationText": "Bayburt",
+      "lat": 40.03,
+      "lon": 40.51,
       "elev": 1850,
       "physColor": null,
       "color": "#38bdf8",
       "tags": [
-        "Metalik Madenler"
+        "Kop Dağı krom yatağı",
+        "Bayburt",
+        "Krom"
       ],
       "exceptionNote": null,
       "kpssNote": "Elazığ ve Muğla dışında; Kop Dağı (Bayburt-Erzincan), Adana (Aladağ-Pozantı), Bursa (Orhaneli) ve Eskişehir (Mihalıççık) önemli krom çıkarım alanlarımızdır.",
@@ -554,11 +702,83 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Elazığ Ferrokrom / İhracat Limanları",
-        "lat": 38.67,
-        "lon": 39.22
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "krom_kop_bursa_2",
+      "name": "Aladağ krom yatağı",
+      "icon": "⛏️",
+      "category": "Krom",
+      "badge": "Krom",
+      "region": "Akdeniz",
+      "locationText": "Adana",
+      "lat": 37.55,
+      "lon": 35.4,
+      "elev": 1850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Aladağ krom yatağı",
+        "Adana",
+        "Krom"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Adana"
+        },
+        {
+          "label": "Grup",
+          "value": "Krom"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "krom_kop_bursa_3",
+      "name": "Orhaneli krom yatağı",
+      "icon": "⛏️",
+      "category": "Krom",
+      "badge": "Krom",
+      "region": "Marmara",
+      "locationText": "Bursa",
+      "lat": 39.9,
+      "lon": 28.98,
+      "elev": 1850,
+      "physColor": null,
+      "color": "#38bdf8",
+      "tags": [
+        "Orhaneli krom yatağı",
+        "Bursa",
+        "Krom"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bursa"
+        },
+        {
+          "label": "Grup",
+          "value": "Krom"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "bor_kirka",
@@ -615,19 +835,21 @@
     },
     {
       "id": "bor_bigadic_bandirma",
-      "name": "Bigadiç & Susurluk Bor Yatağı (Balıkesir)",
+      "name": "Bigadiç bor yatağı",
       "icon": "💎",
       "category": "Bor",
-      "badge": "Metal Dışı (Endüstriyel)",
-      "region": "Ege",
-      "locationText": "Balıkesir (Bigadiç - Susurluk) & Bursa (Mustafakemalpaşa-Kestelek)",
-      "lat": 39.4,
+      "badge": "Bor",
+      "region": "Marmara",
+      "locationText": "Balıkesir",
+      "lat": 39.39,
       "lon": 28.13,
       "elev": 350,
       "physColor": null,
       "color": "#10b981",
       "tags": [
-        "Metal Dışı (Endüstriyel)"
+        "Bigadiç bor yatağı",
+        "Balıkesir",
+        "Bor"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM İŞLEME TESİSİ SORUSU: İç kesimlerde çıkarılan bor mineralleri, liman ve ulaşım kolaylığı nedeniyle Balıkesir BANDIRMA'daki Bor ve Asit Fabrikalarında işlenerek ihraç edilir!",
@@ -656,11 +878,45 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Bandırma Bor ve Asit Fabrikaları (Balıkesir)",
-        "lat": 40.35,
-        "lon": 27.97
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "bor_bigadic_bandirma_2",
+      "name": "Susurluk bor yatağı",
+      "icon": "💎",
+      "category": "Bor",
+      "badge": "Bor",
+      "region": "Marmara",
+      "locationText": "Balıkesir",
+      "lat": 39.91,
+      "lon": 28.16,
+      "elev": 350,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Susurluk bor yatağı",
+        "Balıkesir",
+        "Bor"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Balıkesir"
+        },
+        {
+          "label": "Grup",
+          "value": "Bor"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "bor_emet",
@@ -766,19 +1022,21 @@
     },
     {
       "id": "boksit_milas_kokaksu",
-      "name": "Milas (Muğla), Saimbeyli (Adana) & Kokaksu (Zonguldak) Boksit",
+      "name": "Milas boksit yatağı",
       "icon": "⛏️",
       "category": "Boksit",
-      "badge": "Metalik Madenler",
+      "badge": "Boksit",
       "region": "Ege",
-      "locationText": "Muğla (Milas), Adana (Saimbeyli), Gaziantep (İslahiye), Zonguldak (Kokaksu)",
+      "locationText": "Muğla",
       "lat": 37.31,
       "lon": 27.78,
       "elev": 300,
       "physColor": null,
       "color": "#eab308",
       "tags": [
-        "Metalik Madenler"
+        "Milas boksit yatağı",
+        "Muğla",
+        "Boksit"
       ],
       "exceptionNote": null,
       "kpssNote": "Seydişehir ve Akseki dışında Muğla (Milas), Adana (Saimbeyli), Gaziantep (İslahiye) ve Zonguldak (Kokaksu) boksit çıkarılan diğer sahalardır.",
@@ -807,27 +1065,101 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Konya Seydişehir Alüminyum Tesisleri",
-        "lat": 37.42,
-        "lon": 31.85
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "boksit_milas_kokaksu_2",
+      "name": "Saimbeyli boksit yatağı",
+      "icon": "⛏️",
+      "category": "Boksit",
+      "badge": "Boksit",
+      "region": "Akdeniz",
+      "locationText": "Adana",
+      "lat": 37.99,
+      "lon": 36.09,
+      "elev": 300,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Saimbeyli boksit yatağı",
+        "Adana",
+        "Boksit"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Adana"
+        },
+        {
+          "label": "Grup",
+          "value": "Boksit"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "boksit_milas_kokaksu_3",
+      "name": "Kokaksu boksit yatağı",
+      "icon": "⛏️",
+      "category": "Boksit",
+      "badge": "Boksit",
+      "region": "Karadeniz",
+      "locationText": "Zonguldak",
+      "lat": 41.43,
+      "lon": 31.84,
+      "elev": 300,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Kokaksu boksit yatağı",
+        "Zonguldak",
+        "Boksit"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Zonguldak"
+        },
+        {
+          "label": "Grup",
+          "value": "Boksit"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "kursun_cinko_keban",
-      "name": "Keban (Elazığ) & Yahyalı (Kayseri) Kurşun-Çinko Yatağı",
+      "name": "Keban kurşun-çinko yatağı",
       "icon": "⛏️",
       "category": "Kurşun-Çinko",
-      "badge": "Metalik Madenler",
+      "badge": "Kurşun-Çinko",
       "region": "Doğu Anadolu",
-      "locationText": "Elazığ (Keban), Kayseri (Yahyalı), Yozgat (Akdağmadeni)",
-      "lat": 38.79,
-      "lon": 38.74,
+      "locationText": "Elazığ",
+      "lat": 38.8,
+      "lon": 38.75,
       "elev": 950,
       "physColor": null,
       "color": "#a855f7",
       "tags": [
-        "Metalik Madenler"
+        "Keban kurşun-çinko yatağı",
+        "Elazığ",
+        "Kurşun-Çinko"
       ],
       "exceptionNote": null,
       "kpssNote": "Kurşun ve Çinko metamorfik arazilerde genellikle bir arada (kompleks cevher olarak) bulunur. En önemli çıkarım ve işleme merkezleri ELAZIĞ (Keban) ve KAYSERİ (Yahyalı - İncesu) ile Yozgat (Akdağmadeni), Rize (Çayeli) ve Balıkesir (Balya)'dır.",
@@ -856,27 +1188,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Elazığ (Keban) & Kayseri Çinko-Kurşun İşletmeleri",
-        "lat": 38.72,
-        "lon": 35.48
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "kursun_cinko_keban_2",
+      "name": "Yahyalı kurşun-çinko yatağı",
+      "icon": "⛏️",
+      "category": "Kurşun-Çinko",
+      "badge": "Kurşun-Çinko",
+      "region": "İç Anadolu",
+      "locationText": "Kayseri",
+      "lat": 38.1,
+      "lon": 35.36,
+      "elev": 950,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Yahyalı kurşun-çinko yatağı",
+        "Kayseri",
+        "Kurşun-Çinko"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kayseri"
+        },
+        {
+          "label": "Grup",
+          "value": "Kurşun-Çinko"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "barit_alanya_gazipasa",
-      "name": "Alanya - Gazipaşa (Antalya) & Elbistan (Maraş) Barit Yatağı",
+      "name": "Alanya barit yatağı",
       "icon": "💎",
       "category": "Barit",
-      "badge": "Metal Dışı (Endüstriyel)",
+      "badge": "Barit",
       "region": "Akdeniz",
-      "locationText": "Antalya (Alanya - Gazipaşa), Kahramanmaraş (Elbistan), Muş, Eskişehir",
-      "lat": 36.54,
-      "lon": 32.05,
+      "locationText": "Antalya",
+      "lat": 36.55,
+      "lon": 31.99,
       "elev": 380,
       "physColor": null,
       "color": "#06b6d4",
       "tags": [
-        "Metal Dışı (Endüstriyel)"
+        "Alanya barit yatağı",
+        "Antalya",
+        "Barit"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM KULLANIM ALANI SORUSU: Barit, özgül ağırlığı çok yüksek olduğu için (%85-90 oranında) PETROL VE DOĞALGAZ SONDAJ KUYULARINDA basınç dengeleyici sondaj çamuru olarak kullanılır! En çok Antalya (Alanya-Gazipaşa), Muş, Kahramanmaraş (Elbistan) ve Konya (Hüyük)'te çıkarılır.",
@@ -905,11 +1273,83 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Antalya, Elbistan ve Muş Barit Öğütme Tesisleri",
-        "lat": 36.9,
-        "lon": 30.69
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "barit_alanya_gazipasa_2",
+      "name": "Gazipaşa barit yatağı",
+      "icon": "💎",
+      "category": "Barit",
+      "badge": "Barit",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
+      "lat": 36.27,
+      "lon": 32.32,
+      "elev": 380,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Gazipaşa barit yatağı",
+        "Antalya",
+        "Barit"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Antalya"
+        },
+        {
+          "label": "Grup",
+          "value": "Barit"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "barit_alanya_gazipasa_3",
+      "name": "Elbistan barit yatağı",
+      "icon": "💎",
+      "category": "Barit",
+      "badge": "Barit",
+      "region": "Akdeniz",
+      "locationText": "Kahramanmaraş",
+      "lat": 38.21,
+      "lon": 37.2,
+      "elev": 380,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Elbistan barit yatağı",
+        "Kahramanmaraş",
+        "Barit"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Kahramanmaraş"
+        },
+        {
+          "label": "Grup",
+          "value": "Barit"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "barit_mus",
@@ -1011,19 +1451,21 @@
     },
     {
       "id": "kukurt_keciborlu",
-      "name": "Keçiborlu (Isparta) & Sarayköy (Denizli) Kükürt Yatağı",
+      "name": "Keçiborlu kükürt yatağı",
       "icon": "⛏️",
       "category": "Kükürt",
-      "badge": "Metal Dışı (Endüstriyel)",
+      "badge": "Kükürt",
       "region": "Akdeniz",
-      "locationText": "Isparta (Keçiborlu), Denizli (Sarayköy), Muğla (Milas)",
+      "locationText": "Isparta",
       "lat": 37.94,
       "lon": 30.3,
       "elev": 1020,
       "physColor": null,
       "color": "#fde047",
       "tags": [
-        "Metal Dışı (Endüstriyel)"
+        "Keçiborlu kükürt yatağı",
+        "Isparta",
+        "Kükürt"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM KLASİĞİ: Türkiye'de doğal kükürt yatakları denince akla ilk gelen yer ISPARTA (KEÇİBORLU) ve Denizli (Sarayköy)'dür! Kükürt işletmesi rezerv azalmasıyla kapatılmış olup günümüzde kükürt ihtiyacı petrol rafinerilerinden yan ürün olarak elde edilmektedir.",
@@ -1052,27 +1494,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Keçiborlu (Tarihi Tesis - Günümüzde Rafineri Yan Ürünü)",
-        "lat": 37.94,
-        "lon": 30.3
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "kukurt_keciborlu_2",
+      "name": "Sarayköy kükürt sahası",
+      "icon": "⛏️",
+      "category": "Kükürt",
+      "badge": "Kükürt",
+      "region": "Ege",
+      "locationText": "Denizli",
+      "lat": 37.92,
+      "lon": 28.92,
+      "elev": 1020,
+      "physColor": null,
+      "color": "#fde047",
+      "tags": [
+        "Sarayköy kükürt sahası",
+        "Denizli",
+        "Kükürt"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Denizli"
+        },
+        {
+          "label": "Grup",
+          "value": "Kükürt"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "civa_odemis_sarayonu",
-      "name": "Ödemiş-Karaburun (İzmir) & Sarayönü (Konya) Cıva Yatağı",
+      "name": "Ödemiş cıva yatağı",
       "icon": "⛏️",
       "category": "Cıva",
-      "badge": "Metalik Madenler",
+      "badge": "Cıva",
       "region": "Ege",
-      "locationText": "İzmir (Ödemiş - Karaburun), Konya (Sarayönü), Manisa (Alaşehir), Uşak",
+      "locationText": "İzmir",
       "lat": 38.23,
       "lon": 27.97,
       "elev": 620,
       "physColor": null,
       "color": "#f43f5e",
       "tags": [
-        "Metalik Madenler"
+        "Ödemiş cıva yatağı",
+        "İzmir",
+        "Cıva"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BANKO BİLGİ: Doğada oda sıcaklığında SIVI halde bulunan TEK METAL maden CIVA'dır! Başlıca yatakları İzmir (Ödemiş, Karaburun) ve Konya (Sarayönü - Ladik) çevresindedir (Ağır metal zehirlenmesi riski nedeniyle kullanımı uluslararası sözleşmelerle sınırlandırılmıştır).",
@@ -1101,27 +1579,101 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Konya Sarayönü & İzmir Ödemiş Tesisleri (Çevre Kısıtlı)",
-        "lat": 38.26,
-        "lon": 32.4
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "civa_odemis_sarayonu_2",
+      "name": "Karaburun cıva yatağı",
+      "icon": "⛏️",
+      "category": "Cıva",
+      "badge": "Cıva",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.64,
+      "lon": 26.51,
+      "elev": 620,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Karaburun cıva yatağı",
+        "İzmir",
+        "Cıva"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Cıva"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "civa_odemis_sarayonu_3",
+      "name": "Sarayönü cıva yatağı",
+      "icon": "⛏️",
+      "category": "Cıva",
+      "badge": "Cıva",
+      "region": "İç Anadolu",
+      "locationText": "Konya",
+      "lat": 38.26,
+      "lon": 32.4,
+      "elev": 620,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Sarayönü cıva yatağı",
+        "Konya",
+        "Cıva"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Konya"
+        },
+        {
+          "label": "Grup",
+          "value": "Cıva"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "mermer_afyon_marmara",
-      "name": "Afyonkarahisar (İscehisar) & Marmara Adası (Balıkesir) Mermer",
+      "name": "İscehisar mermeri",
       "icon": "💎",
       "category": "Mermer",
-      "badge": "Değerli & Sanayi Taşları",
+      "badge": "Mermer",
       "region": "Ege",
-      "locationText": "1. Afyonkarahisar (İscehisar), 2. Balıkesir (Marmara Adası), 3. Muğla, 4. Bilecik, 5. Elazığ (Vişne), 6. Denizli",
+      "locationText": "Afyonkarahisar",
       "lat": 38.86,
-      "lon": 30.74,
+      "lon": 30.75,
       "elev": 1050,
       "physColor": null,
       "color": "#f8fafc",
       "tags": [
-        "Değerli & Sanayi Taşları"
+        "İscehisar mermeri",
+        "Afyonkarahisar",
+        "Mermer"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM İHRACAT REKORU: Kalkerin (kireçtaşı) yüksek sıcaklık ve basınç altında başkalaşmasıyla (METAMORFİZMA) oluşan MERMER (Doğaltaş), Türkiye'nin yurt dışına yaptığı maden ihracatında (döviz gelirinde) 1. SIRADADIR! Afyonkarahisar, Balıkesir (Marmara Adası - adını mermerden alır), Muğla, Bilecik ve Elazığ (Vişne çürüğü mermeri) en ünlü merkezlerdir.",
@@ -1154,27 +1706,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Afyon, Muğla, Bilecik Mermer İşleme & İzmir/Gemlik İhracat Limanları",
-        "lat": 38.42,
-        "lon": 27.14
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "mermer_afyon_marmara_2",
+      "name": "Marmara Adası mermeri",
+      "icon": "💎",
+      "category": "Mermer",
+      "badge": "Mermer",
+      "region": "Marmara",
+      "locationText": "Balıkesir",
+      "lat": 40.61,
+      "lon": 27.58,
+      "elev": 1050,
+      "physColor": null,
+      "color": "#f8fafc",
+      "tags": [
+        "Marmara Adası mermeri",
+        "Balıkesir",
+        "Mermer"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Balıkesir"
+        },
+        {
+          "label": "Grup",
+          "value": "Mermer"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "tuz_tuzgolu_camalti",
-      "name": "Tuz Gölü (Konya-Aksaray-Ankara) & İzmir Çamaltı Deniz Tuzlası",
+      "name": "Tuz Gölü tuzlası",
       "icon": "💎",
       "category": "Tuz",
-      "badge": "Değerli & Sanayi Taşları",
+      "badge": "Tuz",
       "region": "İç Anadolu",
-      "locationText": "Göl Tuzu: Tuz Gölü (#1) | Deniz Tuzu: İzmir Çamaltı (Çiğli) | Kaya Tuzu: Çankırı, Kars (Kağızman), Iğdır, Nevşehir, Yozgat",
-      "lat": 38.83,
+      "locationText": "Konya",
+      "lat": 38.73,
       "lon": 33.38,
       "elev": 905,
       "physColor": null,
       "color": "#93c5fd",
       "tags": [
-        "Değerli & Sanayi Taşları"
+        "Tuz Gölü tuzlası",
+        "Konya",
+        "Tuz"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM 3'LÜ TUZ AYRIMI: 1) Göl Tuzu: Tuz Gölü (Türkiye üretiminin yarıdan fazlasını karşılar), 2) Deniz Tuzu: İzmir Çiğli ÇAMALTI TUZLASI (En büyük deniz tuzlamız!), 3) Kaya Tuzu (III. Zaman Tersiyer): Çankırı, Kars (Kağızman), Iğdır (Tuzluca), Nevşehir (Gülşehir - Hacıbektaş), Yozgat (Sekili).",
@@ -1203,27 +1791,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Tuz Gölü (Kaldırım/Kayacık/Yavşan), İzmir Çamaltı & Çankırı Kaya Tuzu",
-        "lat": 38.5,
-        "lon": 26.92
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "tuz_tuzgolu_camalti_2",
+      "name": "Çamaltı deniz tuzlası",
+      "icon": "💎",
+      "category": "Tuz",
+      "badge": "Tuz",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.5,
+      "lon": 26.97,
+      "elev": 905,
+      "physColor": null,
+      "color": "#93c5fd",
+      "tags": [
+        "Çamaltı deniz tuzlası",
+        "İzmir",
+        "Tuz"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Tuz"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "zimpara_mentese_aydin",
-      "name": "Muğla (Milas-Yatağan), Aydın (Söke) & İzmir (Tire) Zımpara Taşı",
+      "name": "Milas zımpara taşı",
       "icon": "⛏️",
       "category": "Zımpara Taşı",
-      "badge": "Değerli & Sanayi Taşları",
+      "badge": "Zımpara Taşı",
       "region": "Ege",
-      "locationText": "Muğla (Milas - Yatağan), Aydın (Söke - Karacasu), İzmir (Tire), Denizli, Manisa",
-      "lat": 37.55,
-      "lon": 27.85,
+      "locationText": "Muğla",
+      "lat": 37.31,
+      "lon": 27.78,
       "elev": 400,
       "physColor": null,
       "color": "#fb923c",
       "tags": [
-        "Değerli & Sanayi Taşları"
+        "Milas zımpara taşı",
+        "Muğla",
+        "Zımpara Taşı"
       ],
       "exceptionNote": null,
       "kpssNote": "Elmastan sonra en sert minerallerden biri olan Zımpara Taşı, Türkiye'de neredeyse tamamen EGE BÖLGESİ'nde (Menteşe Masifi çevresi: Muğla Milas, Aydın Söke, İzmir Tire ve Denizli) çıkarılır.",
@@ -1252,11 +1876,83 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "İzmir ve Güllük Limanları Üzerinden İşleme / İhracat",
-        "lat": 38.42,
-        "lon": 27.14
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "zimpara_mentese_aydin_2",
+      "name": "Söke zımpara taşı",
+      "icon": "⛏️",
+      "category": "Zımpara Taşı",
+      "badge": "Zımpara Taşı",
+      "region": "Ege",
+      "locationText": "Aydın",
+      "lat": 37.75,
+      "lon": 27.4,
+      "elev": 400,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Söke zımpara taşı",
+        "Aydın",
+        "Zımpara Taşı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Aydın"
+        },
+        {
+          "label": "Grup",
+          "value": "Zımpara Taşı"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "zimpara_mentese_aydin_3",
+      "name": "Tire zımpara taşı",
+      "icon": "⛏️",
+      "category": "Zımpara Taşı",
+      "badge": "Zımpara Taşı",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.09,
+      "lon": 27.73,
+      "elev": 400,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Tire zımpara taşı",
+        "İzmir",
+        "Zımpara Taşı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Zımpara Taşı"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "luletasi_eskisehir",
@@ -1358,19 +2054,21 @@
     },
     {
       "id": "trona_beypazari",
-      "name": "Trona (Doğal Soda Külü) Yatağı (Ankara Beypazarı & Kazan)",
+      "name": "Beypazarı trona yatağı",
       "icon": "💎",
-      "category": "Trona & Feldspat",
-      "badge": "Metal Dışı (Endüstriyel)",
+      "category": "Trona",
+      "badge": "Trona",
       "region": "İç Anadolu",
-      "locationText": "Ankara (Beypazarı & Kahramankazan)",
-      "lat": 40.16,
+      "locationText": "Ankara",
+      "lat": 40.17,
       "lon": 31.92,
       "elev": 700,
       "physColor": null,
       "color": "#2dd4bf",
       "tags": [
-        "Metal Dışı (Endüstriyel)"
+        "Beypazarı trona yatağı",
+        "Ankara",
+        "Trona"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM SON YILLARIN FAVORİSİ: Cam ve deterjan sanayiinin en önemli hammaddesi olan TRONA (Doğal Soda Külü), Türkiye'de ANKARA (Beypazarı ve Kahramankazan) yataklarında çıkarılır ve çözelti madenciliğiyle işlenerek dünyaya ihraç edilir!",
@@ -1399,27 +2097,63 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Beypazarı & Kazan Soda Külü Üretim Tesisleri (Dünya İhracat Lideri!)",
-        "lat": 40.16,
-        "lon": 31.92
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "trona_beypazari_2",
+      "name": "Kahramankazan trona yatağı",
+      "icon": "💎",
+      "category": "Trona",
+      "badge": "Trona",
+      "region": "İç Anadolu",
+      "locationText": "Ankara",
+      "lat": 40.21,
+      "lon": 32.68,
+      "elev": 700,
+      "physColor": null,
+      "color": "#2dd4bf",
+      "tags": [
+        "Kahramankazan trona yatağı",
+        "Ankara",
+        "Trona"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Ankara"
+        },
+        {
+          "label": "Grup",
+          "value": "Trona"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "feldspat_cine_milas",
-      "name": "Feldspat & Kuvars Kumları (Aydın Çine - Muğla Milas - Manisa)",
+      "name": "Çine feldspat yatağı",
       "icon": "💎",
-      "category": "Trona & Feldspat",
-      "badge": "Metal Dışı (Endüstriyel)",
+      "category": "Feldspat",
+      "badge": "Feldspat",
       "region": "Ege",
-      "locationText": "Aydın (Çine), Muğla (Milas - Yatağan), Manisa (Demirci), Kütahya (Simav)",
+      "locationText": "Aydın",
       "lat": 37.61,
       "lon": 28.06,
       "elev": 350,
       "physColor": null,
       "color": "#2dd4bf",
       "tags": [
-        "Metal Dışı (Endüstriyel)"
+        "Çine feldspat yatağı",
+        "Aydın",
+        "Feldspat"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BİLGİSİ: Seramik, porselen ve cam sanayiinin temel hammaddesi olan FELDSPAT üretiminde Türkiye dünya liderlerindendir! En zengin yataklar Menderes Masifi'nde (Aydın Çine, Muğla Milas, Manisa Demirci ve Kütahya Simav) yer alır.",
@@ -1448,11 +2182,83 @@
       "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
-      "secondaryPoint": {
-        "name": "Bilecik/Kütahya/Çanakkale Seramik Fabrikaları & Güllük Limanı İhracatı",
-        "lat": 37.24,
-        "lon": 27.6
-      }
+      "secondaryPoint": null
+    },
+    {
+      "id": "feldspat_cine_milas_2",
+      "name": "Milas feldspat yatağı",
+      "icon": "💎",
+      "category": "Feldspat",
+      "badge": "Feldspat",
+      "region": "Ege",
+      "locationText": "Muğla",
+      "lat": 37.31,
+      "lon": 27.78,
+      "elev": 350,
+      "physColor": null,
+      "color": "#2dd4bf",
+      "tags": [
+        "Milas feldspat yatağı",
+        "Muğla",
+        "Feldspat"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Muğla"
+        },
+        {
+          "label": "Grup",
+          "value": "Feldspat"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "feldspat_cine_milas_3",
+      "name": "Kuvars kumu",
+      "icon": "💎",
+      "category": "Kuvars kumu",
+      "badge": "Kuvars kumu",
+      "region": "Ege",
+      "locationText": "Manisa",
+      "lat": 38.61,
+      "lon": 27.43,
+      "elev": 350,
+      "physColor": null,
+      "color": "#2dd4bf",
+      "tags": [
+        "Kuvars kumu",
+        "Manisa",
+        "Kuvars kumu"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Manisa"
+        },
+        {
+          "label": "Grup",
+          "value": "Kuvars kumu"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
     },
     {
       "id": "manganez_eregli_denizli",
@@ -1817,7 +2623,7 @@
         "E) Iğdır (Tuzluca)"
       ],
       "answer": 1,
-      "itemId": "tuz_tuzgolu_camalti",
+      "itemId": "tuz_tuzgolu_camalti_2",
       "explanation": "Tuz Gölü göl tuzu, Çankırı/Kars/Iğdır kaya tuzu, İzmir Çiğli'deki Çamaltı Tuzlası ise Türkiye'nin en büyük DENİZ TUZU üretim merkezidir."
     }
   ]

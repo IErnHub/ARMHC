@@ -863,18 +863,20 @@
     },
     {
       "id": "kestel",
-      "name": "Kestel & Avlan Gölleri",
+      "name": "Kestel Gölü",
       "icon": "💧",
       "category": "Karstik",
-      "badge": "Karstik (Polye) Gölü",
+      "badge": "Karstik",
       "region": "Akdeniz",
-      "locationText": "Burdur / Antalya (Elmalı)",
-      "lat": 37.38,
-      "lon": 30.05,
+      "locationText": "Burdur",
+      "lat": 37.37,
+      "lon": 30.45,
       "elev": 650,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
+        "Kestel Gölü",
+        "Burdur",
         "Karstik"
       ],
       "exceptionNote": null,
@@ -915,19 +917,63 @@
       "secondaryPoint": null
     },
     {
-      "id": "kizoren",
-      "name": "Kızören & Timraş Obruk Gölleri",
+      "id": "kestel_2",
+      "name": "Avlan Gölü",
       "icon": "💧",
       "category": "Karstik",
-      "badge": "Karstik (Obruk) Gölü",
-      "region": "İç Anadolu",
-      "locationText": "Konya",
-      "lat": 38.14,
-      "lon": 33.18,
+      "badge": "Karstik",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
+      "lat": 36.58,
+      "lon": 29.96,
       "elev": 650,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
+        "Avlan Gölü",
+        "Antalya",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Antalya"
+        },
+        {
+          "label": "Grup",
+          "value": "Karstik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kizoren",
+      "name": "Kızören Obruğu",
+      "icon": "💧",
+      "category": "Karstik",
+      "badge": "Karstik",
+      "region": "İç Anadolu",
+      "locationText": "Konya",
+      "lat": 38.17,
+      "lon": 33.35,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Kızören Obruğu",
+        "Konya",
         "Karstik"
       ],
       "exceptionNote": null,
@@ -968,19 +1014,63 @@
       "secondaryPoint": null
     },
     {
-      "id": "hafik",
-      "name": "Hafik & Tödürge Gölleri",
+      "id": "kizoren_2",
+      "name": "Timraş Obruğu",
       "icon": "💧",
       "category": "Karstik",
-      "badge": "Karstik (Jips / Alçıtaşı) Gölü",
-      "region": "İç Anadolu (Yukarı Kızılırmak)",
+      "badge": "Karstik",
+      "region": "İç Anadolu",
+      "locationText": "Konya",
+      "lat": 37.47,
+      "lon": 32.64,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Timraş Obruğu",
+        "Konya",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Konya"
+        },
+        {
+          "label": "Grup",
+          "value": "Karstik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hafik",
+      "name": "Hafik Gölü",
+      "icon": "💧",
+      "category": "Karstik",
+      "badge": "Karstik",
+      "region": "İç Anadolu",
       "locationText": "Sivas",
-      "lat": 39.85,
+      "lat": 39.86,
       "lon": 37.38,
       "elev": 650,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
+        "Hafik Gölü",
+        "Sivas",
         "Karstik"
       ],
       "exceptionNote": null,
@@ -988,7 +1078,7 @@
       "details": [
         {
           "label": "Su Özelliği",
-          "value": "Acı"
+          "value": "Tatlı"
         },
         {
           "label": "Gideğen",
@@ -1013,6 +1103,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "hafik_2",
+      "name": "Tödürge Gölü",
+      "icon": "💧",
+      "category": "Karstik",
+      "badge": "Karstik",
+      "region": "İç Anadolu",
+      "locationText": "Sivas",
+      "lat": 39.87,
+      "lon": 37.61,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Tödürge Gölü",
+        "Sivas",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Konum",
+          "value": "Sivas"
+        },
+        {
+          "label": "Grup",
+          "value": "Karstik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1181,18 +1313,20 @@
     },
     {
       "id": "kackar_sirk",
-      "name": "Kaçkar & Cilo Buzul (Sirk) Gölleri",
+      "name": "Kaçkar Sirk Gölleri",
       "icon": "❄️",
       "category": "Buzul",
-      "badge": "Buzul (Sirk) Gölü",
-      "region": "Karadeniz & Doğu Anadolu",
-      "locationText": "Rize - Artvin - Hakkari",
-      "lat": 40.83,
-      "lon": 41.15,
+      "badge": "Buzul",
+      "region": "Karadeniz",
+      "locationText": "Rize",
+      "lat": 40.84,
+      "lon": 41.16,
       "elev": 650,
       "physColor": null,
       "color": "#e2e8f0",
       "tags": [
+        "Kaçkar Sirk Gölleri",
+        "Rize",
         "Buzul"
       ],
       "exceptionNote": null,
@@ -1225,6 +1359,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kackar_sirk_2",
+      "name": "Cilo Sirk Gölleri",
+      "icon": "❄️",
+      "category": "Buzul",
+      "badge": "Buzul",
+      "region": "Doğu Anadolu",
+      "locationText": "Hakkâri",
+      "lat": 37.48,
+      "lon": 44.02,
+      "elev": 650,
+      "physColor": null,
+      "color": "#e2e8f0",
+      "tags": [
+        "Cilo Sirk Gölleri",
+        "Hakkâri",
+        "Buzul"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Hakkâri"
+        },
+        {
+          "label": "Grup",
+          "value": "Buzul"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1340,11 +1516,11 @@
     },
     {
       "id": "abant",
-      "name": "Abant & Yedigöller",
+      "name": "Abant Gölü",
       "icon": "💧",
       "category": "Heyelan Set",
-      "badge": "Heyelan Set Gölü",
-      "region": "Karadeniz (Batı Karadeniz)",
+      "badge": "Heyelan Set",
+      "region": "Karadeniz",
       "locationText": "Bolu",
       "lat": 40.6,
       "lon": 31.28,
@@ -1352,6 +1528,8 @@
       "physColor": null,
       "color": "#10b981",
       "tags": [
+        "Abant Gölü",
+        "Bolu",
         "Heyelan Set"
       ],
       "exceptionNote": null,
@@ -1384,6 +1562,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "abant_2",
+      "name": "Yedigöller",
+      "icon": "💧",
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set",
+      "region": "Karadeniz",
+      "locationText": "Bolu",
+      "lat": 40.94,
+      "lon": 31.75,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Yedigöller",
+        "Bolu",
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Bolu"
+        },
+        {
+          "label": "Grup",
+          "value": "Heyelan Set"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1659,18 +1879,20 @@
     },
     {
       "id": "borabay",
-      "name": "Borabay & Zinav Gölleri",
+      "name": "Borabay Gölü",
       "icon": "💧",
       "category": "Heyelan Set",
-      "badge": "Heyelan Set Gölü",
-      "region": "Karadeniz (Orta Karadeniz)",
-      "locationText": "Amasya (Taşova) / Tokat (Reşadiye)",
-      "lat": 40.8,
-      "lon": 36.15,
+      "badge": "Heyelan Set",
+      "region": "Karadeniz",
+      "locationText": "Amasya",
+      "lat": 40.81,
+      "lon": 36.16,
       "elev": 650,
       "physColor": null,
       "color": "#10b981",
       "tags": [
+        "Borabay Gölü",
+        "Amasya",
         "Heyelan Set"
       ],
       "exceptionNote": null,
@@ -1703,6 +1925,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "borabay_2",
+      "name": "Zinav Gölü",
+      "icon": "💧",
+      "category": "Heyelan Set",
+      "badge": "Heyelan Set",
+      "region": "Karadeniz",
+      "locationText": "Tokat",
+      "lat": 40.48,
+      "lon": 37.31,
+      "elev": 650,
+      "physColor": null,
+      "color": "#10b981",
+      "tags": [
+        "Zinav Gölü",
+        "Tokat",
+        "Heyelan Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Tokat"
+        },
+        {
+          "label": "Grup",
+          "value": "Heyelan Set"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1765,18 +2029,20 @@
     },
     {
       "id": "akyatan",
-      "name": "Akyatan & Akyayan Lagünleri",
+      "name": "Akyatan Lagünü",
       "icon": "🌊",
       "category": "Kıyı Set",
-      "badge": "Kıyı Set (Lagün) Gölü",
-      "region": "Akdeniz (Çukurova Deltası)",
-      "locationText": "Adana (Karataş - Yumurtalık)",
-      "lat": 36.63,
-      "lon": 35.26,
+      "badge": "Kıyı Set",
+      "region": "Akdeniz",
+      "locationText": "Adana",
+      "lat": 36.61,
+      "lon": 35.27,
       "elev": 650,
       "physColor": null,
       "color": "#06b6d4",
       "tags": [
+        "Akyatan Lagünü",
+        "Adana",
         "Kıyı Set"
       ],
       "exceptionNote": null,
@@ -1809,6 +2075,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "akyatan_2",
+      "name": "Akyayan Lagünü",
+      "icon": "🌊",
+      "category": "Kıyı Set",
+      "badge": "Kıyı Set",
+      "region": "Akdeniz",
+      "locationText": "Adana",
+      "lat": 36.59,
+      "lon": 35.66,
+      "elev": 650,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Akyayan Lagünü",
+        "Adana",
+        "Kıyı Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tuzlu"
+        },
+        {
+          "label": "Konum",
+          "value": "Adana"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıyı Set"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1978,18 +2286,20 @@
     },
     {
       "id": "mogan_eymir",
-      "name": "Mogan & Eymir Gölleri",
+      "name": "Mogan Gölü",
       "icon": "💧",
       "category": "Alüvyal Set",
-      "badge": "Alüvyal Set Gölleri",
+      "badge": "Alüvyal Set",
       "region": "İç Anadolu",
-      "locationText": "Ankara (Gölbaşı)",
-      "lat": 39.77,
-      "lon": 32.79,
+      "locationText": "Ankara",
+      "lat": 39.76,
+      "lon": 32.8,
       "elev": 650,
       "physColor": null,
       "color": "#84cc16",
       "tags": [
+        "Mogan Gölü",
+        "Ankara",
         "Alüvyal Set"
       ],
       "exceptionNote": null,
@@ -2005,7 +2315,7 @@
         },
         {
           "label": "Alan",
-          "value": "5.6 km² & 1.3 km²"
+          "value": "5,6 km²"
         },
         {
           "label": "Derinlik",
@@ -2022,6 +2332,52 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mogan_eymir_2",
+      "name": "Eymir Gölü",
+      "icon": "💧",
+      "category": "Alüvyal Set",
+      "badge": "Alüvyal Set",
+      "region": "İç Anadolu",
+      "locationText": "Ankara",
+      "lat": 39.82,
+      "lon": 32.83,
+      "elev": 650,
+      "physColor": null,
+      "color": "#84cc16",
+      "tags": [
+        "Eymir Gölü",
+        "Ankara",
+        "Alüvyal Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Ankara"
+        },
+        {
+          "label": "Grup",
+          "value": "Alüvyal Set"
+        },
+        {
+          "label": "Alan",
+          "value": "1,3 km²"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -2085,18 +2441,20 @@
     },
     {
       "id": "buyukcekmece",
-      "name": "Büyükçekmece, Küçükçekmece & Terkos (Durusu)",
+      "name": "Büyükçekmece Gölü",
       "icon": "🌊",
       "category": "Kıyı Set",
-      "badge": "Kıyı Set (Lagün / Deniz Kulağı)",
-      "region": "Marmara (Çatalca Yarımadası)",
+      "badge": "Kıyı Set",
+      "region": "Marmara",
       "locationText": "İstanbul",
-      "lat": 41.04,
+      "lat": 41.06,
       "lon": 28.56,
       "elev": 650,
       "physColor": null,
       "color": "#06b6d4",
       "tags": [
+        "Büyükçekmece Gölü",
+        "İstanbul",
         "Kıyı Set"
       ],
       "exceptionNote": null,
@@ -2108,11 +2466,11 @@
         },
         {
           "label": "Gideğen",
-          "value": "Marmara ve Karadeniz Bağlantısı"
+          "value": "Marmara Denizi"
         },
         {
           "label": "Alan",
-          "value": "39 km² (Terkos) / 28 km² (B.Çekmece)"
+          "value": "28 km²"
         },
         {
           "label": "Derinlik",
@@ -2129,6 +2487,48 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "buyukcekmece_2",
+      "name": "Küçükçekmece Gölü",
+      "icon": "🌊",
+      "category": "Kıyı Set",
+      "badge": "Kıyı Set",
+      "region": "Marmara",
+      "locationText": "İstanbul",
+      "lat": 41.0,
+      "lon": 28.75,
+      "elev": 650,
+      "physColor": null,
+      "color": "#06b6d4",
+      "tags": [
+        "Küçükçekmece Gölü",
+        "İstanbul",
+        "Kıyı Set"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Acı"
+        },
+        {
+          "label": "Konum",
+          "value": "İstanbul"
+        },
+        {
+          "label": "Grup",
+          "value": "Kıyı Set"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -2191,18 +2591,20 @@
     },
     {
       "id": "ataturk_baraji",
-      "name": "Atatürk, Keban & Karakaya Baraj Gölleri",
+      "name": "Atatürk Baraj Gölü",
       "icon": "💧",
       "category": "Baraj",
-      "badge": "Yapay (Baraj) Gölü",
-      "region": "Güneydoğu & Doğu Anadolu",
-      "locationText": "Adıyaman - Şanlıurfa - Elazığ - Malatya",
-      "lat": 37.56,
-      "lon": 38.52,
+      "badge": "Baraj",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şanlıurfa",
+      "lat": 37.48,
+      "lon": 38.32,
       "elev": 650,
       "physColor": null,
       "color": "#6366f1",
       "tags": [
+        "Atatürk Baraj Gölü",
+        "Şanlıurfa",
         "Baraj"
       ],
       "exceptionNote": null,
@@ -2235,6 +2637,90 @@
           "url": "https://kpsscografya.com.tr/konu/goller/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ataturk_baraji_2",
+      "name": "Keban Baraj Gölü",
+      "icon": "💧",
+      "category": "Baraj",
+      "badge": "Baraj",
+      "region": "Doğu Anadolu",
+      "locationText": "Elazığ",
+      "lat": 38.81,
+      "lon": 38.75,
+      "elev": 650,
+      "physColor": null,
+      "color": "#6366f1",
+      "tags": [
+        "Keban Baraj Gölü",
+        "Elazığ",
+        "Baraj"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Elazığ"
+        },
+        {
+          "label": "Grup",
+          "value": "Baraj"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ataturk_baraji_3",
+      "name": "Karakaya Baraj Gölü",
+      "icon": "💧",
+      "category": "Baraj",
+      "badge": "Baraj",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Diyarbakır",
+      "lat": 38.23,
+      "lon": 39.13,
+      "elev": 650,
+      "physColor": null,
+      "color": "#6366f1",
+      "tags": [
+        "Karakaya Baraj Gölü",
+        "Diyarbakır",
+        "Baraj"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Su Özelliği",
+          "value": "Tatlı"
+        },
+        {
+          "label": "Konum",
+          "value": "Diyarbakır"
+        },
+        {
+          "label": "Grup",
+          "value": "Baraj"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,

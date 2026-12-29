@@ -14,7 +14,7 @@
     "subtitle": "Kıvrım, Kırık (Horst-Graben) & Volkanik Dağlar",
     "badge": "DAĞLAR",
     "accent": "#f59e0b",
-    "itemCount": 38,
+    "itemCount": 55,
     "quizCount": 12
   },
   {
@@ -23,7 +23,7 @@
     "subtitle": "Açık/Kapalı Havzalar, Rejimler, HES & Deltalar",
     "badge": "AKARSULAR",
     "accent": "#38bdf8",
-    "itemCount": 28,
+    "itemCount": 35,
     "quizCount": 12
   },
   {
@@ -32,7 +32,7 @@
     "subtitle": "Tektonik, Karstik, Volkanik & Set Gölleri",
     "badge": "GÖLLER",
     "accent": "#0ea5e9",
-    "itemCount": 42,
+    "itemCount": 53,
     "quizCount": 12
   },
   {
@@ -41,7 +41,7 @@
     "subtitle": "Delta, Tektonik (KAF-DAF-BAF), Karstik & Dağ Eteği",
     "badge": "OVALAR",
     "accent": "#22c55e",
-    "itemCount": 39,
+    "itemCount": 64,
     "quizCount": 12
   },
   {
@@ -50,7 +50,7 @@
     "subtitle": "Tabaka Düzlüğü, Karstik, Aşınım & Volkanik Platolar",
     "badge": "PLATOLAR",
     "accent": "#eab308",
-    "itemCount": 20,
+    "itemCount": 21,
     "quizCount": 12
   },
   {
@@ -59,7 +59,7 @@
     "subtitle": "Metalik & Endüstriyel Madenler ve İzabe Tesisleri",
     "badge": "MADENLER",
     "accent": "#a855f7",
-    "itemCount": 33,
+    "itemCount": 55,
     "quizCount": 12
   },
   {
@@ -68,7 +68,7 @@
     "subtitle": "Fosil, Yenilenebilir Santraller & Boru Hatları",
     "badge": "ENERJİ",
     "accent": "#f97316",
-    "itemCount": 31,
+    "itemCount": 62,
     "quizCount": 12
   },
   {
@@ -77,7 +77,7 @@
     "subtitle": "İğne/Geniş Yapraklı Ormanlar, Endemik & Relikt Türler",
     "badge": "ORMANLAR",
     "accent": "#16a34a",
-    "itemCount": 27,
+    "itemCount": 36,
     "quizCount": 12
   }
 ]

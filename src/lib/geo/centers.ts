@@ -15,7 +15,7 @@ export function relatedCenters(
 ): Center[] {
   if (topic === "madenler" || item.id === "demir_bakir") {
     // Mixed catalog categories (e.g. Asbest & Antimon) do not describe one mineral.
-    if (item.id === "demir_bakir" || item.category === "Demir") {
+    if (item.id === "demir_bakir") {
       return [
         { itemId: "demir_divrigi", name: "Sivas", lon: 38.11, lat: 39.37 },
         { itemId: "demir_hekimhan", name: "Malatya", lon: 37.93, lat: 38.81 },
@@ -29,11 +29,7 @@ export function relatedCenters(
         { name: "Kayseri", lon: 35.36, lat: 38.1 },
         { name: "İzmir", lon: 27.36, lat: 38.16 },
         { name: "Sakarya", lon: 30.75, lat: 41.0 },
-      ].filter(
-        (c) =>
-          c.itemId !== item.id &&
-          !(item.id === "demir_bakir" && c.name === "Sivas"),
-      );
+      ].filter((c) => c.name !== "Sivas");
     }
     if (item.category.includes("&")) return [];
     return catalog

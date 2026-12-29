@@ -791,19 +791,21 @@
     },
     {
       "id": "fistik_cami_kozak",
-      "name": "Fıstık Çamı Ormanları (İzmir Bergama Kozak Yaylası & Aydın Koçarlı)",
+      "name": "Fıstık çamı (Kozak)",
       "icon": "🌲",
       "category": "Fıstık Çamı",
-      "badge": "İğne Yapraklı • FISTIK ÇAMI (Kozak Yaylası — Çam Fıstığı #1!)",
-      "region": "Ege & Güney Marmara",
-      "locationText": "İzmir (Bergama - Kozak Yaylası) - Aydın (Koçarlı) - Muğla",
-      "lat": 39.22,
-      "lon": 27.08,
+      "badge": "Fıstık Çamı",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 39.24,
+      "lon": 27.0,
       "elev": 550,
       "physColor": null,
       "color": "#eab308",
       "tags": [
-        "İğne Yapraklı (İbreli)"
+        "Fıstık çamı (Kozak)",
+        "İzmir",
+        "Fıstık Çamı"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM EKONOMİK ORMAN ÜRÜNÜ SORUSU: Şemsiye görünümündeki FISTIK ÇAMI (Pinus pinea), Türkiye'de en yoğun olarak İzmir Bergama (KOZAK YAYLASI), Aydın (Koçarlı/Söke) ve Muğla çevresinde yetişir. Kozalaklarından çıkarılan 'Çam Fıstığı (Küneri)' çok değerli bir ihracat ve gıda ürünüdür!",
@@ -839,20 +841,60 @@
       "secondaryPoint": null
     },
     {
+      "id": "fistik_cami_kozak_2",
+      "name": "Fıstık çamı (Koçarlı)",
+      "icon": "🌲",
+      "category": "Fıstık Çamı",
+      "badge": "Fıstık Çamı",
+      "region": "Ege",
+      "locationText": "Aydın",
+      "lat": 37.7,
+      "lon": 27.7,
+      "elev": 550,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Fıstık çamı (Koçarlı)",
+        "Aydın",
+        "Fıstık Çamı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Aydın"
+        },
+        {
+          "label": "Grup",
+          "value": "Fıstık Çamı"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
       "id": "kestane_ihlamur_karadeniz",
-      "name": "Kestane, Gürgen, Ihlamur & Kızılağaç Ormanları (Karadeniz & Marmara)",
+      "name": "Kestane",
       "icon": "🌳",
-      "category": "Kestane & Ihlamur",
-      "badge": "Geniş Yapraklı • Kestane, Gürgen, Ihlamur & Kızılağaç",
-      "region": "Karadeniz & Marmara Kıyı Kuşağı",
-      "locationText": "Bursa - Yalova - Bartın - Sinop - Ordu - Giresun",
-      "lat": 41.55,
-      "lon": 35.15,
+      "category": "Kestane",
+      "badge": "Kestane",
+      "region": "Karadeniz",
+      "locationText": "Zonguldak",
+      "lat": 41.4,
+      "lon": 31.88,
       "elev": 550,
       "physColor": null,
       "color": "#a3e635",
       "tags": [
-        "Geniş Yapraklı"
+        "Kestane",
+        "Zonguldak",
+        "Kestane"
       ],
       "exceptionNote": null,
       "kpssNote": "Karadeniz ve Marmara'nın 0-1.000 m arasındaki geniş yapraklı orman kuşağında Kayın ile birlikte Kestane, Gürgen, Ihlamur, Dişbudak ve Kızılağaç yetişir.",
@@ -888,20 +930,136 @@
       "secondaryPoint": null
     },
     {
+      "id": "kestane_ihlamur_karadeniz_2",
+      "name": "Gürgen",
+      "icon": "🌳",
+      "category": "Gürgen",
+      "badge": "Gürgen",
+      "region": "Karadeniz",
+      "locationText": "Bolu",
+      "lat": 40.87,
+      "lon": 31.68,
+      "elev": 550,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Gürgen",
+        "Bolu",
+        "Gürgen"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bolu"
+        },
+        {
+          "label": "Grup",
+          "value": "Gürgen"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kestane_ihlamur_karadeniz_3",
+      "name": "Ihlamur",
+      "icon": "🌳",
+      "category": "Ihlamur",
+      "badge": "Ihlamur",
+      "region": "Marmara",
+      "locationText": "Bursa",
+      "lat": 40.36,
+      "lon": 28.33,
+      "elev": 550,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Ihlamur",
+        "Bursa",
+        "Ihlamur"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bursa"
+        },
+        {
+          "label": "Grup",
+          "value": "Ihlamur"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kestane_ihlamur_karadeniz_4",
+      "name": "Kızılağaç",
+      "icon": "🌳",
+      "category": "Kızılağaç",
+      "badge": "Kızılağaç",
+      "region": "Karadeniz",
+      "locationText": "Rize",
+      "lat": 40.97,
+      "lon": 40.59,
+      "elev": 550,
+      "physColor": null,
+      "color": "#a3e635",
+      "tags": [
+        "Kızılağaç",
+        "Rize",
+        "Kızılağaç"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Rize"
+        },
+        {
+          "label": "Grup",
+          "value": "Kızılağaç"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
       "id": "longoz_igneada_acarlar",
-      "name": "Longoz (Subasar) Ormanları (Kırklareli İğneada, Sakarya Acarlar & Sinop)",
+      "name": "İğneada Longozu",
       "icon": "🌳",
       "category": "Longoz",
-      "badge": "Geniş Yapraklı • LONGOZ / SUBASAR ORMANI (Tabanı Su Altında!)",
-      "region": "Marmara & Karadeniz Kıyıları",
-      "locationText": "Kırklareli (İğneada) - Sakarya (Acarlar) - Sinop (Sarıkum)",
+      "badge": "Longoz",
+      "region": "Marmara",
+      "locationText": "Kırklareli",
       "lat": 41.85,
-      "lon": 27.95,
+      "lon": 27.97,
       "elev": 20,
       "physColor": null,
       "color": "#0ea5e9",
       "tags": [
-        "Geniş Yapraklı"
+        "İğneada Longozu",
+        "Kırklareli",
+        "Longoz"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BANKO SORUSU: Akarsuların denize döküldüğü kıyılarda kumulların önü kapatmasıyla tabanı su altında kalan gür geniş yapraklı ormanlara LONGOZ (SUBASAR) ORMANI denir. Türkiye'deki başlıca longozlar: 1) Kırklareli İğneada (En büyüğü - Milli Park), 2) Sakarya Karasu Acarlar Longozu, 3) Sinop Sarıkum, 4) Bursa Karacabey.",
@@ -929,6 +1087,82 @@
           "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "longoz_igneada_acarlar_2",
+      "name": "Acarlar Longozu",
+      "icon": "🌳",
+      "category": "Longoz",
+      "badge": "Longoz",
+      "region": "Marmara",
+      "locationText": "Sakarya",
+      "lat": 41.09,
+      "lon": 30.54,
+      "elev": 20,
+      "physColor": null,
+      "color": "#0ea5e9",
+      "tags": [
+        "Acarlar Longozu",
+        "Sakarya",
+        "Longoz"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Sakarya"
+        },
+        {
+          "label": "Grup",
+          "value": "Longoz"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "longoz_igneada_acarlar_3",
+      "name": "Sarıkum Longozu",
+      "icon": "🌳",
+      "category": "Longoz",
+      "badge": "Longoz",
+      "region": "Karadeniz",
+      "locationText": "Sinop",
+      "lat": 42.02,
+      "lon": 34.92,
+      "elev": 20,
+      "physColor": null,
+      "color": "#0ea5e9",
+      "tags": [
+        "Sarıkum Longozu",
+        "Sinop",
+        "Longoz"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Sinop"
+        },
+        {
+          "label": "Grup",
+          "value": "Longoz"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1036,34 +1270,32 @@
     },
     {
       "id": "ispir_mesesi_yozgat_kastamonu",
-      "name": "İspir Meşesi & Yozgat Çamlığı (Kastamonu - Yozgat - Çoruh Endemiği)",
+      "name": "İspir Meşesi",
       "icon": "🌲",
-      "category": "Kasnak & İspir Meşesi",
-      "badge": "ENDEMİK & RELİKT • İspir Meşesi & Yozgat Çamlığı (#1 Milli Park)",
-      "region": "İç Anadolu / Karadeniz / Doğu Anadolu",
-      "locationText": "Yozgat (Çamlık) - Kastamonu - Erzurum (İspir)",
-      "lat": 39.82,
-      "lon": 34.8,
+      "category": "İspir Meşesi",
+      "badge": "İspir Meşesi",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzurum",
+      "lat": 40.48,
+      "lon": 40.99,
       "elev": 1380,
       "physColor": null,
       "color": "#d946ef",
       "tags": [
-        "Endemik & Relikt"
+        "İspir Meşesi",
+        "Erzurum",
+        "İspir Meşesi"
       ],
       "exceptionNote": null,
       "kpssNote": "İspir Meşesi (Kastamonu, Yozgat ve Erzurum-İspir çevresi) Türkiye'nin önemli endemik meşe türlerindendir. Ayrıca Yozgat Çamlığı (1958) Türkiye'nin İLK MİLLİ PARKIDIR ve antropojen bozkırın ortasında kalmış relikt karaçam/meşe ormanıdır.",
       "details": [
         {
-          "label": "Ağaç Türleri",
-          "value": "🧬 İspir Meşesi (Quercus macranthera) & Relikt Karaçam"
+          "label": "Konum",
+          "value": "Erzurum"
         },
         {
-          "label": "Sınır / Dağılış",
-          "value": "1.200 - 1.900 m Yüksek Yamaçlar"
-        },
-        {
-          "label": "Yangın Riski",
-          "value": "🌤️ Düşük"
+          "label": "Grup",
+          "value": "İspir Meşesi"
         }
       ],
       "links": [
@@ -1076,6 +1308,44 @@
           "url": "https://tr.wikipedia.org/wiki/Relikt_bitki"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "ispir_mesesi_yozgat_kastamonu_2",
+      "name": "Yozgat Çamlığı",
+      "icon": "🌲",
+      "category": "Karaçam",
+      "badge": "Yozgat Çamlığı",
+      "region": "İç Anadolu",
+      "locationText": "Yozgat",
+      "lat": 39.8,
+      "lon": 34.81,
+      "elev": 1380,
+      "physColor": null,
+      "color": "#d946ef",
+      "tags": [
+        "Yozgat Çamlığı",
+        "Yozgat",
+        "Yozgat Çamlığı"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Yozgat"
+        },
+        {
+          "label": "Grup",
+          "value": "Yozgat Çamlığı"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1134,19 +1404,21 @@
     },
     {
       "id": "relikt_coruh_kelkit",
-      "name": "Çoruh ve Kelkit Vadileri Relikt (Kalıntı) Akdeniz Bitkileri",
+      "name": "Çoruh Vadisi relikt bitkileri",
       "icon": "🌳",
       "category": "Relikt Alanlar",
-      "badge": "RELİKT (KALINTI) BİTKİ • Karadeniz Vadilerinde Akdeniz Türleri!",
-      "region": "Karadeniz (İç Vadi Olukları)",
-      "locationText": "Artvin (Çoruh Vadisi) - Tokat (Erbaa/Niksar) - Sinop (Boyabat)",
-      "lat": 40.68,
-      "lon": 36.62,
+      "badge": "Relikt Alanlar",
+      "region": "Karadeniz",
+      "locationText": "Artvin",
+      "lat": 41.1,
+      "lon": 41.7,
       "elev": 650,
       "physColor": null,
       "color": "#f97316",
       "tags": [
-        "Endemik & Relikt"
+        "Çoruh Vadisi relikt bitkileri",
+        "Artvin",
+        "Relikt Alanlar"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BANKO RELİKT SORUSU: Karadeniz Bölgesi'nde yer alan Çoruh Vadisi (Artvin-Yusufeli), Kelkit Vadisi (Tokat-Erbaa / Niksar - dünyada en kuzeydeki doğal Toros Sediri kalıntısı!) ve Sinop-Boyabat oluğunda Akdeniz iklimine ait KIZILÇAM, SEDİR, ZEYTİN, SANDAL ve KOCAYEMİŞ görülmesi RELİKT (KALINTI) bitki örneğidir!",
@@ -1174,6 +1446,44 @@
           "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye_floras%C4%B1"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "relikt_coruh_kelkit_2",
+      "name": "Kelkit Vadisi relikt bitkileri",
+      "icon": "🌳",
+      "category": "Relikt Alanlar",
+      "badge": "Relikt Alanlar",
+      "region": "Karadeniz",
+      "locationText": "Tokat",
+      "lat": 40.57,
+      "lon": 36.9,
+      "elev": 650,
+      "physColor": null,
+      "color": "#f97316",
+      "tags": [
+        "Kelkit Vadisi relikt bitkileri",
+        "Tokat",
+        "Relikt Alanlar"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Tokat"
+        },
+        {
+          "label": "Grup",
+          "value": "Relikt Alanlar"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1232,19 +1542,21 @@
     },
     {
       "id": "maki_garig_akdeniz_ege",
-      "name": "Maki ve Garig (Frigana) Kuşağı (Kızılçam Tahribi — Akdeniz/Ege/Marmara)",
+      "name": "Maki",
       "icon": "🌲",
-      "category": "Maki & Psödomaki",
-      "badge": "ÇALI FORMASYONU • Maki (Kızılçam Tahribi) & Garig (Maki Tahribi)",
-      "region": "Akdeniz, Ege ve Güney Marmara Kıyıları",
-      "locationText": "Mersin - Antalya - Muğla - İzmir - Balıkesir",
-      "lat": 36.45,
-      "lon": 33.95,
+      "category": "Maki",
+      "badge": "Maki",
+      "region": "Akdeniz",
+      "locationText": "Mersin",
+      "lat": 36.64,
+      "lon": 34.35,
       "elev": 350,
       "physColor": null,
       "color": "#fb923c",
       "tags": [
-        "Geniş Yapraklı"
+        "Maki",
+        "Mersin",
+        "Maki"
       ],
       "exceptionNote": null,
       "kpssNote": "Kızılçam ormanlarının tahribiyle oluşan herdem yeşil bodur çalılara MAKİ (Zeytin, Defne, Mersin, Keçiboynuzu/Harnup, Kocayemiş, Sandal, Zakkum); makinin tahribiyle oluşan dikenli çalılara ise GARİG / FRİGANA (Lavanta, Kekik, Funda, Tüylü Laden) denir. Makinin üst sınırı ENLEM nedeniyle güneyden kuzeye (Akdeniz 1000m ➔ Ege 600m ➔ Marmara 400m) alçalır!",
@@ -1272,6 +1584,44 @@
           "url": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye%27deki_ormanlar"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "maki_garig_akdeniz_ege_2",
+      "name": "Garig (Frigana)",
+      "icon": "🌲",
+      "category": "Garig (Frigana)",
+      "badge": "Garig (Frigana)",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.29,
+      "lon": 26.43,
+      "elev": 350,
+      "physColor": null,
+      "color": "#fb923c",
+      "tags": [
+        "Garig (Frigana)",
+        "İzmir",
+        "Garig (Frigana)"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Garig (Frigana)"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,

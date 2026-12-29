@@ -713,20 +713,21 @@
     },
     {
       "id": "dalaman",
-      "name": "Dalaman Çayı & Eşen Çayı",
+      "name": "Dalaman Çayı",
       "icon": "🌊",
       "category": "Akdeniz Havzası",
-      "badge": "Akdeniz Açık Havzası",
-      "region": "Ege, Akdeniz",
-      "locationText": "Batı Toroslar (Rahat & Boncuk Dağları)",
-      "lat": 37,
-      "lon": 29,
+      "badge": "Akdeniz Havzası",
+      "region": "Ege",
+      "locationText": "Muğla",
+      "lat": 37.0,
+      "lon": 29.0,
       "elev": 550,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
-        "Delta",
-        "Karstik"
+        "Dalaman Çayı",
+        "Muğla",
+        "Akdeniz Havzası"
       ],
       "exceptionNote": null,
       "kpssNote": "Teke Yöresi ve Muğla çevresinde derin vadilerden geçerek Akdeniz'e dökülür; rafting turizmi açısından Türkiye'nin en önemli akarsularındandır.",
@@ -753,7 +754,7 @@
         },
         {
           "label": "Delta",
-          "value": "Dalaman & Eşen (Kınık) Deltası"
+          "value": "Dalaman Deltası"
         }
       ],
       "links": [
@@ -799,20 +800,76 @@
       "secondaryPoint": null
     },
     {
-      "id": "aksu_koprucay",
-      "name": "Aksu Çayı & Köprüçay",
+      "id": "dalaman_2",
+      "name": "Eşen Çayı",
       "icon": "🌊",
       "category": "Akdeniz Havzası",
-      "badge": "Akdeniz Açık Havzası (Karstik)",
+      "badge": "Akdeniz Havzası",
       "region": "Akdeniz",
-      "locationText": "Isparta Dedegöl Dağları & Eğirdir-Kovada Gideğeni",
+      "locationText": "Muğla",
+      "lat": 36.48,
+      "lon": 29.32,
+      "elev": 550,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Eşen Çayı",
+        "Muğla",
+        "Akdeniz Havzası"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Muğla"
+        },
+        {
+          "label": "Grup",
+          "value": "Akdeniz Havzası"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          29.45,
+          36.82,
+          800
+        ],
+        [
+          29.32,
+          36.48,
+          150
+        ],
+        [
+          29.27,
+          36.29,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aksu_koprucay",
+      "name": "Aksu Çayı",
+      "icon": "🌊",
+      "category": "Akdeniz Havzası",
+      "badge": "Akdeniz Havzası",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
       "lat": 37.25,
       "lon": 30.82,
       "elev": 300,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
-        "Karstik"
+        "Aksu Çayı",
+        "Antalya",
+        "Akdeniz Havzası"
       ],
       "exceptionNote": null,
       "kpssNote": "Aksu Çayı, Eğirdir ve Kovada göllerinin fazla sularını (gideğenini) Akdeniz'e ulaştırır ve üzerinde Karacaören barajları yer alır. Köprüçay ise ünlü Köprülü Kanyon Milli Parkı'ndan geçer ve rafting merkezi olarak bilinir.",
@@ -827,7 +884,7 @@
         },
         {
           "label": "Uzunluk",
-          "value": "145 km (Aksu) / 178 km (Köprüçay)"
+          "value": "145 km"
         },
         {
           "label": "Rejim",
@@ -877,6 +934,64 @@
           "Karacaören"
         ]
       ],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "aksu_koprucay_2",
+      "name": "Köprüçay",
+      "icon": "🌊",
+      "category": "Akdeniz Havzası",
+      "badge": "Akdeniz Havzası",
+      "region": "Akdeniz",
+      "locationText": "Antalya",
+      "lat": 37.15,
+      "lon": 31.2,
+      "elev": 300,
+      "physColor": null,
+      "color": "#f59e0b",
+      "tags": [
+        "Köprüçay",
+        "Antalya",
+        "Akdeniz Havzası"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Antalya"
+        },
+        {
+          "label": "Grup",
+          "value": "Akdeniz Havzası"
+        },
+        {
+          "label": "Uzunluk",
+          "value": "178 km"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          31.32,
+          37.71,
+          1100
+        ],
+        [
+          31.2,
+          37.15,
+          150
+        ],
+        [
+          31.17,
+          36.83,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
       "secondaryPoint": null
@@ -1584,34 +1699,36 @@
     },
     {
       "id": "manavgat",
-      "name": "Manavgat, Köprüçay, Aksu & Dalaman Çayları",
+      "name": "Manavgat Çayı",
       "icon": "🌊",
       "category": "Akdeniz Havzası",
-      "badge": "Akdeniz Açık Havzası (Karstik Beslemeli)",
+      "badge": "Akdeniz Havzası",
       "region": "Akdeniz",
-      "locationText": "Batı Toroslar (Geyik & Dedegöl Dağları - Dumanlı Kaynakları)",
+      "locationText": "Antalya",
       "lat": 36.9,
       "lon": 31.52,
       "elev": 220,
       "physColor": null,
       "color": "#f59e0b",
       "tags": [
-        "Karstik"
+        "Manavgat Çayı",
+        "Antalya",
+        "Akdeniz Havzası"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM FAVORİSİ: Akdeniz ikliminde yazlar kurak geçmesine rağmen Manavgat, Köprüçay, Aksu ve Eşen çaylarının yazın kurumamasının ve rejimlerinin DÜZENLİ olmasının sebebi, Batı Toroslar'daki güçlü KARSTİK (VOKLÜZ) YERALTI KAYNAKLARIYLA beslenmeleridir! Ayrıca Antalya kıyılarında litolojik yapı (kalker erimesi) ve falezler nedeniyle delta oluşamaz.",
       "details": [
         {
           "label": "Kaynak",
-          "value": "Batı Toroslar (Geyik & Dedegöl Dağları - Dumanlı Kaynakları)"
+          "value": "Geyik Dağları"
         },
         {
           "label": "Döküldüğü Yer",
-          "value": "Antalya & Muğla (Akdeniz)"
+          "value": "Antalya (Akdeniz)"
         },
         {
           "label": "Uzunluk",
-          "value": "93 km (Manavgat) / 200 km (Dalaman)"
+          "value": "93 km"
         },
         {
           "label": "Rejim",
@@ -1619,7 +1736,7 @@
         },
         {
           "label": "Barajlar (HES)",
-          "value": "Oymapınar, Manavgat, Karacaören (Aksu), Akköprü (Dalaman)"
+          "value": "Oymapınar ve Manavgat"
         },
         {
           "label": "Delta",
@@ -2101,24 +2218,28 @@
     },
     {
       "id": "susurluk",
-      "name": "Susurluk (Simav) Çayı, Gönen & Biga Çayları",
+      "name": "Susurluk (Simav) Çayı",
       "icon": "🌊",
       "category": "Marmara Havzası",
-      "badge": "Marmara Denizi Açık Havzası",
-      "region": "Marmara, Ege",
-      "locationText": "Kütahya (Simav Dağı) & Kazdağları",
+      "badge": "Marmara Havzası",
+      "region": "Marmara",
+      "locationText": "Balıkesir",
       "lat": 39.8,
       "lon": 28.2,
       "elev": 180,
       "physColor": null,
       "color": "#a855f7",
-      "tags": [],
+      "tags": [
+        "Susurluk (Simav) Çayı",
+        "Balıkesir",
+        "Marmara Havzası"
+      ],
       "exceptionNote": null,
       "kpssNote": "Güney Marmara'nın en büyük akarsu sistemidir. Nilüfer Çayı, Mustafakemalpaşa Çayı ve Kocaçay kollarını (hem Manyas hem Uluabat göllerinin gideğenlerini!) alarak Karacabey Boğazı'ndan Marmara Denizi'ne dökülür.",
       "details": [
         {
           "label": "Kaynak",
-          "value": "Kütahya (Simav Dağı) & Kazdağları"
+          "value": "Kütahya (Simav Dağı)"
         },
         {
           "label": "Döküldüğü Yer",
@@ -2173,6 +2294,114 @@
         40.39
       ],
       "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "susurluk_2",
+      "name": "Gönen Çayı",
+      "icon": "🌊",
+      "category": "Marmara Havzası",
+      "badge": "Marmara Havzası",
+      "region": "Marmara",
+      "locationText": "Balıkesir",
+      "lat": 40.1,
+      "lon": 27.65,
+      "elev": 180,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Gönen Çayı",
+        "Balıkesir",
+        "Marmara Havzası"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Balıkesir"
+        },
+        {
+          "label": "Grup",
+          "value": "Marmara Havzası"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          27.38,
+          39.81,
+          600
+        ],
+        [
+          27.65,
+          40.1,
+          30
+        ],
+        [
+          27.64,
+          40.29,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "susurluk_3",
+      "name": "Biga Çayı",
+      "icon": "🌊",
+      "category": "Marmara Havzası",
+      "badge": "Marmara Havzası",
+      "region": "Marmara",
+      "locationText": "Çanakkale",
+      "lat": 40.23,
+      "lon": 27.25,
+      "elev": 180,
+      "physColor": null,
+      "color": "#a855f7",
+      "tags": [
+        "Biga Çayı",
+        "Çanakkale",
+        "Marmara Havzası"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Çanakkale"
+        },
+        {
+          "label": "Grup",
+          "value": "Marmara Havzası"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          27.01,
+          39.98,
+          480
+        ],
+        [
+          27.25,
+          40.23,
+          40
+        ],
+        [
+          27.3,
+          40.4,
+          0
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
       "secondaryPoint": null
@@ -2251,20 +2480,21 @@
     },
     {
       "id": "zap",
-      "name": "Zap Suyu & Hezil (Habur) Çayı",
+      "name": "Zap Suyu",
       "icon": "🌊",
       "category": "Basra Körfezi Havzası",
-      "badge": "Basra Körfezi Açık Havzası",
-      "region": "Doğu Anadolu, Güneydoğu Anadolu",
-      "locationText": "Hakkari (Cilo / İkiyaka Dağları) & Şırnak",
+      "badge": "Basra Körfezi Havzası",
+      "region": "Doğu Anadolu",
+      "locationText": "Hakkâri",
       "lat": 37.5,
       "lon": 43.7,
       "elev": 1300,
       "physColor": null,
       "color": "#f43f5e",
       "tags": [
-        "Dışarı Çıkan",
-        "Sınır Çizen"
+        "Zap Suyu",
+        "Hakkâri",
+        "Basra Körfezi Havzası"
       ],
       "exceptionNote": null,
       "kpssNote": "Hakkari'den doğan Zap Suyu derin çentik vadilerden akarak Irak'a geçer ve Dicle'ye katılır (Sınır aşan su). Şırnak Uludere'deki Hezil (Habur) Çayı ise Türkiye - Irak sınırını çizer.",
@@ -2328,19 +2558,77 @@
       "secondaryPoint": null
     },
     {
+      "id": "zap_2",
+      "name": "Hezil Çayı",
+      "icon": "🌊",
+      "category": "Basra Körfezi Havzası",
+      "badge": "Basra Körfezi Havzası",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şırnak",
+      "lat": 37.21,
+      "lon": 42.56,
+      "elev": 1300,
+      "physColor": null,
+      "color": "#f43f5e",
+      "tags": [
+        "Hezil Çayı",
+        "Şırnak",
+        "Basra Körfezi Havzası"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Şırnak"
+        },
+        {
+          "label": "Grup",
+          "value": "Basra Körfezi Havzası"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          42.82,
+          37.38,
+          1300
+        ],
+        [
+          42.56,
+          37.21,
+          550
+        ],
+        [
+          42.44,
+          37.13,
+          380
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
       "id": "carsamba_akarcay",
-      "name": "Çarşamba Suyu & Akarçay (İç Kapalı Havzalar)",
+      "name": "Çarşamba Suyu",
       "icon": "🌊",
       "category": "İç Kapalı Havzalar",
-      "badge": "Konya & Akarçay KAPALI Havzaları",
-      "region": "İç Anadolu, Ege",
-      "locationText": "Beyşehir Gölü & Sultan Dağları",
+      "badge": "İç Kapalı Havzalar",
+      "region": "İç Anadolu",
+      "locationText": "Konya",
       "lat": 37.3,
       "lon": 32.1,
       "elev": 1080,
       "physColor": null,
       "color": "#eab308",
-      "tags": [],
+      "tags": [
+        "Çarşamba Suyu",
+        "Konya",
+        "İç Kapalı Havzalar"
+      ],
       "exceptionNote": null,
       "kpssNote": "İç Anadolu'nun etrafı Kuzey Anadolu ve Toros dağlarıyla çevrili olduğu için Çarşamba Suyu (Konya Kapalı Havzası), Akarçay (Afyon Eber-Akşehir Kapalı Havzası) ve Melendiz Çayı (Tuz Gölü Kapalı Havzası) sularını denize ulaştıramaz ve İÇ KAPALI HAVZA oluşturur.",
       "details": [
@@ -2350,7 +2638,7 @@
         },
         {
           "label": "Döküldüğü Yer",
-          "value": "Konya Ovası / Eber & Akşehir Gölleri (Denize Ulaşamaz)"
+          "value": "Konya Ovası (kapalı havza)"
         },
         {
           "label": "Uzunluk",
@@ -2410,18 +2698,22 @@
     },
     {
       "id": "bendimahi",
-      "name": "Bendimahi, Zilan & Hoşap Çayları",
+      "name": "Bendimahi Çayı",
       "icon": "🌊",
       "category": "İç Kapalı Havzalar",
-      "badge": "Van Gölü KAPALI Havzası",
+      "badge": "İç Kapalı Havzalar",
       "region": "Doğu Anadolu",
-      "locationText": "Tendürek, Aladağ ve Başkale Dağları",
+      "locationText": "Van",
       "lat": 38.9,
       "lon": 43.6,
       "elev": 1650,
       "physColor": null,
       "color": "#eab308",
-      "tags": [],
+      "tags": [
+        "Bendimahi Çayı",
+        "Van",
+        "İç Kapalı Havzalar"
+      ],
       "exceptionNote": null,
       "kpssNote": "Van Gölü Kapalı Havzası'na dökülen başlıca akarsulardır (Bendimahi/Muradiye Şelalesi, Zilan, Karasu, Hoşap/Güzelsu, Engil). İlkbaharda su sıcaklığı ve seviyesi yükseldiğinde Van Gölü'ndeki endemik İNCİ KEFALİ bu akarsuların akıntısına ters yüzerek tatlı suya yumurta bırakmak için göç eder!",
       "details": [
@@ -2474,6 +2766,114 @@
       ],
       "deltaCoord": null,
       "damCoords": [],
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bendimahi_2",
+      "name": "Zilan Çayı",
+      "icon": "🌊",
+      "category": "İç Kapalı Havzalar",
+      "badge": "İç Kapalı Havzalar",
+      "region": "Doğu Anadolu",
+      "locationText": "Van",
+      "lat": 39.05,
+      "lon": 43.27,
+      "elev": 1650,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Zilan Çayı",
+        "Van",
+        "İç Kapalı Havzalar"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Van"
+        },
+        {
+          "label": "Grup",
+          "value": "İç Kapalı Havzalar"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          43.2,
+          39.24,
+          2400
+        ],
+        [
+          43.27,
+          39.05,
+          1800
+        ],
+        [
+          43.34,
+          38.98,
+          1650
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bendimahi_3",
+      "name": "Hoşap Çayı",
+      "icon": "🌊",
+      "category": "İç Kapalı Havzalar",
+      "badge": "İç Kapalı Havzalar",
+      "region": "Doğu Anadolu",
+      "locationText": "Van",
+      "lat": 38.34,
+      "lon": 43.55,
+      "elev": 1650,
+      "physColor": null,
+      "color": "#eab308",
+      "tags": [
+        "Hoşap Çayı",
+        "Van",
+        "İç Kapalı Havzalar"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Van"
+        },
+        {
+          "label": "Grup",
+          "value": "İç Kapalı Havzalar"
+        }
+      ],
+      "links": [],
+      "path": [
+        [
+          43.8,
+          38.31,
+          2000
+        ],
+        [
+          43.55,
+          38.34,
+          1770
+        ],
+        [
+          43.13,
+          38.34,
+          1650
+        ]
+      ],
+      "deltaCoord": null,
+      "damCoords": null,
       "secondaryCities": null,
       "hatchZones": null,
       "secondaryPoint": null

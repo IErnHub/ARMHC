@@ -543,18 +543,22 @@
     },
     {
       "id": "biga_gelibolu",
-      "name": "Biga - Çanakkale & Gelibolu Aşınım Düzlükleri",
+      "name": "Biga Platosu",
       "icon": "⛰️",
       "category": "Aşınım",
-      "badge": "Aşınım & Tabaka Düzlüğü Platosu",
-      "region": "Marmara (Güney Marmara / Çanakkale)",
-      "locationText": "Çanakkale - Balıkesir",
-      "lat": 40.15,
-      "lon": 26.85,
+      "badge": "Aşınım",
+      "region": "Marmara",
+      "locationText": "Çanakkale",
+      "lat": 40.12,
+      "lon": 27.1,
       "elev": 320,
       "physColor": "#16a34a",
       "color": "#38bdf8",
-      "tags": [],
+      "tags": [
+        "Biga Platosu",
+        "Çanakkale",
+        "Aşınım"
+      ],
       "exceptionNote": null,
       "kpssNote": "Çanakkale Boğazı'nın her iki yakasında (Gelibolu ve Biga yarımadaları) eski aşınım yüzeylerinin hafif yükselmesiyle oluşmuş alçak platolardır (Çanakkale Boğazı da İstanbul Boğazı gibi IV. Zaman'da deniz altında kalan eski bir akarsu vadisidir!).",
       "details": [
@@ -585,6 +589,44 @@
           "url": "https://cografyahocasi.com/10-sinif/olusumlarina-gore-turkiyenin-platolari.html"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "biga_gelibolu_2",
+      "name": "Gelibolu Platosu",
+      "icon": "⛰️",
+      "category": "Aşınım",
+      "badge": "Aşınım",
+      "region": "Marmara",
+      "locationText": "Çanakkale",
+      "lat": 40.32,
+      "lon": 26.47,
+      "elev": 320,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [
+        "Gelibolu Platosu",
+        "Çanakkale",
+        "Aşınım"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Çanakkale"
+        },
+        {
+          "label": "Grup",
+          "value": "Aşınım"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,

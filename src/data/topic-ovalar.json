@@ -433,19 +433,21 @@
     },
     {
       "id": "kestel_ovasi",
-      "name": "Kestel & Çeltikçi Ovaları (TAKKEM)",
+      "name": "Kestel Ovası",
       "icon": "🪨",
       "category": "Karstik",
-      "badge": "Karstik (Polye) Ovası — TAKKEM",
-      "region": "Akdeniz (Göller Yöresi)",
-      "locationText": "Burdur (Bucak - Çeltikçi)",
-      "lat": 37.45,
-      "lon": 30.35,
+      "badge": "Karstik",
+      "region": "Akdeniz",
+      "locationText": "Burdur",
+      "lat": 37.37,
+      "lon": 30.45,
       "elev": 880,
       "physColor": "#eab308",
       "color": "#f59e0b",
       "tags": [
-        "SarıTuruncu"
+        "Kestel Ovası",
+        "Burdur",
+        "Karstik"
       ],
       "exceptionNote": null,
       "kpssNote": "Burdur çevresinde TAKKEM şifresiyle kodlanan karstik polye ovalarındandır; tabanındaki düdenler tıkandığında geçici göllere (gölova) dönüşür.",
@@ -477,6 +479,44 @@
           "url": "https://tr.wikipedia.org/wiki/Kategori:T%C3%BCrkiye%27deki_ovalar"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kestel_ovasi_2",
+      "name": "Çeltikçi Ovası",
+      "icon": "🪨",
+      "category": "Karstik",
+      "badge": "Karstik",
+      "region": "Akdeniz",
+      "locationText": "Burdur",
+      "lat": 37.54,
+      "lon": 30.47,
+      "elev": 880,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Çeltikçi Ovası",
+        "Burdur",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Burdur"
+        },
+        {
+          "label": "Grup",
+          "value": "Karstik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -646,19 +686,21 @@
     },
     {
       "id": "dortyol_erzin",
-      "name": "Dörtyol & Erzin Dağ Eteği Ovaları",
+      "name": "Dörtyol Ovası",
       "icon": "🌾",
       "category": "Dağ Eteği",
-      "badge": "Dağ Eteği (Birikinti Yelpazesi) & Kıyı Ovası",
-      "region": "Akdeniz (İskenderun Körfezi Doğusu)",
-      "locationText": "Hatay (Dörtyol - Erzin - Payas)",
-      "lat": 36.88,
+      "badge": "Dağ Eteği",
+      "region": "Akdeniz",
+      "locationText": "Hatay",
+      "lat": 36.84,
       "lon": 36.2,
       "elev": 45,
       "physColor": "#16a34a",
       "color": "#38bdf8",
       "tags": [
-        "Yeşil"
+        "Dörtyol Ovası",
+        "Hatay",
+        "Dağ Eteği"
       ],
       "exceptionNote": null,
       "kpssNote": "Nur (Amanos) Horst Dağları'nın batı eteklerinde İskenderun Körfezi kıyısında birikinti konilerinin birleşmesiyle oluşmuş DAĞ ETEĞİ ovasıdır.",
@@ -690,6 +732,44 @@
           "url": "https://tr.wikipedia.org/wiki/Nur_Da%C4%9Flar%C4%B1"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "dortyol_erzin_2",
+      "name": "Erzin Ovası",
+      "icon": "🌾",
+      "category": "Dağ Eteği",
+      "badge": "Dağ Eteği",
+      "region": "Akdeniz",
+      "locationText": "Hatay",
+      "lat": 36.95,
+      "lon": 36.17,
+      "elev": 45,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [
+        "Erzin Ovası",
+        "Hatay",
+        "Dağ Eteği"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Hatay"
+        },
+        {
+          "label": "Grup",
+          "value": "Dağ Eteği"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -913,19 +993,21 @@
     },
     {
       "id": "harran_suruc",
-      "name": "Harran (Altınbaşak), Suruç & Ceylanpınar Ovaları",
+      "name": "Harran (Altınbaşak) Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovaları (GAP Kalbi!)",
+      "badge": "Tektonik",
       "region": "Güneydoğu Anadolu",
       "locationText": "Şanlıurfa",
-      "lat": 36.86,
-      "lon": 39.03,
+      "lat": 36.88,
+      "lon": 39.02,
       "elev": 450,
       "physColor": "#eab308",
       "color": "#ef4444",
       "tags": [
-        "SarıTuruncu"
+        "Harran (Altınbaşak) Ovası",
+        "Şanlıurfa",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM BANKO: Tektonik kökenli bu ovalar, GAP kapsamında Atatürk Barajı sularının Şanlıurfa ve Türkiye'nin en uzun sulama tüneli olan SURUÇ TÜNELİ ile ulaştırılması sayesinde Türkiye'de PAMUK üretiminde 1. sıraya yükselmiştir! Ancak aşırı/vahşi sulama ve yüksek buharlaşma nedeniyle Harran Ovası'nda TOPRAK TUZLANMASI (Çoraklaşma) sorunu yaşanmaktadır.",
@@ -957,6 +1039,82 @@
           "url": "https://www.huseyinfarukyildirim.com/turkiyenin-ovalari-kpss-ders-notu/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "harran_suruc_2",
+      "name": "Suruç Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şanlıurfa",
+      "lat": 36.98,
+      "lon": 38.42,
+      "elev": 450,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Suruç Ovası",
+        "Şanlıurfa",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Şanlıurfa"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "harran_suruc_3",
+      "name": "Ceylanpınar Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Güneydoğu Anadolu",
+      "locationText": "Şanlıurfa",
+      "lat": 36.91,
+      "lon": 40.04,
+      "elev": 450,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Ceylanpınar Ovası",
+        "Şanlıurfa",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Şanlıurfa"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1075,20 +1233,21 @@
     },
     {
       "id": "bursa_inegol",
-      "name": "Bursa (Dağ Eteği) & İnegöl - Karacabey Ovaları",
+      "name": "Bursa Ovası",
       "icon": "🌾",
       "category": "Dağ Eteği",
-      "badge": "Tektonik + Dağ Eteği (Birikinti Yelpazesi) Ovası",
-      "region": "Marmara (Güney Marmara)",
+      "badge": "Dağ Eteği",
+      "region": "Marmara",
       "locationText": "Bursa",
       "lat": 40.22,
-      "lon": 29.06,
+      "lon": 29.0,
       "elev": 120,
       "physColor": "#16a34a",
       "color": "#38bdf8",
       "tags": [
-        "Yeşil",
-        "KAF"
+        "Bursa Ovası",
+        "Bursa",
+        "Dağ Eteği"
       ],
       "exceptionNote": null,
       "kpssNote": "Bursa Ovası, hem tektonik bir çöküntü alanında yer alır hem de Uludağ yamaçlarından inen sel ve derelerin taşıdığı birikinti konilerinin birleşmesiyle oluşmuş Türkiye'nin en tipik DAĞ ETEĞİ OVASIDIR! Yoğun sanayileşme ve kentleşme tehdidi altındadır.",
@@ -1128,28 +1287,105 @@
       "secondaryPoint": null
     },
     {
+      "id": "bursa_inegol_2",
+      "name": "İnegöl Ovası",
+      "icon": "🌾",
+      "category": "Dağ Eteği",
+      "badge": "Dağ Eteği",
+      "region": "Marmara",
+      "locationText": "Bursa",
+      "lat": 40.09,
+      "lon": 29.51,
+      "elev": 120,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [
+        "İnegöl Ovası",
+        "Bursa",
+        "Dağ Eteği"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bursa"
+        },
+        {
+          "label": "Grup",
+          "value": "Dağ Eteği"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "bursa_inegol_3",
+      "name": "Karacabey Ovası",
+      "icon": "🌾",
+      "category": "Dağ Eteği",
+      "badge": "Dağ Eteği",
+      "region": "Marmara",
+      "locationText": "Bursa",
+      "lat": 40.22,
+      "lon": 28.35,
+      "elev": 120,
+      "physColor": "#16a34a",
+      "color": "#38bdf8",
+      "tags": [
+        "Karacabey Ovası",
+        "Bursa",
+        "Dağ Eteği"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bursa"
+        },
+        {
+          "label": "Grup",
+          "value": "Dağ Eteği"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
       "id": "adapazari_duzce",
-      "name": "Adapazarı (Aşağı Sakarya), Düzce & Bolu Ovaları",
+      "name": "Adapazarı Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik (KAF Hattı) & Taban Seviyesi Ovası",
-      "region": "Marmara & Batı Karadeniz",
-      "locationText": "Sakarya - Düzce - Bolu",
-      "lat": 40.78,
-      "lon": 30.42,
+      "badge": "Tektonik",
+      "region": "Marmara",
+      "locationText": "Sakarya",
+      "lat": 40.79,
+      "lon": 30.41,
       "elev": 35,
       "physColor": "#16a34a",
       "color": "#ef4444",
       "tags": [
-        "KAF",
-        "Yeşil"
+        "Adapazarı Ovası",
+        "Sakarya",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Kuzey Anadolu Fay Hattı (KAF) üzerinde dizilmiş yüksek deprem riskli TEKTONİK ovalardır. Ayrıca Adapazarı (Akova) Ovası, Sakarya Nehri'nin denize dökülmeden önceki son düzlüğünde alüvyon biriktirmesiyle oluşmuş tipik bir TABAN SEVİYESİ OVASIDIR.",
       "details": [
         {
           "label": "Yükselti",
-          "value": "30 - 150 m (Adapazarı-Düzce 🟩 Yeşil) / 720 m (Bolu 🟨)"
+          "value": "30 - 150 m"
         },
         {
           "label": "Akarsu",
@@ -1174,6 +1410,82 @@
           "url": "https://www.huseyinfarukyildirim.com/turkiyenin-ovalari-kpss-ders-notu/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "adapazari_duzce_2",
+      "name": "Düzce Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Düzce",
+      "lat": 40.84,
+      "lon": 31.15,
+      "elev": 35,
+      "physColor": "#16a34a",
+      "color": "#ef4444",
+      "tags": [
+        "Düzce Ovası",
+        "Düzce",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Düzce"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "adapazari_duzce_3",
+      "name": "Bolu Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Bolu",
+      "lat": 40.73,
+      "lon": 31.62,
+      "elev": 35,
+      "physColor": "#16a34a",
+      "color": "#ef4444",
+      "tags": [
+        "Bolu Ovası",
+        "Bolu",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bolu"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1236,20 +1548,21 @@
     },
     {
       "id": "gediz_bakircay_graben",
-      "name": "Gediz (Manisa-Salihli) & Bakırçay (Bergama-Soma) Graben Ovaları",
+      "name": "Gediz Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik (Graben / Çöküntü) Ovaları",
+      "badge": "Tektonik",
       "region": "Ege",
-      "locationText": "Manisa - İzmir",
-      "lat": 38.62,
-      "lon": 27.85,
+      "locationText": "Manisa",
+      "lat": 38.56,
+      "lon": 27.95,
       "elev": 90,
       "physColor": "#16a34a",
       "color": "#ef4444",
       "tags": [
-        "Graben",
-        "Yeşil"
+        "Gediz Ovası",
+        "Manisa",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Horst dağları arasında çöken GRABEN oluklarının iç kesimlerindeki tektonik ovalardır (Kıyıdaki uçları Menemen ve Dikili deltalarıdır; iç kısımları olan Manisa, Turgutlu, Salihli, Akhisar, Alaşehir, Bergama ve Soma ise TEKTONİK GRABEN ovalarıdır!). Manisa/Gediz Ovası çekirdeksiz üzümde Türkiye 1.'sidir.",
@@ -1289,21 +1602,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "menderes_graben",
-      "name": "Büyük Menderes (Aydın-Nazilli) & Küçük Menderes (Ödemiş-Tire) Ovaları",
+      "id": "gediz_bakircay_graben_2",
+      "name": "Bakırçay Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik (Graben / Çöküntü) Ovaları",
+      "badge": "Tektonik",
       "region": "Ege",
-      "locationText": "Aydın - İzmir - Denizli",
-      "lat": 37.85,
-      "lon": 28.15,
+      "locationText": "İzmir",
+      "lat": 39.09,
+      "lon": 27.18,
+      "elev": 90,
+      "physColor": "#16a34a",
+      "color": "#ef4444",
+      "tags": [
+        "Bakırçay Ovası",
+        "İzmir",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "menderes_graben",
+      "name": "Büyük Menderes Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Ege",
+      "locationText": "Aydın",
+      "lat": 37.83,
+      "lon": 28.0,
       "elev": 85,
       "physColor": "#16a34a",
       "color": "#ef4444",
       "tags": [
-        "Graben",
-        "Yeşil"
+        "Büyük Menderes Ovası",
+        "Aydın",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Bozdağlar, Aydın ve Menteşe dağları arasındaki graben çöküntü ovalarıdır. Aydın (Büyük Menderes) Ovası İNCİR üretiminde dünya ve Türkiye 1.'sidir; fay hatları nedeniyle jeotermal enerji (Germencik, Kızıldere/Sarayköy) potansiyeli Türkiye'de en yüksek alandır.",
@@ -1335,6 +1687,44 @@
           "url": "https://www.huseyinfarukyildirim.com/turkiyenin-ovalari-kpss-ders-notu/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "menderes_graben_2",
+      "name": "Küçük Menderes Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Ege",
+      "locationText": "İzmir",
+      "lat": 38.18,
+      "lon": 27.9,
+      "elev": 85,
+      "physColor": "#16a34a",
+      "color": "#ef4444",
+      "tags": [
+        "Küçük Menderes Ovası",
+        "İzmir",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "İzmir"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1450,11 +1840,11 @@
     },
     {
       "id": "acipayam_tavas",
-      "name": "Acıpayam & Tavas Ovaları (TAKKEM)",
+      "name": "Acıpayam Ovası",
       "icon": "🪨",
       "category": "Karstik",
-      "badge": "Karstik (Polye) Ovası — TAKKEM",
-      "region": "Ege / Akdeniz Geçiş Kuşağı",
+      "badge": "Karstik",
+      "region": "Ege",
       "locationText": "Denizli",
       "lat": 37.42,
       "lon": 29.35,
@@ -1462,7 +1852,9 @@
       "physColor": "#eab308",
       "color": "#f59e0b",
       "tags": [
-        "SarıTuruncu"
+        "Acıpayam Ovası",
+        "Denizli",
+        "Karstik"
       ],
       "exceptionNote": null,
       "kpssNote": "Denizli'nin güneyinde yer alan Acıpayam ve Tavas ovaları, TAKKEM şifresindeki 'A' harfini temsil eden tipik KARSTİK (POLYE) ovalardır.",
@@ -1494,6 +1886,44 @@
           "url": "https://tr.wikipedia.org/wiki/Kategori:T%C3%BCrkiye%27deki_ovalar"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "acipayam_tavas_2",
+      "name": "Tavas Ovası",
+      "icon": "🪨",
+      "category": "Karstik",
+      "badge": "Karstik",
+      "region": "Ege",
+      "locationText": "Denizli",
+      "lat": 37.57,
+      "lon": 29.05,
+      "elev": 940,
+      "physColor": "#eab308",
+      "color": "#f59e0b",
+      "tags": [
+        "Tavas Ovası",
+        "Denizli",
+        "Karstik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Denizli"
+        },
+        {
+          "label": "Grup",
+          "value": "Karstik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1556,20 +1986,21 @@
     },
     {
       "id": "kazova_erbaa_niksar",
-      "name": "Kazova (Tokat), Erbaa, Niksar & Taşova",
+      "name": "Kazova Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovaları (KAF Hattı!)",
-      "region": "Karadeniz (Orta Karadeniz İç Kesimi)",
-      "locationText": "Tokat - Amasya (Suluova/Merzifon)",
-      "lat": 40.38,
-      "lon": 36.55,
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Tokat",
+      "lat": 40.32,
+      "lon": 36.29,
       "elev": 580,
       "physColor": "#eab308",
       "color": "#ef4444",
       "tags": [
-        "KAF",
-        "SarıTuruncu"
+        "Kazova Ovası",
+        "Tokat",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Kuzey Anadolu Fay Hattı (KAF) oluğu boyunca dizilmiş çok verimli TEKTONİK ovalardır (Tosya, Merzifon, Suluova, Taşova, Erbaa, Niksar, Kazova, Suşehri). Canik Dağları alçak olduğu için Karadeniz'in ılıman etkisi bu ovalara kadar sokulur.",
@@ -1609,21 +2040,136 @@
       "secondaryPoint": null
     },
     {
-      "id": "erzincan_tercan",
-      "name": "Erzincan & Tercan Ovaları",
+      "id": "kazova_erbaa_niksar_2",
+      "name": "Erbaa Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovası (KAF Hattı)",
-      "region": "Doğu Anadolu (Yukarı Fırat)",
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Tokat",
+      "lat": 40.68,
+      "lon": 36.57,
+      "elev": 580,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Erbaa Ovası",
+        "Tokat",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Tokat"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kazova_erbaa_niksar_3",
+      "name": "Niksar Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Tokat",
+      "lat": 40.57,
+      "lon": 36.94,
+      "elev": 580,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Niksar Ovası",
+        "Tokat",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Tokat"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "kazova_erbaa_niksar_4",
+      "name": "Taşova Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Karadeniz",
+      "locationText": "Amasya",
+      "lat": 40.77,
+      "lon": 36.33,
+      "elev": 580,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Taşova Ovası",
+        "Amasya",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Amasya"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "erzincan_tercan",
+      "name": "Erzincan Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
       "locationText": "Erzincan",
-      "lat": 39.74,
-      "lon": 39.5,
+      "lat": 39.72,
+      "lon": 39.53,
       "elev": 1185,
       "physColor": "#f59e0b",
       "color": "#ef4444",
       "tags": [
-        "KAF",
-        "SarıTuruncu"
+        "Erzincan Ovası",
+        "Erzincan",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Kuzey Anadolu Fay Hattı (KAF) üzerindeki en belirgin derin çöküntü (tektonik) ovalarından biridir; Türkiye'de büyük depremlerin (1939 ve 1992 Erzincan depremleri) yaşandığı birinci derece deprem kuşağındadır. Çevresindeki yüksek dağlara göre çukurda kaldığı için iklimi Doğu Anadolu geneline göre daha ılımandır.",
@@ -1663,21 +2209,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "erzurum_pasinler",
-      "name": "Erzurum, Pasinler & Horasan Ovaları",
+      "id": "erzincan_tercan_2",
+      "name": "Tercan Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovaları (Yüksek Rakım)",
-      "region": "Doğu Anadolu (Erzurum-Kars)",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzincan",
+      "lat": 39.78,
+      "lon": 40.38,
+      "elev": 1185,
+      "physColor": "#f59e0b",
+      "color": "#ef4444",
+      "tags": [
+        "Tercan Ovası",
+        "Erzincan",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Erzincan"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "erzurum_pasinler",
+      "name": "Erzurum Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
       "locationText": "Erzurum",
-      "lat": 39.95,
-      "lon": 41.52,
+      "lat": 39.96,
+      "lon": 41.2,
       "elev": 1850,
       "physColor": "#9a3412",
       "color": "#ef4444",
       "tags": [
-        "KAF",
-        "SarıTuruncu"
+        "Erzurum Ovası",
+        "Erzurum",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Anadolu'da yükseltisi 1.500 metreyi geçtiği için fiziki haritalarda KAHVERENGİ tonlarla gösterilen yüksek tektonik ovalardır. Yaz süresi kısa ve kışlar çok sert olduğu için sebze ve meyve tarımı zordur; tahıl, patates ve yem bitkileri yetiştirilir.",
@@ -1717,21 +2302,98 @@
       "secondaryPoint": null
     },
     {
-      "id": "malatya_elazig_elbistan",
-      "name": "Malatya & Elazığ (Uluova) Ovaları",
+      "id": "erzurum_pasinler_2",
+      "name": "Pasinler Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovaları (DAF Hattı)",
-      "region": "Doğu Anadolu & Akdeniz Sınırı",
-      "locationText": "Malatya - Elazığ - Kahramanmaraş",
-      "lat": 38.38,
-      "lon": 38.45,
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzurum",
+      "lat": 39.96,
+      "lon": 41.68,
+      "elev": 1850,
+      "physColor": "#9a3412",
+      "color": "#ef4444",
+      "tags": [
+        "Pasinler Ovası",
+        "Erzurum",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Erzurum"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "erzurum_pasinler_3",
+      "name": "Horasan Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Erzurum",
+      "lat": 40.04,
+      "lon": 42.17,
+      "elev": 1850,
+      "physColor": "#9a3412",
+      "color": "#ef4444",
+      "tags": [
+        "Horasan Ovası",
+        "Erzurum",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Erzurum"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "malatya_elazig_elbistan",
+      "name": "Malatya Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Malatya",
+      "lat": 38.42,
+      "lon": 38.34,
       "elev": 900,
       "physColor": "#eab308",
       "color": "#ef4444",
       "tags": [
-        "DAF",
-        "SarıTuruncu"
+        "Malatya Ovası",
+        "Malatya",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Anadolu Fay Hattı (DAF) kuşağında yer alan verimli çöküntü ovalarıdır. Malatya Ovası dünya kuru KAYISI üretiminin başkenti iken, Elbistan Ovası (Kahramanmaraş) Afşin-Elbistan linyit havzasına ev sahipliği yapar.",
@@ -1771,21 +2433,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "mus_bingol",
-      "name": "Muş, Bingöl & Karlıova Ovaları",
+      "id": "malatya_elazig_elbistan_2",
+      "name": "Uluova Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovası (DAF & KAF Kesişimi)",
-      "region": "Doğu Anadolu (Yukarı Murat-Van)",
-      "locationText": "Muş - Bingöl",
-      "lat": 38.75,
-      "lon": 41.52,
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Elazığ",
+      "lat": 38.58,
+      "lon": 39.39,
+      "elev": 900,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Uluova Ovası",
+        "Elazığ",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Elazığ"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mus_bingol",
+      "name": "Muş Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Muş",
+      "lat": 38.84,
+      "lon": 41.62,
       "elev": 1300,
       "physColor": "#f59e0b",
       "color": "#ef4444",
       "tags": [
-        "DAF",
-        "SarıTuruncu"
+        "Muş Ovası",
+        "Muş",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "Doğu Anadolu'nun en geniş tektonik çöküntü ovalarından biridir (Muş Ovası: 1.650 km²). Bingöl'ün KARLIOVA ilçesi ise Kuzey Anadolu Fayı (KAF) ile Doğu Anadolu Fayı'nın (DAF) kesiştiği düğüm noktasıdır!",
@@ -1817,6 +2518,82 @@
           "url": "https://www.huseyinfarukyildirim.com/turkiyenin-ovalari-kpss-ders-notu/"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mus_bingol_2",
+      "name": "Bingöl Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Bingöl",
+      "lat": 38.89,
+      "lon": 40.55,
+      "elev": 1300,
+      "physColor": "#f59e0b",
+      "color": "#ef4444",
+      "tags": [
+        "Bingöl Ovası",
+        "Bingöl",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bingöl"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "mus_bingol_3",
+      "name": "Karlıova Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "Doğu Anadolu",
+      "locationText": "Bingöl",
+      "lat": 39.29,
+      "lon": 41.01,
+      "elev": 1300,
+      "physColor": "#f59e0b",
+      "color": "#ef4444",
+      "tags": [
+        "Karlıova Ovası",
+        "Bingöl",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Bingöl"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -1880,19 +2657,21 @@
     },
     {
       "id": "muradiye_caldiran_malazgirt",
-      "name": "Muradiye & Çaldıran Volkanik Ovaları",
+      "name": "Muradiye Ovası",
       "icon": "🌋",
       "category": "Volkanik",
-      "badge": "Volkanik (Lav Örtüsü) + Tektonik Ovalar",
+      "badge": "Volkanik",
       "region": "Doğu Anadolu",
-      "locationText": "Van - Muş - Ardahan",
-      "lat": 39.12,
-      "lon": 43.75,
+      "locationText": "Van",
+      "lat": 38.99,
+      "lon": 43.72,
       "elev": 1750,
       "physColor": "#9a3412",
       "color": "#a855f7",
       "tags": [
-        "SarıTuruncu"
+        "Muradiye Ovası",
+        "Van",
+        "Volkanik"
       ],
       "exceptionNote": null,
       "kpssNote": "ÖSYM VOLKANİK OVA SORUSU: Tendürek, Süphan ve Nemrut volkanlarından çıkan lavların tektonik çukurları doldurup düzleştirmesiyle oluşmuş VOLKANİK LAV ÖRTÜSÜ ovalarıdır! Van Çaldıran Ovası aynı zamanda Türkiye'de ölçülmüş en düşük sıcaklık rekoruna (-46,4 °C) sahiptir.",
@@ -1932,20 +2711,60 @@
       "secondaryPoint": null
     },
     {
-      "id": "develi_nevsehir",
-      "name": "Develi (Kayseri) & Nevşehir-Niğde Volkanik Tüf Ovaları",
+      "id": "muradiye_caldiran_malazgirt_2",
+      "name": "Çaldıran Ovası",
       "icon": "🌋",
       "category": "Volkanik",
-      "badge": "Volkanik (Tüf / Kumlu) + Tektonik Ova",
-      "region": "İç Anadolu (Orta Kızılırmak)",
-      "locationText": "Kayseri - Nevşehir - Niğde",
-      "lat": 38.38,
-      "lon": 35.48,
+      "badge": "Volkanik",
+      "region": "Doğu Anadolu",
+      "locationText": "Van",
+      "lat": 39.14,
+      "lon": 43.92,
+      "elev": 1750,
+      "physColor": "#9a3412",
+      "color": "#a855f7",
+      "tags": [
+        "Çaldıran Ovası",
+        "Van",
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Van"
+        },
+        {
+          "label": "Grup",
+          "value": "Volkanik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "develi_nevsehir",
+      "name": "Develi Ovası",
+      "icon": "🌋",
+      "category": "Volkanik",
+      "badge": "Volkanik",
+      "region": "İç Anadolu",
+      "locationText": "Kayseri",
+      "lat": 38.37,
+      "lon": 35.27,
       "elev": 1100,
       "physColor": "#f59e0b",
       "color": "#a855f7",
       "tags": [
-        "SarıTuruncu"
+        "Develi Ovası",
+        "Kayseri",
+        "Volkanik"
       ],
       "exceptionNote": null,
       "kpssNote": "Erciyes, Hasan ve Melendiz volkanlarından çıkan tüf ve küllerin tektonik çanaklarda birikmesiyle oluşmuştur. Gevşek ve mineralce zengin volkanik (regosol) topraklar yumru bitkileri çok iyi beslediği için Niğde ve Nevşehir PATATES üretiminde Türkiye 1.'sidir!",
@@ -1977,6 +2796,82 @@
           "url": "https://tr.wikipedia.org/wiki/Erciyes"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "develi_nevsehir_2",
+      "name": "Nevşehir Ovası",
+      "icon": "🌋",
+      "category": "Volkanik",
+      "badge": "Volkanik",
+      "region": "İç Anadolu",
+      "locationText": "Nevşehir",
+      "lat": 38.58,
+      "lon": 34.7,
+      "elev": 1100,
+      "physColor": "#f59e0b",
+      "color": "#a855f7",
+      "tags": [
+        "Nevşehir Ovası",
+        "Nevşehir",
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Nevşehir"
+        },
+        {
+          "label": "Grup",
+          "value": "Volkanik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "develi_nevsehir_3",
+      "name": "Niğde Ovası",
+      "icon": "🌋",
+      "category": "Volkanik",
+      "badge": "Volkanik",
+      "region": "İç Anadolu",
+      "locationText": "Niğde",
+      "lat": 37.93,
+      "lon": 34.7,
+      "elev": 1100,
+      "physColor": "#f59e0b",
+      "color": "#a855f7",
+      "tags": [
+        "Niğde Ovası",
+        "Niğde",
+        "Volkanik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Niğde"
+        },
+        {
+          "label": "Grup",
+          "value": "Volkanik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -2039,19 +2934,21 @@
     },
     {
       "id": "eskisehir_ankara",
-      "name": "Yukarı Sakarya (Eskişehir) & Ankara (Çubuk/Polatlı) Ovaları",
+      "name": "Yukarı Sakarya Ovası",
       "icon": "🌾",
       "category": "Tektonik",
-      "badge": "Tektonik Çöküntü Ovaları",
-      "region": "İç Anadolu (Yukarı Sakarya)",
-      "locationText": "Eskişehir - Ankara",
-      "lat": 39.75,
-      "lon": 31.15,
+      "badge": "Tektonik",
+      "region": "İç Anadolu",
+      "locationText": "Eskişehir",
+      "lat": 39.77,
+      "lon": 30.65,
       "elev": 790,
       "physColor": "#eab308",
       "color": "#ef4444",
       "tags": [
-        "SarıTuruncu"
+        "Yukarı Sakarya Ovası",
+        "Eskişehir",
+        "Tektonik"
       ],
       "exceptionNote": null,
       "kpssNote": "İç Anadolu'nun batısında yer alan tektonik kökenli ovalardır; 500-1.000 m yükselti aralığında oldukları için fiziki haritalarda SARI renkle gösterilirler. Modern makineli tarım ve şekerpancarı-tahıl üretimi çok gelişmiştir.",
@@ -2083,6 +2980,82 @@
           "url": "https://tr.wikipedia.org/wiki/Ova"
         }
       ],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "eskisehir_ankara_2",
+      "name": "Çubuk Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "İç Anadolu",
+      "locationText": "Ankara",
+      "lat": 40.19,
+      "lon": 33.01,
+      "elev": 790,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Çubuk Ovası",
+        "Ankara",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Ankara"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
+      "path": null,
+      "deltaCoord": null,
+      "damCoords": null,
+      "secondaryCities": null,
+      "hatchZones": null,
+      "secondaryPoint": null
+    },
+    {
+      "id": "eskisehir_ankara_3",
+      "name": "Polatlı Ovası",
+      "icon": "🌾",
+      "category": "Tektonik",
+      "badge": "Tektonik",
+      "region": "İç Anadolu",
+      "locationText": "Ankara",
+      "lat": 39.58,
+      "lon": 32.14,
+      "elev": 790,
+      "physColor": "#eab308",
+      "color": "#ef4444",
+      "tags": [
+        "Polatlı Ovası",
+        "Ankara",
+        "Tektonik"
+      ],
+      "exceptionNote": null,
+      "kpssNote": null,
+      "details": [
+        {
+          "label": "Konum",
+          "value": "Ankara"
+        },
+        {
+          "label": "Grup",
+          "value": "Tektonik"
+        }
+      ],
+      "links": [],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
