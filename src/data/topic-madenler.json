@@ -39,6 +39,10 @@
       ],
       "links": [
         {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         },
@@ -91,6 +95,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -147,6 +155,10 @@
       ],
       "links": [
         {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -188,7 +200,12 @@
           "value": "Bakır"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -229,6 +246,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -278,6 +299,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -332,6 +357,10 @@
       ],
       "links": [
         {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -383,6 +412,10 @@
       ],
       "links": [
         {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -424,7 +457,12 @@
           "value": "Demir"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -468,6 +506,10 @@
       ],
       "links": [
         {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -509,7 +551,12 @@
           "value": "Demir"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -547,7 +594,12 @@
           "value": "Demir"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -572,7 +624,7 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Krom, demir-çeliğin sertleştirilmesi ve PASLANMAZ ÇELİK üretiminde kullanılır. Türkiye'de kromun işlendiği SADECE 2 FERROKROM TESİSİ vardır: 1) Elazığ Ferrokrom (Guleman kromuna yakın), 2) Antalya Ferrokrom!",
+      "kpssNote": "Guleman (Elazığ) ve Fethiye–Köyceğiz (Muğla) krom yataklarına örnektir. Bakanlık krom işleyen fabrikalar için Elazığ, Antalya ve Bursa illerini belirtir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -584,10 +636,14 @@
         },
         {
           "label": "KPSS Şifresi",
-          "value": "2 Ferrokrom Tesisinden Biri: Elazığ!"
+          "value": "Guleman · Elazığ"
         }
       ],
       "links": [
+        {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -637,10 +693,14 @@
         },
         {
           "label": "KPSS Şifresi",
-          "value": "2 Ferrokrom Tesisinden Biri: Antalya!"
+          "value": "Fethiye ve Köyceğiz · Muğla"
         }
       ],
       "links": [
+        {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -693,6 +753,10 @@
       ],
       "links": [
         {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -734,7 +798,12 @@
           "value": "Krom"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -772,7 +841,12 @@
           "value": "Krom"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -782,11 +856,11 @@
     },
     {
       "id": "bor_kirka",
-      "name": "Kırka Bor Yatağı ve Tesisleri (Eskişehir — Dünya #1!)",
+      "name": "Kırka Bor Yatağı (Eskişehir)",
       "icon": "💎",
       "category": "Bor",
       "badge": "Metal Dışı (Endüstriyel)",
-      "region": "Ege",
+      "region": "İç Anadolu",
       "locationText": "Eskişehir (Seyitgazi - Kırka)",
       "lat": 39.28,
       "lon": 30.53,
@@ -813,6 +887,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Bor · Eti Maden",
+          "url": "https://www.etimaden.gov.tr/turkiyede-bor"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -869,6 +947,10 @@
       ],
       "links": [
         {
+          "title": "Bor · Eti Maden",
+          "url": "https://www.etimaden.gov.tr/turkiyede-bor"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         }
@@ -910,7 +992,12 @@
           "value": "Bor"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "title": "Bor · Eti Maden",
+          "url": "https://www.etimaden.gov.tr/turkiyede-bor"
+        }
+      ],
       "path": null,
       "deltaCoord": null,
       "damCoords": null,
@@ -951,6 +1038,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Bor · Eti Maden",
+          "url": "https://www.etimaden.gov.tr/turkiyede-bor"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -1676,7 +1767,7 @@
         "Mermer"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM İHRACAT REKORU: Kalkerin (kireçtaşı) yüksek sıcaklık ve basınç altında başkalaşmasıyla (METAMORFİZMA) oluşan MERMER (Doğaltaş), Türkiye'nin yurt dışına yaptığı maden ihracatında (döviz gelirinde) 1. SIRADADIR! Afyonkarahisar, Balıkesir (Marmara Adası - adını mermerden alır), Muğla, Bilecik ve Elazığ (Vişne çürüğü mermeri) en ünlü merkezlerdir.",
+      "kpssNote": "Mermer, kalkerin sıcaklık ve basınç altında başkalaşmasıyla oluşur. İscehisar ve Marmara Adası önemli örneklerdir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -1684,11 +1775,11 @@
         },
         {
           "label": "Kullanım Alanı",
-          "value": "🏛️ İnşaat, Kaplama ve Dekorasyon • Türkiye Maden İhracatında #1!"
+          "value": "İnşaat, kaplama ve dekorasyon"
         },
         {
           "label": "KPSS Şifresi",
-          "value": "Maden İhracatımızda Döviz Getirisi #1: Doğaltaş / Mermer!"
+          "value": "İscehisar · Afyonkarahisar"
         }
       ],
       "links": [
@@ -1958,7 +2049,7 @@
       "id": "luletasi_eskisehir",
       "name": "Lületaşı (Eskişehir — Beyaz Altın / Deniz Köpüğü)",
       "icon": "💎",
-      "category": "Lületaşı & Oltu",
+      "category": "Lületaşı",
       "badge": "Değerli & Sanayi Taşları",
       "region": "İç Anadolu",
       "locationText": "Eskişehir (Alpu - Sarıcakaya - Mihalıççık)",
@@ -2007,7 +2098,7 @@
       "id": "oltutasi_erzurum",
       "name": "Oltu Taşı (Erzurum Oltu — Siyah Kehribar)",
       "icon": "💎",
-      "category": "Lületaşı & Oltu",
+      "category": "Oltu Taşı",
       "badge": "Değerli & Sanayi Taşları",
       "region": "Doğu Anadolu",
       "locationText": "Erzurum (Oltu)",
@@ -2264,7 +2355,7 @@
       "id": "manganez_eregli_denizli",
       "name": "Manganez Yatağı (Zonguldak Ereğli - Denizli Tavas - Artvin - Adana)",
       "icon": "⛏️",
-      "category": "Manganez & Volfram",
+      "category": "Manganez",
       "badge": "Metalik Madenler",
       "region": "Ege",
       "locationText": "Denizli (Tavas), Zonguldak (Ereğli), Artvin (Borçka), Adana (Ceyhan), Burdur",
@@ -2313,7 +2404,7 @@
       "id": "volfram_uludag",
       "name": "Volfram (Tungsten) Yatağı (Bursa Uludağ — Ampul & Özel Çelik)",
       "icon": "⛏️",
-      "category": "Manganez & Volfram",
+      "category": "Volfram",
       "badge": "Metalik Madenler",
       "region": "Marmara",
       "locationText": "Bursa (Uludağ), Elazığ (Keban), Kırıkkale (Keskin)",
@@ -2362,7 +2453,7 @@
       "id": "asbest_eskisehir_sivas",
       "name": "Asbest (Amyant) Yatağı (Eskişehir - Sivas - Bursa - Hatay - Erzincan)",
       "icon": "⛏️",
-      "category": "Asbest & Antimon",
+      "category": "Asbest",
       "badge": "Metal Dışı (Endüstriyel)",
       "region": "İç Anadolu",
       "locationText": "Eskişehir (Mihalıççık), Sivas, Bursa (Orhaneli), Erzincan, Hatay, Muğla",
@@ -2411,7 +2502,7 @@
       "id": "antimon_tokat_balikesir",
       "name": "Antimon Yatağı (Tokat Turhal - Balıkesir İvrindi - Kütahya - Niğde)",
       "icon": "⛏️",
-      "category": "Asbest & Antimon",
+      "category": "Antimon",
       "badge": "Metalik Madenler",
       "region": "Karadeniz",
       "locationText": "Tokat (Turhal), Balıkesir (İvrindi), Kütahya (Gediz), İzmir (Ödemiş), Niğde",
@@ -2488,7 +2579,7 @@
     },
     {
       "id": "madenler-q-3",
-      "question": "3. Demir-çelik sanayiinde paslanmaz çelik üretiminde kullanılan krom madeninin işlendiği Türkiye'deki İKİ 'Ferrokrom' tesisi hangi illerimizde bulunmaktadır?",
+      "question": "3. Enerji ve Tabii Kaynaklar Bakanlığına göre aşağıdaki il çiftlerinden hangisinin her ikisinde de krom işleyen fabrikalar bulunur?",
       "options": [
         "A) Sivas ve Samsun",
         "B) Elazığ ve Antalya",
@@ -2498,7 +2589,7 @@
       ],
       "answer": 1,
       "itemId": "krom_guleman",
-      "explanation": "Türkiye'de kromun işlendiği 2 Ferrokrom tesisi vardır: 1) Elazığ Ferrokrom (Guleman kromuna yakın), 2) Antalya Ferrokrom (Liman/ulaşım ve Fethiye-Köyceğiz-Acıpayam kromuna yakın)."
+      "explanation": "Elazığ ve Antalya doğru çifttir. Bakanlık Bursa’yı da krom işleyen fabrikaların bulunduğu iller arasında sayar."
     },
     {
       "id": "madenler-q-4",
@@ -2572,7 +2663,7 @@
     },
     {
       "id": "madenler-q-9",
-      "question": "9. Türkiye'nin yurt dışına yaptığı maden ve taş ihracatında döviz getirisi bakımından 1. sırada yer alan; Afyonkarahisar (İscehisar), Balıkesir (Marmara Adası), Muğla, Bilecik ve Elazığ'da yoğun olarak çıkarılan başkalaşım (metamorfik) taşı hangisidir?",
+      "question": "9. İscehisar ve Marmara Adası çevresinde çıkarılan, kalkerin başkalaşmasıyla oluşan taş hangisidir?",
       "options": [
         "A) Zımpara Taşı",
         "B) Mermer (Doğaltaş)",
@@ -2582,7 +2673,7 @@
       ],
       "answer": 1,
       "itemId": "mermer_afyon_marmara",
-      "explanation": "Mermer (doğaltaş), Türkiye'nin maden ihracat gelirlerinde 1. sıradadır."
+      "explanation": "Kalker sıcaklık ve basınç etkisiyle mermer hâline gelir."
     },
     {
       "id": "madenler-q-10",
@@ -2605,7 +2696,7 @@
         "A) İzabe — Rezerv",
         "B) Tüvenan — Tenör",
         "C) Konsantre — Galeri",
-        "D) Лаpуa — Dolin",
+        "D) Lapya — Dolin",
         "E) Antiklinal — Senklinal"
       ],
       "answer": 1,

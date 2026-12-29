@@ -1,4 +1,9 @@
-import type { GeoTopicData, GeoTopicSlug, GeoTopicSummary, TurkeyGeoData } from "./types";
+import type {
+  GeoTopicData,
+  GeoTopicSlug,
+  GeoTopicSummary,
+  TurkeyGeoData,
+} from "./types";
 import turkeyGeoJson from "@/data/turkey-geo.json";
 import topicsIndexJson from "@/data/topics-index.json";
 import ekonomiJson from "@/data/topic-ekonomi.json";
@@ -11,8 +16,22 @@ import madenlerJson from "@/data/topic-madenler.json";
 import enerjikaynJson from "@/data/topic-enerjikayn.json";
 import ormanJson from "@/data/topic-orman.json";
 
+import { mineralName, province } from "./centers";
+
+// Share the mineral map's extraction points with the economy overview.
+const economy = ekonomiJson as GeoTopicData;
+const minerals = madenlerJson as GeoTopicData;
+const economyItems = economy.items.map((item) => {
+  const name = mineralName("ekonomi", item);
+  if (!name) return item;
+  const secondaryCities = minerals.items
+    .filter((i) => i.category === name && province(i) !== province(item))
+    .map((i) => ({ name: province(i), lat: i.lat, lon: i.lon }));
+  return { ...item, secondaryCities };
+});
+
 const TOPICS_MAP: Record<GeoTopicSlug, GeoTopicData> = {
-  ekonomi: ekonomiJson as GeoTopicData,
+  ekonomi: { ...economy, items: economyItems },
   daglar: daglarJson as GeoTopicData,
   akarsular: akarsularJson as GeoTopicData,
   goller: gollerJson as GeoTopicData,

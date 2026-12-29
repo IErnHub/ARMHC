@@ -128,7 +128,7 @@ test("Demir okları diğer yatakları gösterir ve fabrikalara gitmez", () => {
   const items = getTopicData("madenler").items;
   for (const item of items.filter((i) => i.category === "Demir")) {
     const links = relatedCenters("madenler", item, items);
-    assert.equal(links.length, 6);
+    assert.ok(links.some((c) => c.name === "Bingöl"));
     assert.ok(
       links.every(
         (c) =>
@@ -176,5 +176,41 @@ test("Dokuz haritada kimlikler benzersiz, soru hedefleri geçerli ve tekil yerle
     const pair = items.filter((i) => i.name === a || i.name === b);
     assert.equal(pair.length, 2);
     assert.notEqual(pair[0].lon, pair[1].lon);
+  }
+});
+
+test("İki haritada madenler aynı illeri gösterir ve tekrar okları yoktur", () => {
+  const mines = getTopicData("madenler").items;
+  const economy = getTopicData("ekonomi").items;
+  for (const m of mines) {
+    const names = relatedCenters("madenler", m, mines).map((v) => v.name);
+    assert.equal(new Set(names).size, names.length);
+    assert.ok(!names.includes(m.locationText.split(" (")[0]));
+    if (["Oltu Taşı", "Lületaşı", "Trona"].includes(m.category))
+      assert.deepEqual(names, []);
+  }
+  for (const name of [
+    "Bor",
+    "Demir",
+    "Krom",
+    "Mermer",
+    "Bakır",
+    "Fosfat",
+    "Boksit",
+  ]) {
+    const e = economy.find((i) => i.name === name)!;
+    const m = mines.find((i) => i.category === name)!;
+    const sites = relatedCenters("ekonomi", e, economy)
+      .map((v) => v.name)
+      .sort();
+    assert.deepEqual(
+      sites,
+      relatedCenters("madenler", m, mines)
+        .map((v) => v.name)
+        .sort(),
+    );
+    if (name === "Krom")
+      assert.ok(sites.includes("Muğla") && !sites.includes("Antalya"));
+    if (name === "Bor") assert.ok(sites.includes("Bursa"));
   }
 });

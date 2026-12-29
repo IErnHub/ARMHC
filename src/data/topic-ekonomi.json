@@ -4347,7 +4347,7 @@
       "icon": "💎",
       "category": "Maden & Enerji",
       "badge": "Metal Dışı (Endüstriyel)",
-      "region": "Ege",
+      "region": "İç Anadolu",
       "locationText": "Eskişehir",
       "lat": 39.28,
       "lon": 30.53,
@@ -4374,6 +4374,10 @@
         }
       ],
       "links": [
+        {
+          "title": "Bor · Eti Maden",
+          "url": "https://www.etimaden.gov.tr/turkiyede-bor"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
@@ -4407,7 +4411,7 @@
         "Mermer"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM İHRACAT REKORU: Kalkerin (kireçtaşı) yüksek sıcaklık ve basınç altında başkalaşmasıyla (METAMORFİZMA) oluşan MERMER (Doğaltaş), Türkiye'nin yurt dışına yaptığı maden ihracatında (döviz gelirinde) 1. SIRADADIR! Afyonkarahisar, Balıkesir (Marmara Adası - adını mermerden alır), Muğla, Bilecik ve Elazığ (Vişne çürüğü mermeri) en ünlü merkezlerdir.",
+      "kpssNote": "Mermer, kalkerin sıcaklık ve basınç altında başkalaşmasıyla oluşur. İscehisar ve Marmara Adası önemli örneklerdir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -4415,11 +4419,11 @@
         },
         {
           "label": "Kullanım Alanı",
-          "value": "🏛️ İnşaat, Kaplama ve Dekorasyon • Türkiye Maden İhracatında #1!"
+          "value": "İnşaat, kaplama ve dekorasyon"
         },
         {
           "label": "KPSS Şifresi",
-          "value": "Maden İhracatımızda Döviz Getirisi #1: Doğaltaş / Mermer!"
+          "value": "İscehisar · Afyonkarahisar"
         }
       ],
       "links": [
@@ -4518,6 +4522,10 @@
       ],
       "links": [
         {
+          "title": "Demir · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-demir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         },
@@ -4567,6 +4575,10 @@
       ],
       "links": [
         {
+          "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
+        },
+        {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
         },
@@ -4599,7 +4611,7 @@
         "Krom"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Krom, demir-çeliğin sertleştirilmesi ve PASLANMAZ ÇELİK üretiminde kullanılır. Türkiye'de kromun işlendiği SADECE 2 FERROKROM TESİSİ vardır: 1) Elazığ Ferrokrom (Guleman kromuna yakın), 2) Antalya Ferrokrom!",
+      "kpssNote": "Guleman (Elazığ) ve Fethiye–Köyceğiz (Muğla) krom yataklarına örnektir. Bakanlık krom işleyen fabrikalar için Elazığ, Antalya ve Bursa illerini belirtir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -4611,10 +4623,14 @@
         },
         {
           "label": "KPSS Şifresi",
-          "value": "2 Ferrokrom Tesisinden Biri: Elazığ!"
+          "value": "Guleman · Elazığ"
         }
       ],
       "links": [
+        {
+          "title": "Enerji ve Tabii Kaynaklar Bakanlığı · Krom",
+          "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-krom"
+        },
         {
           "title": "MTA: Türkiye Maden Yatakları",
           "url": "https://www.mta.gov.tr/v3.0/bilgi-merkezi/maden-yataklari"
