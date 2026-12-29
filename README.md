@@ -246,3 +246,9 @@ Yerel test verileriyle [masaüstü](docs/profil-1440.jpg) ve [mobil](docs/profil
 Haftalık sıralama son 168 saatte kazanılan XP’yi, tüm zamanlar sıralaması toplam XP’yi kullanır. Yalnızca ilgili dönemde pozitif puanı olanlar listelenir. Eşitlikte önce kaydolan öne geçer. İlk 25 herkese, oturum açan öğrencinin kendi sırası ayrıca kendisine gösterilir.
 
 Profilde otomatik rozetlerin ilerlemesi ödül kurallarıyla aynı sayaçlardan hesaplanır. Kazanılan rozetler seri kesilse de korunur. Haritadaki seviye ve rozet bildirimleri cihazın hareket azaltma tercihine uyar.
+
+### Yerel demo testi
+
+Oturumlar için her ortamda ayrı, rastgele bir `AUTH_SECRET` tanımlayın. Sabit bir yedek anahtar yoktur.
+
+`npm run test:demo` için Edge ve yalnızca test amaçlı, migration uygulanmış, seed çalıştırılmamış boş PostgreSQL veritabanı gerekir. Test terminalinde `ARMHC_TEST_DB` ve `DATABASE_URL` değişkenlerini aynı yerel test adresine (127.0.0.1) ayarlayın. `npm run build` ardından `npm run test:demo` çalıştırın. Test geçici bir sunucu başlatır, tarayıcı üzerinden kullanıcı, rozet ve görev oluşturur ve sonunda test kayıtlarını temizler. `npm test` aynı ortamda veritabanı testini de çalıştırır.

@@ -40,7 +40,7 @@ const studyInputSchema = z.object({
     blindCorrectCount: z.number().min(0),
     econQuizCorrectCount: z.number().min(0),
     discoveredRegions: z.array(z.string()),
-    streakDays: z.number().min(1),
+    streakDays: z.number().int().min(0),
     unlockedBadgeCodes: z.array(z.string()),
   }),
 });

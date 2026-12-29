@@ -10,7 +10,7 @@ const loginSchema = z.object({
 });
 
 export const { handlers, auth, signIn, signOut } = NextAuth({
-  secret: process.env.AUTH_SECRET || "kpss-dev-secret-change-in-production",
+  secret: process.env.AUTH_SECRET,
   session: { strategy: "jwt" },
   pages: {
     signIn: "/giris",
@@ -52,6 +52,15 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       if (user) {
         token.id = user.id;
         token.role = (user as { role?: string }).role ?? "PLAYER";
+      } else {
+        // Existing sessions must follow role changes and account removal.
+        if (!process.env.DATABASE_URL || typeof token.id !== "string") return null;
+        const current = await prisma.user.findUnique({
+          where: { id: token.id },
+          select: { role: true },
+        });
+        if (!current) return null;
+        token.role = current.role;
       }
       return token;
     },

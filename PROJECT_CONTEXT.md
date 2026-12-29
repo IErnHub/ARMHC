@@ -1,6 +1,6 @@
 # ARMHC ortak proje notları
 
-[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. 5.6 öğrenci istatistikleri tamamlandı. 5.7 liderlik ve rozetler tamamlandı. 5.8 mobil kullanım ve animasyon düzenlemeleri tamamlandı. Sırada kapsamlı testler var.
+[5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. 5.6 öğrenci istatistikleri tamamlandı. 5.7 liderlik ve rozetler tamamlandı. 5.8 mobil kullanım ve animasyon düzenlemeleri tamamlandı. Yerel demo provası tamamlandı. Sırada teslim belgeleri ve final yönergesi kontrolü var.
 
 KPSS ve YKS öğrencileri dokuz coğrafya konusunu 3B harita, dilsiz harita ve testlerle çalışır. Next.js App Router ve TypeScript arayüzü, Auth.js oturumları, Prisma ve PostgreSQL kalıcı ilerlemeyi yönetir.
 
@@ -45,3 +45,5 @@ Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs wa
 - 28.12.2026 · 5.7 · Gemini Neon Medium incelemesi sonrası yalnız pozitif XP ile sıralama ve dar ekran düzeni uygulandı. Yerel PostgreSQL ile beş test, derleme ve lint geçti. Edge üzerinde 320/390/1440 px, 28. sıra ve 150 XP ile eşzamanlı rozet ve seviye bildirimi doğrulandı.
 
 - 29.12.2026 · 5.8 · Codex · Gemini Medium incelemesi sonrası haritada yavaş sürükleme, yakınlaştırmadan kaydırmaya geçiş, mobil filtre paneli ve azaltılmış hareket desteği güncellendi. Edge dokunma simülasyonunda 320/390/844/1440 px sekme ve panel kontrolü, 390 px iki parmak testi ve akarsu hareket kontrolü geçti. Beş test, derleme ve lint başarılı. Gerçek telefon ve dilsiz harita puan akışı için 06 kapsamındaki kontroller sürüyor.
+
+- 29.12.2026 · 6 · Codex · Açık oturumda rol güncelleniyor. Sıfır günlük seri ilk etkinliği engellemiyor. Edge ve yerel boş PostgreSQL üzerinde kayıt, rol değişimi, rozet ve görev ekleme/düzenleme/silme, görevi kapatma/açma, ağ kesintisinden dönüş, tekrar keşif, yanlış ve doğru dilsiz harita seçimi, profil ve iki sıralama doğrulandı. 5 keşif + 45 görev + 20 dilsiz harita = 70 XP. Canlı sürümde /, /giris, /liderlik ve /yonetici HTTP 200 döndürdü ve yönetici sayfası giriş istedi. Canlı oturum ve fiziksel cihaz testi yapılmadı.
