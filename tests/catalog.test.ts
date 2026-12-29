@@ -1,3 +1,4 @@
+import { relatedCenters } from "../src/lib/geo/centers";
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
@@ -121,4 +122,22 @@ test("2025 il ve bölge liderleri ölçüte göre ayrılır", () => {
   assert.equal(find("Keçi toplamı")?.region, "Güneydoğu Anadolu");
   assert.equal(find("Arı kolonisi")?.city, "Muğla");
   assert.equal(find("Bal")?.city, "Ordu");
+});
+
+test("Demir okları diğer yatakları gösterir ve fabrikalara gitmez", () => {
+  const items = getTopicData("madenler").items;
+  for (const item of items.filter((i) => i.category === "Demir")) {
+    const links = relatedCenters("madenler", item, items);
+    assert.equal(links.length, 6);
+    assert.ok(
+      links.every(
+        (c) =>
+          c.itemId !== item.id &&
+          !c.facility &&
+          !/Karabük|İskenderun/.test(c.name),
+      ),
+    );
+    if (item.id === "demir_divrigi")
+      assert.ok(links.some((c) => c.name === "Malatya"));
+  }
 });

@@ -1,3 +1,4 @@
+import {relatedCenters} from "./centers";
 import {itemSymbol} from "./catalog";
 import {modelImage, modelKind} from "./models";
 import {drawTerrain} from "./terrain";
@@ -43,6 +44,7 @@ export interface HitNode {
 }
 
 export interface MapRenderOptions {
+  catalog?: GeoItem[];
   leader?: NonNullable<GeoItem["leaders"]>[number];
   topicSlug: GeoTopicSlug;
   items: GeoItem[];
@@ -370,57 +372,6 @@ export function renderTurkeyTopicMap(
     });
   }
 
-  // 7. İkincil Şehir / Tesis Yayları
-  if (showArcs && selectedItem && !blindQuizActive) {
-    const pMain=projectGeo(selectedItem.lon,selectedItem.lat,W,H,camera);
-
-    const targets: { name: string; lat: number; lon: number }[] = [
-      ...(selectedItem.secondaryCities || []),
-      ...(selectedItem.secondaryPoint ? [selectedItem.secondaryPoint] : []),
-    ];
-
-    targets.forEach((sc) => {
-      const pSec = projectGeo(sc.lon, sc.lat, W, H, camera);
-      const midLon = (selectedItem.lon + sc.lon) / 2;
-      const midLat = (selectedItem.lat + sc.lat) / 2;
-      const pMid = projectGeo(midLon, midLat, W, H, camera);
-
-      ctx.beginPath();
-      ctx.moveTo(pMain.sx, pMain.sy);
-      ctx.quadraticCurveTo(pMid.sx, pMid.sy - Math.min(70,Math.hypot(pSec.sx-pMain.sx,pSec.sy-pMain.sy)*0.25), pSec.sx, pSec.sy);
-      ctx.strokeStyle = "#fde047";
-      ctx.lineWidth = 2;
-      ctx.setLineDash([5, 4]);
-      ctx.stroke();
-      ctx.setLineDash([]);
-
-      ctx.beginPath();
-      ctx.arc(pSec.sx, pSec.sy, 5.5, 0, Math.PI * 2);
-      ctx.fillStyle = "#fde047";
-      ctx.fill();
-      ctx.strokeStyle = "#0f172a";
-      ctx.lineWidth = 1.2;
-      ctx.stroke();
-
-      if (sc.name) {
-        const prefix =
-          topicSlug === "madenler"
-            ? "🏭 "
-            : topicSlug === "enerjikayn"
-            ? "⚡ "
-            : "";
-        const label = `${prefix}${sc.name}`;
-        ctx.font = "700 9.5px system-ui, sans-serif";
-        const tw = ctx.measureText(label).width;
-        ctx.fillStyle = "rgba(15, 23, 42, 0.9)";
-        ctx.fillRect(pSec.sx - tw / 2 - 4, pSec.sy + 7, tw + 8, 14);
-        ctx.fillStyle = "#fde047";
-        ctx.textAlign = "center";
-        ctx.fillText(label, pSec.sx, pSec.sy + 17);
-      }
-    });
-  }
-
   // 8. Akarsu Rotaları (Akarsular konusunda — seçili akarsu en üstte)
   if (topicSlug === "akarsular") {
     const orderedRivers = [
@@ -534,6 +485,8 @@ export function renderTurkeyTopicMap(
   });
   const anchorSize=(point:ProjectedPoint)=>Math.max(11,Math.min(24,point.scale*12));
   const visible=markers.filter(({anchor:{sx,sy}})=>sx>=-24 && sy>=-24 && sx<=W+24 && sy<=H+24);
+  const targets=showArcs && selectedItem && !blindQuizActive
+    ? relatedCenters(topicSlug,selectedItem,opts.catalog??items,opts.leader) : [];
   // Keep the selected point at its geographic position. Move only conflicting neighbours.
   if(!blindQuizActive){
     const chosen=visible.find(i=>i.isSelected) ?? visible[0];
@@ -542,7 +495,9 @@ export function renderTurkeyTopicMap(
       for(const node of visible.filter(i=>i!==chosen)){
         const {sx,sy}=node.anchor;
         const radius=(m:typeof node)=>anchorSize(m.anchor)+(m.isSelected?6:0);
-        const free=(x:number,y:number)=>placed.every(m=>Math.hypot(x-m.anchor.sx,y-m.anchor.sy)>=radius(m)+radius(node)+3);
+        const linked=targets.some(target=>target.itemId===node.it.id);
+        const free=(x:number,y:number)=>placed.every(m=>
+          Math.hypot(x-m.anchor.sx,y-m.anchor.sy)>=radius(m)+radius(node)+(linked && m.isSelected?15:3));
         if(!free(sx,sy)){
           // Try both horizontal neighbours first at every distance.
           search: for(let r=2*radius(node)+4;r<=Math.max(W,H);r+=6)for(let k=0;k<24;k++){
@@ -550,7 +505,10 @@ export function renderTurkeyTopicMap(
             const x=sx+r*Math.cos(angle),y=sy+r*Math.sin(angle);
             const pad=radius(node)+2;
             if(x<pad||y<pad||x>W-pad||y>H-pad||!free(x,y))continue;
-            ctx.save();ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(x,y);ctx.lineWidth=2;ctx.strokeStyle=isDark?"#fff":"#102c3c";ctx.stroke();ctx.restore();
+            if(!linked){
+              ctx.save();ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(x,y);
+              ctx.lineWidth=1.4;ctx.strokeStyle=isDark?"#fff":"#102c3c";ctx.stroke();ctx.restore();
+            }
             node.anchor={...node.anchor,sx:x,sy:y};
             break search;
           }
@@ -558,6 +516,41 @@ export function renderTurkeyTopicMap(
         placed.push(node);
       }
     }
+  }
+  const destinations:{x:number;y:number;name:string;id?:string;pad:number}[]=[];
+  if(showArcs && selectedItem && !blindQuizActive){
+    const main=projectGeo(selectedItem.lon,selectedItem.lat,W,H,camera);
+
+    ctx.save();
+    for(const target of targets){
+      const marker=visible.find(v=>v.it.id===target.itemId);
+      const {sx:x,sy:y}=marker?.anchor??projectGeo(target.lon,target.lat,W,H,camera);
+      if(x<0 || y<0 || x>W || y>H)continue;
+      const dx=x-main.sx,dy=y-main.sy,len=Math.hypot(dx,dy);
+      if(len<1)continue;
+      const pad=marker?anchorSize(marker.anchor)+2:4;
+      destinations.push({x,y,name:(target.facility?"⚡ ":"")+target.name,id:target.itemId,pad});
+      const start=anchorSize(main)+6, end=len-pad;
+      ctx.save();
+      ctx.translate(main.sx,main.sy);
+      ctx.rotate(Math.atan2(dy,dx));
+      if(end>start+1){
+        const head=Math.min(9,end-start);
+        ctx.beginPath();
+        ctx.moveTo(start,0);
+        ctx.lineTo(end-head/2,0);
+        ctx.lineWidth=4;ctx.strokeStyle="#092436";ctx.stroke();
+        ctx.setLineDash([5,3]);ctx.lineWidth=2;ctx.strokeStyle="#67f6ff";ctx.stroke();ctx.setLineDash([]);
+        ctx.beginPath();ctx.moveTo(end,0);ctx.lineTo(end-head,-4);ctx.lineTo(end-head,4);ctx.closePath();
+        ctx.strokeStyle="#092436";ctx.stroke();ctx.fillStyle="#67f6ff";ctx.fill();
+      }
+      if(!marker){
+        ctx.beginPath();ctx.arc(len,0,4,0,Math.PI*2);ctx.fillStyle="#67f6ff";ctx.fill();
+        ctx.strokeStyle="#092436";ctx.stroke();
+      }
+      ctx.restore();
+    }
+    ctx.restore();
   }
   visible.forEach(({it,isSelected,itemColor,anchor})=>{
     const {sx,sy}=anchor;
@@ -663,6 +656,32 @@ export function renderTurkeyTopicMap(
       placedBoxes.push({x1:cx-half,x2:cx+half,y1:cy-11,y2:cy+11});
     }
   }
+  if(showLabels){
+    ctx.save();
+    ctx.font="bold 11px Arial";
+    ctx.textAlign="center";ctx.textBaseline="middle";
+    for(const t of destinations){
+      const half=ctx.measureText(t.name).width/2+6;
+      if(half>W/2-3)continue;
+      search: for(let extra=0;extra<=72;extra+=12)for(const sign of [1,-1])for(const shift of [0,-half,half]){
+        const x=Math.min(W-half-2,Math.max(half+2,t.x+shift));
+        const y=t.y+sign*(t.pad+12+extra);
+        if(y<11||y>H-11)continue;
+        if(placedBoxes.some(b=>x-half<b.x2+2&&x+half>b.x1-2&&y-10<b.y2&&y+10>b.y1))continue;
+        if(hitNodes.some(n=>Math.abs(x-n.sx)<half+n.hitR*.78&&Math.abs(y-n.sy)<9+n.hitR*.78))continue;
+        if(destinations.some(d=>Math.abs(x-d.x)<half+4&&Math.abs(y-d.y)<14))continue;
+        if(arrowPath.some(p=>Math.abs(x-p.x)<half+3&&Math.abs(y-p.y)<11))continue;
+        ctx.beginPath();ctx.moveTo(t.x,t.y+sign*t.pad);ctx.lineTo(x,y);
+        ctx.strokeStyle="#08354a";ctx.lineWidth=1.5;ctx.stroke();
+        ctx.beginPath();ctx.roundRect(x-half,y-9,half*2,18,5);
+        ctx.fillStyle="#082a3b";ctx.fill();ctx.strokeStyle="#67f6ff";ctx.lineWidth=1;ctx.stroke();
+        ctx.fillStyle="#d6ffff";ctx.fillText(t.name,x,y);
+        placedBoxes.push({x1:x-half,x2:x+half,y1:y-9,y2:y+9});
+        break search;
+      }
+    }
+    ctx.restore();
+  }
   const labelOrder = [
     ...pendingLabels.filter((l) => l.isSelected),
     ...pendingLabels.filter((l) => !l.isSelected),
@@ -670,7 +689,9 @@ export function renderTurkeyTopicMap(
 
   labelOrder.forEach(({ it, isSelected, lx, ly, color }) => {
     if (!isSelected && placedBoxes.length >= Math.max(3, Math.floor(W / 85))) return;
+    if(destinations.some(d=>d.id===it.id))return;
     let shortName = it.name.split(" (")[0];
+    if(isSelected && topicSlug==="madenler" && destinations.length)shortName=it.category+" · "+it.locationText.split(" (")[0];
     ctx.font = (isSelected ? "800 12px" : "600 11px") + " system-ui, sans-serif";
     while(shortName.length>3 && ctx.measureText(shortName).width>W-24)shortName=shortName.slice(0,-2)+"…";
     const tw = ctx.measureText(shortName).width;

@@ -211,7 +211,7 @@
     },
     {
       "id": "demir_divrigi",
-      "name": "Divriği Demir Yatağı (Sivas #1)",
+      "name": "Sivas · Divriği Demir Yatağı",
       "icon": "⛏️",
       "category": "Demir",
       "badge": "Metalik Madenler",
@@ -238,7 +238,7 @@
         },
         {
           "label": "KPSS Şifresi",
-          "value": "SAMİ Şifresi (Sivas-Divriği • Türkiye #1)"
+          "value": "Divriği (Sivas) ve Hekimhan (Malatya) demir yataklarıdır."
         }
       ],
       "links": [

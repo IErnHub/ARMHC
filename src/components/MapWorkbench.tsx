@@ -66,7 +66,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const [usePhysColor, setUsePhysColor] = useState(true);
   const [showHydroContext, setShowHydroContext] = useState(true);
   const [showHatching, setShowHatching] = useState(false);
-  const [showArcs, setShowArcs] = useState(false);
+  const [showArcs, setShowArcs] = useState(true);
   const [showLabels, setShowLabels] = useState(true);
 
   // Blind Map Quiz
@@ -214,7 +214,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       if (target) focusLeader(item,target);
       if (centerCamera) {
         if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
-        if (!item.leaders?.length) cameraRef.current={...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
+        if (!item.leaders?.length) cameraRef.current=topic.slug==="madenler" ? {...DEFAULT_CAMERA} : {...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
         invalidate.current();
       }
 
@@ -317,6 +317,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           ctx.setTransform(pw/w,0,0,ph/h,0,0);
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
+            catalog: topic.items,
             items: filteredItems,
             leader,
             selectedItem: blindQuizActive ? null : selectedItem ?? null,
@@ -349,6 +350,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     viewMode,
     turkeyGeo,
     topic.slug,
+    topic.items,
     filteredItems,
     selectedItem,
     leader,
@@ -565,14 +567,14 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                   />
                 </label>
               )}
-              <label className="flex cursor-pointer items-center justify-between gap-2">
-                <span>🔗 İkincil Merkez Yayları</span>
+              {["madenler","ekonomi","enerjikayn"].includes(topic.slug) && <label className="flex cursor-pointer items-center justify-between gap-2">
+                <span>{topic.slug==="madenler" ? "Diğer maden yatakları" : "İkincil merkez okları"}</span>
                 <input
                   type="checkbox"
                   checked={showArcs}
                   onChange={(e) => setShowArcs(e.target.checked)}
                 />
-              </label>
+              </label>}
               <label className="flex cursor-pointer items-center justify-between gap-2">
                 <span>🏷️ İsim Etiketleri</span>
                 <input
@@ -685,6 +687,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             <a href="/arazi-kaynaklari.txt" target="_blank" rel="noreferrer" className="block w-fit px-3 pb-2 text-xs underline sm:absolute sm:bottom-2 sm:left-3 sm:rounded sm:bg-white/90 sm:py-1 sm:text-slate-800">Yükselti · Mapzen</a>
           </section>
           {!filteredItems.length && <p className="p-3 text-sm">Eşleşme yok. Filtreleri değiştirerek haritayı güncelle.</p>}
+          {!blindQuizActive && showArcs && selectedItem && (selectedItem.category==="Demir" || selectedItem.id==="demir_bakir") &&
+            <p className="px-3 py-2 text-sm">Demir · Oklar diğer yatakları gösterir. Divriği (Sivas), Hekimhan (Malatya), Feke (Adana), Yahyalı (Kayseri), Eymir (Balıkesir), Torbalı (İzmir) ve Çamdağı (Sakarya).</p>}
           {leader && leaders && selectedItem && <section className="production" aria-label="Üretim karşılaştırması">
             <div className="flex flex-wrap items-center gap-2">
               <strong>{leader.year}</strong>

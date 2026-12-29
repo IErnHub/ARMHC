@@ -55,3 +55,5 @@ Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs wa
 - 29.12.2026 · Kuşbakışı harita · Dokuz konu kuzey yukarıda olacak şekilde sabitlendi. Fare ve dokunma ile kaydırma, tekerlek, iki parmak, +/− ve sıfırlama Edge üzerinde doğrulandı. Bölgeye git menüsü yedi bölgeyi içeriyor. İnceleme kartındaki modeller korunuyor. 10 test geçti.
 
 - 29.12.2026 · 6.1 · Mobil işaret ve etiket çakışmaları, aynı konumdaki hedefler, ağ hatasında yanıt rengi, iki parmak odağı, yüksek piksel yoğunluğu, boş tablo ve yatay ekran düzenlendi. Edge simülasyonunda 9 konu × 6 boyut × 2 tema için başlangıçta çizilen daire ve etiket kutularında kesişme ölçülmedi. 11 test ve yerel demo geçti. Fiziksel cihaz kontrolü yapılmadı.
+
+- Harita sembolleri ayrı seçilir. Turkuaz oklar ilişkili merkezleri, sarı ok il birincisini gösterir. Tek koordinatta birleştirilmiş iller ve ürünü belirsiz listeler otomatik eşlenmez. 9 konuda 3 ekran genişliğinde sembol sayısı ve çakışma, ayrıca Sivas–Malatya seçimi Edge’de doğrulandı. 13 test, derleme, ESLint ve demo geçti.
