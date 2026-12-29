@@ -186,7 +186,13 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     [stats, topic.slug, showToast]
   );
 
-  const filteredItems=useMemo(()=>topic.items.filter(it=>matchesItem(it,criteria.query,criteria.category,criteria.region,criteria.water)),[criteria,topic.items]);
+  const filteredItems=useMemo(()=>{
+    const matches=topic.items.filter(it=>matchesItem(it,criteria.query,criteria.category,criteria.region,criteria.water));
+    const query=cleanSearch(criteria.query);
+    if (!query) return matches;
+    const exact=matches.filter(it=>cleanSearch(it.name)===query);
+    return exact.length ? exact : matches;
+  },[criteria,topic.items]);
   const selectedItem=blindQuizActive ? undefined : filteredItems.find(it=>it.id===chosen?.id);
 
   const suggestedLeader = useCallback((item:GeoItem) => {
@@ -226,7 +232,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
       }
     },
-    [topic.slug, triggerServerAction, filteredItems, focusLeader, suggestedLeader]
+    [topic.slug, triggerServerAction, filteredItems, focusLeader, suggestedLeader, setMeasure]
   );
 
   const round = useRef("");

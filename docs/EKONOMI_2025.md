@@ -1,6 +1,6 @@
 # Tarım ve hayvancılık · 2025
 
-31 kartta 51 ayrı ölçüt incelendi. Madencilik ve enerji bu karşılaştırmanın dışında. Ok, kartın örnek konumundan il merkezine yönelir. Üretim akışını göstermez. Paylar Türkiye toplamına göredir. Bölge birincisi yalnızca toplam veya yeterli bir alt sınır biliniyorsa yazıldı.
+İlk araştırmada 31 kartta 51 ayrı ölçüt incelendi. Ürünler ayrıldıktan sonra bu ölçütler 50 ayrı kartta gösteriliyor. Madencilik ve enerji bu karşılaştırmanın dışında. Sarı ok il birincisinin konumunu, turkuaz oklar bilinen diğer merkezleri gösterir. Üretim akışını göstermez. Paylar Türkiye toplamına göredir. Bölge birincisi yalnızca toplam veya yeterli bir alt sınır biliniyorsa yazıldı.
 
 Konya’da 965.476 sığır ve 561 manda toplam 966.037 büyükbaş eder. Samsun 19.428 manda ile bu alt türde liderdir. İç Anadolu’nun sığır sayısında ikinci bölgeyle farkı Türkiye’deki 164.785 mandanın tamamından büyüktür. Keçi sayısında ise Mersin ve Güneydoğu Anadolu farklı düzeylerde birincidir.
 

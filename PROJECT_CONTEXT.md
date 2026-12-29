@@ -1,6 +1,6 @@
 # ARMHC ortak proje notları
 
-[2025 tarım ve hayvancılık verileri](docs/EKONOMI_2025.md) 31 kartta 51 ölçüt içeriyor. İl ve bölge liderleri bağımsızdır. Kesikli ok seçilen ölçütün il merkezini gösterir. Dilsiz modda bu ipuçları gizlenir.
+[2025 tarım ve hayvancılık verileri](docs/EKONOMI_2025.md) 50 ayrı kartta 51 ölçüt içeriyor. Haşhaş tohumu ve kapsülü aynı bitkinin aynı ildeki iki ölçütüdür. İl ve bölge liderleri bağımsızdır. Kesikli ok seçilen ölçütün il merkezini gösterir. Dilsiz modda bu ipuçları gizlenir.
 
 [5.1 ekran incelemesi](docs/UI_REVIEW.md) ve [5.2 Atlas tasarım önerisi](docs/DESIGN.md) hazır. 5.3 ile Atlas çalışma ekranı uygulandı. 5.4 ile yerel yükselti verisi eklendi. 5.5 ile temsili konu modelleri eklendi. 5.6 öğrenci istatistikleri tamamlandı. 5.7 liderlik ve rozetler tamamlandı. 5.8 mobil kullanım ve animasyon düzenlemeleri tamamlandı. Yerel demo provası tamamlandı. Sırada teslim belgeleri ve final yönergesi kontrolü var.
 
@@ -57,3 +57,9 @@ Masaüstündeki Gemini-Izle.cmd veya proje kökünde `node scripts/gemini.mjs wa
 - 29.12.2026 · 6.1 · Mobil işaret ve etiket çakışmaları, aynı konumdaki hedefler, ağ hatasında yanıt rengi, iki parmak odağı, yüksek piksel yoğunluğu, boş tablo ve yatay ekran düzenlendi. Edge simülasyonunda 9 konu × 6 boyut × 2 tema için başlangıçta çizilen daire ve etiket kutularında kesişme ölçülmedi. 11 test ve yerel demo geçti. Fiziksel cihaz kontrolü yapılmadı.
 
 - Harita sembolleri ayrı seçilir. Turkuaz oklar ilişkili merkezleri, sarı ok il birincisini gösterir. Tek koordinatta birleştirilmiş iller ve ürünü belirsiz listeler otomatik eşlenmez. 9 konuda 3 ekran genişliğinde sembol sayısı ve çakışma, ayrıca Sivas–Malatya seçimi Edge’de doğrulandı. 13 test, derleme, ESLint ve demo geçti.
+
+## Harita seçimleri
+
+Dokuz konuda 445 kayıt var. Haritadan veya listeden seçim yapıldığında haritada tek kayıt ve varsa o kayda ait merkezler gösterilir. Tümü aramayı, seçimi ve filtreleri temizler. Dilsiz mod, filtrelenmiş aday havuzunu kullanır. Bağımsız kayıtlar ayrılırken önceki kimlik birincil kayıtta tutuldu. Eski keşifler otomatik olarak diğerlerine dağıtılmaz.
+
+Fiziki konumlar eğitim amaçlı yaklaşık noktalardır. Akarsuların çizgileri şematiktir. Geniş alanların sınırını veya işletmelerin kesin konumunu göstermezler. Karşılaştırma için [Harita Genel Müdürlüğü Türkiye Fiziki Haritası](https://www.harita.gov.tr/uploads/files/products/turkiye-fiziki-haritasi-1721.pdf) kullanılabilir.
