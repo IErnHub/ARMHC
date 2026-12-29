@@ -65,7 +65,7 @@ header button,header nav a,.atlas-shell :is(button,select){cursor:pointer;min-he
 .atlas-tabs button,.atlas-hud :is(button,select){padding:0 16px;border-radius:9px}
 .atlas-shell [aria-pressed=true],.atlas-open,.atlas-close {background:var(--accent);color:var(--on-accent)}
 .atlas-stage {overflow:hidden;border-radius:20px;background:radial-gradient(ellipse at center,var(--surface) -90%,var(--sea) 80%);position:relative}
-.atlas-hud {justify-content:center;gap:6px;padding:10px 4px 0;font-size:13px;font-weight:600}
+.atlas-hud {flex-wrap:wrap;justify-content:center;gap:6px;padding:10px 4px 0;font-size:13px;font-weight:600}
 .atlas-hud button {gap:6px}
 .atlas-viewport {position:relative;height:clamp(340px,min(43vw,100svh - 335px),680px)}
 .atlas-viewport canvas {display:block;touch-action:none}

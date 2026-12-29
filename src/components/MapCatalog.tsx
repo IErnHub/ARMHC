@@ -74,7 +74,7 @@ export function MapCatalog({
   children,
 }: Props) {
   const lakes = topic.slug === "goller";
-  const active = query || [category, region, water].some((v) => v !== "ALL");
+  const active = selected || query || [category, region, water].some((v) => v !== "ALL");
   return (
     <div className="catalog">
       <div className="catalog-title">

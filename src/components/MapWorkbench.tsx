@@ -59,7 +59,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const [collapsed,setCollapsed]=useState(false);
   const [criteria,setCriteria]=useState({query:"",category:"ALL",region:"ALL",water:"ALL"});
   const activeRegionFilter=criteria.region;
-  const [chosen, setSelectedItem] = useState<GeoItem>(topic.items[0]);
+  const [chosen, setSelectedItem] = useState<GeoItem | null>(null);
 
   // Map Layer Toggles
   const [showRegions, setShowRegions] = useState(false);
@@ -187,7 +187,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   );
 
   const filteredItems=useMemo(()=>topic.items.filter(it=>matchesItem(it,criteria.query,criteria.category,criteria.region,criteria.water)),[criteria,topic.items]);
-  const selectedItem=filteredItems.find(it=>it.id===chosen.id) ?? filteredItems[0];
+  const selectedItem=blindQuizActive ? undefined : filteredItems.find(it=>it.id===chosen?.id);
 
   const suggestedLeader = useCallback((item:GeoItem) => {
     const q=cleanSearch(criteria.query);
@@ -195,7 +195,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   },[criteria.query]);
   const [measure,setMeasure] = useState({id:"", metric:""});
   const leaders = blindQuizActive ? undefined : selectedItem?.leaders;
-  const leader = leaders?.find(v => measure.id===selectedItem.id && measure.metric===v.metric) ?? (leaders && suggestedLeader(selectedItem));
+  const leader = leaders?.find(v => measure.id===selectedItem?.id && measure.metric===v.metric) ?? (leaders && selectedItem && suggestedLeader(selectedItem));
   const focusLeader = useCallback((item:GeoItem, target:{lon:number;lat:number}) => {
     cameraRef.current={...DEFAULT_CAMERA,zoom:1.25,focus:[(item.lon+target.lon)/2,(item.lat+target.lat)/2]};
     invalidate.current();
@@ -260,6 +260,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const toggleBlindQuiz = () => {
     const next = !blindQuizActive;
+    setSelectedItem(null);
     setBlindQuizActive(next);
     if (next) {
       cameraRef.current={...DEFAULT_CAMERA};
@@ -318,7 +319,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
             catalog: topic.items,
-            items: filteredItems,
+            items: selectedItem ? [selectedItem] : filteredItems,
             leader,
             selectedItem: blindQuizActive ? null : selectedItem ?? null,
             camera: cameraRef.current,
@@ -452,7 +453,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     if (blindQuizActive && blindTarget) {
       const answer=resolveTarget(closest.item,blindTarget);
       if (answer) {
-        setSelectedItem(answer);
+
         void triggerServerAction("BLIND_MAP_CORRECT", {
           itemId: answer.id,
           round: round.current,
@@ -516,6 +517,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
   const changeFilters=(next:typeof criteria)=>{
     if(next.query!==criteria.query) setMeasure({id:"",metric:""});
+    setSelectedItem(null);
     setCriteria(next);
     if(next.region!==criteria.region || (next.query==="" && next.category==="ALL" && next.water==="ALL"))setCameraPreset(next.region);
     if(blindQuizActive && (!blindTarget || !matchesItem(blindTarget,next.query,next.category,next.region,next.water))){
@@ -526,7 +528,9 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
   };
   const panel=<MapCatalog topic={topic} items={filteredItems} selected={selectedItem?.id} blind={blindQuizActive} regions={TURKEY_REGIONS}
-    {...criteria} change={(key,value)=>changeFilters({...criteria,[key]:value})}
+    {...criteria} change={(key,value)=>changeFilters(key==="category" && value==="ALL"
+      ? {query:"",category:"ALL",region:"ALL",water:"ALL"}
+      : {...criteria,[key]:value})}
     reset={()=>changeFilters({query:"",category:"ALL",region:"ALL",water:"ALL"})}
     choose={it=>{selectItem(it,true);filters.current?.close()}}>
             <div className="space-y-1.5 rounded-lg border border-slate-200 bg-slate-50 p-2.5 text-xs dark:border-slate-800 dark:bg-slate-950/60">
@@ -641,6 +645,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
                 {wide && !collapsed ? "Paneli kapat" : "Filtreler"}
               </button>
+              {!blindQuizActive && (selectedItem || filteredItems.length!==topic.items.length) &&
+                <button className="font-bold" onClick={()=>changeFilters({query:"",category:"ALL",region:"ALL",water:"ALL"})}>Tümü</button>}
               <select aria-label="Bölgeye odaklan" value="" onChange={e => setCameraPreset(e.target.value)}>
                 <option disabled value="">Bölgeye git</option>
                 <option value="default">Türkiye</option>
