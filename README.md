@@ -1,6 +1,6 @@
 # KPSS Coğrafya — Etkileşimli Harita & Oyunlaştırma Platformu
 
-**Web Programlama Final Projesi** — KPSS'ye hazırlanan öğrencilerin Türkiye coğrafyasını 7 Coğrafi Bölgeli etkileşimli 3D harita üzerinden çalışmasını, dilsiz harita ve konu testleriyle pratik yapmasını ve sunucu taraflı oyunlaştırma mekanikleriyle motivasyonunu korumasını sağlayan full-stack web uygulaması.
+**Web Programlama Final Projesi** — KPSS'ye hazırlanan öğrencilerin Türkiye coğrafyasını 7 Coğrafi Bölgeli etkileşimli kuşbakışı harita üzerinden çalışmasını, dilsiz harita ve konu testleriyle pratik yapmasını ve sunucu taraflı oyunlaştırma mekanikleriyle motivasyonunu korumasını sağlayan full-stack web uygulaması.
 
 - **Canlı Uygulama (Vercel):** https://armhc.vercel.app
 - **GitHub Deposu:** https://github.com/IErnHub/ARMHC
@@ -220,13 +220,15 @@ erDiagram
 - **Hafta 14:** Yönetici paneli, liderlik tablosu, Vercel + Neon/Supabase canlı dağıtımı
 - **Hafta 15:** Son kontroller, ekran görüntüleri ve 7 dakikalık canlı demo sunumu
 
-## 3B arazi verisi
+## Kuşbakışı harita ve arazi verisi
+
+Haritayı fareyle veya tek parmakla sürükleyin. Yakınlaştırmak ve uzaklaştırmak için fare tekerleğini, iki parmağınızı veya + ve − düğmelerini kullanın. **Bölgeye git** yedi bölgeden birini ortalar. **Haritayı sıfırla** Türkiye görünümüne döner.
 
 Fiziki görünümde [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) ve [Natural Earth](https://www.naturalearthdata.com/) ülke sınırları kullanılır. [Kaynaklar ve atıflar](public/arazi-kaynaklari.txt). Bu katman eğitim amaçlıdır. Renkler yüksekliği, ışık ve gölge eğimi anlatır. Yedi bölge görünümü şematiktir.
 
 - Veriler uygulamayla birlikte gelir. Çalıştırmak için ek indirme gerekmez. Yükleme başarısız olursa şematik harita gösterilir.
 - Veri dosyasını yeniden üretmek için [Natural Earth 50m ülkeler GeoJSON](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson) dosyasını ne.json adıyla ayrı bir klasöre kaydedin. Aynı klasöre Mapzen Terrarium seviye 7, x 73–79 ve y 47–50 karolarını x-y.png adlarıyla yerleştirin. Proje kökünde sharp kurulu iken `node scripts/terrain.mjs <klasör>` çalıştırın.
-- Arazi örnekleri 0,02 derece aralıklı ve 20 metreye yuvarlanmış. Sınır dışı hücreler sıfır, karadaki her bayt için metre değeri (bayt − 1) × 20. Görsel yüzeyde yumuşatma ve dikey abartı uygulanır. Sınavda kullanılacak kesin yükseklikler konu kartlarından okunmalıdır.
+- Arazi örnekleri 0,02 derece aralıklı ve 20 metreye yuvarlanmış. Sınır dışı hücreler sıfır, karadaki her bayt için metre değeri (bayt − 1) × 20. Yükselti, noktaların konumunu değiştirmeden renk ve gölgeyle gösterilir. Sınavda kullanılacak kesin yükseklikler konu kartlarından okunmalıdır.
 - Dar ekranda numaralı bir işareti açıp listeden yer seçin. Dilsiz harita modunda konum adlarının açığa çıkmasını önlemek için gruplama kapalıdır.
 
 ## Konu modelleri
@@ -259,4 +261,4 @@ Masaüstünde sol panelden, dar ekranlarda **Filtreler** düğmesinden aramayı 
 
 **Tümü** ilgili filtreyi kaldırır. **Temizle** aramayı ve tüm filtreleri sıfırlar. Dilsiz moda geçmeden önce çalışmak istediğiniz grubu seçin. Tur sırasında hedefi dışarıda bırakan bir filtre seçerseniz tur kapanır.
 
-[Akdeniz kamerası](docs/atlas-akdenizIc.jpg) · [Karadeniz kamerası](docs/atlas-karadeniz.jpg) · [Göl filtreleri](docs/atlas-lakes.jpg) · [Akarsu seçimi](docs/atlas-river.jpg) · [Mobil panel](docs/atlas-phone.jpg)
+[Kuşbakışı harita](docs/atlas-home.jpg) · [Akdeniz görünümü](docs/atlas-akdenizIc.jpg) · [Karadeniz görünümü](docs/atlas-karadeniz.jpg) · [Göl filtreleri](docs/atlas-lakes.jpg) · [Akarsu seçimi](docs/atlas-river.jpg) · [Mobil panel](docs/atlas-phone.jpg)

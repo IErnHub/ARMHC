@@ -32,8 +32,7 @@ interface MapWorkbenchProps {
   turkeyGeo: TurkeyGeoData;
 }
 
-type ViewMode = "map3d" | "quiz" | "table";
-type DragMode = "pan" | "rotate";
+type ViewMode = "map" | "quiz" | "table";
 
 const TURKEY_REGIONS = [
   "Marmara",
@@ -56,7 +55,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const nearby = useRef<HTMLDialogElement>(null);
   const [nearbyItems,setNearbyItems]=useState<GeoItem[]>([]);
   const filters = useRef<HTMLDialogElement>(null);
-  const [viewMode, setViewMode] = useState<ViewMode>("map3d");
+  const [viewMode, setViewMode] = useState<ViewMode>("map");
   const wide = useSyncExternalStore(observeWidth,desktop,()=>false);
   const [collapsed,setCollapsed]=useState(false);
   const [criteria,setCriteria]=useState({query:"",category:"ALL",region:"ALL",water:"ALL"});
@@ -75,15 +74,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const [blindQuizActive, setBlindQuizActive] = useState(false);
   const [blindTarget, setBlindTarget] = useState<GeoItem | null>(null);
 
-  // 3D Camera & Canvas Refs
+  // Map viewport
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const hitNodesRef = useRef<HitNode[]>([]);
   const cameraRef = useRef<CameraState>({ ...DEFAULT_CAMERA });
-  const [elevSlider, setElevSlider] = useState(DEFAULT_CAMERA.elevExaggeration);
-  const [dragMode, setDragMode] = useState<DragMode>("pan");
   const dragStateRef = useRef({
     dragging: false,
-    button: 0,
     lastX: 0,
     lastY: 0,
     moved: false,
@@ -203,7 +199,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       setSelectedItem(item);
       if (centerCamera) {
         if(!filteredItems.includes(item)) setCriteria({query:"",category:"ALL",region:"ALL",water:"ALL"});
-        cameraRef.current={...DEFAULT_CAMERA,elevExaggeration:elevSlider,zoom:1.55,focus:[item.lon,item.lat,item.elev]};
+        cameraRef.current={...DEFAULT_CAMERA,zoom:1.55,focus:[item.lon,item.lat]};
       }
 
       const exploreKey = `${new Date().toISOString().slice(0, 10)}:${topic.slug}:${item.id}`;
@@ -214,7 +210,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
       }
     },
-    [topic.slug, triggerServerAction, elevSlider, filteredItems]
+    [topic.slug, triggerServerAction, filteredItems]
   );
 
   const round = useRef("");
@@ -244,7 +240,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     const next = !blindQuizActive;
     setBlindQuizActive(next);
     if (next) {
-      cameraRef.current={...DEFAULT_CAMERA,elevExaggeration:elevSlider};
+      cameraRef.current={...DEFAULT_CAMERA};
       pickNextBlindTarget();
     } else {
       requestNumber.current++;
@@ -253,12 +249,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   };
 
   const setCameraPreset = (preset: string) => {
-    cameraRef.current=regionCamera(turkeyGeo,preset,elevSlider);
+    cameraRef.current=regionCamera(turkeyGeo,preset);
   };
 
-  // Animation loop for 3D Turkey Map Canvas
+  // Animation loop for Turkey Map Canvas
   useEffect(() => {
-    if (viewMode !== "map3d") return;
+    if (viewMode !== "map") return;
     let rafId = 0;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     let previous = "";
@@ -273,7 +269,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         const h = Math.max(1, Math.floor(rect.height));
         const cam = cameraRef.current;
         const moving = topic.slug === "akarsular" && !reduced.matches;
-        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.yaw, cam.pitch, cam.focus, cam.elevExaggeration, terrainReady(), moving].join("/");
+        const state = [w, h, cam.panX, cam.panY, cam.zoom, cam.focus, terrainReady(), moving].join("/");
         if (state === previous && (!moving || time - lastFrame < 32)) return;
         previous = state;
         lastFrame = time;
@@ -337,7 +333,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
     dragStateRef.current = {
       dragging: true,
-      button: e.button,
       lastX: e.clientX,
       lastY: e.clientY,
       moved: false,
@@ -364,19 +359,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     st.lastX = e.clientX;
     st.lastY = e.clientY;
 
-    const shouldPan =
-      st.button === 0 && !e.shiftKey ? dragMode === "pan" : dragMode !== "pan";
-
-    if (shouldPan) {
-      cameraRef.current.panX += dx;
-      cameraRef.current.panY += dy;
-    } else {
-      cameraRef.current.yaw += dx * 0.008;
-      cameraRef.current.pitch = Math.max(
-        0.25,
-        Math.min(1.52, cameraRef.current.pitch + dy * 0.008)
-      );
-    }
+    cameraRef.current.panX += dx;
+    cameraRef.current.panY += dy;
   };
 
   const handleCanvasPointerUp = (e: React.PointerEvent<HTMLCanvasElement>) => {
@@ -435,14 +419,23 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
   };
 
-  const handleCanvasWheel = (e: React.WheelEvent<HTMLCanvasElement>) => {
-    e.preventDefault();
-    const factor = e.deltaY < 0 ? 1.1 : 0.9;
-    cameraRef.current.zoom = Math.max(
-      0.55,
-      Math.min(3.2, cameraRef.current.zoom * factor)
-    );
-  };
+  useEffect(()=>{
+    const canvas=canvasRef.current;
+    if(viewMode!=="map"||!canvas)return;
+    const wheel=(event:WheelEvent)=>{
+      if(event.ctrlKey||event.metaKey)return;
+      event.preventDefault();
+      const cam=cameraRef.current;
+      const zoom=Math.max(.55,Math.min(3.2,cam.zoom*(event.deltaY<0?1.1:1/1.1)));
+      const ratio=zoom/cam.zoom;
+      const rect=canvas.getBoundingClientRect();
+      cam.panX+=(event.clientX-rect.left-rect.width/2-cam.panX)*(1-ratio);
+      cam.panY+=(event.clientY-rect.top-rect.height/2-cam.panY)*(1-ratio);
+      cam.zoom=zoom;
+    };
+    canvas.addEventListener("wheel",wheel,{passive:false});
+    return ()=>canvas.removeEventListener("wheel",wheel);
+  },[viewMode,wide]);
 
   const currentQuestion = topic.quizzes[quizIdx];
 
@@ -541,26 +534,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                   onChange={(e) => setShowLabels(e.target.checked)}
                 />
               </label>
-              <div className="pt-1">
-                <div className="flex justify-between text-[11px] text-slate-500 dark:text-slate-400">
-                  <span>3D Yükselti Abartısı</span>
-                  <span>{elevSlider.toFixed(1)}x</span>
-                </div>
-                <input
-                  aria-label="Yükselti abartısı"
-                  type="range"
-                  min={0.3}
-                  max={3.0}
-                  step={0.1}
-                  value={elevSlider}
-                  onChange={(e) => {
-                    const val = parseFloat(e.target.value);
-                    setElevSlider(val);
-                    cameraRef.current.elevExaggeration = val;
-                  }}
-                  className="w-full"
-                />
-              </div>
             </div>
 
   </MapCatalog>;
@@ -574,7 +547,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         </a>
         <div className="atlas-tabs">
           {(["Harita","Dilsiz","Test","Tablo"] as const).map(label => {
-            const mode = label === "Test" ? "quiz" : label === "Tablo" ? "table" : "map3d";
+            const mode = label === "Test" ? "quiz" : label === "Tablo" ? "table" : "map";
             const blind = label === "Dilsiz";
             return <button key={label} aria-pressed={mode === viewMode && blind === blindQuizActive}
               onClick={() => {
@@ -602,8 +575,8 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         </div>
       )}
 
-      {/* VIEW 1: 3D MAP WORKSPACE */}
-      {viewMode === "map3d" && (
+      {/* VIEW 1: MAP WORKSPACE */}
+      {viewMode === "map" && (
         <div className={wide && !collapsed ? "atlas-work with-panel" : "atlas-work"}>
           <dialog ref={nearby} aria-label="Yakın noktalar" className="atlas-dialog">
             <div className="flex items-center justify-between">
@@ -632,14 +605,10 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
                 {wide && !collapsed ? "Paneli kapat" : "Filtreler"}
               </button>
-              <button aria-pressed={dragMode === "rotate"} onClick={() => setDragMode(dragMode === "pan" ? "rotate" : "pan")}>
-                3B döndür
-              </button>
-              <select aria-label="Kamera açısı" value="" onChange={e => setCameraPreset(e.target.value)}>
-                <option disabled value="">Kamera</option>
-                <option value="default">Türkiye</option><option value="top">Kuşbakışı</option>
-                <option value="marmaraEge">Marmara ve Ege</option><option value="akdenizIc">Akdeniz</option>
-                <option value="karadeniz">Karadeniz</option><option value="gapDogu">Doğu</option>
+              <select aria-label="Bölgeye odaklan" value="" onChange={e => setCameraPreset(e.target.value)}>
+                <option disabled value="">Bölgeye git</option>
+                <option value="default">Türkiye</option>
+                {TURKEY_REGIONS.map(name=><option key={name} value={name}>{name}</option>)}
               </select>
             </div>
             {/* Blind Quiz Banner */}
@@ -668,13 +637,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 onPointerCancel={handleCanvasPointerUp}
                 onLostPointerCapture={handleCanvasPointerUp}
                 aria-label="Türkiye haritası"
-                onWheel={handleCanvasWheel}
                 onContextMenu={(e) => e.preventDefault()}
                 className="h-full w-full cursor-grab active:cursor-grabbing"
               />
 
             </div>
-              <p className="atlas-hint">Tek parmakla {dragMode === "pan" ? "kaydır" : "döndür"} · İki parmakla yakınlaştır</p>
+              <p className="atlas-hint">Tek parmakla kaydır · İki parmakla yakınlaştır</p>
               <div className="atlas-zoom">
                 <button aria-label="Yakınlaştır" onClick={() => cameraRef.current.zoom = Math.min(3.2,cameraRef.current.zoom * 1.3)}>+</button>
                 <button aria-label="Haritayı sıfırla" onClick={() => setCameraPreset("default")}>⌖</button>
@@ -826,7 +794,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                     );
                     if (found) {
                       selectItem(found, true);
-                      setViewMode("map3d");
+                      setViewMode("map");
                     }
                   }}
                   className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-semibold text-slate-800 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
@@ -878,7 +846,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                         type="button"
                         onClick={() => {
                           selectItem(it, true);
-                          setViewMode("map3d");
+                          setViewMode("map");
                         }}
                         className="rounded bg-emerald-600 px-2.5 py-1 font-semibold text-white hover:bg-emerald-500"
                       >

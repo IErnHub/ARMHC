@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "KPSS Coğrafya — 7 Bölgeli 3D Harita & Oyunlaştırma Platformu",
+  title: "KPSS Coğrafya — Kuşbakışı Türkiye Haritası & Oyunlaştırma Platformu",
   description:
-    "KPSS Coğrafya konularını 7 coğrafi bölgeli etkileşimli 3D Türkiye haritası, dilsiz harita modu ve oyunlaştırma ögeleriyle çalışın.",
+    "KPSS Coğrafya konularını 7 coğrafi bölgeli etkileşimli kuşbakışı Türkiye haritası, dilsiz harita modu ve oyunlaştırma ögeleriyle çalışın.",
 };
 
 export default function RootLayout({

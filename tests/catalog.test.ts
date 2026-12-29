@@ -7,12 +7,7 @@ import {
 } from "../src/lib/geo/topics-loader";
 import { matchesItem, itemSymbol, waterOf } from "../src/lib/geo/catalog";
 import { modelKind } from "../src/lib/geo/models";
-import {
-  fitCamera,
-  regionCamera,
-  lonLatToWorld,
-  project3D,
-} from "../src/lib/geo/map-engine";
+import { fitCamera, regionCamera, projectGeo } from "../src/lib/geo/map-engine";
 
 test("Her konu ve kategoride Tümü ile tam listeye dönülür", () => {
   for (const { items } of getAllTopicsData()) {
@@ -55,32 +50,33 @@ test("Tütün ve haşhaş ayrı simge ve model kullanır", () => {
   assert.notEqual(itemSymbol(leaf), itemSymbol(flower));
   assert.notEqual(modelKind("ekonomi", leaf), modelKind("ekonomi", flower));
 });
-test("Kamera Akdeniz ve Karadeniz merkezlerini farklı ekranlarda ortalar", () => {
+test("Kuşbakışı harita yedi bölgenin merkezlerini farklı ekranlarda ortalar", () => {
   for (const [w, h] of [
     [300, 238],
     [750, 400],
     [1300, 600],
   ]) {
-    for (const [preset, id] of [
-      ["akdenizIc", "Akdeniz"],
-      ["karadeniz", "Karadeniz"],
-      ...TURKEY_GEO.regions.map((r) => [r.id, r.id]),
-    ]) {
-      const camera = fitCamera(
-        regionCamera(TURKEY_GEO, preset, 1.5),
-        TURKEY_GEO,
-        w,
-        h,
-      );
+    for (const { id } of TURKEY_GEO.regions) {
+      const camera = fitCamera(regionCamera(TURKEY_GEO, id), TURKEY_GEO, w, h);
       const r = TURKEY_GEO.regions.find((r) => r.id === id)!;
-      const { x, y, z } = lonLatToWorld(
-        r.labelLon,
-        r.labelLat,
-        r.elev,
-        camera.elevExaggeration,
-      );
-      const pt = project3D(x, y, z, w, h, camera);
+      const pt = projectGeo(r.labelLon, r.labelLat, w, h, camera);
       assert(Math.hypot(pt.sx - w / 2, pt.sy - h / 2) < 0.01, id);
     }
   }
+});
+
+test("Kuşbakışında kuzey yukarıda kalır, kaydırma ve zoom doğrusal çalışır", () => {
+  const base = regionCamera(TURKEY_GEO, "default");
+  const point = (lon: number, lat: number, camera = base) =>
+    projectGeo(lon, lat, 1000, 500, fitCamera(camera, TURKEY_GEO, 1000, 500));
+  const a = point(32, 37);
+  const b = point(32, 41);
+  assert.equal(a.sx, b.sx);
+  assert(b.sy < a.sy);
+  const moved = point(32, 37, { ...base, panX: 72, panY: -35 });
+  assert(Math.abs(moved.sx - a.sx - 72) < 0.01);
+  assert(Math.abs(moved.sy - a.sy + 35) < 0.01);
+  const zoomed = { ...base, zoom: base.zoom * 2 };
+  const gap = point(32, 37, zoomed).sy - point(32, 41, zoomed).sy;
+  assert(Math.abs(gap - 2 * (a.sy - b.sy)) < 0.01);
 });

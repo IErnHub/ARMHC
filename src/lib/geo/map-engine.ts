@@ -1,32 +1,25 @@
 import {itemSymbol} from "./catalog";
 import {modelImage, modelKind} from "./models";
-import {drawTerrain,elevation} from "./terrain";
+import {drawTerrain} from "./terrain";
 import type { GeoItem, GeoTopicSlug, RegionGeo, TurkeyGeoData } from "./types";
 
 export interface CameraState {
-  yaw: number;
-  pitch: number;
   zoom: number;
   panX: number;
   panY: number;
-  elevExaggeration: number;
-  focus?: [number,number,number];
+  focus?: [number,number];
 }
 
 export const DEFAULT_CAMERA: CameraState = {
-  yaw: 0.0,
-  pitch: 0.82,
   zoom: 1.08,
   panX: 0,
   panY: 0,
-  elevExaggeration: 1.5,
 };
 
 export interface ProjectedPoint {
   sx: number;
   sy: number;
   scale: number;
-  depth: number;
 }
 
 export interface HitNode {
@@ -54,58 +47,10 @@ export interface MapRenderOptions {
   isDark: boolean;
 }
 
-export function lonLatToWorld(
-  lon: number,
-  lat: number,
-  elevMeters = 0,
-  elevExaggeration = 1.5
-) {
-  const x = (lon - 35.3) * 44;
-  const z = -(lat - 39.0) * 56;
-  const y = (elevMeters / 1000) * 18 * elevExaggeration;
-  return { x, y, z };
-}
-
-export function project3D(
-  wx: number,
-  wy: number,
-  wz: number,
-  canvasW: number,
-  canvasH: number,
-  cam: CameraState
-): ProjectedPoint {
-  const cosY = Math.cos(cam.yaw);
-  const sinY = Math.sin(cam.yaw);
-  const rx = wx * cosY - wz * sinY;
-  const rz = wx * sinY + wz * cosY;
-
-  const cosP = Math.cos(cam.pitch);
-  const sinP = Math.sin(cam.pitch);
-  const ry = wy * cosP - rz * sinP;
-  const rz2 = wy * sinP + rz * cosP;
-
-  const fov = 780 * cam.zoom;
-  const dist = 700;
-  const scale = fov / Math.max(120, dist + rz2);
-
-  return {
-    sx: canvasW / 2 + rx * scale + cam.panX,
-    sy: canvasH / 2 - ry * scale + cam.panY,
-    scale,
-    depth: rz2,
-  };
-}
-
-function projectGeo(
-  lon: number,
-  lat: number,
-  elev: number,
-  W: number,
-  H: number,
-  cam: CameraState
-): ProjectedPoint {
-  const w = lonLatToWorld(lon, lat, elev, cam.elevExaggeration);
-  return project3D(w.x, w.y, w.z, W, H, cam);
+// North-up, fixed horizontal scale at Turkey's central latitude.
+export function projectGeo(lon:number,lat:number,w:number,h:number,cam:CameraState):ProjectedPoint{
+ const scale=cam.zoom*780/700;
+ return {sx:w/2+(lon-35.3)*44*scale+cam.panX,sy:h/2+(39-lat)*56*scale+cam.panY,scale};
 }
 
 export function isPointInPolygon(
@@ -133,25 +78,21 @@ function isItemInRegion(item: GeoItem | null, reg: RegionGeo): boolean {
   return reg.polygons.some((poly) => isPointInPolygon(item.lon, item.lat, poly));
 }
 
-// Fit the rotated silhouette before applying the user's own zoom and pan.
-export function regionCamera(geo:TurkeyGeoData, preset:string, elevExaggeration:number):CameraState{
- const names:Record<string,string>={marmaraEge:"Marmara",akdenizIc:"Akdeniz",karadeniz:"Karadeniz",gapDogu:"Doğu Anadolu"};
- const region=geo.regions.find(r=>r.id===(names[preset]??preset));
- return {...DEFAULT_CAMERA,elevExaggeration,pitch:preset==="top"?1.5:DEFAULT_CAMERA.pitch,
-      ...(region?{zoom:1.65,focus:[region.labelLon,region.labelLat,region.elev] as [number,number,number]}:{})};
+export function regionCamera(geo:TurkeyGeoData,preset:string):CameraState{
+ const region=geo.regions.find(r=>r.id===preset);
+ if(!region)return {...DEFAULT_CAMERA};
+ return {...DEFAULT_CAMERA,zoom:1.65,focus:[region.labelLon,region.labelLat]};
 }
 export function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, height:number) {
   const base={...cam,zoom:1,panX:0,panY:0};
   let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;
   for (const region of geo.regions) for (const polygon of region.polygons) {
     for(const [lon,lat] of polygon) {
-      for(const z of [0,region.elev+650]) {
-        const {sx,sy}=projectGeo(lon,lat,z,0,0,base);
-        left=Math.min(sx,left);
-        right=Math.max(sx,right);
-        top=Math.min(sy,top);
-        bottom=Math.max(sy,bottom);
-      }
+      const {sx,sy}=projectGeo(lon,lat,0,0,base);
+      left=Math.min(sx,left);
+      right=Math.max(sx,right);
+      top=Math.min(sy,top);
+      bottom=Math.max(sy,bottom);
     }
   }
   const fit=Math.min(width/(right-left),height/(bottom-top))*0.91;
@@ -196,16 +137,16 @@ export function renderTurkeyTopicMap(
     : "rgba(15, 23, 42, 0.08)";
   ctx.lineWidth = 1;
   for (let lon = 25; lon <= 46; lon += 1.5) {
-    const p1 = projectGeo(lon, 35.0, 0, W, H, camera);
-    const p2 = projectGeo(lon, 42.6, 0, W, H, camera);
+    const p1 = projectGeo(lon, 35.0, W, H, camera);
+    const p2 = projectGeo(lon, 42.6, W, H, camera);
     ctx.beginPath();
     ctx.moveTo(p1.sx, p1.sy);
     ctx.lineTo(p2.sx, p2.sy);
     ctx.stroke();
   }
   for (let lat = 35.5; lat <= 42.5; lat += 1.0) {
-    const p1 = projectGeo(25, lat, 0, W, H, camera);
-    const p2 = projectGeo(46, lat, 0, W, H, camera);
+    const p1 = projectGeo(25, lat, W, H, camera);
+    const p2 = projectGeo(46, lat, W, H, camera);
     ctx.beginPath();
     ctx.moveTo(p1.sx, p1.sy);
     ctx.lineTo(p2.sx, p2.sy);
@@ -215,13 +156,13 @@ export function renderTurkeyTopicMap(
   // 2. Sea Labels
   const seaLabels = [
     { text: "KARADENİZ", lon: 35.0, lat: 42.35 },
-    { text: "EGE DENİZİ", lon: 25.7, lat: 38.4 },
+    { text: "EGE DENİZİ", lon: 26.1, lat: 36.35 },
     { text: "AKDENİZ", lon: 32.2, lat: 35.45 },
     { text: "Marmara Denizi", lon: 27.95, lat: 40.68 },
   ];
   seaLabels.forEach((sl) => {
     if (camera.zoom < 0.62) return;
-    const p = projectGeo(sl.lon, sl.lat, 0, W, H, camera);
+    const p = projectGeo(sl.lon, sl.lat, W, H, camera);
     ctx.font = sl.text.includes("Marmara")
       ? "600 10px system-ui, sans-serif"
       : "800 12px system-ui, sans-serif";
@@ -229,42 +170,18 @@ export function renderTurkeyTopicMap(
       ? "rgba(56, 189, 248, 0.55)"
       : "rgba(2, 132, 199, 0.72)";
     ctx.textAlign = "center";
-    ctx.fillText(sl.text, p.sx, p.sy);
+    const margin=ctx.measureText(sl.text).width/2+5;
+    if(p.sx<0||p.sx>W||p.sy<12||p.sy>H-4)return;
+    ctx.fillText(sl.text, Math.max(margin,Math.min(W-margin,p.sx)), p.sy);
   });
 
-  // 3. 7 Coğrafi Bölge 3D Ekstrüde Poligonları (Ekonomi Harita Motoru)
+  // 3. 7 Coğrafi Bölge poligonları
   const relief = usePhysColor && !showRegions && drawTerrain(ctx,W,H,camera,projectGeo);
   if (!relief) geo.regions.forEach((reg) => {
     const isFocused =
       activeRegionFilter === "ALL" ? isItemInRegion(selectedItem, reg) : activeRegionFilter === reg.id;
-    const regElev = usePhysColor ? reg.elev : reg.elev * 0.65 + 150;
-
     reg.polygons.forEach((poly) => {
-      const basePts = poly.map(([lon, lat]) =>
-        projectGeo(lon, lat, 0, W, H, camera)
-      );
-      const topPts = poly.map(([lon, lat]) =>
-        projectGeo(lon, lat, regElev, W, H, camera)
-      );
-
-      ctx.fillStyle = isDark
-        ? "rgba(15, 23, 42, 0.90)"
-        : "rgba(51, 65, 85, 0.45)";
-      ctx.strokeStyle = isDark
-        ? "rgba(51, 65, 85, 0.45)"
-        : "rgba(100, 116, 139, 0.4)";
-      ctx.lineWidth = 1;
-      for (let i = 0; i < basePts.length - 1; i++) {
-        ctx.beginPath();
-        ctx.moveTo(basePts[i].sx, basePts[i].sy);
-        ctx.lineTo(basePts[i + 1].sx, basePts[i + 1].sy);
-        ctx.lineTo(topPts[i + 1].sx, topPts[i + 1].sy);
-        ctx.lineTo(topPts[i].sx, topPts[i].sy);
-        ctx.closePath();
-        ctx.fill();
-        ctx.stroke();
-      }
-
+      const topPts = poly.map(([lon,lat])=>projectGeo(lon,lat,W,H,camera));
       ctx.beginPath();
       topPts.forEach((p, idx) =>
         idx === 0 ? ctx.moveTo(p.sx, p.sy) : ctx.lineTo(p.sx, p.sy)
@@ -297,8 +214,7 @@ export function renderTurkeyTopicMap(
     if (topicSlug !== "goller") {
       geo.lakes.forEach((lk) => {
         const pts = lk.pts.map(([lon, lat]) => {
-          const e = usePhysColor ? lk.elev : lk.elev * 0.65 + 170;
-          return projectGeo(lon, lat, relief ? elevation(lon,lat,e) : e, W, H, camera);
+          return projectGeo(lon, lat, W, H, camera);
         });
         ctx.beginPath();
         pts.forEach((p, idx) =>
@@ -329,7 +245,7 @@ export function renderTurkeyTopicMap(
           : "rgba(2, 132, 199, 0.65)";
         ctx.lineWidth = 1.8;
         rv.pts.forEach(([lon, lat], idx) => {
-          const p = projectGeo(lon, lat, relief ? elevation(lon,lat,550) : 550, W, H, camera);
+          const p = projectGeo(lon, lat, W, H, camera);
           if (idx === 0) ctx.moveTo(p.sx, p.sy);
           else ctx.lineTo(p.sx, p.sy);
         });
@@ -341,8 +257,7 @@ export function renderTurkeyTopicMap(
   // 5. 7 Coğrafi Bölge İsim Etiketleri
   if (showRegions && !blindQuizActive) {
     geo.regions.forEach((reg) => {
-      const e = usePhysColor ? reg.elev : reg.elev * 0.65 + 160;
-      const p = projectGeo(reg.labelLon, reg.labelLat, e, W, H, camera);
+      const p = projectGeo(reg.labelLon, reg.labelLat, W, H, camera);
       ctx.font = "800 11px system-ui, sans-serif";
       ctx.textAlign = "center";
       ctx.fillStyle = isDark
@@ -365,9 +280,8 @@ export function renderTurkeyTopicMap(
     !blindQuizActive
   ) {
     selectedItem.hatchZones.forEach((hz) => {
-      const zElev = usePhysColor ? 750 : 620;
       const projPts = hz.pts.map(([lon, lat]) =>
-        projectGeo(lon, lat, zElev, W, H, camera)
+        projectGeo(lon, lat, W, H, camera)
       );
 
       let minX = Infinity;
@@ -447,17 +361,7 @@ export function renderTurkeyTopicMap(
 
   // 7. İkincil Şehir / Tesis Yayları
   if (showArcs && selectedItem && !blindQuizActive) {
-    const mainElev = usePhysColor
-      ? selectedItem.elev + 550
-      : selectedItem.elev * 0.65 + 700;
-    const pMain = projectGeo(
-      selectedItem.lon,
-      selectedItem.lat,
-      mainElev,
-      W,
-      H,
-      camera
-    );
+    const pMain=projectGeo(selectedItem.lon,selectedItem.lat,W,H,camera);
 
     const targets: { name: string; lat: number; lon: number }[] = [
       ...(selectedItem.secondaryCities || []),
@@ -465,14 +369,14 @@ export function renderTurkeyTopicMap(
     ];
 
     targets.forEach((sc) => {
-      const pSec = projectGeo(sc.lon, sc.lat, 550, W, H, camera);
+      const pSec = projectGeo(sc.lon, sc.lat, W, H, camera);
       const midLon = (selectedItem.lon + sc.lon) / 2;
       const midLat = (selectedItem.lat + sc.lat) / 2;
-      const pMid = projectGeo(midLon, midLat, 1650, W, H, camera);
+      const pMid = projectGeo(midLon, midLat, W, H, camera);
 
       ctx.beginPath();
       ctx.moveTo(pMain.sx, pMain.sy);
-      ctx.quadraticCurveTo(pMid.sx, pMid.sy, pSec.sx, pSec.sy);
+      ctx.quadraticCurveTo(pMid.sx, pMid.sy - Math.min(70,Math.hypot(pSec.sx-pMain.sx,pSec.sy-pMain.sy)*0.25), pSec.sx, pSec.sy);
       ctx.strokeStyle = "#fde047";
       ctx.lineWidth = 2;
       ctx.setLineDash([5, 4]);
@@ -516,9 +420,8 @@ export function renderTurkeyTopicMap(
     orderedRivers.forEach((rv) => {
       if (!rv.path || rv.path.length < 2) return;
       const isSelected = selectedItem?.id === rv.id;
-      const projPath = rv.path.map(([lon, lat, elev]) => {
-        const e = (typeof elev === "number" ? elev : 500) * 0.65 + 240;
-        return projectGeo(lon, lat, relief ? elevation(lon,lat,e) : e, W, H, camera);
+      const projPath = rv.path.map(([lon, lat]) => {
+        return projectGeo(lon, lat, W, H, camera);
       });
 
       if (isSelected) {
@@ -565,7 +468,7 @@ export function renderTurkeyTopicMap(
       // Barajlar (seçili akarsuda)
       if (isSelected && rv.damCoords && !blindQuizActive) {
         rv.damCoords.forEach(([dlon, dlat, damName]) => {
-          const dp = projectGeo(dlon, dlat, 620, W, H, camera);
+          const dp = projectGeo(dlon, dlat, W, H, camera);
           ctx.beginPath();
           ctx.arc(dp.sx, dp.sy, 4.5, 0, Math.PI * 2);
           ctx.fillStyle = "#f59e0b";
@@ -589,7 +492,6 @@ export function renderTurkeyTopicMap(
         const dp = projectGeo(
           rv.deltaCoord[0],
           rv.deltaCoord[1],
-          260,
           W,
           H,
           camera
@@ -623,8 +525,7 @@ export function renderTurkeyTopicMap(
   const markers = orderedItems.map((it) => {
     const isSelected = selectedItem?.id === it.id;
     const itemColor = usePhysColor && it.physColor ? it.physColor : it.color;
-    const baseElev = relief ? elevation(it.lon,it.lat,it.elev) : usePhysColor ? it.elev * 0.55 : it.elev * 0.45 + 180;
-    const anchor = projectGeo(it.lon,it.lat,baseElev,W,H,camera);
+    const anchor = projectGeo(it.lon,it.lat,W,H,camera);
     return {it,isSelected,itemColor,anchor,members:[it]};
   });
   const visible: typeof markers = [];
@@ -673,7 +574,7 @@ export function renderTurkeyTopicMap(
       ctx.fillText(itemSymbol(it),sx,sy,r*1.8);
     } else if(!blindQuizActive){
       ctx.clip();
-      const image=modelImage(modelKind(topicSlug,it),camera.yaw+.45,Math.min(1.12,camera.pitch*.72));
+      const image=modelImage(modelKind(topicSlug,it),0.45,0.85);
       ctx.drawImage(image,sx-r,sy-r,2*r,2*r);
     }
     ctx.restore();
