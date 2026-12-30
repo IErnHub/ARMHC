@@ -27,7 +27,7 @@
         "Tütün"
       ],
       "exceptionNote": null,
-      "kpssNote": "Tütünde üretim miktarı ve ekim alanı farklı göstergelerdir. Ege ve Güneydoğu Anadolu üretim merkezleri arasındadır.",
+      "kpssNote": "Ege’de yaz kuraklığı yaprakların kurutulmasını kolaylaştırır. Bir ilde ekim alanının geniş olması, verim farkları nedeniyle o ilin üretim miktarında da ilk sırada olacağını göstermez.",
       "details": [
         {
           "label": "2025 · Tütün",
@@ -206,7 +206,7 @@
         "Ayçiçeği toplamı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Trakya önemli bir üretim alanıdır. Konya 2025’te yağlık ve çerezlik toplamında birinci, yalnız yağlıkta ikinci sıradadır.",
+      "kpssNote": "Trakya’nın geniş tarım alanları ve yağ fabrikaları ayçiçeğinin burada yaygınlaşmasına katkıda bulunur. Konya’da sulama üretimi destekler. Yağlık ayçiçeği ile çerezlik dâhil toplam üretim ayrı ölçütlerdir.",
       "details": [
         {
           "label": "2025 · Ayçiçeği toplamı",
@@ -383,7 +383,7 @@
         "Fındık"
       ],
       "exceptionNote": null,
-      "kpssNote": "Ordu ve Giresun geleneksel merkezlerdir. 2025 üretiminde Samsun’u Sakarya ve Giresun izledi.",
+      "kpssNote": "Karadeniz kıyılarındaki nemli hava ve ılıman kışlar fındığı destekler. Ordu ve Giresun geleneksel merkezlerdir. Don gibi hava olayları yıllık il sıralamasını değiştirebilir.",
       "details": [
         {
           "label": "2025 · Fındık",
@@ -539,7 +539,7 @@
         "Kivi"
       ],
       "exceptionNote": null,
-      "kpssNote": "Yalova 14.217 ton, Samsun 14.210 ton üretti. Yuvarlanmış yüzdeler aynı görünse de arada 7 ton var.",
+      "kpssNote": "Kivi bol su ister ve kuvvetli rüzgârlardan zarar görür. Yalova gibi kışları ılıman kıyılarda rüzgârdan korunaklı, sulanabilen bahçeler avantaj sağlar.",
       "details": [
         {
           "label": "2025 · Kivi",
@@ -668,7 +668,7 @@
         "Kayısı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Malatya kuru kayısıyla tanınır. 2025 toplam kayısı üretiminde Mersin ilk sıraya geçti. Kuru ürün ihracatı ayrı bir ölçüttür.",
+      "kpssNote": "Malatya’da yazın kuru ve güneşli geçmesi kayısının kurutulmasını kolaylaştırır. Erken çiçeklenen ağaçlar ilkbahar donlarından zarar görebilir. Kuru kayısıyla tanınan il ile yıllık toplam üretim lideri farklı olabilir.",
       "details": [
         {
           "label": "2025 · Kayısı",
@@ -821,7 +821,7 @@
         "Kütlü pamuk"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kütlü pamuk çekirdekli üründür. Lif pamuk ile aynı ağırlık üzerinden karşılaştırılmaz.",
+      "kpssNote": "Pamuk büyürken su, hasat sırasında kuru hava ister. Güneydoğu Anadolu’da yaz sıcaklığı yeterlidir. GAP ile sulamanın yaygınlaşması su açığını azaltarak pamuk üretimini desteklemiştir.",
       "details": [
         {
           "label": "2025 · Kütlü pamuk",
@@ -1000,7 +1000,7 @@
         "Zeytin toplamı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Zeytin toplamı sofralık ve yağlık çeşitleri içerir. Bu sıralama zeytinyağı üretimini göstermez.",
+      "kpssNote": "Zeytinin iç kesimlere yayılmasını kış donları sınırlar. Ege’de dağlar kıyıya dik uzandığı için deniz etkisi vadiler boyunca içeri sokulur ve zeytinlikler kıyıdan uzaklaşabilir.",
       "details": [
         {
           "label": "2025 · Zeytin toplamı",
@@ -1157,7 +1157,7 @@
         "Dane mısır"
       ],
       "exceptionNote": null,
-      "kpssNote": "Dane mısır ve silajlık mısır farklı ürünlerdir. Sulama imkânları ticari üretim alanını genişletir.",
+      "kpssNote": "Mısır yazın su ister. Karadeniz kıyılarında yağış bu ihtiyacın bir bölümünü karşılar. Çukurova ve Konya Ovası’nda sulama sayesinde yüksek üretim mümkündür. Dane ve silajlık mısır ayrı ölçülür.",
       "details": [
         {
           "label": "2025 · Dane mısır",
@@ -1309,7 +1309,7 @@
         "Kenevir tohumu"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kenevir tohumu için 2025 il lideri Konya. Bölge lideri İç Anadolu.",
+      "kpssNote": "Kenevirin gövdesinden lif, tohumundan yağ elde edilir. Lif üretimiyle tohum üretiminin miktarı ve tarımsal kullanım amacı farklıdır. Birini gösteren tablo diğerinin sıralamasını vermez.",
       "details": [
         {
           "label": "2025 · Kenevir tohumu",
@@ -1360,7 +1360,7 @@
         "Kenevir lifi"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kenevir lifi için 2025 il lideri Konya. Bölge lideri İç Anadolu.",
+      "kpssNote": "Kenevirin gövdesinden lif, tohumundan yağ elde edilir. Lif üretimiyle tohum üretiminin miktarı ve tarımsal kullanım amacı farklıdır. Birini gösteren tablo diğerinin sıralamasını vermez.",
       "details": [
         {
           "label": "2025 · Kenevir lifi",
@@ -1411,7 +1411,7 @@
         "Keten tohumu"
       ],
       "exceptionNote": null,
-      "kpssNote": "Keten tohumu için 2025 il lideri Uşak. Bölge lideri Ege.",
+      "kpssNote": "Ketenin gövdesi dokuma sanayisine lif, tohumu yağ sanayisine ham madde sağlar. Aynı bitkinin iki farklı ürünü olduğu için lider il sorusunda önce ölçütü kontrol et.",
       "details": [
         {
           "label": "2025 · Keten tohumu",
@@ -1462,7 +1462,7 @@
         "Keten lifi"
       ],
       "exceptionNote": null,
-      "kpssNote": "Keten lifi için 2025 il lideri Samsun. Bölge lideri Karadeniz.",
+      "kpssNote": "Ketenin gövdesi dokuma sanayisine lif, tohumu yağ sanayisine ham madde sağlar. Aynı bitkinin iki farklı ürünü olduğu için lider il sorusunda önce ölçütü kontrol et.",
       "details": [
         {
           "label": "2025 · Keten lifi",
@@ -1513,7 +1513,7 @@
         "Anason"
       ],
       "exceptionNote": null,
-      "kpssNote": "Anason için 2025 il lideri Konya. Bölge sırası doğrulanmadı.",
+      "kpssNote": "Anason sıcak ve güneşli koşullarda olgunlaşır. Hasat dönemindeki yağış kaliteyi düşürebilir. Burdur geleneksel üretim merkezlerindendir. 2025 üretim miktarında Konya öndedir.",
       "details": [
         {
           "label": "2025 · Anason",
@@ -1589,7 +1589,7 @@
         "Aspir"
       ],
       "exceptionNote": null,
-      "kpssNote": "Aspir için 2025 il lideri Kayseri. Bölge lideri İç Anadolu.",
+      "kpssNote": "Aspirin derine inen kökleri topraktaki sudan yararlanmasını kolaylaştırır. Bu yüzden İç Anadolu’da kuraklığa dayanıklı yağ bitkilerine örnektir. Anasonla aynı ürün grubunda değerlendirilmez.",
       "details": [
         {
           "label": "2025 · Aspir",
@@ -1669,7 +1669,7 @@
         "Buğday"
       ],
       "exceptionNote": null,
-      "kpssNote": "Buğdayda durum ve diğer buğday türlerinin toplamı kullanılır. Üretim miktarı dekara verimle karıştırılmamalı.",
+      "kpssNote": "Buğdayın ilkbaharda suya, olgunlaşırken kuru havaya ihtiyacı vardır. İç Anadolu’nun yağış düzeni buna uygundur. Doğu Karadeniz kıyısında hasat döneminin de yağışlı olması yetiştiriciliği sınırlar.",
       "details": [
         {
           "label": "2025 · Buğday",
@@ -1819,7 +1819,7 @@
         "Arpa"
       ],
       "exceptionNote": null,
-      "kpssNote": "Arpa üretiminde hayvancılığın yem talebi önemlidir. Yeşil ot ayrı izlenir.",
+      "kpssNote": "Arpa kısa sürede olgunlaşabildiğinden yazın kısa sürdüğü yüksek alanlarda da yetişebilir. Hayvan yemi olarak kullanılması hayvancılığın yaygın olduğu yerlerde talebi artırır.",
       "details": [
         {
           "label": "2025 · Arpa",
@@ -1948,7 +1948,7 @@
         "Çeltik"
       ],
       "exceptionNote": null,
-      "kpssNote": "Edirne’de Meriç ve Ergene çevresindeki sulanabilen düzlükler önemlidir. 2025 payı yaklaşık %40’tır.",
+      "kpssNote": "Çeltik tarlalarına düzenli su verilebilmesi gerekir. Meriç ve Ergene çevresindeki düz ve sulanabilir araziler bu nedenle önem kazanır. Yüksek yıllık yağış tek başına yeterli değildir.",
       "details": [
         {
           "label": "2025 · Çeltik",
@@ -2073,7 +2073,7 @@
         "Şeker pancarı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Pancar işleme tesisleri üretim alanlarına yakındır. Küspe hayvan yemi olarak değerlendirilebilir.",
+      "kpssNote": "Şeker pancarı hacimli ve ağırdır. Uzağa taşımak maliyetli olduğu için fabrikalar çoğunlukla ekim alanlarına yakın kurulur. İşleme sonucunda kalan küspe çevredeki besi işletmelerinde yem olarak değerlendirilebilir.",
       "details": [
         {
           "label": "2025 · Şeker pancarı",
@@ -2202,7 +2202,7 @@
         "Yaş çay"
       ],
       "exceptionNote": null,
-      "kpssNote": "Rize’yi Trabzon ve Artvin izler. Yaş yaprak ile işlenmiş kuru çay miktarı farklıdır.",
+      "kpssNote": "Rize çevresinde yıl boyunca yağış, yüksek nem ve ılıman kışlar çay tarımını destekler. Toplanan yaş yaprak hızla işlenmelidir. Bu nedenle çay fabrikaları bahçelere yakındır.",
       "details": [
         {
           "label": "2025 · Yaş çay",
@@ -2445,7 +2445,7 @@
         "Yağlık gül"
       ],
       "exceptionNote": null,
-      "kpssNote": "Yağlık gül için 2025 il lideri Isparta. Bölge lideri Akdeniz.",
+      "kpssNote": "Isparta çevresinde çiçeklenme dönemindeki nem, yağ gülünün gelişimine katkı sağlar. Toplanan çiçekler bekledikçe uçucu yağ kaybı artabildiğinden damıtma tesisleri üretim alanlarına yakındır.",
       "details": [
         {
           "label": "2025 · Yağlık gül",
@@ -2496,7 +2496,7 @@
         "Lavanta"
       ],
       "exceptionNote": null,
-      "kpssNote": "Lavanta için 2025 il lideri Isparta. Bölge sırası doğrulanmadı.",
+      "kpssNote": "Lavanta güneşli ve suyu iyi süzen topraklara uyum sağlayabilir. Isparta’da gülle birlikte anılsa da iki bitkinin su ihtiyacı ve hasat zamanı farklıdır.",
       "details": [
         {
           "label": "2025 · Lavanta",
@@ -2547,7 +2547,7 @@
         "Soya"
       ],
       "exceptionNote": null,
-      "kpssNote": "Soya için 2025 il lideri Adana. Bölge lideri Akdeniz.",
+      "kpssNote": "Çukurova’da sıcak dönem uzundur. Sulanabilen arazide buğday hasadından sonra soya ikinci ürün olarak yetişebilir. Soya küspesi yem sanayisinde kullanılır.",
       "details": [
         {
           "label": "2025 · Soya",
@@ -2598,7 +2598,7 @@
         "Yer fıstığı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Yer fıstığı için 2025 il lideri Adana. Bölge lideri Akdeniz.",
+      "kpssNote": "Yer fıstığının meyveleri toprak altında gelişir. Gevşek, kumlu topraklar gelişmeyi ve hasadı kolaylaştırır. Çukurova’da uzun sıcak dönem de avantajdır.",
       "details": [
         {
           "label": "2025 · Yer fıstığı",
@@ -2649,7 +2649,7 @@
         "Kanola"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kanola için 2025 il lideri Tekirdağ. Bölge lideri Marmara.",
+      "kpssNote": "Kanola serin mevsimde gelişebilen bir yağ bitkisidir. Trakya’da kışlık ekim, bitkinin ilkbahar yağışlarından yararlanmasına imkân verir.",
       "details": [
         {
           "label": "2025 · Kanola",
@@ -2700,7 +2700,7 @@
         "Susam"
       ],
       "exceptionNote": null,
-      "kpssNote": "Susam için 2025 il lideri Antalya. Bölge sırası doğrulanmadı.",
+      "kpssNote": "Susam sıcaklık ister ve dona duyarlıdır. Akdeniz kıyılarında uzun sıcak dönem, uygun sulama koşullarında ikinci ürün yetiştirmeye de elverişlidir.",
       "details": [
         {
           "label": "2025 · Susam",
@@ -2753,7 +2753,7 @@
         "İncir"
       ],
       "exceptionNote": null,
-      "kpssNote": "Büyük ve Küçük Menderes havzaları önemli üretim alanlarıdır. Taze üretim ile kurutulmuş ürün ticareti farklıdır.",
+      "kpssNote": "Büyük Menderes havzasında sıcak ve kuru yazlar incirin olgunlaşmasını ve dalında kurumasını kolaylaştırır. Hasat döneminde yağmur kuru incirin kalitesini düşürebilir.",
       "details": [
         {
           "label": "2025 · İncir",
@@ -2877,7 +2877,7 @@
         "Üzüm"
       ],
       "exceptionNote": null,
-      "kpssNote": "Manisa toplam üzüm üretiminde öne çıkar. Sofralık, kurutmalık ve şaraplık üzüm farklı alt gruplardır.",
+      "kpssNote": "Üzüm Türkiye’de geniş bir alanda yetişir. Gediz Ovası’nın sıcak ve kuru yazları özellikle çekirdeksiz üzümün kurutulmasına uygundur.",
       "details": [
         {
           "label": "2025 · Üzüm",
@@ -3026,7 +3026,7 @@
         "Narenciye"
       ],
       "exceptionNote": null,
-      "kpssNote": "Mandalina için 2025 il lideri Adana. Bölge lideri Akdeniz.",
+      "kpssNote": "Turunçgillerin dağılışını kışın görülen düşük sıcaklıklar sınırlar. Akdeniz kıyılarında don riski azdır. Yaz kuraklığı nedeniyle bahçelerde sulama önemlidir.",
       "details": [
         {
           "label": "2025 · Mandalina",
@@ -3079,7 +3079,7 @@
         "Narenciye"
       ],
       "exceptionNote": null,
-      "kpssNote": "Limon için 2025 il lideri Mersin. Bölge lideri Akdeniz.",
+      "kpssNote": "Turunçgillerin dağılışını kışın görülen düşük sıcaklıklar sınırlar. Akdeniz kıyılarında don riski azdır. Yaz kuraklığı nedeniyle bahçelerde sulama önemlidir.",
       "details": [
         {
           "label": "2025 · Limon",
@@ -3132,7 +3132,7 @@
         "Narenciye"
       ],
       "exceptionNote": null,
-      "kpssNote": "Portakal için 2025 il lideri Antalya. Bölge lideri Akdeniz.",
+      "kpssNote": "Turunçgillerin dağılışını kışın görülen düşük sıcaklıklar sınırlar. Akdeniz kıyılarında don riski azdır. Yaz kuraklığı nedeniyle bahçelerde sulama önemlidir.",
       "details": [
         {
           "label": "2025 · Portakal",
@@ -3183,7 +3183,7 @@
         "Muz"
       ],
       "exceptionNote": null,
-      "kpssNote": "Muz için 2025 il lideri Antalya. Bölge lideri Akdeniz.",
+      "kpssNote": "Muz soğuğa çok duyarlıdır. Anamur ve Alanya çevresinde dağlar kıyıyı kuzeyden gelen soğuk havaya karşı korur. Seralar da üretim alanını genişletebilir.",
       "details": [
         {
           "label": "2025 · Muz",
@@ -3234,7 +3234,7 @@
         "Avokado"
       ],
       "exceptionNote": null,
-      "kpssNote": "Avokado için 2025 il lideri Antalya. Bölge lideri Akdeniz.",
+      "kpssNote": "Avokado donlara ve kuvvetli rüzgârlara duyarlıdır. Akdeniz kıyılarının korunaklı, sulanabilen kesimleri bu yüzden öne çıkar.",
       "details": [
         {
           "label": "2025 · Avokado",
@@ -3287,7 +3287,7 @@
         "Antep fıstığı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Ürünün adındaki şehir, o yılın en çok üretim yapan ili olmak zorunda değildir.",
+      "kpssNote": "Antep fıstığı uzun ve sıcak yazlara, kurak koşullara uyum sağlar. Ürün adındaki şehir ile belirli bir yılın üretim lideri farklı olabilir.",
       "details": [
         {
           "label": "2025 · Antep fıstığı",
@@ -3388,7 +3388,7 @@
         "Elma"
       ],
       "exceptionNote": null,
-      "kpssNote": "Elmada il sıralaması üretim miktarına göredir. Ağaç sayısı ayrı değerlendirilir.",
+      "kpssNote": "Elma ağaçlarının kışın belirli bir süre soğukta kalması gerekir. Isparta gibi iç kesimlerde yükselti kışın bu ihtiyacı karşılamaya, sulama ise yazın meyve gelişimine yardımcı olur.",
       "details": [
         {
           "label": "2025 · Elma",
@@ -3491,7 +3491,7 @@
         "Kırmızı mercimek"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kırmızı mercimek için 2025 il lideri Şanlıurfa. Bölge lideri Güneydoğu Anadolu.",
+      "kpssNote": "Güneydoğu Anadolu’da kırmızı mercimek çoğunlukla sonbaharda ekilir. Kış ve ilkbahar yağışlarından yararlanır, yaz kuraklığı şiddetlenmeden olgunlaşır.",
       "details": [
         {
           "label": "2025 · Kırmızı mercimek",
@@ -3542,7 +3542,7 @@
         "Yeşil mercimek"
       ],
       "exceptionNote": null,
-      "kpssNote": "Yeşil mercimek için 2025 il lideri Yozgat. Bölge lideri İç Anadolu.",
+      "kpssNote": "İç Anadolu’da sert kış nedeniyle yeşil mercimeğin ilkbahar ekimi yaygındır. Güneydoğu Anadolu’da öne çıkan kırmızı mercimekle karıştırma.",
       "details": [
         {
           "label": "2025 · Yeşil mercimek",
@@ -3593,7 +3593,7 @@
         "Nohut"
       ],
       "exceptionNote": null,
-      "kpssNote": "Nohut için 2025 il lideri Ankara. Bölge lideri İç Anadolu.",
+      "kpssNote": "Nohut kuraklığa görece dayanıklıdır. İç Anadolu’da sulama olanağı sınırlı arazilerde tahıllarla dönüşümlü ekilebilmesi önemli bir avantajdır.",
       "details": [
         {
           "label": "2025 · Nohut",
@@ -3644,7 +3644,7 @@
         "Kuru fasulye"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kuru fasulye için 2025 il lideri Niğde. Bölge lideri İç Anadolu.",
+      "kpssNote": "Kuru fasulye çiçeklenme ve bakla bağlama sırasında su eksikliğine duyarlıdır. İç Anadolu’nun kurak yazlarında düzenli sulama verimi destekler.",
       "details": [
         {
           "label": "2025 · Kuru fasulye",
@@ -3695,7 +3695,7 @@
         "Patates"
       ],
       "exceptionNote": null,
-      "kpssNote": "Patates için 2025 il lideri Kayseri. Bölge lideri İç Anadolu.",
+      "kpssNote": "Patates yumrularının gelişmesi için gevşek ve iyi havalanan topraklar elverişlidir. İç Anadolu’da serin geceler ve sulama bu koşulları tamamlar.",
       "details": [
         {
           "label": "2025 · Patates",
@@ -3748,7 +3748,7 @@
         "Örtü altı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Domates toplamı açık ve örtü altı üretimi birlikte kapsar. Sera alanı sıralaması değildir.",
+      "kpssNote": "Akdeniz kıyılarında ılık kışlar seraları ısıtma giderini azaltır. Bu avantaj erken ürün alınmasını sağlar. Toplam domates üretimi açık tarlaları da kapsar.",
       "details": [
         {
           "label": "2025 · Domates (açık ve örtü altı)",
@@ -3891,7 +3891,7 @@
         "Büyükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "Manda için 2025 il lideri Samsun. Bölge lideri Karadeniz.",
+      "kpssNote": "Manda sıcakta serinlemek için suya ve gölgeye ihtiyaç duyar. Samsun’da Kızılırmak Deltası’nın sulak alanları ve otlakları buna uygundur. Manda sayısı, sığırları da kapsayan toplam büyükbaş sayısından ayrı değerlendirilir.",
       "details": [
         {
           "label": "2025 · Manda",
@@ -3943,7 +3943,7 @@
         "Büyükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "Toplam büyükbaş için 2025 il lideri Konya. Bölge lideri İç Anadolu.",
+      "kpssNote": "Erzurum–Kars çevresinde yaz yağışları çayırların yeşil kalmasını sağlar ve mera hayvancılığını destekler. Konya’da yem bitkileri ve pancar küspesi ahırda beslemeyi kolaylaştırır. Hayvan sayısı tek başına yetiştirme yöntemini göstermez.",
       "details": [
         {
           "label": "2025 · Toplam büyükbaş",
@@ -3995,7 +3995,7 @@
         "Büyükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "Sığır için 2025 il lideri Konya. Bölge lideri İç Anadolu.",
+      "kpssNote": "Mera sığırcılığında yazın yeşil kalan gür çayırlar önemlidir. Ahırda yetiştiricilikte yem temini, veterinerlik hizmetleri ve pazara erişim öne çıkar. Bu nedenle ahır hayvancılığını yalnızca doğu illeriyle eşleştirme.",
       "details": [
         {
           "label": "2025 · Sığır",
@@ -4047,7 +4047,7 @@
         "Küçükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "Koyun için 2025 il lideri Van. Bölge lideri Doğu Anadolu.",
+      "kpssNote": "Koyun kısa ve seyrek otlardan yararlanabildiği için İç Anadolu’nun bozkırlarına uyum sağlar. Doğu Anadolu’da geniş otlaklar ve yazın kullanılan yaylalar da koyun yetiştiriciliğini destekler.",
       "details": [
         {
           "label": "2025 · Koyun",
@@ -4099,7 +4099,7 @@
         "Küçükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "Keçi için 2025 il lideri Mersin. Bölge lideri Güneydoğu Anadolu.",
+      "kpssNote": "Kıl keçisi engebeli yamaçlarda hareket edebilir ve çalılarla beslenebilir. Toroslar’daki makilikler buna uygundur. Ankara çevresiyle tanınan tiftik keçisi ayrı bir ırktır. Haritadaki toplam iki türü de kapsar.",
       "details": [
         {
           "label": "2025 · Keçi",
@@ -4151,7 +4151,7 @@
         "Arıcılık"
       ],
       "exceptionNote": null,
-      "kpssNote": "Bal için 2025 il lideri Ordu. Bölge lideri Karadeniz.",
+      "kpssNote": "Arılar farklı tarihlerde çiçeklenen bitkilerden nektar toplar. Gezginci arıcılık çiçeklenmeyi izleyerek üretim dönemini uzatır. Bal miktarı koloni sayısı kadar koloni başına verime de bağlıdır.",
       "details": [
         {
           "label": "2025 · Bal",
@@ -4203,7 +4203,7 @@
         "Arıcılık"
       ],
       "exceptionNote": null,
-      "kpssNote": "Arı kolonisi için 2025 il lideri Muğla. Bölge lideri Karadeniz.",
+      "kpssNote": "Koloni sayısı arı topluluklarını, bal üretimi ise elde edilen ürünün ağırlığını ölçer. Bitki örtüsü ve hava koşulları verimi değiştirdiği için en çok kolonisi bulunan il en çok balı üretmeyebilir.",
       "details": [
         {
           "label": "2025 · Arı kolonisi",
@@ -4255,7 +4255,7 @@
         "Kümes hayvancılığı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Et tavuğu için 2025 il lideri Manisa. Bölge sırası doğrulanmadı.",
+      "kpssNote": "Etlik tavukçuluk Marmara ve Ege’nin bazı kesimlerinde, ayrıca Bolu çevresinde yoğunlaşır. İstanbul, Ankara ve İzmir gibi büyük pazarlara yakınlık soğuk zincirde taşıma süresini kısaltır. Yem fabrikaları, kuluçkahaneler ve kesimhanelerin bir arada bulunması maliyeti azaltır. Bu yüzden geniş meralardan çok pazar ve ulaşım koşullarına bakılır.",
       "details": [
         {
           "label": "2025 · Et tavuğu",
@@ -4266,6 +4266,10 @@
         {
           "title": "Et tavuğu · 2025 il verisi",
           "url": "https://www.tarimdaturkiye.com/profil/urun/etci-tavuk/"
+        },
+        {
+          "title": "Tarım ve Orman Bakanlığı · Bolu tarımsal yatırım rehberi 2025",
+          "url": "https://www.tarimorman.gov.tr/TRGM/TARYAT/Belgeler/Tar%C4%B1msal%20yat%C4%B1r%C4%B1m%20rehberi/Bolu%20Tar%C4%B1msal%20Yat%C4%B1r%C4%B1m%20Rehberi-2025.pdf#page=6"
         }
       ],
       "path": null,
@@ -4307,7 +4311,7 @@
         "Kümes hayvancılığı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Yumurta tavuğu için 2025 il lideri Afyonkarahisar. Bölge sırası doğrulanmadı.",
+      "kpssNote": "Yumurta tavukçuluğunda düzenli yem temini, paketleme ve tüketim merkezlerine hızlı ulaşım önemlidir. Batıdaki büyük pazarlar ve gelişmiş yol ağı yakın çevrede üretimi destekler. Tavuk sayısı ile üretilen yumurta adedi farklı ölçütlerdir.",
       "details": [
         {
           "label": "2025 · Yumurta tavuğu",
@@ -4954,7 +4958,7 @@
         "İpek böcekçiliği"
       ],
       "exceptionNote": null,
-      "kpssNote": "Diyarbakır · Kulp bu faaliyetin görüldüğü merkezlerden biridir.",
+      "kpssNote": "İpek böceğinin temel besini dut yaprağıdır. Taze yapraklara kısa sürede ulaşabilmek için yetiştiricilik dut ağaçlarının bulunduğu yerlerde gelişir. Koza üretimi ve ipekli dokuma farklı aşamalardır.",
       "details": [
         {
           "label": "Örnek merkez",
@@ -4986,7 +4990,7 @@
         "Deniz balıkçılığı"
       ],
       "exceptionNote": null,
-      "kpssNote": "Trabzon bu faaliyetin görüldüğü merkezlerden biridir.",
+      "kpssNote": "Karadeniz’de hamsi gibi sürü balıklarının mevsimsel hareketleri avcılığı etkiler. Denizden avlanan balıkla kıyıdaki çiftliklerde yetiştirilen balığı ayrı değerlendir.",
       "details": [
         {
           "label": "Örnek merkez",
@@ -5015,7 +5019,7 @@
       ],
       "answer": 1,
       "itemId": "pirinc",
-      "explanation": "Çeltik (Pirinç). Edirne’de Meriç ve Ergene çevresindeki sulanabilen düzlükler önemlidir. 2025 payı yaklaşık %40’tır."
+      "explanation": "Çeltik (Pirinç). Çeltik tarlalarına düzenli su verilebilmesi gerekir. Meriç ve Ergene çevresindeki düz ve sulanabilir araziler bu nedenle önem kazanır. Yüksek yıllık yağış tek başına yeterli değildir."
     },
     {
       "id": "ekonomi-q-2",
@@ -5029,7 +5033,7 @@
       ],
       "answer": 2,
       "itemId": "pamuk",
-      "explanation": "Pamuk. Kütlü pamuk çekirdekli üründür. Lif pamuk ile aynı ağırlık üzerinden karşılaştırılmaz."
+      "explanation": "Pamuk. Pamuk büyürken su, hasat sırasında kuru hava ister. Güneydoğu Anadolu’da yaz sıcaklığı yeterlidir. GAP ile sulamanın yaygınlaşması su açığını azaltarak pamuk üretimini desteklemiştir."
     },
     {
       "id": "ekonomi-q-3",
@@ -5043,7 +5047,7 @@
       ],
       "answer": 3,
       "itemId": "tutun",
-      "explanation": "Tütün. Tütünde üretim miktarı ve ekim alanı farklı göstergelerdir. Ege ve Güneydoğu Anadolu üretim merkezleri arasındadır."
+      "explanation": "Tütün. Ege’de yaz kuraklığı yaprakların kurutulmasını kolaylaştırır. Bir ilde ekim alanının geniş olması, verim farkları nedeniyle o ilin üretim miktarında da ilk sırada olacağını göstermez."
     },
     {
       "id": "ekonomi-q-4",
@@ -5057,7 +5061,7 @@
       ],
       "answer": 1,
       "itemId": "seker_pancari",
-      "explanation": "Şeker Pancarı. Pancar işleme tesisleri üretim alanlarına yakındır. Küspe hayvan yemi olarak değerlendirilebilir."
+      "explanation": "Şeker Pancarı. Şeker pancarı hacimli ve ağırdır. Uzağa taşımak maliyetli olduğu için fabrikalar çoğunlukla ekim alanlarına yakın kurulur. İşleme sonucunda kalan küspe çevredeki besi işletmelerinde yem olarak değerlendirilebilir."
     },
     {
       "id": "ekonomi-q-5",
@@ -5071,7 +5075,7 @@
       ],
       "answer": 1,
       "itemId": "zeytin",
-      "explanation": "Zeytin. Zeytin toplamı sofralık ve yağlık çeşitleri içerir. Bu sıralama zeytinyağı üretimini göstermez."
+      "explanation": "Zeytin. Zeytinin iç kesimlere yayılmasını kış donları sınırlar. Ege’de dağlar kıyıya dik uzandığı için deniz etkisi vadiler boyunca içeri sokulur ve zeytinlikler kıyıdan uzaklaşabilir."
     },
     {
       "id": "ekonomi-q-6",
@@ -5085,7 +5089,7 @@
       ],
       "answer": 2,
       "itemId": "cay",
-      "explanation": "Çay. Rize’yi Trabzon ve Artvin izler. Yaş yaprak ile işlenmiş kuru çay miktarı farklıdır."
+      "explanation": "Çay. Rize çevresinde yıl boyunca yağış, yüksek nem ve ılıman kışlar çay tarımını destekler. Toplanan yaş yaprak hızla işlenmelidir. Bu nedenle çay fabrikaları bahçelere yakındır."
     },
     {
       "id": "ekonomi-q-7",
@@ -5099,7 +5103,7 @@
       ],
       "answer": 0,
       "itemId": "mercimek",
-      "explanation": "Kırmızı Mercimek. Kırmızı mercimek Güneydoğu Anadolu’da, yeşil mercimek İç Anadolu’da yoğunlaşır."
+      "explanation": "Kırmızı Mercimek. Güneydoğu Anadolu’da kırmızı mercimek çoğunlukla sonbaharda ekilir. Kış ve ilkbahar yağışlarından yararlanır, yaz kuraklığı şiddetlenmeden olgunlaşır."
     },
     {
       "id": "ekonomi-q-8",
@@ -5113,7 +5117,7 @@
       ],
       "answer": 2,
       "itemId": "findik",
-      "explanation": "Fındık. Ordu ve Giresun geleneksel merkezlerdir. 2025 üretiminde Samsun’u Sakarya ve Giresun izledi."
+      "explanation": "Fındık. Karadeniz kıyılarındaki nemli hava ve ılıman kışlar fındığı destekler. Ordu ve Giresun geleneksel merkezlerdir. Don gibi hava olayları yıllık il sıralamasını değiştirebilir."
     },
     {
       "id": "ekonomi-q-9",
@@ -5127,7 +5131,7 @@
       ],
       "answer": 2,
       "itemId": "misir",
-      "explanation": "Mısır. Dane mısır ve silajlık mısır farklı ürünlerdir. Sulama imkânları ticari üretim alanını genişletir."
+      "explanation": "Mısır. Mısır yazın su ister. Karadeniz kıyılarında yağış bu ihtiyacın bir bölümünü karşılar. Çukurova ve Konya Ovası’nda sulama sayesinde yüksek üretim mümkündür. Dane ve silajlık mısır ayrı ölçülür."
     },
     {
       "id": "ekonomi-q-10",
@@ -5141,7 +5145,7 @@
       ],
       "answer": 1,
       "itemId": "kayisi",
-      "explanation": "Kayısı. Malatya kuru kayısıyla tanınır. 2025 toplam kayısı üretiminde Mersin ilk sıraya geçti. Kuru ürün ihracatı ayrı bir ölçüttür."
+      "explanation": "Kayısı. Malatya’da yazın kuru ve güneşli geçmesi kayısının kurutulmasını kolaylaştırır. Erken çiçeklenen ağaçlar ilkbahar donlarından zarar görebilir. Kuru kayısıyla tanınan il ile yıllık toplam üretim lideri farklı olabilir."
     },
     {
       "id": "ekonomi-q-11",
@@ -5169,7 +5173,7 @@
       ],
       "answer": 3,
       "itemId": "aricilik_ipek_kumes",
-      "explanation": "Et tavuğu ve yumurta tavuğu yetiştiriciliği kümes hayvancılığı kapsamındadır."
+      "explanation": "Kümes hayvancılığı. Etlik tavukçuluk Marmara ve Ege’nin bazı kesimlerinde, ayrıca Bolu çevresinde yoğunlaşır. İstanbul, Ankara ve İzmir gibi büyük pazarlara yakınlık soğuk zincirde taşıma süresini kısaltır. Yem fabrikaları, kuluçkahaneler ve kesimhanelerin bir arada bulunması maliyeti azaltır. Bu yüzden geniş meralardan çok pazar ve ulaşım koşullarına bakılır. Etlik tavuk ve yumurta tavuğu sayıları ayrı ölçülür."
     }
   ]
 }

@@ -734,6 +734,12 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
               <span className="atlas-open">İncele</span><span className="atlas-close">Kapat</span>
             </summary>
             <div className="grid gap-3 p-4">
+                {selectedItem.kpssNote && (
+                  <section className="rounded-lg border border-emerald-500/40 bg-emerald-500/10 p-4 text-sm leading-6">
+                    <h3 className="mb-1 font-bold">Coğrafi bağlantı</h3>
+                    <p>{selectedItem.kpssNote}</p>
+                  </section>
+                )}
                 <ModelPreview topic={topic.slug} item={selectedItem} />
                 {selectedItem.exceptionNote && (
                   <div className="rounded-lg border border-amber-400/50 bg-amber-500/10 p-3 text-xs leading-relaxed text-amber-900 dark:text-amber-200">
@@ -741,15 +747,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                       🚨 ÖSYM İstisna &amp; Bölge/İl Analizi
                     </div>
                     {selectedItem.exceptionNote}
-                  </div>
-                )}
-
-                {selectedItem.kpssNote && (
-                  <div className="rounded-lg border border-emerald-500/40 bg-emerald-500/10 p-3 text-xs leading-relaxed text-emerald-950 dark:text-emerald-100">
-                    <div className="mb-1 font-extrabold text-emerald-700 dark:text-emerald-300">
-                      🗺️ KPSS &amp; ÖSYM Kritik Not
-                    </div>
-                    {selectedItem.kpssNote}
                   </div>
                 )}
 
