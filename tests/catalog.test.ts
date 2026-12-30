@@ -214,3 +214,19 @@ test("İki haritada madenler aynı illeri gösterir ve tekrar okları yoktur", (
     if (name === "Bor") assert.ok(sites.includes("Bursa"));
   }
 });
+
+test("İncele notları dolu, kümes ve bakır açıklamaları nedenleri içeriyor", () => {
+  for (const topic of getAllTopicsData()) {
+    for (const item of topic.items) assert.ok(item.kpssNote?.trim(), item.id);
+  }
+  const economy = getTopicData("ekonomi");
+  const poultry = economy.items.find(i => i.name === "Et tavuğu")!;
+  const quiz = economy.quizzes.find(q => q.itemId === poultry.id)!;
+  for (const text of [poultry.kpssNote!, quiz.explanation]) {
+    assert.match(text, /Marmara/);
+    assert.match(text, /pazar/);
+    assert.match(text, /yem/i);
+  }
+  const copper = getTopicData("madenler").items.find(i => i.id === "bakir_murgul")!;
+  assert.match(copper.kpssNote!, /Murgul.*Hopa.*Samsun/);
+});

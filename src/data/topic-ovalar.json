@@ -505,7 +505,7 @@
         "Karstik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kalkerli arazide çözünmeyle genişleyen ve tabanı alüvyonla örtülebilen kapalı düzlüklere polye denir. Su düdenlerden yeterince hızlı boşalamadığında tabanda mevsimlik göllenme görülebilir.",
       "details": [
         {
           "label": "Konum",
@@ -758,7 +758,7 @@
         "Dağ Eteği"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Akarsu dağdan düzlüğe çıkınca eğimi ve taşıma gücü azalır. Dağ eteğinde yan yana gelişen birikinti yelpazeleri zamanla birleşerek ova oluşturabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1065,7 +1065,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Güneydoğu Anadolu’da yazın yüksek sıcaklık buharlaşmayı artırır. Sulama, ova tabanında yetiştirilebilen ürün çeşitliliğini artırır. Yetersiz drenaj ise toprakta tuz birikmesine yol açabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1103,7 +1103,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Güneydoğu Anadolu’da yazın yüksek sıcaklık buharlaşmayı artırır. Sulama, ova tabanında yetiştirilebilen ürün çeşitliliğini artırır. Yetersiz drenaj ise toprakta tuz birikmesine yol açabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1305,7 +1305,7 @@
         "Dağ Eteği"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Bursa çevresinde dağlardan taşınan alüvyonlar ova tabanlarını örter. Bu nedenle tarım için elverişli düzlükler aynı zamanda yerleşme ve sanayi baskısı altında kalabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1343,7 +1343,7 @@
         "Dağ Eteği"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Bursa çevresinde dağlardan taşınan alüvyonlar ova tabanlarını örter. Bu nedenle tarım için elverişli düzlükler aynı zamanda yerleşme ve sanayi baskısı altında kalabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1436,7 +1436,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Fay Zonu boyunca yer yer çöküntü alanları oluşmuştur. Akarsular bu çukurları alüvyonla doldurur. Tektonik bir ovanın yüzeyinde alüvyon bulunması bu nedenle doğaldır.",
       "details": [
         {
           "label": "Konum",
@@ -1474,7 +1474,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Fay Zonu boyunca yer yer çöküntü alanları oluşmuştur. Akarsular bu çukurları alüvyonla doldurur. Tektonik bir ovanın yüzeyinde alüvyon bulunması bu nedenle doğaldır.",
       "details": [
         {
           "label": "Konum",
@@ -1620,7 +1620,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ege’de faylar boyunca çöken grabenler akarsuların izlediği geniş vadilere dönüşmüştür. Dağlar arasındaki bu koridorlar kıyı ile iç kesimler arasındaki ulaşımı kolaylaştırır.",
       "details": [
         {
           "label": "Konum",
@@ -1713,7 +1713,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ege’de faylar boyunca çöken grabenler akarsuların izlediği geniş vadilere dönüşmüştür. Dağlar arasındaki bu koridorlar kıyı ile iç kesimler arasındaki ulaşımı kolaylaştırır.",
       "details": [
         {
           "label": "Konum",
@@ -1912,7 +1912,7 @@
         "Karstik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kalkerli arazide çözünmeyle genişleyen ve tabanı alüvyonla örtülebilen kapalı düzlüklere polye denir. Su düdenlerden yeterince hızlı boşalamadığında tabanda mevsimlik göllenme görülebilir.",
       "details": [
         {
           "label": "Konum",
@@ -2058,7 +2058,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Fay Zonu boyunca yer yer çöküntü alanları oluşmuştur. Akarsular bu çukurları alüvyonla doldurur. Tektonik bir ovanın yüzeyinde alüvyon bulunması bu nedenle doğaldır.",
       "details": [
         {
           "label": "Konum",
@@ -2096,7 +2096,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Fay Zonu boyunca yer yer çöküntü alanları oluşmuştur. Akarsular bu çukurları alüvyonla doldurur. Tektonik bir ovanın yüzeyinde alüvyon bulunması bu nedenle doğaldır.",
       "details": [
         {
           "label": "Konum",
@@ -2134,7 +2134,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Fay Zonu boyunca yer yer çöküntü alanları oluşmuştur. Akarsular bu çukurları alüvyonla doldurur. Tektonik bir ovanın yüzeyinde alüvyon bulunması bu nedenle doğaldır.",
       "details": [
         {
           "label": "Konum",
@@ -2227,7 +2227,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’daki ova tabanları çevrelerine göre düz, deniz seviyesine göre yüksek olabilir. Yüksekliğin sıcaklığı düşürmesi tarım mevsimini kısaltır. Fiziki haritada her ova yeşil görünmez.",
       "details": [
         {
           "label": "Konum",
@@ -2320,7 +2320,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’daki ova tabanları çevrelerine göre düz, deniz seviyesine göre yüksek olabilir. Yüksekliğin sıcaklığı düşürmesi tarım mevsimini kısaltır. Fiziki haritada her ova yeşil görünmez.",
       "details": [
         {
           "label": "Konum",
@@ -2358,7 +2358,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’daki ova tabanları çevrelerine göre düz, deniz seviyesine göre yüksek olabilir. Yüksekliğin sıcaklığı düşürmesi tarım mevsimini kısaltır. Fiziki haritada her ova yeşil görünmez.",
       "details": [
         {
           "label": "Konum",
@@ -2451,7 +2451,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’da faylarla ilişkili çöküntüler akarsuların taşıdığı malzemelerle dolabilir. Bu düzlükler dağlık çevrelerine göre tarım ve ulaşım açısından daha elverişlidir.",
       "details": [
         {
           "label": "Konum",
@@ -2544,7 +2544,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’da faylarla ilişkili çöküntüler akarsuların taşıdığı malzemelerle dolabilir. Bu düzlükler dağlık çevrelerine göre tarım ve ulaşım açısından daha elverişlidir.",
       "details": [
         {
           "label": "Konum",
@@ -2582,7 +2582,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Doğu Anadolu’da faylarla ilişkili çöküntüler akarsuların taşıdığı malzemelerle dolabilir. Bu düzlükler dağlık çevrelerine göre tarım ve ulaşım açısından daha elverişlidir.",
       "details": [
         {
           "label": "Konum",
@@ -2729,7 +2729,7 @@
         "Volkanik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Volkanik malzeme alçak alanları doldurarak geniş düzlüklerin oluşumuna katkıda bulunabilir. Bu tür bir yüzeyin düz olması deniz seviyesine yakın olduğunu göstermez.",
       "details": [
         {
           "label": "Konum",
@@ -2822,7 +2822,7 @@
         "Volkanik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Volkanik malzeme alçak alanları doldurarak geniş düzlüklerin oluşumuna katkıda bulunabilir. Bu tür bir yüzeyin düz olması deniz seviyesine yakın olduğunu göstermez.",
       "details": [
         {
           "label": "Konum",
@@ -2860,7 +2860,7 @@
         "Volkanik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Volkanik malzeme alçak alanları doldurarak geniş düzlüklerin oluşumuna katkıda bulunabilir. Bu tür bir yüzeyin düz olması deniz seviyesine yakın olduğunu göstermez.",
       "details": [
         {
           "label": "Konum",
@@ -3006,7 +3006,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ankara çevresindeki ovalarda yaz yağışları sınırlıdır. Kuru tarımda tahıllar öne çıkarken sulama imkânı ürün çeşitliliğini artırır. Aynı iklimdeki iki ovada farklı ürünler görülebilir.",
       "details": [
         {
           "label": "Konum",
@@ -3044,7 +3044,7 @@
         "Tektonik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ankara çevresindeki ovalarda yaz yağışları sınırlıdır. Kuru tarımda tahıllar öne çıkarken sulama imkânı ürün çeşitliliğini artırır. Aynı iklimdeki iki ovada farklı ürünler görülebilir.",
       "details": [
         {
           "label": "Konum",

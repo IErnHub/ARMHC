@@ -859,7 +859,7 @@
         "Fıstık Çamı"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Fıstık çamının yenilen kısmı kozalağın içindeki tohumdur. Aydın ve İzmir çevresinde kıyı Ege’nin ılıman koşulları bu türün yetişmesine imkân verir. Antep fıstığı ise farklı bir ağaçtır.",
       "details": [
         {
           "label": "Konum",
@@ -948,7 +948,7 @@
         "Gürgen"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Nemli ve ılıman yamaçlarda geniş yapraklı ağaçlar birlikte gelişebilir. Yükselti arttıkça sıcaklık düştüğü için ormanın tür bileşimi değişir. Bu değişimi yalnızca yağışla açıklamak eksik kalır.",
       "details": [
         {
           "label": "Konum",
@@ -986,7 +986,7 @@
         "Ihlamur"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Nemli ve ılıman yamaçlarda geniş yapraklı ağaçlar birlikte gelişebilir. Yükselti arttıkça sıcaklık düştüğü için ormanın tür bileşimi değişir. Bu değişimi yalnızca yağışla açıklamak eksik kalır.",
       "details": [
         {
           "label": "Konum",
@@ -1024,7 +1024,7 @@
         "Kızılağaç"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kızılağaç nemli topraklarda ve dere kenarlarında iyi gelişir. Doğu Karadeniz’in yıl boyunca yağışlı olması bu ağaç için elverişli koşullar sağlar.",
       "details": [
         {
           "label": "Konum",
@@ -1062,7 +1062,7 @@
         "Longoz"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Akarsuların denize döküldüğü kıyılarda kumulların önü kapatmasıyla tabanı su altında kalan gür geniş yapraklı ormanlara LONGOZ (SUBASAR) ORMANI denir. Türkiye'deki başlıca longozlar: 1) Kırklareli İğneada (En büyüğü - Milli Park), 2) Sakarya Karasu Acarlar Longozu, 3) Sinop Sarıkum, 4) Bursa Karacabey.",
+      "kpssNote": "Longoz, tabanı yılın bir bölümünde su altında kalan ormandır. Alçak kıyı düzlüklerinde suyun denize boşalması zorlaştığında orman tabanı taşkın sularıyla kaplanır. Burada belirleyici olan suyun toprakta kalma süresidir.",
       "details": [
         {
           "label": "Ağaç Türleri",
@@ -1113,7 +1113,7 @@
         "Longoz"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Longoz, tabanı yılın bir bölümünde su altında kalan ormandır. Alçak kıyı düzlüklerinde suyun denize boşalması zorlaştığında orman tabanı taşkın sularıyla kaplanır. Burada belirleyici olan suyun toprakta kalma süresidir.",
       "details": [
         {
           "label": "Konum",
@@ -1151,7 +1151,7 @@
         "Longoz"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Longoz, tabanı yılın bir bölümünde su altında kalan ormandır. Alçak kıyı düzlüklerinde suyun denize boşalması zorlaştığında orman tabanı taşkın sularıyla kaplanır. Burada belirleyici olan suyun toprakta kalma süresidir.",
       "details": [
         {
           "label": "Konum",
@@ -1334,7 +1334,7 @@
         "Yozgat Çamlığı"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yozgat Çamlığı, bozkırların yaygın olduğu İç Anadolu’da karaçam topluluklarının da bulunabildiğini gösterir. Yükselti ve bakı gibi yerel etkenler bir bölge içinde farklı bitki topluluklarına imkân verir.",
       "details": [
         {
           "label": "Konum",
@@ -1472,7 +1472,7 @@
         "Relikt Alanlar"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Derin vadilerin korunaklı kesimleri çevreye göre daha ılıman olabilir. Geçmiş iklim koşullarından kalıp bu alanlarda varlığını sürdüren topluluklara relikt denir. Endemik sözcüğü ise yayılış alanının sınırlı olduğunu anlatır.",
       "details": [
         {
           "label": "Konum",
@@ -1610,7 +1610,7 @@
         "Garig (Frigana)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Maki örtüsü tekrar tekrar tahrip edildiğinde daha seyrek, alçak ve çoğu zaman dikenli çalıların oluşturduğu garig gelişebilir. Karadeniz’in nemli alanlarında orman tahribiyle ortaya çıkan psödomaki farklıdır.",
       "details": [
         {
           "label": "Konum",

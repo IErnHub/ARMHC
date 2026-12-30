@@ -326,7 +326,7 @@
         "Taşkömürü & Asfaltit"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM ÇELDİRİCİSİ: Adana Yumurtalık (Sugözü/İsken), İzmir (Aliağa) ve Çanakkale (Biga/İçdaş) termik santralleri TAŞKÖMÜRÜ ile çalışır; ancak buralarda taşkömürü çıkarılmaz! Deniz yoluyla yurt dışından getirilen İTHAL TAŞKÖMÜRÜ ile çalıştıkları için liman kıyısına kurulmuşlardır.",
+      "kpssNote": "İthal kömür gemiyle geldiği için kıyıdaki santrallerde limana yakınlık taşıma giderini azaltır. Bir ilin kömürle elektrik üretmesi, orada mutlaka kömür yatağı olduğu anlamına gelmez.",
       "details": [
         {
           "label": "Santral / Tesis",
@@ -373,7 +373,7 @@
         "Taşkömürü & Asfaltit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "İthal kömür gemiyle geldiği için kıyıdaki santrallerde limana yakınlık taşıma giderini azaltır. Bir ilin kömürle elektrik üretmesi, orada mutlaka kömür yatağı olduğu anlamına gelmez.",
       "details": [
         {
           "label": "Konum",
@@ -411,7 +411,7 @@
         "Taşkömürü & Asfaltit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "İthal kömür gemiyle geldiği için kıyıdaki santrallerde limana yakınlık taşıma giderini azaltır. Bir ilin kömürle elektrik üretmesi, orada mutlaka kömür yatağı olduğu anlamına gelmez.",
       "details": [
         {
           "label": "Konum",
@@ -647,7 +647,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Muğla’daki linyit havzaları, ağır yakıtın santrale kısa mesafede taşınmasına imkân verir. İthal kömür kullanan kıyı santrallerinde ise belirleyici unsur limandır.",
       "details": [
         {
           "label": "Konum",
@@ -685,7 +685,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Muğla’daki linyit havzaları, ağır yakıtın santrale kısa mesafede taşınmasına imkân verir. İthal kömür kullanan kıyı santrallerinde ise belirleyici unsur limandır.",
       "details": [
         {
           "label": "Konum",
@@ -770,7 +770,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Linyitin ısı değeri genellikle taşkömüründen düşüktür. Aynı enerjiyi elde etmek için daha fazla yakıt taşımak gerekebilir. Bu yüzden yerli linyitle çalışan santraller çoğunlukla yatağın yakınında kurulur.",
       "details": [
         {
           "label": "Konum",
@@ -855,7 +855,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Linyitin ısı değeri genellikle taşkömüründen düşüktür. Aynı enerjiyi elde etmek için daha fazla yakıt taşımak gerekebilir. Bu yüzden yerli linyitle çalışan santraller çoğunlukla yatağın yakınında kurulur.",
       "details": [
         {
           "label": "Konum",
@@ -893,7 +893,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Linyitin ısı değeri genellikle taşkömüründen düşüktür. Aynı enerjiyi elde etmek için daha fazla yakıt taşımak gerekebilir. Bu yüzden yerli linyitle çalışan santraller çoğunlukla yatağın yakınında kurulur.",
       "details": [
         {
           "label": "Konum",
@@ -978,7 +978,7 @@
         "Linyit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Linyitin ısı değeri genellikle taşkömüründen düşüktür. Aynı enerjiyi elde etmek için daha fazla yakıt taşımak gerekebilir. Bu yüzden yerli linyitle çalışan santraller çoğunlukla yatağın yakınında kurulur.",
       "details": [
         {
           "label": "Konum",
@@ -1067,7 +1067,7 @@
         "Petrol & Rafineri"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Petrol, gözenekli kayaçların boşluklarında birikir. Sondaj kuyusu ham petrolün çıkarıldığı yeri, rafineri ise yakıtlara ayrıldığı tesisi gösterir. Bu iki aşama farklı illerde gerçekleşebilir.",
       "details": [
         {
           "label": "Konum",
@@ -1105,7 +1105,7 @@
         "Petrol & Rafineri"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Batman Rafinerisi çevredeki petrol sahalarına yakındır. İzmit ve Aliağa rafinerilerinde ise limanlar sayesinde ithal ham petrole ulaşım kolaylaşır.",
       "details": [
         {
           "label": "Konum",
@@ -1143,7 +1143,7 @@
         "Petrol & Rafineri"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Petrol, gözenekli kayaçların boşluklarında birikir. Sondaj kuyusu ham petrolün çıkarıldığı yeri, rafineri ise yakıtlara ayrıldığı tesisi gösterir. Bu iki aşama farklı illerde gerçekleşebilir.",
       "details": [
         {
           "label": "Konum",
@@ -1326,7 +1326,7 @@
         "Petrol & Rafineri"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Mersin’deki ATAŞ geçmişte rafineriydi. Depolama terminalinde ürünler saklanıp sevk edilir. Ham petrolün farklı yakıtlara ayrılması ise rafinerinin işlevidir.",
       "details": [
         {
           "label": "Konum",
@@ -1364,7 +1364,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Azerbaycan'ın Hazar Denizi'ndeki Şahdeniz sahasından çıkan doğal gazı Gürcistan üzerinden Türkiye'ye (Ardahan Posof'tan girip Eskişehir ve Edirne İpsala üzerinden Yunanistan/Avrupa'ya) taşıyan dev boru hattı TANAP'tır (Trans Anadolu Doğal Gaz Boru Hattı)!",
+      "kpssNote": "Bakü-Tiflis-Erzurum hattı Azerbaycan gazını Türkiye’ye getirir. TANAP, gazın Anadolu boyunca batıya taşınmasını sağlar. Boru hattının geçtiği yer ile gazın çıkarıldığı saha farklıdır.",
       "details": [
         {
           "label": "Santral / Tesis",
@@ -1411,7 +1411,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Bakü-Tiflis-Erzurum hattı Azerbaycan gazını Türkiye’ye getirir. TANAP, gazın Anadolu boyunca batıya taşınmasını sağlar. Boru hattının geçtiği yer ile gazın çıkarıldığı saha farklıdır.",
       "details": [
         {
           "label": "Konum",
@@ -1449,7 +1449,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": "Adana Ceyhan (Yumurtalık) Limanı, hem Azerbaycan (Hazar) petrolünü taşıyan BTC (Bakü-Tiflis-Ceyhan) hattının hem de Irak petrolünü taşıyan KERKÜK-YUMURTALIK hattının Akdeniz'e açılan küresel enerji terminalidir!",
+      "kpssNote": "Ceyhan çevresinin enerji taşımacılığında öne çıkması, boru hatlarının Akdeniz kıyısındaki terminallere ulaşmasıyla ilgilidir. Burada tankerlerle sevkiyat yapılabilmesi önemli bir avantajdır.",
       "details": [
         {
           "label": "Santral / Tesis",
@@ -1496,7 +1496,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ceyhan çevresinin enerji taşımacılığında öne çıkması, boru hatlarının Akdeniz kıyısındaki terminallere ulaşmasıyla ilgilidir. Burada tankerlerle sevkiyat yapılabilmesi önemli bir avantajdır.",
       "details": [
         {
           "label": "Konum",
@@ -1534,7 +1534,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": "Rusya'dan Karadeniz'in altından geçerek doğrudan Türkiye'ye ulaşan iki büyük doğal gaz boru hattı vardır: 1) MAVİ AKIM (Samsun'dan giriş yapar, Ankara'ya iner), 2) TÜRKAKIM (Kırklareli Kıyıköy'den Trakya'ya giriş yapıp Avrupa'ya uzanır).",
+      "kpssNote": "İki hat da Karadeniz’in altından doğal gaz taşır. Mavi Akım Samsun’a, TürkAkım Kırklareli’nin Kıyıköy kıyısına ulaşır. Bunlar gazın karaya çıktığı noktalardır.",
       "details": [
         {
           "label": "Konum",
@@ -1577,7 +1577,7 @@
         "Boru Hatları"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "İki hat da Karadeniz’in altından doğal gaz taşır. Mavi Akım Samsun’a, TürkAkım Kırklareli’nin Kıyıköy kıyısına ulaşır. Bunlar gazın karaya çıktığı noktalardır.",
       "details": [
         {
           "label": "Konum",
@@ -1707,7 +1707,7 @@
         "Nükleer yakıtlar"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Toryum ve uranyum birer maden kaynağıdır. Bir ilde bu kaynaklardan birinin bulunması, o ilde nükleer santral bulunduğunu veya elektrik üretildiğini göstermez.",
       "details": [
         {
           "label": "Konum",
@@ -1745,7 +1745,7 @@
         "Nükleer yakıtlar"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Toryum ve uranyum birer maden kaynağıdır. Bir ilde bu kaynaklardan birinin bulunması, o ilde nükleer santral bulunduğunu veya elektrik üretildiğini göstermez.",
       "details": [
         {
           "label": "Konum",
@@ -1879,7 +1879,7 @@
         "Jeotermal"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Büyük Menderes grabenindeki faylar suyun derine sızıp ısındıktan sonra yüzeye yaklaşmasını kolaylaştırır. Sıcaklığı uygun kaynaklar elektrik üretiminde, daha düşük sıcaklıktakiler ısıtma ve seracılıkta değerlendirilebilir.",
       "details": [
         {
           "label": "Konum",
@@ -1917,7 +1917,7 @@
         "Jeotermal"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Büyük Menderes grabenindeki faylar suyun derine sızıp ısındıktan sonra yüzeye yaklaşmasını kolaylaştırır. Sıcaklığı uygun kaynaklar elektrik üretiminde, daha düşük sıcaklıktakiler ısıtma ve seracılıkta değerlendirilebilir.",
       "details": [
         {
           "label": "Konum",
@@ -2002,7 +2002,7 @@
         "Hidroelektrik (HES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Keban, Karakaya ve Atatürk aynı akarsuyun farklı kesimlerindeki barajlardır. Fırat’ın yukarı çığırından aşağıya doğru sıralama bu şekildedir. Elektrik üretimi hem debiye hem suyun düştüğü yüksekliğe bağlıdır.",
       "details": [
         {
           "label": "Konum",
@@ -2040,7 +2040,7 @@
         "Hidroelektrik (HES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Keban, Karakaya ve Atatürk aynı akarsuyun farklı kesimlerindeki barajlardır. Fırat’ın yukarı çığırından aşağıya doğru sıralama bu şekildedir. Elektrik üretimi hem debiye hem suyun düştüğü yüksekliğe bağlıdır.",
       "details": [
         {
           "label": "Konum",
@@ -2125,7 +2125,7 @@
         "Hidroelektrik (HES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Çoruh’un dar ve derin vadilerinde kısa mesafede büyük yükselti farkları vardır. Bu durum hidroelektrik üretimi için avantaj sağlar. Barajın gövde yüksekliği yıllık üretim miktarını tek başına belirlemez.",
       "details": [
         {
           "label": "Konum",
@@ -2163,7 +2163,7 @@
         "Hidroelektrik (HES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Çoruh’un dar ve derin vadilerinde kısa mesafede büyük yükselti farkları vardır. Bu durum hidroelektrik üretimi için avantaj sağlar. Barajın gövde yüksekliği yıllık üretim miktarını tek başına belirlemez.",
       "details": [
         {
           "label": "Konum",
@@ -2248,7 +2248,7 @@
         "Hidroelektrik (HES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Oymapınar, Manavgat Çayı üzerindedir. Karstik kaynaklar kurak dönemde de akarsuya su vererek debinin mevsimler arasında daha az değişmesine katkı sağlar.",
       "details": [
         {
           "label": "Konum",
@@ -2333,7 +2333,7 @@
         "Rüzgar (RES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Rüzgâr santralinde yıl boyunca sık ve yeterli hızda esen rüzgâr aranır. Boğazlar, açık kıyılar ve rüzgârı yönlendiren vadiler bu nedenle avantajlı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2371,7 +2371,7 @@
         "Rüzgar (RES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Rüzgâr santralinde yıl boyunca sık ve yeterli hızda esen rüzgâr aranır. Boğazlar, açık kıyılar ve rüzgârı yönlendiren vadiler bu nedenle avantajlı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2409,7 +2409,7 @@
         "Rüzgar (RES)"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Rüzgâr santralinde yıl boyunca sık ve yeterli hızda esen rüzgâr aranır. Boğazlar, açık kıyılar ve rüzgârı yönlendiren vadiler bu nedenle avantajlı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2447,7 +2447,7 @@
         "Güneş (GES) & Biyokütle"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Güneşlenme süresinin en fazla olduğu bölgelerimiz 1. GÜNEYDOĞU ANADOLU ve 2. AKDENİZ, bulutluluk nedeniyle EN AZ olduğu yer ise DOĞU KARADENİZ'dir! Geniş düz ve tarım dışı arazilerin uygunluğu sayesinde Türkiye'nin en büyük güneş enerjisi santrali KONYA KARAPINAR GES olmuştur.",
+      "kpssNote": "Güneşlenme süresi potansiyeli artırır. Büyük bir güneş santrali için uygun arazi ve elektrik şebekesine bağlantı da gerekir. Bu nedenle en güneşli il ile en fazla kurulu güce sahip il farklı olabilir.",
       "details": [
         {
           "label": "Santral / Tesis",
@@ -2494,7 +2494,7 @@
         "Güneş (GES) & Biyokütle"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Güneşlenme süresi potansiyeli artırır. Büyük bir güneş santrali için uygun arazi ve elektrik şebekesine bağlantı da gerekir. Bu nedenle en güneşli il ile en fazla kurulu güce sahip il farklı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2579,7 +2579,7 @@
         "Güneş (GES) & Biyokütle"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Hayvansal atıklar ve organik çöpler biyogaz üretiminde kullanılabilir. Atığın düzenli toplanabildiği çiftlikler ve büyük kentler, ham maddenin tesise taşınmasını kolaylaştırır.",
       "details": [
         {
           "label": "Konum",
@@ -2617,7 +2617,7 @@
         "Güneş (GES) & Biyokütle"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Hayvansal atıklar ve organik çöpler biyogaz üretiminde kullanılabilir. Atığın düzenli toplanabildiği çiftlikler ve büyük kentler, ham maddenin tesise taşınmasını kolaylaştırır.",
       "details": [
         {
           "label": "Konum",
@@ -2655,7 +2655,7 @@
         "Güneş (GES) & Biyokütle"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Hayvansal atıklar ve organik çöpler biyogaz üretiminde kullanılabilir. Atığın düzenli toplanabildiği çiftlikler ve büyük kentler, ham maddenin tesise taşınmasını kolaylaştırır.",
       "details": [
         {
           "label": "Konum",

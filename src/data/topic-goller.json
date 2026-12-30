@@ -935,7 +935,7 @@
         "Karstik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Avlan, Elmalı çevresindeki karstik çanakta yer alır. Kalkerli arazide su yer altına sızabilse de çanak tabanında geçirimsiz malzeme biriktiğinde göl oluşabilir.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -1032,7 +1032,7 @@
         "Karstik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yer altındaki çözünme boşluğunun tavanı çökerse obruk oluşabilir. Çukur yer altı su seviyesine ulaşırsa içinde su birikir. Her obruğun içinde göl bulunmaz.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -1129,7 +1129,7 @@
         "Karstik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Sivas çevresinde kolay çözünen jips geniş alan kaplar. Karstik çukurların oluşmasında bu kayaç da etkili olabilir. Karstlaşmayı yalnızca kalkerle sınırlama.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -1385,7 +1385,7 @@
         "Buzul"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yüksek dağlarda buzulların aşındırdığı çanaklara sirk denir. Buz çekildikten sonra bu çanakta su birikirse sirk gölü oluşur. Cilo ve Kaçkar bu şekillerin görüldüğü iki ayrı dağlık alandır.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -1588,7 +1588,7 @@
         "Heyelan Set"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yamaçtan kayan malzeme akarsu vadisini kapattığında su geride birikir. Heyelan set gölünü ayırt ettiren özellik, doğal bendin yamaçtan kopan kütleden oluşmasıdır.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -1951,7 +1951,7 @@
         "Heyelan Set"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yamaçtan kayan malzeme akarsu vadisini kapattığında su geride birikir. Heyelan set gölünü ayırt ettiren özellik, doğal bendin yamaçtan kopan kütleden oluşmasıdır.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -2101,7 +2101,7 @@
         "Kıyı Set"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kıyı boyunca taşınan kumlar bir koyun önünde kıyı kordonu oluşturabilir. Denizle bağlantısı daralan veya kesilen su alanına lagün denir. Tuzluluğu, tatlı su girişi ve denizle bağlantı etkiler.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -2358,7 +2358,7 @@
         "Alüvyal Set"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Mogan’ın fazla suyu Eymir’e ulaşır. İki göl yakın olduğu hâlde ayrı çanaklarda bulunur. Gölün fazla suyunu dışarı taşıyan akarsuya gideğen denir.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -2513,7 +2513,7 @@
         "Kıyı Set"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kıyı boyunca taşınan kumlar bir koyun önünde kıyı kordonu oluşturabilir. Denizle bağlantısı daralan veya kesilen su alanına lagün denir. Tuzluluğu, tatlı su girişi ve denizle bağlantı etkiler.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -2663,7 +2663,7 @@
         "Baraj"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Keban ve Karakaya, Fırat üzerinde insan eliyle yapılan setlerin gerisinde oluşan baraj gölleridir. Doğal set göllerinden farkları, suyu tutan engelin insanlar tarafından yapılmış olmasıdır.",
       "details": [
         {
           "label": "Su Özelliği",
@@ -2705,7 +2705,7 @@
         "Baraj"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Keban ve Karakaya, Fırat üzerinde insan eliyle yapılan setlerin gerisinde oluşan baraj gölleridir. Doğal set göllerinden farkları, suyu tutan engelin insanlar tarafından yapılmış olmasıdır.",
       "details": [
         {
           "label": "Su Özelliği",

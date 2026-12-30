@@ -615,7 +615,7 @@
         "Aşınım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Plato ile ovayı ayırırken yalnızca yükseltiye bakma. Akarsuların derin vadilerle yardığı geniş düzlükler alçakta da bulunabilir. Gelibolu ve Biga bu durumu Marmara çevresinde karşılaştırmaya uygundur.",
       "details": [
         {
           "label": "Konum",
@@ -704,7 +704,7 @@
         "Kıl Keçisi"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Antalya Körfezi ile Fethiye Körfezi arasında yer alan KARSTİK PLATODUR. Kıyı iklimi elverişli olmasına rağmen plato yüzeyi çok engebeli ve kalkerli (su geçirgen) olduğu için yüzey suyu azdır, tarım gelişmemiştir ve TÜRKİYE'NİN EN TENHA (SEYREK NÜFUSLU) yerlerinden biridir! En önemli hayvancılık faaliyeti KIL KEÇİSİ yetiştiriciliğidir.",
+      "kpssNote": "Teke ve Taşeli’nde kalkerin çatlaklarından yer altına sızan su, yüzeydeki akarsu ağını seyrekleştirir. Akdeniz kıyısına yakın olmalarına rağmen bu platolarda suya erişim ve ulaşım yerleşmeyi sınırlayabilir.",
       "details": [
         {
           "label": "Yükselti",
@@ -757,7 +757,7 @@
         "Kıl Keçisi"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Teke Platosu ile birlikte Türkiye'nin iki ana KARSTİK PLATOSUNDAN biridir. Göksu Nehri ve kolları tarafından derin kanyonlarla parçalanmıştır. Kalkerli ve sarp arazi yapısı nedeniyle tarım ve ulaşım çok zordur; bu yüzden Türkiye'nin EN SEYREK NÜFUSLU alanlarındandır ve KIL KEÇİSİ yetiştiriciliği yaygındır.",
+      "kpssNote": "Teke ve Taşeli’nde kalkerin çatlaklarından yer altına sızan su, yüzeydeki akarsu ağını seyrekleştirir. Akdeniz kıyısına yakın olmalarına rağmen bu platolarda suya erişim ve ulaşım yerleşmeyi sınırlayabilir.",
       "details": [
         {
           "label": "Yükselti",
@@ -810,7 +810,7 @@
         "Büyükbaş"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM EN ÇOK SORULAN PLATO: Kırık hatlarından çıkan akıcı volkanik lavların eski çukurları doldurması ve Aras Nehri tarafından yarılmasıyla oluşmuş VOLKANİK (LAV ÖRTÜSÜ) PLATOSUDUR! Türkiye'nin EN YÜKSEK platosudur (fiziki haritada Koyu Kahverengi). Yaz yağışları aldığı için gür DAĞ ÇAYIRLARI ve altında humusça çok zengin ÇERNOZYOM (Kara Toprak) oluşmuştur. Ancak yaz süresi kısa ve sıcaklık düşük olduğu için tarım yerine BÜYÜKBAŞ MERA HAYVANCILIĞI yapılır!",
+      "kpssNote": "Yüksekliğin yaz sıcaklıklarını sınırlaması ve yaz yağışları, çayırların yazın da yeşil kalmasına yardım eder. Bu nedenle Erzurum–Kars Platosu mera sığırcılığıyla ilişkilendirilir.",
       "details": [
         {
           "label": "Yükselti",
@@ -969,7 +969,7 @@
         "Sanayi"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Aşınarak deniz seviyesine yaklaşmış eski bir peneplen (yontukdüz) alanının epirojenezle hafif yükselip akarsularla yarılması sonucu oluşmuş AŞINIM PLATOSUDUR! Türkiye'nin EN ALÇAK platosudur (Fiziki haritada YEŞİL renkle gösterilir!). Tarım ve hayvancılıktan ziyade SANAYİ, TİCARET ve KENTLEŞME merkezi olup Türkiye'nin nüfus yoğunluğu en fazla olan platosudur.",
+      "kpssNote": "Çatalca–Kocaeli, akarsuların yardığı alçak bir platodur. İstanbul çevresinde ulaşım, sanayi ve ticaretin gelişmesi nüfusun yoğunlaşmasını sağlamıştır. Plato sözcüğü tek başına seyrek nüfus anlamına gelmez.",
       "details": [
         {
           "label": "Yükselti",

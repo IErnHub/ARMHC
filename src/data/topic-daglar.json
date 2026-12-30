@@ -75,7 +75,7 @@
         "Volkanik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Büyük Ağrı ve Küçük Ağrı birbirine yakın iki ayrı volkan konisidir. Türkiye’nin en yüksek zirvesi Büyük Ağrı’dadır. İki koninin yüksekliğini birbirine karıştırma.",
       "details": [
         {
           "label": "Konum",
@@ -164,7 +164,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yükselti arttıkça sıcaklık düşer. Yüksek dağlarda karın yerde kalma süresi çevredeki alçak alanlardan daha uzundur. Bir dağın doğuda olması tek başına buzullaşma için yeterli değildir.",
       "details": [
         {
           "label": "Konum",
@@ -640,7 +640,7 @@
         "Volkanik"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Konya’daki Karacadağ ile Diyarbakır ve Şanlıurfa arasındaki Karacadağ farklı volkanik kütlelerdir. Haritada önce Karapınar çevresini, sonra Güneydoğu Anadolu’yu bul.",
       "details": [
         {
           "label": "Konum",
@@ -1378,7 +1378,7 @@
         "Kırık"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ege’de yer kabuğunun gerilmesiyle faylar boyunca bazı bloklar yükselmiş, bazıları çökmüştür. Honaz Dağı yükselen kütlelere, Denizli çevresindeki ovalar çöken alanlara örnektir.",
       "details": [
         {
           "label": "Konum",
@@ -1619,7 +1619,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Dağları genel olarak kıyıya paralel uzanır. Bu uzanış, deniz etkisinin iç kesimlere ulaşmasını ve kıyı ile iç bölgeler arasındaki kara ulaşımını sınırlar.",
       "details": [
         {
           "label": "Konum",
@@ -1757,7 +1757,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Zigana, Trabzon ile Gümüşhane arasındaki bağlantıda önem taşır. Kıyıya paralel dağ sıraları kuzey-güney ulaşımını zorlaştırdığı için geçit ve tüneller burada değer kazanır.",
       "details": [
         {
           "label": "Konum",
@@ -1795,7 +1795,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuzey Anadolu Dağları genel olarak kıyıya paralel uzanır. Bu uzanış, deniz etkisinin iç kesimlere ulaşmasını ve kıyı ile iç bölgeler arasındaki kara ulaşımını sınırlar.",
       "details": [
         {
           "label": "Konum",
@@ -1884,7 +1884,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Mescit Dağları çevresinden doğan Çoruh, derin vadilerden geçerek Gürcistan’da Karadeniz’e ulaşır. Doğduğu ülke ile denize döküldüğü ülke farklıdır.",
       "details": [
         {
           "label": "Konum",
@@ -1973,7 +1973,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Yükselti arttıkça sıcaklık düşer. Yüksek dağlarda karın yerde kalma süresi çevredeki alçak alanlardan daha uzundur. Bir dağın doğuda olması tek başına buzullaşma için yeterli değildir.",
       "details": [
         {
           "label": "Konum",
@@ -2062,7 +2062,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Toroslar’da kalker yaygındır. Yağış suları çatlaklardan yer altına geçerken kayacı çözer. Bu yüzden yağış alan dağlık bir yerde bile yüzey akarsuları seyrek olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2151,7 +2151,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Toroslar’da kalker yaygındır. Yağış suları çatlaklardan yer altına geçerken kayacı çözer. Bu yüzden yağış alan dağlık bir yerde bile yüzey akarsuları seyrek olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2240,7 +2240,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Torosların doğuya uzanan dağ sıraları levhaların sıkıştırmasıyla şekillenmiştir. Sıkışma tortul tabakaların kıvrılmasına, vadilerin derinleşmesi ise dağlar arasındaki yerel yükselti farklarının artmasına yol açar.",
       "details": [
         {
           "label": "Konum",
@@ -2278,7 +2278,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Torosların doğuya uzanan dağ sıraları levhaların sıkıştırmasıyla şekillenmiştir. Sıkışma tortul tabakaların kıvrılmasına, vadilerin derinleşmesi ise dağlar arasındaki yerel yükselti farklarının artmasına yol açar.",
       "details": [
         {
           "label": "Konum",
@@ -2367,7 +2367,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Torosların doğuya uzanan dağ sıraları levhaların sıkıştırmasıyla şekillenmiştir. Sıkışma tortul tabakaların kıvrılmasına, vadilerin derinleşmesi ise dağlar arasındaki yerel yükselti farklarının artmasına yol açar.",
       "details": [
         {
           "label": "Konum",
@@ -2456,7 +2456,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ege’nin iç kesimlerinde faylar boyunca yükselen bloklar ile çöken ovalar yan yana görülür. Bu yer şekillerini ayırt ederken dağın yüksekliğinden önce kırılmanın rolüne bakılır.",
       "details": [
         {
           "label": "Konum",
@@ -2494,7 +2494,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ege’nin iç kesimlerinde faylar boyunca yükselen bloklar ile çöken ovalar yan yana görülür. Bu yer şekillerini ayırt ederken dağın yüksekliğinden önce kırılmanın rolüne bakılır.",
       "details": [
         {
           "label": "Konum",
@@ -2532,7 +2532,7 @@
         "Kıvrım"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Sündiken Dağları, Sakarya Vadisi ile Eskişehir Ovası arasında uzanır. Dağ sırası birbirine yakın iki alanın ulaşım ve iklim koşullarının farklılaşmasına neden olabilir.",
       "details": [
         {
           "label": "Konum",

@@ -818,7 +818,7 @@
         "Akdeniz Havzası"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Eşen Çayı’nın taşıdığı alüvyonlar kıyıda birikerek Eşen Ovası’nın gelişmesine katkıda bulunmuştur. Kıyıdaki birikim için akarsuyun taşıdığı malzemenin dalgalarla uzaklaştırılandan fazla olması gerekir.",
       "details": [
         {
           "label": "Konum",
@@ -957,7 +957,7 @@
         "Akdeniz Havzası"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Köprüçay’ın kalkerli arazide yatağını derine kazması Köprülü Kanyon’un gelişmesinde etkilidir. Akarsuyun aşağı kesiminde eğim azaldığında ise birikim önem kazanır.",
       "details": [
         {
           "label": "Konum",
@@ -2317,7 +2317,7 @@
         "Marmara Havzası"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Gönen ve Biga çayları Marmara Denizi’ne ulaşır. Bir akarsuyun havzasını belirlerken doğduğu dağın bulunduğu bölgeden çok sularının son olarak nereye ulaştığına bakılır.",
       "details": [
         {
           "label": "Konum",
@@ -2371,7 +2371,7 @@
         "Marmara Havzası"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Gönen ve Biga çayları Marmara Denizi’ne ulaşır. Bir akarsuyun havzasını belirlerken doğduğu dağın bulunduğu bölgeden çok sularının son olarak nereye ulaştığına bakılır.",
       "details": [
         {
           "label": "Konum",
@@ -2576,7 +2576,7 @@
         "Basra Körfezi Havzası"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Hezil Çayı, Dicle akarsu sistemine katılır. Havzanın adını bulmak için yan kolu ana akarsuya, ardından denize kadar izle. Burada son durak Basra Körfezi’dir.",
       "details": [
         {
           "label": "Konum",
@@ -2715,7 +2715,7 @@
         "İç Kapalı Havzalar"
       ],
       "exceptionNote": null,
-      "kpssNote": "Van Gölü Kapalı Havzası'na dökülen başlıca akarsulardır (Bendimahi/Muradiye Şelalesi, Zilan, Karasu, Hoşap/Güzelsu, Engil). İlkbaharda su sıcaklığı ve seviyesi yükseldiğinde Van Gölü'ndeki endemik İNCİ KEFALİ bu akarsuların akıntısına ters yüzerek tatlı suya yumurta bırakmak için göç eder!",
+      "kpssNote": "Bu akarsu Van Gölü’ne ulaşır. Gölün denize giden bir çıkışı bulunmadığı için akarsu kapalı havzada kalır. Bir akarsuyun göle dökülmesi tek başına kapalı havza kanıtı değildir.",
       "details": [
         {
           "label": "Kaynak",
@@ -2789,7 +2789,7 @@
         "İç Kapalı Havzalar"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Bu akarsu Van Gölü’ne ulaşır. Gölün denize giden bir çıkışı bulunmadığı için akarsu kapalı havzada kalır. Bir akarsuyun göle dökülmesi tek başına kapalı havza kanıtı değildir.",
       "details": [
         {
           "label": "Konum",
@@ -2843,7 +2843,7 @@
         "İç Kapalı Havzalar"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Bu akarsu Van Gölü’ne ulaşır. Gölün denize giden bir çıkışı bulunmadığı için akarsu kapalı havzada kalır. Bir akarsuyun göle dökülmesi tek başına kapalı havza kanıtı değildir.",
       "details": [
         {
           "label": "Konum",
