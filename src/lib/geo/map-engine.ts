@@ -2,7 +2,7 @@ import {mineralName,province,relatedCenters} from "./centers";
 import {itemSymbol} from "./catalog";
 import {modelImage, modelKind} from "./models";
 import {drawTerrain} from "./terrain";
-import type { GeoItem, GeoTopicSlug, RegionGeo, TurkeyGeoData } from "./types";
+import type { GeoItem, GeoTopicSlug, LakeGeo, RegionGeo, TurkeyGeoData } from "./types";
 
 export interface CameraState {
   zoom: number;
@@ -117,6 +117,33 @@ export function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, heig
     return {...cam,zoom,panX:cam.panX+width/2-target.sx,panY:cam.panY+height/2-target.sy};
   }
   return {...cam,zoom,panX:cam.panX-(left+right)*zoom/2,panY:cam.panY-(top+bottom)*zoom/2};
+}
+
+// Store projected shorelines at zoom 1 relative to their label anchor.
+// Camera changes then need just one translation and scale for each lake.
+type Shoreline = {path:Path2D; top:number; bottom:number; left:number; right:number};
+const shores = new WeakMap<LakeGeo, Shoreline>();
+function lakeShore(lake:LakeGeo): Shoreline {
+  const cached=shores.get(lake);
+  if(cached)return cached;
+  const base={zoom:1,panX:0,panY:0};
+  const origin=projectGeo(...lake.labelPoint,0,0,base);
+  const path=new Path2D();
+  let top=Infinity,bottom=-Infinity,left=Infinity,right=-Infinity;
+  lake.pts.forEach(([lon,lat],index)=>{
+    const point=projectGeo(lon,lat,0,0,base);
+    const x=point.sx-origin.sx, y=point.sy-origin.sy;
+    if(index===0)path.moveTo(x,y);
+    else path.lineTo(x,y);
+    top=Math.min(top,y);
+    bottom=Math.max(bottom,y);
+    left=Math.min(left,x);
+    right=Math.max(right,x);
+  });
+  path.closePath();
+  const result={path,top,bottom,left,right};
+  shores.set(lake,result);
+  return result;
 }
 
 // Preserve the horizontal-first search order at every radius.
@@ -236,20 +263,13 @@ export function renderTurkeyTopicMap(
     if (topicSlug !== "goller") {
       for (const lake of geo.lakes) {
         const center = projectGeo(...lake.labelPoint, W, H, camera);
-        // The largest reference lake spans less than 1.4 degrees.
-        const margin = 70 * center.scale + 40;
-        if (center.sx < -margin || center.sx > W+margin || center.sy < -margin || center.sy > H+margin) continue;
-        let top=Infinity, bottom=-Infinity;
-        const shore=new Path2D();
-        lake.pts.forEach(([lon,lat], index)=>{
-          const {sx,sy}=projectGeo(lon,lat,W,H,camera);
-          if(index===0) shore.moveTo(sx,sy);
-          else shore.lineTo(sx,sy);
-          top=Math.min(top,sy);
-          bottom=Math.max(bottom,sy);
-        });
-        shore.closePath();
+        const {path:shore,top,bottom,left,right}=lakeShore(lake);
+        const z=camera.zoom;
+        if(center.sx+left*z>W || center.sx+right*z<0 ||
+           center.sy+top*z>H || center.sy+bottom*z<0)continue;
         ctx.save();
+        ctx.translate(center.sx,center.sy);
+        ctx.scale(z,z);
         const water=ctx.createLinearGradient(0,top,0,bottom);
         water.addColorStop(0,"#66d4e3");
         water.addColorStop(.52,lake.color);
@@ -258,10 +278,10 @@ export function renderTurkeyTopicMap(
         ctx.fill(shore);
         ctx.clip(shore);
         ctx.lineJoin="round";
-        ctx.lineWidth=Math.min(6,(bottom-top)*.1);
+        ctx.lineWidth=Math.min(6/z,(bottom-top)*.1);
         ctx.strokeStyle="rgba(151,241,242,.48)";
         ctx.stroke(shore);
-        ctx.lineWidth=Math.min(1.8,(bottom-top)*.05);
+        ctx.lineWidth=Math.min(1.8/z,(bottom-top)*.05);
         ctx.strokeStyle="rgba(236,255,255,.9)";
         ctx.stroke(shore);
         ctx.restore();
