@@ -119,6 +119,12 @@ export function fitCamera(cam:CameraState, geo:TurkeyGeoData, width:number, heig
   return {...cam,zoom,panX:cam.panX-(left+right)*zoom/2,panY:cam.panY-(top+bottom)*zoom/2};
 }
 
+// Preserve the horizontal-first search order at every radius.
+const markerDirections = Array.from({length:24}, (_,k) => {
+  const angle=(Math.floor(k/2)/12+k%2)*Math.PI;
+  return {dx:Math.cos(angle),dy:Math.sin(angle)};
+});
+
 export function renderTurkeyTopicMap(
   ctx: CanvasRenderingContext2D,
   W: number,
@@ -493,13 +499,14 @@ export function renderTurkeyTopicMap(
     color: string;
   }[] = [];
 
+  const anchorSize=(point:ProjectedPoint)=>Math.max(11,Math.min(24,point.scale*12));
   const markers = orderedItems.map((it) => {
     const isSelected = selectedItem?.id === it.id;
     const itemColor = usePhysColor && it.physColor ? it.physColor : it.color;
     const anchor = projectGeo(it.lon,it.lat,W,H,camera);
-    return {it,isSelected,itemColor,anchor};
+    return {it,isSelected,itemColor,anchor,radius:anchorSize(anchor)+(isSelected?6:0)};
   });
-  const anchorSize=(point:ProjectedPoint)=>Math.max(11,Math.min(24,point.scale*12));
+
   const visible=markers.filter(({anchor:{sx,sy}})=>sx>=-24 && sy>=-24 && sx<=W+24 && sy<=H+24);
   const targets=showArcs && selectedItem && !blindQuizActive
     ? relatedCenters(topicSlug,selectedItem,opts.catalog??items,opts.leader) : [];
@@ -510,16 +517,21 @@ export function renderTurkeyTopicMap(
       const placed=[chosen];
       for(const node of visible.filter(i=>i!==chosen)){
         const {sx,sy}=node.anchor;
-        const radius=(m:typeof node)=>anchorSize(m.anchor)+(m.isSelected?6:0);
         const linked=targets.some(target=>target.itemId===node.it.id);
-        const free=(x:number,y:number)=>placed.every(m=>
-          Math.hypot(x-m.anchor.sx,y-m.anchor.sy)>=radius(m)+radius(node)+(linked && m.isSelected?15:3));
+        const pad=node.radius+2;
+        const free=(x:number,y:number)=>{
+          for(const other of placed){
+            const distance=node.radius+other.radius+(linked && other.isSelected?15:3);
+            const dx=x-other.anchor.sx;
+            if(Math.abs(dx)>=distance)continue;
+            const dy=y-other.anchor.sy;
+            if(dx*dx+dy*dy<distance*distance)return false;
+          }
+          return true;
+        };
         if(!free(sx,sy)){
-          // Try both horizontal neighbours first at every distance.
-          search: for(let r=2*radius(node)+4;r<=Math.max(W,H);r+=6)for(let k=0;k<24;k++){
-            const angle=(Math.floor(k/2)/12+k%2)*Math.PI;
-            const x=sx+r*Math.cos(angle),y=sy+r*Math.sin(angle);
-            const pad=radius(node)+2;
+          search: for(let r=2*node.radius+4;r<=Math.max(W,H);r+=6)for(const {dx,dy} of markerDirections){
+            const x=sx+r*dx,y=sy+r*dy;
             if(x<pad||y<pad||x>W-pad||y>H-pad||!free(x,y))continue;
             if(!linked){
               ctx.save();ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(x,y);
