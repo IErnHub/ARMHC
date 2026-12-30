@@ -8,3 +8,7 @@ https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 https://www.naturalearthdata.com/
 
 Eğitim amaçlı genelleştirilmiş rölyef. 0,02 derece aralıklı örnekler 20 metreye yuvarlandı. Düşey ölçek görsel amaçlı abartılmıştır. Haritadaki simgeler ve bölge sınırları şematiktir.
+
+Referans göl kıyıları · Natural Earth 1:10m Lakes + Reservoirs (kamu malı).
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/
+Van, Tuz, Beyşehir ve Atatürk Baraj Gölü için koordinatlar beş ondalık haneye yuvarlandı. Kıyılar genelleştirilmiştir ve mevsimsel su seviyesini göstermez.

@@ -120,6 +120,7 @@ export interface RegionGeo {
 }
 
 export interface LakeGeo {
+  labelPoint: [number, number];
   name: string;
   elev: number;
   color: string;

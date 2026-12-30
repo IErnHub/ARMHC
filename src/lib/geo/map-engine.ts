@@ -228,26 +228,42 @@ export function renderTurkeyTopicMap(
   // 4. Referans Göller & Akarsular
   if (showHydroContext) {
     if (topicSlug !== "goller") {
-      geo.lakes.forEach((lk) => {
-        const pts = lk.pts.map(([lon, lat]) => {
-          return projectGeo(lon, lat, W, H, camera);
+      for (const lake of geo.lakes) {
+        const center = projectGeo(...lake.labelPoint, W, H, camera);
+        // The largest reference lake spans less than 1.4 degrees.
+        const margin = 70 * center.scale + 40;
+        if (center.sx < -margin || center.sx > W+margin || center.sy < -margin || center.sy > H+margin) continue;
+        let top=Infinity, bottom=-Infinity;
+        const shore=new Path2D();
+        lake.pts.forEach(([lon,lat], index)=>{
+          const {sx,sy}=projectGeo(lon,lat,W,H,camera);
+          if(index===0) shore.moveTo(sx,sy);
+          else shore.lineTo(sx,sy);
+          top=Math.min(top,sy);
+          bottom=Math.max(bottom,sy);
         });
-        ctx.beginPath();
-        pts.forEach((p, idx) =>
-          idx === 0 ? ctx.moveTo(p.sx, p.sy) : ctx.lineTo(p.sx, p.sy)
-        );
-        ctx.closePath();
-        ctx.fillStyle = lk.color;
-        ctx.fill();
-        ctx.strokeStyle = "#bae6fd";
-        ctx.lineWidth = 1;
-        ctx.stroke();
+        shore.closePath();
+        ctx.save();
+        const water=ctx.createLinearGradient(0,top,0,bottom);
+        water.addColorStop(0,"#66d4e3");
+        water.addColorStop(.52,lake.color);
+        water.addColorStop(1,"#076ba0");
+        ctx.fillStyle=water;
+        ctx.fill(shore);
+        ctx.clip(shore);
+        ctx.lineJoin="round";
+        ctx.lineWidth=Math.min(6,(bottom-top)*.1);
+        ctx.strokeStyle="rgba(151,241,242,.48)";
+        ctx.stroke(shore);
+        ctx.lineWidth=Math.min(1.8,(bottom-top)*.05);
+        ctx.strokeStyle="rgba(236,255,255,.9)";
+        ctx.stroke(shore);
+        ctx.restore();
 
-        if (!blindQuizActive && camera.zoom >= 0.62) {
-          const c = pts[0];
-          hints.push({...c,label:lk.name,dam:false});
+        if (!blindQuizActive && camera.zoom >= .62) {
+          hints.push({...center,label:lake.name,dam:false});
         }
-      });
+      }
     }
 
     if (topicSlug !== "akarsular") {
@@ -750,19 +766,29 @@ export function renderTurkeyTopicMap(
 
   // Reference labels yield to study markers and their names.
   if(showLabels) for(const {sx,sy,label,dam} of hints){
-    ctx.font="700 9.5px system-ui, sans-serif";
+    ctx.font=dam?"700 9.5px system-ui, sans-serif":"italic 600 11px system-ui, sans-serif";
     const half=ctx.measureText(label).width/2+4;
-    for(const y of [sy+17,sy-8,sy+32,sy-23]){
+    for(const y of dam ? [sy+17,sy-8,sy+32,sy-23] : [sy+4,sy-13,sy+21,sy-30,sy+38]){
       const box={x1:sx-half,x2:sx+half,y1:y-11,y2:y+4};
       if(box.x1<0||box.x2>W||box.y1<0||box.y2>H)continue;
       if(placedBoxes.some(a=>box.x1<a.x2+2&&box.x2>a.x1-2&&box.y1<a.y2+2&&box.y2>a.y1-2))continue;
       if(hitNodes.some(n=>Math.hypot(Math.max(0,Math.abs(n.sx-sx)-half),Math.max(0,Math.abs(n.sy-y+4)-8))<n.hitR))continue;
       placedBoxes.push(box);
-      ctx.fillStyle="rgba(15,23,42,.85)";
-      ctx.fillRect(box.x1,box.y1,half*2,15);
-      ctx.fillStyle=dam?"#fde047":"#bae6fd";
+      ctx.save();
       ctx.textAlign="center";
+      if(dam){
+        ctx.fillStyle="rgba(15,23,42,.85)";
+        ctx.fillRect(box.x1,box.y1,half*2,15);
+        ctx.fillStyle="#fde047";
+      } else {
+        ctx.lineJoin="round";
+        ctx.lineWidth=3;
+        ctx.strokeStyle="rgba(248,253,255,.94)";
+        ctx.strokeText(label,sx,y);
+        ctx.fillStyle="#073d59";
+      }
       ctx.fillText(label,sx,y);
+      ctx.restore();
       break;
     }
   }

@@ -9,6 +9,7 @@ import {
 import { matchesItem, itemSymbol, waterOf } from "../src/lib/geo/catalog";
 import { modelKind } from "../src/lib/geo/models";
 import {
+  isPointInPolygon,
   resolveTarget,
   zoomAt,
   fitCamera,
@@ -229,4 +230,12 @@ test("İncele notları dolu, kümes ve bakır açıklamaları nedenleri içeriyo
   }
   const copper = getTopicData("madenler").items.find(i => i.id === "bakir_murgul")!;
   assert.match(copper.kpssNote!, /Murgul.*Hopa.*Samsun/);
+});
+
+test("Referans göllerin kıyıları kapalıdır ve etiketler su üzerinde başlar", () => {
+  for (const lake of TURKEY_GEO.lakes) {
+    assert.ok(lake.pts.length >= 40, lake.name);
+    assert.deepEqual(lake.pts[0], lake.pts.at(-1));
+    assert.ok(isPointInPolygon(...lake.labelPoint, lake.pts), lake.name);
+  }
 });
