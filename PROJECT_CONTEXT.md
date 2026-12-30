@@ -65,3 +65,5 @@ Dokuz konuda 445 kayıt var. Haritadan veya listeden seçim yapıldığında har
 Fiziki konumlar eğitim amaçlı yaklaşık noktalardır. Akarsuların çizgileri şematiktir. Geniş alanların sınırını veya işletmelerin kesin konumunu göstermezler. Karşılaştırma için [Harita Genel Müdürlüğü Türkiye Fiziki Haritası](https://www.harita.gov.tr/uploads/files/products/turkiye-fiziki-haritasi-1721.pdf) kullanılabilir.
 
 - [Madenlerde il etiketleri ve kaynaklar](docs/MADENLER.md) · İki haritada yedi madenin il eşleşmesi doğrulandı. Krom, bor, demir, Oltu taşı ve trona örnekleri Edge mobil görünümünde kontrol edildi.
+
+- 30.12.2026 · XP ve rozetler ortalanmış, kapatılabilir bildirimle gösterilir. Yanlış konum 4,2 saniye boyunca hedef şeridinde ve seçilen noktada işaretlenir. Test sonucu sunucunun verdiği XP ile birlikte seçeneklerin altında kalır. 17 test, üretim derlemesi, ESLint ve demo geçti. Edge üzerinde 360, 844 ve 1280 piksel genişlikler kontrol edildi.

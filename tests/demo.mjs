@@ -146,7 +146,11 @@ try {
   assert.equal((await user()).totalXp, 0);
   await button("Filtreler").tap();
   await choose();
-  await p.locator(".award-toast").waitFor();
+  const award = p.locator(".award-toast");
+  await award.waitFor();
+  assert.match(await award.innerText(), /XP/);
+  await p.getByRole("button", { name: "Bildirimi kapat" }).tap();
+  await award.waitFor({ state: "hidden" });
   assert.equal((await user()).totalXp, 50);
   await go("/");
   await button("Filtreler").tap();
@@ -197,8 +201,19 @@ try {
     }
   }, point);
   assert(wrong);
+  const initialMap = await canvas.boundingBox();
   await canvas.tap({ position: wrong });
   await p.getByText("Yanlış Konum").waitFor();
+  await p.locator('.atlas-target[data-wrong="true"]').waitFor();
+  assert.equal((await canvas.boundingBox()).y, initialMap.y);
+  await p.waitForFunction(() => {
+    const c = document.querySelector(".atlas-viewport canvas");
+    const pixels = c.getContext("2d").getImageData(0, 0, c.width, c.height).data;
+    for (let i = 0; i < pixels.length; i += 4) {
+      if (pixels[i] === 185 && pixels[i + 1] === 28 && pixels[i + 2] === 59) return true;
+    }
+    return false;
+  });
   assert.equal((await user()).totalXp, 50);
   await button("Filtreler").tap();
   await p.getByLabel("Haritada ara").fill("Ayçiçeği");

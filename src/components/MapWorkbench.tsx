@@ -1,5 +1,6 @@
 "use client";
 
+import { StudyNotice, type Feedback } from "./StudyNotice";
 import { terrainReady } from "@/lib/geo/terrain";
 import { mineralName, province, relatedCenters } from "@/lib/geo/centers";
 import { MapCatalog } from "./MapCatalog";
@@ -112,31 +113,30 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       active = false;
     };
   }, []);
-  const [toast, setToast] = useState<{
-    id: number;
-    title: string;
-    subtitle: string;
-    tone: "xp" | "badge" | "error";
-  } | null>(null);
+  const [toast, setToast] = useState<Feedback | null>(null);
+  const dismissToast = useCallback(()=>setToast(null),[]);
 
   // Quiz Mode State
   const [quizIdx, setQuizIdx] = useState(0);
   const [quizSelectedOpt, setQuizSelectedOpt] = useState<number | null>(null);
   const [quizFeedback, setQuizFeedback] = useState<{
     correct: boolean;
+    earnedXp: number;
     explanation: string;
   } | null>(null);
   const [quizCorrectTotal, setQuizCorrectTotal] = useState(0);
 
+  const [miss, setMiss] = useState<{itemId:string;name:string} | null>(null);
+  useEffect(() => {
+    if (!miss) return;
+    const timeout=window.setTimeout(()=>setMiss(null),4200);
+    return ()=>window.clearTimeout(timeout);
+  },[miss]);
+
   const showToast = useCallback(
-    (title: string, subtitle: string, tone: "xp" | "badge" | "error" = "xp") => {
-      const message = { title, subtitle, tone, id: performance.now() };
-      setToast(message);
-      window.setTimeout(() => {
-        setToast((cur) => (cur === message ? null : cur));
-      }, 3600);
-    },
-    []
+    (title:string, subtitle:string, tone:Feedback["tone"]="xp", gain?:number) => {
+      setToast({title,subtitle,tone,gain,id:performance.now()});
+    }, []
   );
 
   const triggerServerAction = useCallback(
@@ -156,26 +156,17 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
 
         if (res.accepted) saveSessionStats(res.updatedStats);
-        if (!res.accepted && res.isCorrect && actionType === "QUIZ_CORRECT") {
-          showToast("Doğru cevap", res.reason);
-        }
-
         const level = computeLevelProgress(res.totalXp);
         const advanced = level.level > computeLevelProgress(res.totalXp - res.earnedXp).level;
         if (advanced || res.newlyUnlockedBadges.length) {
           const awards = res.newlyUnlockedBadges.map(b => `${b.icon} Yeni rozet · ${b.name}`);
           if (advanced) awards.unshift(`Seviye ${level.level} · ${level.title}`);
-          showToast(
-            awards.join(" • "),
-            `+${res.earnedXp} XP • Toplam ${res.totalXp} XP`,
-            "badge"
-          );
-        } else if (res.earnedXp > 0) {
-          showToast(
-            `+${res.earnedXp} XP Kazanıldı`,
-            `${res.reason} • Toplam ${res.totalXp} XP`,
-            "xp"
-          );
+          showToast(awards.join(" · "), `Toplam ${res.totalXp} XP`, "badge", res.earnedXp);
+        } else if (res.earnedXp > 0 && actionType!=="QUIZ_CORRECT") {
+          const title=actionType==="BLIND_MAP_CORRECT" ? "Doğru konum" :
+            "Yeni keşif";
+          const name=topic.items.find(item=>item.id===opts?.itemId)?.name;
+          showToast(title, [name,`Toplam ${res.totalXp} XP`].filter(Boolean).join(" · "), "xp",res.earnedXp);
         }
 
         return res;
@@ -184,7 +175,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         return null;
       }
     },
-    [stats, topic.slug, showToast]
+    [stats, topic.slug, topic.items, showToast]
   );
 
   const filteredItems=useMemo(()=>{
@@ -243,6 +234,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const round = useRef("");
   const requestNumber = useRef(0);
   const pickNextBlindTarget = useCallback(async () => {
+    setMiss(null);
     const request = ++requestNumber.current;
     setBlindTarget(null);
     const pool = filteredItems;
@@ -272,6 +264,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const toggleBlindQuiz = () => {
     const next = !blindQuizActive;
     setSelectedItem(null);
+    setMiss(null);
     setBlindQuizActive(next);
     if (next) {
       cameraRef.current={...DEFAULT_CAMERA};
@@ -345,6 +338,29 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             activeRegionFilter,
             isDark,
           });
+          const wrong=blindQuizActive && miss && hitNodesRef.current.find(n=>n.item.id===miss.itemId);
+          if(wrong){
+            ctx.save();
+            ctx.translate(wrong.sx,wrong.sy);
+            ctx.beginPath();
+            ctx.arc(0,0,23,0,Math.PI*2);
+            ctx.strokeStyle="#991b35";ctx.lineWidth=4;ctx.stroke();
+            ctx.setLineDash([5,4]);
+            ctx.strokeStyle="white";ctx.lineWidth=2;ctx.stroke();
+            ctx.setLineDash([]);
+            ctx.beginPath();
+            ctx.arc(0,0,12,0,Math.PI*2);
+            ctx.fillStyle="#b91c3b";
+            ctx.fill();
+            ctx.strokeStyle="white";
+            ctx.lineWidth=2.5;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.moveTo(-4,-4);ctx.lineTo(4,4);
+            ctx.moveTo(4,-4);ctx.lineTo(-4,4);
+            ctx.stroke();
+            ctx.restore();
+          }
         }
       }
     };
@@ -366,6 +382,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     filteredItems,
     selectedItem,
     leader,
+    miss,
     showRegions,
     usePhysColor,
     showHydroContext,
@@ -471,11 +488,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         });
         pickNextBlindTarget();
       } else {
-        showToast(
-          "Yanlış Konum",
-          `Seçtiğin yer: ${closest.item.name}. Hedef: ${blindTarget.name}`,
-          "error"
-        );
+        setMiss({itemId:closest.item.id,name:closest.item.name});
       }
     } else {
       selectItem(closest.item, false);
@@ -516,6 +529,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     }
     setQuizFeedback({
       correct,
+      earnedXp: res.earnedXp,
       explanation: currentQuestion.explanation,
     });
   };
@@ -529,13 +543,14 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const changeFilters=(next:typeof criteria)=>{
     if(next.query!==criteria.query) setMeasure({id:"",metric:""});
     setSelectedItem(null);
+    setMiss(null);
     setCriteria(next);
     if(next.region!==criteria.region || (next.query==="" && next.category==="ALL" && next.water==="ALL"))setCameraPreset(next.region);
     if(blindQuizActive && (!blindTarget || !matchesItem(blindTarget,next.query,next.category,next.region,next.water))){
       requestNumber.current++;
       setBlindTarget(null);
       setBlindQuizActive(false);
-      showToast("Hedef filtre dışında","Yeni seçimle Dilsiz modunu tekrar açabilirsin.");
+      showToast("Hedef filtre dışında","Yeni seçimle Dilsiz modunu tekrar açabilirsin.", "info");
     }
   };
   const panel=<MapCatalog topic={topic} items={filteredItems} selected={selectedItem?.id} blind={blindQuizActive} regions={TURKEY_REGIONS}
@@ -615,6 +630,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             const blind = label === "Dilsiz";
             return <button key={label} aria-pressed={mode === viewMode && blind === blindQuizActive}
               onClick={() => {
+                setToast(null);
                 setViewMode(mode);
                 if (blind !== blindQuizActive) toggleBlindQuiz();
               }}>{label}</button>
@@ -622,22 +638,9 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         </div>
       </section>
 
-      {/* Instant Gamification Toast */}
-      {toast && (
-        <div
-          key={toast.id} role="status"
-          className={`${toast.tone === "badge" ? "award-toast" : ""} max-w-[calc(100vw-2rem)] atlas-notice pointer-events-none wrap-anywhere fixed bottom-4 right-4 z-50 rounded-xl border px-4 py-3 shadow-xl backdrop-blur ${
-            toast.tone === "badge"
-              ? "border-amber-400 bg-amber-950/95 text-amber-100"
-              : toast.tone === "error"
-              ? "border-rose-500 bg-rose-950/95 text-rose-100"
-              : "border-emerald-500 bg-emerald-950/95 text-emerald-100"
-          }`}
-        >
-          <div className="text-xs font-extrabold">{toast.title}</div>
-          <div className="text-[11px] opacity-90">{toast.subtitle}</div>
-        </div>
-      )}
+      <div role="status" aria-live="polite" aria-atomic="true">
+        {toast && <StudyNotice key={toast.id} message={toast} dismiss={dismissToast} />}
+      </div>
 
       {/* VIEW 1: MAP WORKSPACE */}
       {viewMode === "map" && (
@@ -666,11 +669,14 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             </div>
             {/* Blind Quiz Banner */}
             {blindQuizActive && blindTarget && (
-              <div className="atlas-target flex items-center justify-between gap-2 bg-amber-600 px-3 py-2 text-xs font-bold text-white">
-                <span>
-                  🎯 DİLSİZ HARİTA HEDEFİ: <strong>{blindTarget.name}</strong>{" "}
-                  ({blindTarget.locationText}) nerede? Haritada tıkla!
-                </span>
+              <div className="atlas-target" data-wrong={!!miss}>
+                <div className="min-w-0">
+                  <div className="target-title">{miss ? <><span aria-hidden="true">✕ </span><span>Yanlış Konum</span></> : "DİLSİZ HARİTA HEDEFİ"}</div>
+                  <strong>{blindTarget.name}</strong> · {blindTarget.locationText}
+                  <div role="status" aria-atomic="true" className="target-response">
+                    {miss ? <span title={miss.name}>Yanlış seçim · {miss.name}</span> : "Haritada yerini seç."}
+                  </div>
+                </div>
                 <button
                   type="button"
                   onClick={pickNextBlindTarget}
@@ -831,7 +837,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                   onClick={() => handleAnswerQuiz(idx)}
                   className={`w-full rounded-xl border px-4 py-3 text-left text-sm transition ${btnClass}`}
                 >
-                  {opt}
+                  {quizFeedback && (isAnswer ? "✓ " : idx===quizSelectedOpt ? "✕ " : "")}{opt}
                 </button>
               );
             })}
@@ -839,14 +845,16 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
 
           {quizFeedback && (
             <div
-              className={`mt-4 rounded-xl border p-4 text-xs leading-relaxed ${
+              role="status"
+              className={`mt-4 rounded-xl border p-4 text-sm leading-relaxed ${
                 quizFeedback.correct
                   ? "border-emerald-500/50 bg-emerald-500/10 text-emerald-900 dark:text-emerald-100"
                   : "border-rose-500/50 bg-rose-500/10 text-rose-900 dark:text-rose-100"
               }`}
             >
               <div className="mb-1 font-extrabold">
-                {quizFeedback.correct ? "✅ Doğru! +15 XP" : "❌ Yanlış Cevap"}
+                {quizFeedback.correct ? "Doğru cevap" : "Yanlış cevap"}
+                {quizFeedback.earnedXp > 0 && ` · +${quizFeedback.earnedXp} XP`}
               </div>
               <p>{quizFeedback.explanation}</p>
               <div className="mt-3 flex flex-wrap gap-2">
