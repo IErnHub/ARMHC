@@ -22,7 +22,7 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Kastamonu Küre'de çıkarılan bakır cevheri, Kastamonu'da değil SAMSUN'daki Karadeniz Bakır İşletmelerinde (İzabe Tesisi) işlenir! Bunun temel nedeni Samsun'un LİMAN ve ULAŞIM (hinterlant) avantajıdır.",
+      "kpssNote": "Küre’de (Kastamonu) çıkarılan bakır cevheri zenginleştirilir. Elde edilen konsantre Samsun’daki izabe tesisine taşınır. Liman, farklı ocaklardan gelen ham maddenin bir merkezde işlenmesini kolaylaştırır.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -38,6 +38,10 @@
         }
       ],
       "links": [
+        {
+          "title": "İşletme ve üretim aşamaları",
+          "url": "https://www.etibakir.com.tr/kure-isletmesi"
+        },
         {
           "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
           "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
@@ -64,7 +68,7 @@
     },
     {
       "id": "bakir_murgul",
-      "name": "Murgul Bakır Yatağı & İzabesi (Artvin)",
+      "name": "Murgul Bakır Yatağı (Artvin)",
       "icon": "⛏️",
       "category": "Bakır",
       "badge": "Metalik Madenler",
@@ -79,11 +83,11 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "Doğu Karadeniz Türkiye bakır rezervinin en zengin olduğu bölümdür! Artvin Murgul'da çıkarılan bakır yine Murgul'daki izabe tesisinde (hammadde yakınlığı) işlenir.",
+      "kpssNote": "Murgul’da bakır cevheri çıkarılır ve zenginleştirilir. Konsantre boru hattıyla Hopa’ya gider, burada süzülüp kurutulur ve Samsun’daki izabe tesisine gönderilir. Çıkarım, zenginleştirme ve metal elde etme üç ayrı aşamadır.",
       "details": [
         {
           "label": "İzabe / İşleme",
-          "value": "Murgul Bakır İşletmesi (Hammadde Yakını)"
+          "value": "Murgul’da zenginleştirme → Hopa’da kurutma → Samsun’da izabe"
         },
         {
           "label": "Kullanım Alanı",
@@ -95,6 +99,10 @@
         }
       ],
       "links": [
+        {
+          "title": "İşletme ve üretim aşamaları",
+          "url": "https://www.etibakir.com.tr/murgul-isletmesi"
+        },
         {
           "title": "Bakır · Enerji ve Tabii Kaynaklar Bakanlığı",
           "url": "https://www.enerji.gov.tr/bilgimerkezi-tabiikaynaklar-bakir"
@@ -114,9 +122,9 @@
       "secondaryCities": null,
       "hatchZones": null,
       "secondaryPoint": {
-        "name": "Murgul Bakır İşletmesi (Hammadde Yakını)",
-        "lat": 41.27,
-        "lon": 41.56
+        "name": "Samsun Bakır İzabe Tesisi",
+        "lon": 36.33,
+        "lat": 41.29
       }
     },
     {
@@ -189,7 +197,7 @@
         "Bakır"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Ergani ve Maden çevresi bakır madenciliğiyle tanınır. Bir haritada bakır yatağı simgesi görmek, aynı yerde cevherden metal elde edilen bir izabe tesisi bulunduğu anlamına gelmez.",
       "details": [
         {
           "label": "Konum",
@@ -283,7 +291,7 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de demir rezervinin EN FAZLA olduğu yer Doğu Anadolu'dur (Yukarı Fırat). Sivas Divriği'de çıkarılan demir cevheri demiryolu ile taşkömürü (enerji kaynağı) bulunan KARABÜK (KARDEMİR), ZONGULDAK EREĞLİ (ERDEMİR) ve liman kenti İSKENDERUN (İSDEMİR) demir-çelik fabrikalarına taşınır!",
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -340,7 +348,7 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "Sivas Divriği ile birlikte Türkiye'nin en büyük demir yatağıdır! Malatya Hekimhan ve Hasançelebi'den çıkarılan demir cevheri ağırlıklı olarak demiryoluyla Türkiye'nin en büyük demir-çelik fabrikası olan İSKENDERUN (İSDEMİR)'e gönderilir.",
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -446,7 +454,7 @@
         "Demir"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "Konum",
@@ -540,7 +548,7 @@
         "Demir"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "Konum",
@@ -583,7 +591,7 @@
         "Demir"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "Konum",
@@ -787,7 +795,7 @@
         "Krom"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Krom, paslanmaz çelik üretiminde kullanılır. Guleman ve Fethiye çevresi maden yatağı örnekleridir. Antalya’daki ferrokrom tesisi ise cevherin işlendiği bir merkezdir.",
       "details": [
         {
           "label": "Konum",
@@ -830,7 +838,7 @@
         "Krom"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Krom, paslanmaz çelik üretiminde kullanılır. Guleman ve Fethiye çevresi maden yatağı örnekleridir. Antalya’daki ferrokrom tesisi ise cevherin işlendiği bir merkezdir.",
       "details": [
         {
           "label": "Konum",
@@ -871,7 +879,7 @@
         "Metal Dışı (Endüstriyel)"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM DÜNYA REKORU SORUSU: Türkiye dünya BOR rezervlerinin yaklaşık %73'üne sahip olarak DÜNYA 1.'SİDİR! Eskişehir Kırka (Tinkal), Balıkesir Bigadiç-Susurluk, Kütahya Emet (Kolemanit) ve Bursa Mustafakemalpaşa-Kestelek olmak üzere tamamı Güney Marmara - İç Batı Anadolu çevresindedir.",
+      "kpssNote": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -887,6 +895,10 @@
         }
       ],
       "links": [
+        {
+          "title": "İşletme ve üretim aşamaları",
+          "url": "https://www.etimaden.gov.tr/bandirma"
+        },
         {
           "title": "Bor · Eti Maden",
           "url": "https://www.etimaden.gov.tr/turkiyede-bor"
@@ -930,7 +942,7 @@
         "Bor"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM İŞLEME TESİSİ SORUSU: İç kesimlerde çıkarılan bor mineralleri, liman ve ulaşım kolaylığı nedeniyle Balıkesir BANDIRMA'daki Bor ve Asit Fabrikalarında işlenerek ihraç edilir!",
+      "kpssNote": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -981,7 +993,7 @@
         "Bor"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir.",
       "details": [
         {
           "label": "Konum",
@@ -1022,7 +1034,7 @@
         "Metal Dışı (Endüstriyel)"
       ],
       "exceptionNote": null,
-      "kpssNote": "Kütahya Emet ve Hisarcık, dünyanın en zengin kolemanit (bor) yataklarına sahiptir.",
+      "kpssNote": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -1075,7 +1087,7 @@
         "Metalik Madenler"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Alüminyumun hammaddesi BOKSİT'tir! En büyük yataklarımız Konya (Seydişehir) ve Antalya (Akseki)'dedir. Türkiye'nin TEK entegre alüminyum fabrikası KONYA SEYDİŞEHİR'dedir (Yüksek elektrik ihtiyacını Manavgat üzerindeki Oymapınar HES'ten karşılar!).",
+      "kpssNote": "Boksit alüminyumun ham maddesidir. Cevherden önce alümina, ardından elektrik kullanılarak alüminyum elde edilir. Seydişehir örneğinde hem boksit yataklarına yakınlık hem de elektrik temini önemlidir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -1177,7 +1189,7 @@
         "Boksit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Boksit alüminyumun ham maddesidir. Cevherden önce alümina, ardından elektrik kullanılarak alüminyum elde edilir. Seydişehir örneğinde hem boksit yataklarına yakınlık hem de elektrik temini önemlidir.",
       "details": [
         {
           "label": "Konum",
@@ -1215,7 +1227,7 @@
         "Boksit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Boksit alüminyumun ham maddesidir. Cevherden önce alümina, ardından elektrik kullanılarak alüminyum elde edilir. Seydişehir örneğinde hem boksit yataklarına yakınlık hem de elektrik temini önemlidir.",
       "details": [
         {
           "label": "Konum",
@@ -1300,7 +1312,7 @@
         "Kurşun-Çinko"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kurşun ve çinko aynı cevher yatağında birlikte bulunabilir. Zenginleştirme sırasında farklı konsantreler ayrılır. Bu nedenle iki metal aynı çıkarım merkezinde gösterilebilir.",
       "details": [
         {
           "label": "Konum",
@@ -1385,7 +1397,7 @@
         "Barit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Baritin yoğunluğu yüksektir. Sondaj sıvısının ağırlığını artırarak kuyudaki basıncın denetlenmesine yardımcı olur. Bu yüzden petrol aranan yerle barit çıkarılan yer farklı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1423,7 +1435,7 @@
         "Barit"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Baritin yoğunluğu yüksektir. Sondaj sıvısının ağırlığını artırarak kuyudaki basıncın denetlenmesine yardımcı olur. Bu yüzden petrol aranan yerle barit çıkarılan yer farklı olabilir.",
       "details": [
         {
           "label": "Konum",
@@ -1606,7 +1618,7 @@
         "Kükürt"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kükürt, sülfürik asit ve gübre üretiminde kullanılır. Yatak haritası jeolojik varlığı gösterir. Güncel üretim miktarını öğrenmek için ilgili yılın işletme verisi gerekir.",
       "details": [
         {
           "label": "Konum",
@@ -1691,7 +1703,7 @@
         "Cıva"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Cıva yatağı bir jeolojik oluşumdur. Sağlık ve çevre riskleri nedeniyle kullanımı kısıtlanan bu metalde tarihî maden sahası ile günümüzde çalışan ocağı ayırmak gerekir.",
       "details": [
         {
           "label": "Konum",
@@ -1729,7 +1741,7 @@
         "Cıva"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Cıva yatağı bir jeolojik oluşumdur. Sağlık ve çevre riskleri nedeniyle kullanımı kısıtlanan bu metalde tarihî maden sahası ile günümüzde çalışan ocağı ayırmak gerekir.",
       "details": [
         {
           "label": "Konum",
@@ -1818,7 +1830,7 @@
         "Mermer"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Mermer kalkerin sıcaklık ve basınç altında yeniden kristalleşmesiyle oluşur. Marmara Adası’nda çıkartılan ağır blokların deniz yoluyla taşınabilmesi maliyet açısından avantaj sağlar.",
       "details": [
         {
           "label": "Konum",
@@ -1903,7 +1915,7 @@
         "Tuz"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Çamaltı’nda deniz suyu sığ havuzlara alınır. Yazın sıcak ve kurak hava buharlaşmayı hızlandırır, geride tuz kristalleri kalır. Çankırı’daki kaya tuzu ise yer altındaki eski tuz tabakalarından çıkarılır.",
       "details": [
         {
           "label": "Konum",
@@ -1988,7 +2000,7 @@
         "Zımpara Taşı"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Zımpara taşının sert mineralleri yüzeyleri aşındırır. Bu nedenle kullanım alanını soran bir soruda taşlama, aşındırma ve parlatma işlemlerini düşün.",
       "details": [
         {
           "label": "Konum",
@@ -2026,7 +2038,7 @@
         "Zımpara Taşı"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Zımpara taşının sert mineralleri yüzeyleri aşındırır. Bu nedenle kullanım alanını soran bir soruda taşlama, aşındırma ve parlatma işlemlerini düşün.",
       "details": [
         {
           "label": "Konum",
@@ -2209,7 +2221,7 @@
         "Trona"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Trona, cam ve deterjan sanayisinde kullanılan soda külünün doğal ham maddesidir. Ankara’da Beypazarı ve Kahramankazan bu nedenle aynı madenle ilişkilendirilir.",
       "details": [
         {
           "label": "Konum",
@@ -2294,7 +2306,7 @@
         "Feldspat"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Seramik üretiminde feldspat, karışımın daha düşük sıcaklıkta erimesine yardımcı olur. Çine ve Milas çevresindeki yataklarla seramik fabrikaları farklı illerde bulunabilir.",
       "details": [
         {
           "label": "Konum",
@@ -2332,7 +2344,7 @@
         "Kuvars kumu"
       ],
       "exceptionNote": null,
-      "kpssNote": null,
+      "kpssNote": "Kuvars kumu cam üretiminde silis sağlar. Feldspat da cam ve seramikte kullanılır, ancak karışımın erimesini kolaylaştırmasıyla öne çıkar.",
       "details": [
         {
           "label": "Konum",
@@ -2551,7 +2563,7 @@
   "quizzes": [
     {
       "id": "madenler-q-1",
-      "question": "1. Kastamonu'nun Küre ilçesinde çıkarılan bakır cevherinin Kastamonu'da işlenmeyip Samsun'daki Karadeniz Bakır İşletmelerinde (İzabe Tesisi) işlenmesinin temel nedeni aşağıdakilerden hangisidir?",
+      "question": "1. Küre’de zenginleştirilen bakır cevherinin izabe için Samsun’a taşınmasında hangi etken öne çıkar?",
       "options": [
         "A) Samsun'da taşkömürü yataklarının bulunması",
         "B) Samsun'un gelişmiş liman ve ulaşım (hinterlant) olanaklarına sahip olması",
@@ -2561,7 +2573,7 @@
       ],
       "answer": 1,
       "itemId": "bakir_kure",
-      "explanation": "Kastamonu Küre'de çıkarılan bakır, liman ve demiryolu/karayolu ulaşım avantajı (hinterlandı) nedeniyle Samsun'daki bakır izabe tesisinde işlenir."
+      "explanation": "Küre’de (Kastamonu) çıkarılan bakır cevheri zenginleştirilir. Elde edilen konsantre Samsun’daki izabe tesisine taşınır. Liman, farklı ocaklardan gelen ham maddenin bir merkezde işlenmesini kolaylaştırır."
     },
     {
       "id": "madenler-q-2",
@@ -2575,7 +2587,7 @@
       ],
       "answer": 0,
       "itemId": "demir_divrigi",
-      "explanation": "Karabük ve Ereğli'de demir madeni çıkarılmamasına rağmen demir-çelik fabrikalarının kurulma nedeni ZONGULDAK TAŞKÖMÜRÜ (ENERJİ KAYNAĞI) YAKINLIĞIDIR!"
+      "explanation": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir."
     },
     {
       "id": "madenler-q-3",
@@ -2603,7 +2615,7 @@
       ],
       "answer": 2,
       "itemId": "bor_kirka",
-      "explanation": "BEBEK (Balıkesir, Eskişehir, Bursa, Kütahya) şifresiyle kodlanan Bor minerallerinde Türkiye dünya rezerv 1.'sidir ve ihracat için Bandırma'daki tesislerde işlenir."
+      "explanation": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir."
     },
     {
       "id": "madenler-q-5",
@@ -2617,7 +2629,7 @@
       ],
       "answer": 1,
       "itemId": "boksit_seydisehir",
-      "explanation": "Alüminyumun hammaddesi BOKSİT'tir. En büyük yataklarımız Konya (Seydişehir) ve Antalya (Akseki)'dedir; Türkiye'nin tek entegre alüminyum tesisi Konya Seydişehir'dedir."
+      "explanation": "Boksit alüminyumun ham maddesidir. Cevherden önce alümina, ardından elektrik kullanılarak alüminyum elde edilir. Seydişehir örneğinde hem boksit yataklarına yakınlık hem de elektrik temini önemlidir."
     },
     {
       "id": "madenler-q-6",
@@ -2715,7 +2727,7 @@
       ],
       "answer": 1,
       "itemId": "tuz_tuzgolu_camalti_2",
-      "explanation": "Tuz Gölü göl tuzu, Çankırı/Kars/Iğdır kaya tuzu, İzmir Çiğli'deki Çamaltı Tuzlası ise Türkiye'nin en büyük DENİZ TUZU üretim merkezidir."
+      "explanation": "Çamaltı Tuzlası İzmir’in Çiğli ilçesindedir. Çamaltı’nda deniz suyu sığ havuzlara alınır. Yazın sıcak ve kurak hava buharlaşmayı hızlandırır, geride tuz kristalleri kalır. Çankırı’daki kaya tuzu ise yer altındaki eski tuz tabakalarından çıkarılır."
     }
   ]
 }

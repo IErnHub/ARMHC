@@ -4362,7 +4362,7 @@
         "Bor"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM DÜNYA REKORU SORUSU: Türkiye dünya BOR rezervlerinin yaklaşık %73'üne sahip olarak DÜNYA 1.'SİDİR! Eskişehir Kırka (Tinkal), Balıkesir Bigadiç-Susurluk, Kütahya Emet (Kolemanit) ve Bursa Mustafakemalpaşa-Kestelek olmak üzere tamamı Güney Marmara - İç Batı Anadolu çevresindedir.",
+      "kpssNote": "Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -4509,7 +4509,7 @@
         "Demir"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Türkiye'de demir rezervinin EN FAZLA olduğu yer Doğu Anadolu'dur (Yukarı Fırat). Sivas Divriği'de çıkarılan demir cevheri demiryolu ile taşkömürü (enerji kaynağı) bulunan KARABÜK (KARDEMİR), ZONGULDAK EREĞLİ (ERDEMİR) ve liman kenti İSKENDERUN (İSDEMİR) demir-çelik fabrikalarına taşınır!",
+      "kpssNote": "Divriği ve Hekimhan demir cevheriyle, Karabük ve Ereğli demir-çelik üretimiyle tanınır. Karabük’ün kuruluşunda Zonguldak’ın taşkömürüne erişim, kıyıdaki Ereğli ve İskenderun’da ise liman yoluyla ham madde taşınabilmesi önemlidir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -4562,7 +4562,7 @@
         "Bakır"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Kastamonu Küre'de çıkarılan bakır cevheri, Kastamonu'da değil SAMSUN'daki Karadeniz Bakır İşletmelerinde (İzabe Tesisi) işlenir! Bunun temel nedeni Samsun'un LİMAN ve ULAŞIM (hinterlant) avantajıdır.",
+      "kpssNote": "Küre’de (Kastamonu) çıkarılan bakır cevheri zenginleştirilir. Elde edilen konsantre Samsun’daki izabe tesisine taşınır. Liman, farklı ocaklardan gelen ham maddenin bir merkezde işlenmesini kolaylaştırır.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -4668,7 +4668,7 @@
         "Boksit"
       ],
       "exceptionNote": null,
-      "kpssNote": "ÖSYM BANKO SORUSU: Alüminyumun hammaddesi BOKSİT'tir! En büyük yataklarımız Konya (Seydişehir) ve Antalya (Akseki)'dedir. Türkiye'nin TEK entegre alüminyum fabrikası KONYA SEYDİŞEHİR'dedir (Yüksek elektrik ihtiyacını Manavgat üzerindeki Oymapınar HES'ten karşılar!).",
+      "kpssNote": "Boksit alüminyumun ham maddesidir. Cevherden önce alümina, ardından elektrik kullanılarak alüminyum elde edilir. Seydişehir örneğinde hem boksit yataklarına yakınlık hem de elektrik temini önemlidir.",
       "details": [
         {
           "label": "İzabe / İşleme",
@@ -5159,7 +5159,7 @@
       ],
       "answer": 2,
       "itemId": "bor_maden",
-      "explanation": "Bor mineralleri (B-E-B-ek: Balıkesir, Eskişehir, Bursa, Kütahya) Türkiye'nin dünya rezerv lideri olduğu en stratejik madendir."
+      "explanation": "Bor mineralleri. Kırka, Emet, Bigadiç ve Kestelek bor yataklarıyla tanınır. Bandırma’da bor ürünleri işlenir ve limandan sevk edilir. Balıkesir’de Bigadiç ile Bandırma aynı ilde farklı işlevler üstlenir."
     },
     {
       "id": "ekonomi-q-12",
