@@ -208,9 +208,12 @@ try {
   assert.equal((await canvas.boundingBox()).y, initialMap.y);
   await p.waitForFunction(() => {
     const c = document.querySelector(".atlas-viewport canvas");
-    const pixels = c.getContext("2d").getImageData(0, 0, c.width, c.height).data;
+    const pixels = c
+      .getContext("2d")
+      .getImageData(0, 0, c.width, c.height).data;
     for (let i = 0; i < pixels.length; i += 4) {
-      if (pixels[i] === 185 && pixels[i + 1] === 28 && pixels[i + 2] === 59) return true;
+      if (pixels[i] === 185 && pixels[i + 1] === 28 && pixels[i + 2] === 59)
+        return true;
     }
     return false;
   });
@@ -260,6 +263,44 @@ try {
   await button("Dilsiz").tap();
   await production.waitFor({ state: "hidden" });
   console.log("mobile production metrics ok");
+  await go("/harita/akarsular");
+  await button("Filtreler").tap();
+  await p.getByLabel("Haritada ara").fill("Kızılırmak");
+  await p.locator(".catalog-list button:visible").first().tap();
+  const background = p.locator('.atlas-viewport canvas[aria-hidden="true"]');
+  await background.waitFor();
+  await p.evaluate(() => {
+    for (const c of document.querySelectorAll(".atlas-viewport canvas")) {
+      const ctx = c.getContext("2d");
+      const clear = ctx.clearRect.bind(ctx);
+      c.dataset.frames = "0";
+      ctx.clearRect = (...args) => {
+        c.dataset.frames = String(Number(c.dataset.frames) + 1);
+        clear(...args);
+      };
+    }
+  });
+  const draws = () => background.evaluate((c) => Number(c.dataset.frames));
+  await button("Yakınlaştır").tap();
+  await p.waitForFunction(() => {
+    const [base, top] = document.querySelectorAll(".atlas-viewport canvas");
+    return +base.dataset.frames > 0 && +top.dataset.frames >= 5;
+  });
+  const start = await draws();
+  const frame = await p
+    .locator(".atlas-viewport canvas[aria-label]")
+    .evaluate((c) => +c.dataset.frames);
+  await p.waitForFunction(
+    (n) =>
+      +document.querySelector(".atlas-viewport canvas[aria-label]").dataset
+        .frames >=
+      n + 5,
+    frame,
+  );
+  assert.equal(await draws(), start);
+  await button("Dilsiz").tap();
+  await background.waitFor({ state: "detached" });
+  console.log("river background reuse ok");
   await role("ADMIN");
   await go("/yonetici");
   await button("Sil").first().click();

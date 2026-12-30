@@ -43,7 +43,15 @@ export interface HitNode {
   hitR: number;
 }
 
+type MapHint = {sx:number; sy:number; label:string; dam:boolean};
+export interface BaseLayer {
+  context: CanvasRenderingContext2D;
+  labels: MapHint[];
+  dirty: boolean;
+}
+
 export interface MapRenderOptions {
+  baseLayer?: BaseLayer;
   catalog?: GeoItem[];
   leader?: NonNullable<GeoItem["leaders"]>[number];
   topicSlug: GeoTopicSlug;
@@ -152,34 +160,14 @@ const markerDirections = Array.from({length:24}, (_,k) => {
   return {dx:Math.cos(angle),dy:Math.sin(angle)};
 });
 
-export function renderTurkeyTopicMap(
-  ctx: CanvasRenderingContext2D,
-  W: number,
-  H: number,
-  geo: TurkeyGeoData,
-  opts: MapRenderOptions
-): HitNode[] {
-  const {
-    topicSlug,
-    items,
-    selectedItem,
-    camera: inputCamera,
-    animTick,
-    showRegions,
-    usePhysColor,
-    showHydroContext,
-    showHatching,
-    showArcs,
-    showLabels,
-    blindQuizActive,
-    activeRegionFilter,
-    isDark,
-  } = opts;
-
-  const hints:{sx:number;sy:number;label:string;dam:boolean}[]=[];
-  const camera = fitCamera(inputCamera, geo, W, H);
-  ctx.clearRect(0, 0, W, H);
-
+// Reference labels still participate in foreground collision detection.
+function drawBase(
+  ctx:CanvasRenderingContext2D, W:number, H:number, geo:TurkeyGeoData,
+  camera:CameraState, opts:MapRenderOptions
+):MapHint[]{
+  const {topicSlug, selectedItem, showRegions, usePhysColor, showHydroContext,
+    blindQuizActive, activeRegionFilter, isDark}=opts;
+  const hints:MapHint[]=[];
   // 1. Coordinate Grid
   ctx.strokeStyle = isDark
     ? "rgba(56, 189, 248, 0.08)"
@@ -325,6 +313,48 @@ export function renderTurkeyTopicMap(
         : "rgba(15, 23, 42, 0.85)";
       ctx.fillText(reg.shortName, p.sx, p.sy + 3);
     });
+  }
+
+  return hints;
+}
+
+export function renderTurkeyTopicMap(
+  ctx: CanvasRenderingContext2D,
+  W: number,
+  H: number,
+  geo: TurkeyGeoData,
+  opts: MapRenderOptions
+): HitNode[] {
+  const {
+    topicSlug,
+    items,
+    selectedItem,
+    camera: inputCamera,
+    animTick,
+    usePhysColor,
+    showHatching,
+    showArcs,
+    showLabels,
+    blindQuizActive,
+    isDark,
+  } = opts;
+
+  const hints:MapHint[]=[];
+  const camera = fitCamera(inputCamera, geo, W, H);
+  ctx.clearRect(0, 0, W, H);
+
+  const layer=opts.baseLayer;
+  if (!layer || layer.dirty) {
+    const surface=layer?.context ?? ctx;
+    if(layer) surface.clearRect(0,0,W,H);
+    const labels=drawBase(surface,W,H,geo,camera,opts);
+    if(layer){
+      layer.labels=labels;
+      layer.dirty=false;
+    }
+    hints.push(...labels);
+  } else {
+    hints.push(...layer.labels);
   }
 
   // 6. Ekonomi Tarama Yöntemi (Yoğun Üretim Kuşakları)

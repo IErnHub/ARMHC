@@ -67,3 +67,5 @@ Fiziki konumlar eğitim amaçlı yaklaşık noktalardır. Akarsuların çizgiler
 - [Madenlerde il etiketleri ve kaynaklar](docs/MADENLER.md) · İki haritada yedi madenin il eşleşmesi doğrulandı. Krom, bor, demir, Oltu taşı ve trona örnekleri Edge mobil görünümünde kontrol edildi.
 
 - 30.12.2026 · XP ve rozetler ortalanmış, kapatılabilir bildirimle gösterilir. Yanlış konum 4,2 saniye boyunca hedef şeridinde ve seçilen noktada işaretlenir. Test sonucu sunucunun verdiği XP ile birlikte seçeneklerin altında kalır. 17 test, üretim derlemesi, ESLint ve demo geçti. Edge üzerinde 360, 844 ve 1280 piksel genişlikler kontrol edildi.
+
+- Harita performansı · Simge yerleşimi uzaklık karelerini kullanır. Göl kıyıları Path2D olarak önbellekte tutulur. Seçili akarsuda ikinci tuval yalnız kamera, boyut, ekran yoğunluğu, arazi yüklenmesi veya katman ayarı değişince tabanı yeniler. 18 test, derleme, ESLint ve arka plan yenileme kontrolü içeren yerel demo geçti. Edge simülasyonu ve 311efa2 karşılaştırmasında 480 görünümde simge konumları eşleşti. Fiziksel telefonda FPS ölçülmedi.

@@ -22,6 +22,7 @@ import {
   regionCamera, zoomAt, resolveTarget,
   type CameraState,
   type HitNode,
+  type BaseLayer,
 } from "@/lib/geo/map-engine";
 import type { GeoItem, GeoTopicData, TurkeyGeoData } from "@/lib/geo/types";
 
@@ -76,6 +77,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
   const [blindTarget, setBlindTarget] = useState<GeoItem | null>(null);
 
   // Map viewport
+  const baseRef = useRef<HTMLCanvasElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const hitNodesRef = useRef<HitNode[]>([]);
   const invalidate = useRef<() => void>(()=>{});
@@ -289,7 +291,15 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
     if(!viewport)return;
     const request=()=>{if(!rafId)rafId=requestAnimationFrame(loop)};
     invalidate.current=request;
-    const observer=new ResizeObserver(request);
+    // Effect dependencies reset the layer when theme, selection or switches change.
+    const base=baseRef.current;
+    const context=base?.getContext("2d");
+    const baseLayer:BaseLayer|undefined=context ? {context,labels:[],dirty:true} : undefined;
+    let rect=viewport.getBoundingClientRect();
+    const observer=new ResizeObserver(([entry])=>{
+      rect=entry.contentRect;
+      request();
+    });
     observer.observe(viewport);
     reduced.addEventListener("change",request);
     window.addEventListener("resize",request);
@@ -301,7 +311,6 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
       rafId=0;
       const canvas = canvasRef.current;
       if (canvas && canvas.parentElement) {
-        const rect = canvas.parentElement.getBoundingClientRect();
         const w = Math.max(1, Math.floor(rect.width));
         const h = Math.max(1, Math.floor(rect.height));
         const cam = cameraRef.current;
@@ -310,6 +319,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
         const density=Math.min(2,window.devicePixelRatio||1);
         const state = [w, h, density, cam.panX, cam.panY, cam.zoom, cam.focus, terrainReady(), moving].join("/");
         if (state === previous && (!moving || time - lastFrame < 32)) return;
+        if(baseLayer && state!==previous)baseLayer.dirty=true;
         previous = state;
         lastFrame = time;
         const pw=Math.round(w*density),ph=Math.round(h*density);
@@ -317,11 +327,19 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
           canvas.width = pw;
           canvas.height = ph;
         }
+        if(base && baseLayer?.dirty){
+          if(base.width!==pw || base.height!==ph){
+            base.width=pw;
+            base.height=ph;
+          }
+          baseLayer.context.setTransform(pw/w,0,0,ph/h,0,0);
+        }
         const ctx = canvas.getContext("2d");
         if (ctx) {
           ctx.setTransform(pw/w,0,0,ph/h,0,0);
           hitNodesRef.current = renderTurkeyTopicMap(ctx, w, h, turkeyGeo, {
             topicSlug: topic.slug,
+            baseLayer,
             catalog: topic.items,
             items: selectedItem ? [selectedItem] : filteredItems,
             leader,
@@ -688,6 +706,9 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
             )}
 
             <div className="atlas-viewport">
+              {topic.slug==="akarsular" && selectedItem && !blindQuizActive && (
+                <canvas ref={baseRef} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full" />
+              )}
               <canvas
                 ref={canvasRef}
                 onPointerDown={handleCanvasPointerDown}
@@ -697,7 +718,7 @@ export function MapWorkbench({ topics, topic, turkeyGeo }: MapWorkbenchProps) {
                 onLostPointerCapture={handleCanvasPointerUp}
                 aria-label="Türkiye haritası"
                 onContextMenu={(e) => e.preventDefault()}
-                className="h-full w-full cursor-grab active:cursor-grabbing"
+                className="relative h-full w-full cursor-grab active:cursor-grabbing"
               />
 
             </div>
